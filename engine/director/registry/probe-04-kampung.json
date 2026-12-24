@@ -1,0 +1,1627 @@
+{
+ "id": "probe-04-kampung",
+ "keterangan": "Kampung di atas air dengan lima waktu dan pilihan hujan; kakek penjaga saja. Isi kamera: `tinggi` peta: dermaga, jembatan, warung, menara dalam satu bingkai; `mata` kakek di rumahnya, lentera sebagai kunci; `dekat` muka dan serat kayu; `sedang` tokoh di jembatan, jaring di sebelah; `bawah` tokoh tampak berwibawa; `atas` tokoh kecil di atas air; `warung` lokasi cerita kedua; `rumah` tangga tiga anak, tempayan, siluet jendela; `bahu` melihat meja warung dari balik bahu; `detail` peti ikan dan tali tambat; `hidup` pendayung lewat, menara jaga, kampung seberang; `jemuran` jemuran, perahu tambat, rumah kakek; `gerak` melacak kakek pulang; warung tertinggal, menara tetap terlihat; `fokus` pindah fokus dari kakek ke menara; `orbit` orbit kecil; `potong` lebar, dekat, dari bawah: tiga potongan di satu sisi garis aksi.",
+ "stage": "scenes/probe-04-kampung/stage.js",
+ "varian": "scenes/probe-04-kampung/varian.js",
+ "gaya": [
+  "style-02"
+ ],
+ "rig": [
+  "keeper"
+ ],
+ "aset": [
+  "keeper"
+ ],
+ "kamera": {
+  "tinggi": {
+   "pos": [
+    -3.7,
+    7.1,
+    7.1
+   ],
+   "target": [
+    3.3,
+    0.15,
+    -1.75
+   ],
+   "fov": 42,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "mata": {
+   "pos": [
+    1.56,
+    1.341,
+    5.51
+   ],
+   "target": [
+    0.08,
+    1.02,
+    -0.423
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "dekat": {
+   "pos": [
+    0.783,
+    1.591,
+    1.464
+   ],
+   "target": [
+    0.026,
+    1.52,
+    -0.408
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "sedang": {
+   "pos": [
+    1.823,
+    1.564,
+    1.255
+   ],
+   "target": [
+    3.536,
+    1.357,
+    -1.166
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "bawah": {
+   "pos": [
+    1.331,
+    0.477,
+    2.252
+   ],
+   "target": [
+    0.021,
+    1.334,
+    -0.433
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "atas": {
+   "pos": [
+    0.824,
+    5.46,
+    2.192
+   ],
+   "target": [
+    3.658,
+    1.138,
+    -1.272
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "warung": {
+   "pos": [
+    3.963,
+    1.729,
+    3.745
+   ],
+   "target": [
+    6.905,
+    1.202,
+    -1.51
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "rumah": {
+   "pos": [
+    1.082,
+    1.86,
+    4.625
+   ],
+   "target": [
+    -3.023,
+    1.309,
+    -0.156
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "bahu": {
+   "pos": [
+    6.332,
+    1.87,
+    0.439
+   ],
+   "target": [
+    7.002,
+    1.4,
+    -2.755
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "detail": {
+   "pos": [
+    0.233,
+    1.259,
+    1.131
+   ],
+   "target": [
+    0.968,
+    0.302,
+    -0.688
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "hidup": {
+   "pos": [
+    1.75,
+    1.35,
+    -1.9
+   ],
+   "target": [
+    2.75,
+    1.5,
+    -9
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "jemuran": {
+   "pos": [
+    -1.62,
+    1.6,
+    0.75
+   ],
+   "target": [
+    -1.98,
+    1.72,
+    -3.4
+   ],
+   "fov": 46,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "gerak": {
+   "pos": [
+    -0.136,
+    3.03,
+    4.761
+   ],
+   "target": [
+    3.436,
+    1.264,
+    -1.356
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 2.96,
+    "ukuran": "luas"
+   }
+  },
+  "fokus": {
+   "pos": [
+    0.656,
+    1.51,
+    2.504
+   ],
+   "target": [
+    0.14,
+    1.355,
+    -0.422
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "orbit": {
+   "pos": [
+    0.596,
+    1.564,
+    2.509
+   ],
+   "target": [
+    0.03,
+    1.357,
+    -0.403
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0.72,
+    "ukuran": "sedang"
+   }
+  },
+  "potong": {
+   "pos": [
+    1.723,
+    1.731,
+    7.317
+   ],
+   "target": [
+    0.077,
+    1.177,
+    -0.431
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 6.33,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "diam": {
+   "rig": "keeper",
+   "benda": "keeper",
+   "durasi": 1
+  },
+  "jalan-pulang": {
+   "rig": "keeper",
+   "benda": "keeper",
+   "durasi": 3.4,
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0.118
+     },
+     {
+      "t": 0.48,
+      "layar": 0.118
+     },
+     {
+      "t": 0.96,
+      "layar": 0.112
+     },
+     {
+      "t": 1.44,
+      "layar": 0.098
+     },
+     {
+      "t": 1.92,
+      "layar": 0.073
+     },
+     {
+      "t": 2.4,
+      "layar": 0.056
+     }
+    ]
+   }
+  },
+  "pindah-fokus": {
+   "rig": "keeper",
+   "benda": "keeper",
+   "durasi": 2
+  },
+  "orbit": {
+   "rig": "keeper",
+   "benda": "keeper",
+   "durasi": 3
+  },
+  "tiga-potong": {
+   "rig": "keeper",
+   "benda": "keeper",
+   "durasi": 3
+  }
+ },
+ "tampilan": {
+  "malam-tinggi": {
+   "set": "kampung-malam",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-tinggi-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-tinggi": {
+   "set": "kampung-dini",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-tinggi-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-tinggi": {
+   "set": "kampung-pagi",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-tinggi-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-tinggi": {
+   "set": "kampung-siang",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-tinggi-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-tinggi": {
+   "set": "kampung-senja",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-tinggi-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "tinggi",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-mata": {
+   "set": "kampung-malam",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-mata-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-mata": {
+   "set": "kampung-dini",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-mata-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-mata": {
+   "set": "kampung-pagi",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-mata-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-mata": {
+   "set": "kampung-siang",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-mata-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-mata": {
+   "set": "kampung-senja",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-mata-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "mata",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-dekat": {
+   "set": "kampung-malam",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-dekat-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-dekat": {
+   "set": "kampung-dini",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-dekat-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-dekat": {
+   "set": "kampung-pagi",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-dekat-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-dekat": {
+   "set": "kampung-siang",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-dekat-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-dekat": {
+   "set": "kampung-senja",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-dekat-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "dekat",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-sedang": {
+   "set": "kampung-malam",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-sedang-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-sedang": {
+   "set": "kampung-dini",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-sedang-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-sedang": {
+   "set": "kampung-pagi",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-sedang-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-sedang": {
+   "set": "kampung-siang",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-sedang-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-sedang": {
+   "set": "kampung-senja",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-sedang-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "sedang",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-bawah": {
+   "set": "kampung-malam",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-bawah-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-bawah": {
+   "set": "kampung-dini",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-bawah-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-bawah": {
+   "set": "kampung-pagi",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-bawah-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-bawah": {
+   "set": "kampung-siang",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-bawah-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-bawah": {
+   "set": "kampung-senja",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-bawah-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "bawah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-atas": {
+   "set": "kampung-malam",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-atas-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-atas": {
+   "set": "kampung-dini",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-atas-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-atas": {
+   "set": "kampung-pagi",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-atas-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-atas": {
+   "set": "kampung-siang",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-atas-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-atas": {
+   "set": "kampung-senja",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-atas-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "atas",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-warung": {
+   "set": "kampung-malam",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-warung-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-warung": {
+   "set": "kampung-dini",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-warung-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-warung": {
+   "set": "kampung-pagi",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-warung-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-warung": {
+   "set": "kampung-siang",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-warung-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-warung": {
+   "set": "kampung-senja",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-warung-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "warung",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-rumah": {
+   "set": "kampung-malam",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-rumah-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-rumah": {
+   "set": "kampung-dini",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-rumah-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-rumah": {
+   "set": "kampung-pagi",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-rumah-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-rumah": {
+   "set": "kampung-siang",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-rumah-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-rumah": {
+   "set": "kampung-senja",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-rumah-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "rumah",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-bahu": {
+   "set": "kampung-malam",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-bahu-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-bahu": {
+   "set": "kampung-dini",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-bahu-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-bahu": {
+   "set": "kampung-pagi",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-bahu-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-bahu": {
+   "set": "kampung-siang",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-bahu-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-bahu": {
+   "set": "kampung-senja",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-bahu-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "bahu",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-detail": {
+   "set": "kampung-malam",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-detail-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-detail": {
+   "set": "kampung-dini",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-detail-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-detail": {
+   "set": "kampung-pagi",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-detail-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-detail": {
+   "set": "kampung-siang",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-detail-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-detail": {
+   "set": "kampung-senja",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-detail-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "detail",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-hidup": {
+   "set": "kampung-malam",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-hidup-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-hidup": {
+   "set": "kampung-dini",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-hidup-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-hidup": {
+   "set": "kampung-pagi",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-hidup-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-hidup": {
+   "set": "kampung-siang",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-hidup-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-hidup": {
+   "set": "kampung-senja",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-hidup-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "hidup",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-jemuran": {
+   "set": "kampung-malam",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-jemuran-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-jemuran": {
+   "set": "kampung-dini",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-jemuran-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-jemuran": {
+   "set": "kampung-pagi",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-jemuran-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-jemuran": {
+   "set": "kampung-siang",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-jemuran-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-jemuran": {
+   "set": "kampung-senja",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-jemuran-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "jemuran",
+   "aksi": "diam",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-gerak": {
+   "set": "kampung-malam",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-gerak-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-gerak": {
+   "set": "kampung-dini",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-gerak-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-gerak": {
+   "set": "kampung-pagi",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-gerak-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-gerak": {
+   "set": "kampung-siang",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-gerak-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-gerak": {
+   "set": "kampung-senja",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-gerak-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "gerak",
+   "aksi": "jalan-pulang",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-fokus": {
+   "set": "kampung-malam",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-fokus-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-fokus": {
+   "set": "kampung-dini",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-fokus-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-fokus": {
+   "set": "kampung-pagi",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-fokus-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-fokus": {
+   "set": "kampung-siang",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-fokus-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-fokus": {
+   "set": "kampung-senja",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-fokus-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "fokus",
+   "aksi": "pindah-fokus",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-orbit": {
+   "set": "kampung-malam",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-orbit-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-orbit": {
+   "set": "kampung-dini",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-orbit-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-orbit": {
+   "set": "kampung-pagi",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-orbit-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-orbit": {
+   "set": "kampung-siang",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-orbit-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-orbit": {
+   "set": "kampung-senja",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-orbit-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "orbit",
+   "aksi": "orbit",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-potong": {
+   "set": "kampung-malam",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "malam-potong-hujan": {
+   "set": "kampung-malam-hujan",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-potong": {
+   "set": "kampung-dini",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "dini-potong-hujan": {
+   "set": "kampung-dini-hujan",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-potong": {
+   "set": "kampung-pagi",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "pagi-potong-hujan": {
+   "set": "kampung-pagi-hujan",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-potong": {
+   "set": "kampung-siang",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "siang-potong-hujan": {
+   "set": "kampung-siang-hujan",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-potong": {
+   "set": "kampung-senja",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  },
+  "senja-potong-hujan": {
+   "set": "kampung-senja-hujan",
+   "camera": "potong",
+   "aksi": "tiga-potong",
+   "aset": [
+    "keeper"
+   ]
+  }
+ }
+}

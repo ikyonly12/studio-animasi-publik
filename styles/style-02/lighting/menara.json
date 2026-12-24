@@ -1,0 +1,77 @@
+{
+ "light": {
+  "lantern": true,
+  "sun": [
+   -3,
+   2.7,
+   2.3
+  ],
+  "key": "#ffb45e",
+  "keyI": 3,
+  "keyR": 0.05,
+  "zenith": "#0b1a44",
+  "horizon": "#35538f",
+  "glow": "#e08a4a",
+  "glowDir": [
+   0,
+   0.02,
+   -1
+  ],
+  "env": 0.42,
+  "fog": "#2a406f",
+  "fogD": 0.0085,
+  "domeI": 1.25,
+  "domeLow": "#2f4a86",
+  "domeHigh": "#5f80cc",
+  "domeWarm": "#8a7fae",
+  "rim": "#8fb0ff",
+  "rimI": 1.5,
+  "rimDir": [
+   -3,
+   3.2,
+   3.5
+  ],
+  "bounce": "#5a3a2a",
+  "bounceI": 0.55,
+  "bintang": 0.85,
+  "awan": 0.35,
+  "kabut": "#6f8cc4",
+  "kabutD": 0.05,
+  "kabutH": 1.4,
+  "fajar": {
+   "zenith": "#3f78c8",
+   "horizon": "#f6ac6a",
+   "glow": "#7a4420",
+   "fog": "#e0a27c",
+   "kabut": "#f5bd86",
+   "domeLow": "#a99ab8",
+   "domeHigh": "#a9c6f0",
+   "domeWarm": "#ffd0a0",
+   "domeI": 1.9,
+   "rim": "#ffd2a0",
+   "rimI": 1.6,
+   "bounce": "#b0764a",
+   "bounceI": 0.8,
+   "bintang": 0,
+   "awan": 0.6
+  }
+ },
+ "grade": {
+  "exposure": 1.08,
+  "bloom": 0.34,
+  "bloomAt": 1.7,
+  "sat": 1.12,
+  "vignette": 0.55,
+  "grain": 0.02,
+  "shadow": [
+   0.9,
+   0.97,
+   1.15
+  ],
+  "light": [
+   1.04,
+   1,
+   0.95
+  ]
+ }
+}

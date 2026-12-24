@@ -1,0 +1,13 @@
+{
+  "id": "golek",
+  "label": "Golek (nama channel belum dipilih)",
+  "status": "usulan",
+  "style": "style-02",
+  "format": "narator-dan-tokoh",
+  "language": "en",
+  "narrator": "Tokoh tua di dalam cerita yang menyembunyikan siapa dirinya",
+  "opening": "Narator menyatakan sesuatu dan tokoh langsung membantahnya",
+  "ending": "Satu kalimat narator membuka siapa dirinya, lalu gambar tanpa kata",
+  "captions": { "mode": "phrase" },
+  "avoid": ["kata sambung khas channel lain", "pesan moral yang diucapkan", "tokoh berdiri di perahu sambil bercerita tentang mitos"]
+}

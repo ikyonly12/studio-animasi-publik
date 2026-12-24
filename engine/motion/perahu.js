@@ -1,0 +1,37 @@
+import { V } from '../core/util.js';
+import { duduk, ikutBadan } from './gerak.js';
+import { halus, jepit, campur } from './tapak.js';
+import { tatap, kedip } from './tatap.js';
+import { mukaJadwal } from '../characters/ekspresi.js';
+import { pegas, tabel, hidup } from './pegas.js';
+// Gerak di atas perahu. Ombak menggerakkan lambung, lambung menggerakkan badan lewat pegas, badan menyeret kepala dan lengan.
+// Tangan dan kaki menempel pada benda (palang, dayung, lantai), jadi yang lentur adalah siku, punggung, dan leher.
+export function lambungIkut(S, { a = -3, b = 12, pj = 2.3, lb = 0.7 } = {}) {
+  const Z = [-1, -0.5, 0, 0.5, 1], X = [-1, 0, 1], mentah = tabel((t) => { let y = 0, sz = 0, sx = 0, zz = 0, xx = 0; for (const u of Z) for (const v of X) { const h = S.tinggi(v * lb, u * pj, t); y += h; sz += h * u * pj; sx += h * v * lb; zz += (u * pj) ** 2; xx += (v * lb) ** 2; } return { y: y / 15, rx: -Math.atan(sz / zz), rz: Math.atan(sx / xx), hal: S.tinggi(0, pj, t) }; }, a - 3.5, b, 1 / 48);
+  const berat = tabel((t) => ({ y: pegas((s) => mentah(s).y, t, { hz: 1.5, redam: 0.62 }), rx: pegas((s) => mentah(s).rx, t, { hz: 1.15, redam: 0.42, n: 22 }), rz: 0.8 * pegas((s) => mentah(s).rz, t, { hz: 0.95, redam: 0.34, n: 26 }) }), a - 1.6, b, 1 / 72);
+  const e = 0.045; return tabel((t) => { const q = berat(t), p = berat(t - e), n = berat(t + e), hal = q.y - 2.3 * Math.sin(q.rx), hp = p.y - 2.3 * Math.sin(p.rx), air = mentah(t).hal; return { ...q, ry: 0.035 * hidup(t, 3, 0.7), ay: (n.y - 2 * q.y + p.y) / (e * e), terjang: Math.max(0, (air - hal) - (mentah(t - e).hal - hp)) / e + 1.1 * Math.max(0, air - hal - 0.05), cam: pegas((s) => mentah(s).y, t, { hz: 0.55, redam: 0.85, n: 16 }), rzL: pegas((s) => berat(s).rz, t, { hz: 1.25, redam: 0.42 }), rxL: pegas((s) => berat(s).rx, t, { hz: 1.35, redam: 0.45 }), lrz: pegas((s) => berat(s).rz, t, { hz: 0.85, redam: 0.16, n: 40 }), lrx: pegas((s) => berat(s).rx, t, { hz: 0.85, redam: 0.16, n: 40 }), ayL: pegas((s) => (berat(s + e).y - 2 * berat(s).y + berat(s - e).y) / (e * e), t, { hz: 2.1, redam: 0.45 }) }; }, a, b, 1 / 96);
+}
+// Genggaman pada batang: jempol menghadap arah `jempol`, telapak menekan batang di titik g
+function genggam(u, g, sumbu, dari, siku, jempolKe = -1) { const e = g.clone().sub(dari), dir = e.addScaledVector(sumbu, -e.dot(sumbu)).normalize(), X = sumbu.clone().multiplyScalar(jempolKe), palm = X.clone().cross(dir).normalize(), k = u.tangan; return { wrist: g.clone().addScaledVector(dir, -0.082 * k).addScaledVector(palm, -0.032 * k), dir, palm, curl: [1.32, 1.36, 1.4, 1.42], thumb: 0.95, spread: 0.12, siku }; }
+const jangkau = (bh, p, maks) => { const d = p.clone().sub(bh), l = d.length(); return l > maks ? bh.clone().addScaledVector(d, maks / l) : p; };
+const bahuDi = (u, P, sd) => { const tw = P.puntir ?? 0; return ikutBadan(u, P, V(sd * u.bahu[0] * Math.cos(tw), u.bahu[1], -0.4 - sd * u.bahu[0] * Math.sin(tw))); };
+// Keadaan dasar: duduk, menyeimbangkan diri terhadap lambung, bernapas
+function dasar(u, D, k, t, benih, { imbang = 0.62, lentur = 1 } = {}) { const P = { ...D.at(99).P, wind: 0, yaw: 0, pitch: 0, roll: 0, lean: 0, wide: 1, browL: 0, browR: 0, mouth: 0 }, a = jepit(k.ayL, -9, 9); P.sway = P.sway.clone().add(V(-0.05 * k.rzL * lentur, -0.0028 * a * lentur, 0)); P.badan = [P.badan[0] - imbang * k.rxL + 0.007 * a * lentur + 0.02 * hidup(t, benih, 1.2), 0.03 * hidup(t, benih + 2, 0.9), -imbang * k.rzL + 0.02 * hidup(t, benih + 5, 1.0)]; P.bahu = 0.0016 * Math.max(0, a); P.breath = Math.sin(t * 3.4 + benih); return P; }
+function kepala(u, P, k, t, tinggiMata, { lihat, muka, kedipDi, porsi = 0.72, benih }) { const T = tatap({ x: 0, y: 0, z: 0, yaw: 0 }, V(0, tinggiMata + P.sway.y, -0.25 + P.sway.z), lihat, t, { porsi, porsiYaw: porsi, leher: 0.42 }), m = mukaJadwal(muka, t);
+  P.yaw = T.yaw - 0.7 * P.badan[1] - 0.5 * (P.puntir ?? 0) + 0.02 * hidup(t, benih + 11, 1.5); P.pitch = jepit(T.pitch - 0.78 * P.badan[0] + 0.012 * jepit(k.ayL, -12, 12) + 0.015 * hidup(t, benih + 13, 1.7), -0.5, 0.5); P.roll = jepit(-0.72 * P.badan[2] - 0.45 * k.rzL + 0.02 * hidup(t, benih + 17, 1.1), -0.35, 0.35); Object.assign(P, { gazeX: T.gazeX, gazeY: T.gazeY, blink: jepit(Math.max(m.tutup ?? 0, kedip(t, kedipDi))), buka: m.buka, sipit: m.sipit, alis: m.alis, mulut: m.mulut }); return P; }
+// Kakek mendayung di sisi kanan. Dayung dihitung DARI kedua tangan, jadi tidak pernah lepas dari genggaman.
+export function pendayung(u, { tinggi, periode = 1.55, tenaga = 1, benih = 5 }) {
+  const D = duduk(u, { tinggi, mulai: -9 }), maks = (u.lengan[0] + u.lengan[1]) * 0.965;
+  return { D, at(t, k, o) { const ph = (2 * Math.PI * t) / periode, kay = (q) => { const x = ph - q; return x + 0.42 * Math.sin(x); }, f = Math.cos(kay(0)), fb = Math.cos(kay(0.32)), angkat = halus((-Math.sin(kay(0)) + 0.15) / 0.75), tg = tenaga * (o.tenaga ?? 1), P = dasar(u, D, k, t, benih); P.badan[0] += 0.13 + 0.17 * fb * tg; P.badan[2] += 0.05 - 0.035 * fb * tg; P.puntir = 0.24 * fb * tg; P.sway.z += 0.012 * fb * tg; P.wind = o.angin ?? 0; const b = [-1, 1].map((sd) => bahuDi(u, P, sd)), s = (b[0].z + b[1].z) / 2;
+    const bawah = jangkau(b[0], V(-0.335 - 0.05 * angkat, 0.63 + 0.15 * angkat - 0.03 * (1 - f * f), s + 0.24 + 0.17 * f * tg), maks), atas = jangkau(b[1], V(-0.02 + 0.05 * angkat, 1.0 + 0.03 * angkat, s + 0.33 + 0.09 * f * tg), maks), sumbu = bawah.clone().sub(atas).normalize();
+    P.hands = [genggam(u, bawah, sumbu, b[0], V(-1, -0.7, -0.5)), genggam(u, atas, sumbu, b[1], V(1, -0.35, -0.3))]; if (o.lepas) { const w = o.lepas(t); if (w) P.hands = P.hands.map((h, i) => ({ ...h, ...(w[i] ?? {}) })); }
+    kepala(u, P, k, t, 1.6, { ...o, benih }); return { P, dayung: { atas, sumbu, putar: 0.5 * angkat }, bahu: b }; } };
+}
+// Cucu berpegangan pada palang cadik. meringkuk 0..1: merunduk saat ombak menghantam. tunjuk 0..1: tangan sisi +x menunjuk ke `arah`.
+export function penumpang(u, { tinggi, palang, benih = 1 }) {
+  const D = duduk(u, { tinggi, mulai: -9 });
+  return { D, at(t, k, o) { const r = o.meringkuk?.(t) ?? 0, tj = o.tunjuk?.(t) ?? 0, P = dasar(u, D, k, t, benih, { imbang: 0.5, lentur: 1.15 }); P.badan[0] += 0.02 + 0.3 * r - 0.1 * tj; P.badan[1] += 0.12 * tj; P.bahu += 0.03 * r; P.puntir = 0.1 * tj; P.wind = o.angin ?? 0; P.tas = 0.05 * hidup(t, 4, 2) - 0.012 * jepit(k.ayL, -9, 9); P.tasSamping = -0.5 * k.rzL; const S = V(1, 0, 0), b = [-1, 1].map((sd) => bahuDi(u, P, sd));
+    P.hands = [-1, 1].map((sd, i) => genggam(u, V(sd * 0.165, palang.y, palang.z), S, V(sd * 0.165, palang.y + 0.12, palang.z - 0.3), V(sd * 1.5, -0.9, 0.1), sd > 0 ? 1 : -1)); for (const [i, sd] of [-1, 1].entries()) P.hands[i].curl = [1.15, 1.2, 1.25, 1.3];
+    if (tj > 0) { const a = o.arah.clone().sub(b[1]).normalize(), T = { wrist: b[1].clone().addScaledVector(a, (u.lengan[0] + u.lengan[1]) * 0.93), dir: a, palm: V(-0.35, -1, 0), curl: [0.05, 1.35, 1.45, 1.5], thumb: 0.8, spread: 0.2, siku: V(1, -0.8, 0) }, A = P.hands[1], c4 = (n) => A.curl.map((x, j) => campur(x, n[j], tj)); P.hands[1] = { wrist: A.wrist.clone().lerp(T.wrist, tj).add(V(0.05 * Math.sin(Math.PI * tj), 0.05 * Math.sin(Math.PI * tj), 0)), dir: A.dir.clone().lerp(T.dir, tj).normalize(), palm: A.palm.clone().lerp(T.palm, tj).normalize(), curl: c4(T.curl), thumb: campur(A.thumb, T.thumb, tj), spread: 0.2, siku: A.siku.clone().lerp(T.siku, tj) }; }
+    kepala(u, P, k, t, 1.07, { ...o, benih }); P.pitch = jepit(P.pitch + 0.22 * r, -0.5, 0.55); return { P, bahu: b }; } };
+}

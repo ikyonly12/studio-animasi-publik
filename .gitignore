@@ -1,0 +1,12 @@
+node_modules/
+cache/
+out/
+.env
+references/*/source/
+references/*/audio/
+references/*/frames/
+
+episodes/*/audio/
+.venv/
+__pycache__/
+*.pyc

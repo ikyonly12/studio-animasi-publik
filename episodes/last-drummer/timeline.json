@@ -1,0 +1,3014 @@
+{
+ "skema": 1,
+ "episode": "last-drummer",
+ "label": "The Last Drummer, babak 1 dan 2",
+ "style": "style-02",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 417,
+ "totalFrames": 676,
+ "totalSampel": 1352000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 42,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "perang",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "perang",
+    "pos": [
+     -2.295,
+     3.001,
+     -11.6
+    ],
+    "target": [
+     0,
+     1.25,
+     -1.5
+    ],
+    "fov": 38,
+    "ciri": {
+     "gerak": 1.94,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Dua pasukan kayu bertempur dan yang memimpinnya seorang anak dengan drum",
+   "motivasi": {
+    "because": "awal",
+    "action": "Anak itu menabuh mantap karena pasukannya sedang menang",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "pasukan",
+     "why": "Dari pihak musuh kita melihat dua pasukan dan satu anak yang memimpin iramanya",
+     "move": "Maju menembus pertempuran menuju sumber iramanya"
+    },
+    "elements": {
+     "drummer": "pelaku: tabuhannya menggerakkan semua orang di sini",
+     "pasukan": "taruhan: merekalah yang hidup dan rusak karena drum",
+     "drum": "tanam: satu-satunya sumber gerak seluruh medan"
+    },
+    "set": "Senja penghabisan karena perang ini sudah lama dan hampir berakhir"
+   },
+   "ciri": {
+    "gerak": 1.94,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "drummer",
+    "pasukan",
+    "drum"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "perang",
+     "in": 0,
+     "out": 42
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "benturan": 12
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 0
+    },
+    {
+     "frame": 6
+    },
+    {
+     "frame": 12
+    },
+    {
+     "frame": 18
+    },
+    {
+     "frame": 24
+    },
+    {
+     "frame": 30
+    },
+    {
+     "frame": 36
+    }
+   ],
+   "frames": 42,
+   "inSampel": 0,
+   "outSampel": 84000
+  },
+  {
+   "id": "s020",
+   "in": 42,
+   "out": 78,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "jatuh",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "jatuh",
+    "pos": [
+     0.42,
+     2.42,
+     -2.05
+    ],
+    "target": [
+     0.02,
+     2.14,
+     0
+    ],
+    "fov": 32,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Satu stik lepas dari tangan si anak",
+   "motivasi": {
+    "because": "s010.benturan",
+    "action": "Ia menabuh terlalu semangat sampai pegangannya lepas",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Muka riangnya harus terlihat sebelum berubah menjadi terkejut"
+    },
+    "elements": {
+     "drummer": "pelaku: tangannya kosong di tengah lagu",
+     "drum": "pemicu: kulitnya memantulkan stik terlalu keras",
+     "stik": "pemicu: benda kecil yang menghentikan perang"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "drummer",
+    "drum",
+    "stik"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "jatuh",
+     "in": 42,
+     "out": 78
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "lepas": 62,
+    "sadar": 69
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 42
+    },
+    {
+     "frame": 48
+    },
+    {
+     "frame": 54
+    },
+    {
+     "frame": 60
+    }
+   ],
+   "frames": 36,
+   "inSampel": 84000,
+   "outSampel": 156000
+  },
+  {
+   "id": "s030",
+   "in": 78,
+   "out": 108,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "stik",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "stik",
+    "pos": [
+     0.98,
+     1.4,
+     0.62
+    ],
+    "target": [
+     0.33,
+     1.32,
+     -0.6
+    ],
+    "fov": 42,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Begitu stik menyentuh papan seluruh pasukan berhenti",
+   "motivasi": {
+    "because": "s020.lepas",
+    "action": "Stik memantul lalu diam di papan menara",
+    "camera": {
+     "reason": "detail",
+     "on": "stik",
+     "why": "Setinggi lantai supaya stik dan pasukan di belakangnya terbaca bersama"
+    },
+    "elements": {
+     "stik": "pemicu: bunyinya menggantikan bunyi perang",
+     "pasukan": "petunjuk: berhenti pada saat yang sama dengan stik"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "stik",
+    "pasukan"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "stik",
+     "in": 78,
+     "out": 108
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "jatuh": 83,
+    "pantul": 90,
+    "diam": 94
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 30,
+   "inSampel": 156000,
+   "outSampel": 216000
+  },
+  {
+   "id": "s040",
+   "in": 108,
+   "out": 150,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "beku",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "beku",
+    "pos": [
+     0.35,
+     0.95,
+     -6.6
+    ],
+    "target": [
+     0.12,
+     1.72,
+     0
+    ],
+    "fov": 38,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Tidak ada yang terluka atau menyerah; semua hanya berhenti",
+   "motivasi": {
+    "because": "s030.jatuh",
+    "action": "Ia mencari penjelasan ke kiri dan ke kanan",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "drummer",
+     "why": "Ia satu-satunya yang bergerak di tengah patung-patung yang mengayun pedang"
+    },
+    "elements": {
+     "drummer": "pelaku: kepalanya satu-satunya gerak di medan",
+     "pasukan": "lawan: diam di tengah tebasan tanpa penjelasan"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "drummer",
+    "pasukan"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "beku",
+     "in": 108,
+     "out": 150
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "hening": 116
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 42,
+   "inSampel": 216000,
+   "outSampel": 300000
+  },
+  {
+   "id": "s050",
+   "in": 150,
+   "out": 204,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "tanya",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "tanya",
+    "pos": [
+     -0.34,
+     2.36,
+     -1.62
+    ],
+    "target": [
+     0,
+     2.21,
+     0
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Si anak belum tahu bahwa penyebabnya dirinya sendiri",
+   "motivasi": {
+    "because": "s040.hening",
+    "action": "Ia bertanya kepada siapa pun yang mungkin menjawab",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Kita perlu melihat bingungnya sebelum mendengar jawabannya"
+    },
+    "elements": {
+     "drummer": "pelaku: mengucapkan pertanyaan yang juga dipikirkan penonton",
+     "drum": "petunjuk: diam di depannya sebagai jawabannya"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "drummer",
+    "drum"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "tanya",
+     "in": 150,
+     "out": 204
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "cari": 172
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 54,
+   "inSampel": 300000,
+   "outSampel": 408000
+  },
+  {
+   "id": "s060",
+   "in": 204,
+   "out": 280,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "kayu",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "kayu",
+    "pos": [
+     2.32,
+     1.3,
+     -2.75
+    ],
+    "target": [
+     1.62,
+     1.06,
+     -4
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0.37,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Mereka memang bukan orang; mereka mainan yang digerakkan drum",
+   "motivasi": {
+    "because": "s050.cari",
+    "action": "Prajurit musuh ini diam karena tidak ada irama",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pasukan",
+     "why": "Dari dekat terlihat matanya cat dan kulitnya serat kayu",
+     "move": "Mendekat pelan untuk memastikan matanya tidak berkedip"
+    },
+    "elements": {
+     "pasukan": "petunjuk: prajurit musuh inilah yang sedang bercerita"
+    }
+   },
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "pasukan"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "kayu",
+     "in": 204,
+     "out": 281
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 76,
+   "inSampel": 408000,
+   "outSampel": 560000
+  },
+  {
+   "id": "s070",
+   "in": 280,
+   "out": 352,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "pikir",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "pikir",
+    "pos": [
+     1,
+     1.29,
+     -0.8
+    ],
+    "target": [
+     0.2,
+     1.73,
+     0.02
+    ],
+    "fov": 66,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Ia sadar bisa menghentikan perang dengan tidak berbuat apa-apa",
+   "motivasi": {
+    "because": "s060",
+    "action": "Ia menimbang stik di lantai dan membiarkannya",
+    "camera": {
+     "reason": "pandang",
+     "on": "stik",
+     "why": "Dari tempat stik tergeletak keputusan si anak terlihat besar"
+    },
+    "elements": {
+     "drummer": "pelaku: untuk pertama kali punya pilihan",
+     "stik": "taruhan: diambil berarti perang berjalan lagi",
+     "drum": "tempat: menahannya di posisi penabuh"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "drummer",
+    "stik",
+    "drum"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "pikir",
+     "in": 280,
+     "out": 352
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "tunduk": 287
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 72,
+   "inSampel": 560000,
+   "outSampel": 704000
+  },
+  {
+   "id": "s080",
+   "in": 352,
+   "out": 412,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "teriak",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "teriak",
+    "pos": [
+     -1.63,
+     2.1,
+     -2.35
+    ],
+    "target": [
+     -1.99,
+     2.13,
+     -0.35
+    ],
+    "fov": 32,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Jenderal ikut kaku tetapi mulutnya masih bisa memerintah",
+   "motivasi": {
+    "because": "s070.tunduk",
+    "action": "Ia membentak karena perang yang hampir menang terhenti",
+    "camera": {
+     "reason": "ungkap",
+     "on": "jenderal",
+     "why": "Baru sekarang terlihat siapa yang memerintah dan bahwa ia pun membeku"
+    },
+    "elements": {
+     "jenderal": "lawan: hanya mulut dan matanya yang bisa menekan si anak"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "jenderal"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "teriak",
+     "in": 352,
+     "out": 412
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "lirik": 358
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 60,
+   "inSampel": 704000,
+   "outSampel": 824000
+  },
+  {
+   "id": "s090",
+   "in": 412,
+   "out": 433,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "ambil",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "ambil",
+    "pos": [
+     1,
+     1.62,
+     -0.72
+    ],
+    "target": [
+     0.36,
+     1.36,
+     -0.08
+    ],
+    "fov": 38,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Si anak menurut dan memungut stiknya",
+   "motivasi": {
+    "because": "s080.lirik",
+    "action": "Ia takut kepada jenderal sehingga menyambar stik",
+    "camera": {
+     "reason": "detail",
+     "on": "stik",
+     "why": "Keputusannya terjadi di tangan, bukan di muka"
+    },
+    "elements": {
+     "drummer": "pelaku: menurut sebelum sempat berpikir",
+     "stik": "pemicu: diambil berarti semuanya mulai lagi"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "drummer",
+    "stik"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "ambil",
+     "in": 412,
+     "out": 433
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "raih": 421
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 21,
+   "inSampel": 824000,
+   "outSampel": 866000
+  },
+  {
+   "id": "s100",
+   "in": 433,
+   "out": 469,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "genjot",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "genjot",
+    "pos": [
+     -0.624,
+     1.974,
+     -1.75
+    ],
+    "target": [
+     0.02,
+     2.05,
+     0
+    ],
+    "fov": 40,
+    "ciri": {
+     "gerak": 0.02,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Irama yang dipercepat mulai menghancurkan prajurit",
+   "motivasi": {
+    "because": "s090.raih",
+    "action": "Ia menabuh secepat yang diperintahkan jenderal",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Ketakutannya tumbuh selagi tangannya makin cepat"
+    },
+    "elements": {
+     "drummer": "pelaku: melihat akibat tabuhannya sendiri",
+     "drum": "bayar: drum yang tadi menghidupkan sekarang merusak",
+     "stik": "petunjuk: ayunannya dua kali lebih cepat dari semula"
+    }
+   },
+   "ciri": {
+    "gerak": 0.02,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "drummer",
+    "drum",
+    "stik"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "genjot",
+     "in": 433,
+     "out": 469
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "mulai": 433,
+    "pecah": 445
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 433
+    },
+    {
+     "frame": 439
+    },
+    {
+     "frame": 442
+    },
+    {
+     "frame": 445
+    },
+    {
+     "frame": 448
+    },
+    {
+     "frame": 451
+    },
+    {
+     "frame": 454
+    },
+    {
+     "frame": 457
+    },
+    {
+     "frame": 460
+    },
+    {
+     "frame": 463
+    },
+    {
+     "frame": 466
+    }
+   ],
+   "frames": 36,
+   "inSampel": 866000,
+   "outSampel": 938000
+  },
+  {
+   "id": "s110",
+   "in": 469,
+   "out": 499,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "pecah",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "pecah",
+    "pos": [
+     4.1,
+     1.261,
+     -3.75
+    ],
+    "target": [
+     1.5,
+     1.2,
+     -3.38
+    ],
+    "fov": 46,
+    "ciri": {
+     "gerak": 0.03,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Lengan prajurit patah karena dipaksa menebas terlalu cepat",
+   "motivasi": {
+    "because": "s100.pecah",
+    "action": "Prajurit menebas mengikuti drum sampai sendinya lepas",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pasukan",
+     "why": "Setinggi dada supaya patahnya lengan terlihat jelas"
+    },
+    "elements": {
+     "pasukan": "taruhan: tubuhnya terkikis menjadi serpihan"
+    }
+   },
+   "ciri": {
+    "gerak": 0.03,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "pasukan"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "pecah",
+     "in": 469,
+     "out": 499
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "patah": 478
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 469
+    },
+    {
+     "frame": 472
+    },
+    {
+     "frame": 475
+    },
+    {
+     "frame": 478
+    },
+    {
+     "frame": 481
+    },
+    {
+     "frame": 484
+    },
+    {
+     "frame": 487
+    },
+    {
+     "frame": 490
+    },
+    {
+     "frame": 493
+    },
+    {
+     "frame": 496
+    }
+   ],
+   "frames": 30,
+   "inSampel": 938000,
+   "outSampel": 998000
+  },
+  {
+   "id": "s120",
+   "in": 499,
+   "out": 541,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "desak",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "desak",
+    "pos": [
+     -1.295,
+     1.956,
+     -2.2
+    ],
+    "target": [
+     -1.97,
+     2.1,
+     -0.35
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0.02,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Bagi jenderal kerusakan itu harga yang wajar",
+   "motivasi": {
+    "because": "s110.patah",
+    "action": "Ia menunjuk musuh karena hanya kemenangan yang penting",
+    "camera": {
+     "reason": "reaksi",
+     "on": "jenderal",
+     "why": "Mukanya tidak menunjukkan sesal sedikit pun"
+    },
+    "elements": {
+     "jenderal": "lawan: mendorong irama lebih cepat lagi"
+    }
+   },
+   "ciri": {
+    "gerak": 0.02,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "jenderal"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "desak",
+     "in": 499,
+     "out": 541
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "tunjuk": 511
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 499
+    },
+    {
+     "frame": 502
+    },
+    {
+     "frame": 505
+    },
+    {
+     "frame": 508
+    },
+    {
+     "frame": 511
+    },
+    {
+     "frame": 514
+    },
+    {
+     "frame": 517
+    },
+    {
+     "frame": 520
+    },
+    {
+     "frame": 523
+    },
+    {
+     "frame": 526
+    },
+    {
+     "frame": 529
+    },
+    {
+     "frame": 532
+    },
+    {
+     "frame": 535
+    },
+    {
+     "frame": 538
+    }
+   ],
+   "frames": 42,
+   "inSampel": 998000,
+   "outSampel": 1082000
+  },
+  {
+   "id": "s130",
+   "in": 541,
+   "out": 583,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "mana",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "mana",
+    "pos": [
+     0.616,
+     3.087,
+     1.9
+    ],
+    "target": [
+     0,
+     1.35,
+     -3.4
+    ],
+    "fov": 44,
+    "ciri": {
+     "gerak": 0.3,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Cat semua prajurit habis sehingga kawan dan lawan sama saja",
+   "motivasi": {
+    "because": "s120.tunjuk",
+    "action": "Ia mencari pasukannya sendiri dan tidak menemukannya",
+    "camera": {
+     "reason": "pandang",
+     "on": "drummer",
+     "why": "Dari balik bahunya kita melihat persis yang ia lihat",
+     "move": "Condong ke depan mengikuti matanya yang mencari"
+    },
+    "elements": {
+     "drummer": "pelaku: pertanyaannya menjadi inti cerita",
+     "pasukan": "petunjuk: tanpa cat tidak ada lagi dua pihak",
+     "drum": "pemicu: iramanya yang mengikis cat mereka"
+    }
+   },
+   "ciri": {
+    "gerak": 0.3,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "drummer",
+    "pasukan",
+    "drum"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "mana",
+     "in": 541,
+     "out": 583
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "sadar": 553
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 541
+    },
+    {
+     "frame": 544
+    },
+    {
+     "frame": 547
+    },
+    {
+     "frame": 550
+    },
+    {
+     "frame": 553
+    },
+    {
+     "frame": 556
+    },
+    {
+     "frame": 559
+    },
+    {
+     "frame": 562
+    },
+    {
+     "frame": 565
+    },
+    {
+     "frame": 568
+    },
+    {
+     "frame": 571
+    },
+    {
+     "frame": 574
+    },
+    {
+     "frame": 577
+    },
+    {
+     "frame": 580
+    }
+   ],
+   "frames": 42,
+   "inSampel": 1082000,
+   "outSampel": 1166000
+  },
+  {
+   "id": "s140",
+   "in": 583,
+   "out": 622,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "gas",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "gas",
+    "pos": [
+     -1.849,
+     1.8,
+     -1.95
+    ],
+    "target": [
+     -2.01,
+     2.12,
+     -0.35
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0.27,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Jenderal tidak peduli siapa yang tersisa",
+   "motivasi": {
+    "because": "s130.sadar",
+    "action": "Ia menjawab sambil tertawa karena merasa sudah menang",
+    "camera": {
+     "reason": "tekan",
+     "on": "jenderal",
+     "why": "Muka jenderal memenuhi layar seperti memenuhi pikiran si anak",
+     "move": "Merapat ke mukanya seiring desakannya"
+    },
+    "elements": {
+     "jenderal": "lawan: memerintah tanpa melihat siapa yang jatuh"
+    }
+   },
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "jenderal"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "gas",
+     "in": 583,
+     "out": 622
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 583
+    },
+    {
+     "frame": 586
+    },
+    {
+     "frame": 589
+    },
+    {
+     "frame": 592
+    },
+    {
+     "frame": 595
+    },
+    {
+     "frame": 598
+    },
+    {
+     "frame": 601
+    },
+    {
+     "frame": 604
+    },
+    {
+     "frame": 607
+    },
+    {
+     "frame": 610
+    },
+    {
+     "frame": 613
+    },
+    {
+     "frame": 616
+    },
+    {
+     "frame": 619
+    }
+   ],
+   "frames": 39,
+   "inSampel": 1166000,
+   "outSampel": 1244000
+  },
+  {
+   "id": "s150",
+   "in": 622,
+   "out": 652,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "roboh",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "roboh",
+    "pos": [
+     -3.598,
+     0.725,
+     -9.4
+    ],
+    "target": [
+     0.4,
+     0.95,
+     -3.4
+    ],
+    "fov": 42,
+    "ciri": {
+     "gerak": 1,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Perintah lebih cepat justru merobohkan semua orang",
+   "motivasi": {
+    "because": "s140",
+    "action": "Prajurit tumbang karena kakinya tidak lagi mengejar irama",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pasukan",
+     "why": "Dari tanah terlihat barisan jatuh satu demi satu",
+     "move": "Menyusuri barisan yang sedang jatuh"
+    },
+    "elements": {
+     "pasukan": "taruhan: hampir habis di kedua pihak"
+    }
+   },
+   "ciri": {
+    "gerak": 1,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "pasukan"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "roboh",
+     "in": 622,
+     "out": 652
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "tumbang": 628,
+    "tumbang2": 637
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 622
+    },
+    {
+     "frame": 625
+    },
+    {
+     "frame": 628
+    },
+    {
+     "frame": 631
+    },
+    {
+     "frame": 634
+    },
+    {
+     "frame": 637
+    },
+    {
+     "frame": 640
+    },
+    {
+     "frame": 643
+    },
+    {
+     "frame": 646
+    },
+    {
+     "frame": 649
+    }
+   ],
+   "frames": 30,
+   "inSampel": 1244000,
+   "outSampel": 1304000
+  },
+  {
+   "id": "s160",
+   "in": 652,
+   "out": 676,
+   "scene": "medan-perang",
+   "stage": "scenes/medan-perang/stage.js",
+   "varianBerkas": "scenes/medan-perang/varian.js",
+   "varian": "puncak",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "medan-senja",
+   "camera": {
+    "id": "puncak",
+    "pos": [
+     0.294,
+     2.497,
+     -1.5
+    ],
+    "target": [
+     0,
+     2.1,
+     -0.08
+    ],
+    "fov": 40,
+    "ciri": {
+     "gerak": 0.02,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Ia melihat sesuatu di barisan musuh yang belum kita ketahui",
+   "motivasi": {
+    "because": "s150.tumbang",
+    "action": "Tangannya masih menurut sementara matanya berhenti",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Tangan dan mata harus terlihat bersama karena keduanya mulai berlawanan"
+    },
+    "elements": {
+     "drummer": "pelaku: mulai menyadari sesuatu",
+     "drum": "petunjuk: masih berbunyi walau pemukulnya sudah ragu",
+     "stik": "taruhan: masih bergerak menuruti perintah"
+    }
+   },
+   "ciri": {
+    "gerak": 0.02,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "drummer",
+    "drum",
+    "stik"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "puncak",
+     "in": 652,
+     "out": 676
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "lihat": 661
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 652
+    },
+    {
+     "frame": 655
+    },
+    {
+     "frame": 658
+    },
+    {
+     "frame": 661
+    },
+    {
+     "frame": 664
+    },
+    {
+     "frame": 667
+    },
+    {
+     "frame": 670
+    },
+    {
+     "frame": 673
+    }
+   ],
+   "frames": 24,
+   "inSampel": 1304000,
+   "outSampel": 1352000
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narator",
+   "diLuar": true,
+   "text": "The war was going well, until the drummer dropped a stick.",
+   "stress": [],
+   "shot": "s010",
+   "in": 0,
+   "out": 86,
+   "inSampel": 0,
+   "outSampel": 170400,
+   "gainDb": 0,
+   "pan": 0,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l02",
+   "speaker": "penabuh",
+   "diLuar": false,
+   "text": "Why did everyone stop?",
+   "stress": [],
+   "shot": "s050",
+   "in": 157,
+   "out": 196,
+   "inSampel": 314000,
+   "outSampel": 391760,
+   "gainDb": 0,
+   "pan": 0,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l03",
+   "speaker": "narator",
+   "diLuar": true,
+   "text": "Wooden soldiers only move to a drum.",
+   "stress": [],
+   "shot": "s060",
+   "in": 210,
+   "out": 270,
+   "inSampel": 420000,
+   "outSampel": 540000,
+   "gainDb": 0,
+   "pan": 0,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l04",
+   "speaker": "penabuh",
+   "diLuar": false,
+   "text": "So what if I don't pick it up?",
+   "stress": [],
+   "shot": "s070",
+   "in": 288,
+   "out": 339,
+   "inSampel": 576000,
+   "outSampel": 677280,
+   "gainDb": 0,
+   "pan": 0.14,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l05",
+   "speaker": "jenderal",
+   "diLuar": false,
+   "text": "Drummer! Play! Faster!",
+   "stress": [],
+   "shot": "s080",
+   "in": 357,
+   "out": 410,
+   "inSampel": 714000,
+   "outSampel": 818640,
+   "gainDb": 0,
+   "pan": 0.09,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l06",
+   "speaker": "penabuh",
+   "diLuar": false,
+   "text": "They're breaking!",
+   "stress": [],
+   "shot": "s100",
+   "in": 440,
+   "out": 468,
+   "inSampel": 880000,
+   "outSampel": 934240,
+   "gainDb": 0,
+   "pan": 0.025,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l07",
+   "speaker": "jenderal",
+   "diLuar": false,
+   "text": "Then break them first!",
+   "stress": [],
+   "shot": "s120",
+   "in": 501,
+   "out": 537,
+   "inSampel": 1002000,
+   "outSampel": 1072080,
+   "gainDb": 0,
+   "pan": 0.109,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l08",
+   "speaker": "penabuh",
+   "diLuar": false,
+   "text": "Which ones are ours?",
+   "stress": [],
+   "shot": "s130",
+   "in": 545,
+   "out": 577,
+   "inSampel": 1090000,
+   "outSampel": 1153360,
+   "gainDb": 0,
+   "pan": -0.408,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l09",
+   "speaker": "jenderal",
+   "diLuar": false,
+   "text": "The ones still standing! Faster!",
+   "stress": [],
+   "shot": "s140",
+   "in": 585,
+   "out": 643,
+   "inSampel": 1170000,
+   "outSampel": 1285680,
+   "gainDb": 0,
+   "pan": 0.071,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  }
+ ],
+ "teks": [
+  {
+   "in": 0,
+   "out": 35,
+   "text": "The war was going well,",
+   "baris": "l01",
+   "suara": "narator"
+  },
+  {
+   "in": 35,
+   "out": 61,
+   "text": "until the drummer",
+   "baris": "l01",
+   "suara": "narator"
+  },
+  {
+   "in": 61,
+   "out": 86,
+   "text": "dropped a stick.",
+   "baris": "l01",
+   "suara": "narator"
+  },
+  {
+   "in": 157,
+   "out": 196,
+   "text": "Why did everyone stop?",
+   "baris": "l02",
+   "suara": "tokoh"
+  },
+  {
+   "in": 210,
+   "out": 244,
+   "text": "Wooden soldiers only",
+   "baris": "l03",
+   "suara": "narator"
+  },
+  {
+   "in": 244,
+   "out": 270,
+   "text": "move to a drum.",
+   "baris": "l03",
+   "suara": "narator"
+  },
+  {
+   "in": 288,
+   "out": 319,
+   "text": "So what if I don't",
+   "baris": "l04",
+   "suara": "tokoh"
+  },
+  {
+   "in": 319,
+   "out": 339,
+   "text": "pick it up?",
+   "baris": "l04",
+   "suara": "tokoh"
+  },
+  {
+   "in": 357,
+   "out": 377,
+   "text": "Drummer!",
+   "baris": "l05",
+   "suara": "tokoh"
+  },
+  {
+   "in": 377,
+   "out": 392,
+   "text": "Play!",
+   "baris": "l05",
+   "suara": "tokoh"
+  },
+  {
+   "in": 392,
+   "out": 410,
+   "text": "Faster!",
+   "baris": "l05",
+   "suara": "tokoh"
+  },
+  {
+   "in": 440,
+   "out": 468,
+   "text": "They're breaking!",
+   "baris": "l06",
+   "suara": "tokoh"
+  },
+  {
+   "in": 501,
+   "out": 537,
+   "text": "Then break them first!",
+   "baris": "l07",
+   "suara": "tokoh"
+  },
+  {
+   "in": 545,
+   "out": 577,
+   "text": "Which ones are ours?",
+   "baris": "l08",
+   "suara": "tokoh"
+  },
+  {
+   "in": 585,
+   "out": 628,
+   "text": "The ones still standing!",
+   "baris": "l09",
+   "suara": "tokoh"
+  },
+  {
+   "in": 628,
+   "out": 643,
+   "text": "Faster!",
+   "baris": "l09",
+   "suara": "tokoh"
+  }
+ ],
+ "teksY": 0.79,
+ "cues": [
+  {
+   "id": "s010-drum-pukul-0-0",
+   "shot": "s010",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 0,
+   "frame": 0,
+   "pan": 0.076,
+   "gainDb": -2,
+   "seed": 417,
+   "acuan": "perang.kontak#1"
+  },
+  {
+   "id": "s010-drum-pukul-0-1",
+   "shot": "s010",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 12000,
+   "frame": 6,
+   "pan": 0.076,
+   "gainDb": -2,
+   "seed": 418,
+   "acuan": "perang.kontak#2"
+  },
+  {
+   "id": "s010-drum-pukul-0-2",
+   "shot": "s010",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 24000,
+   "frame": 12,
+   "pan": 0.076,
+   "gainDb": -2,
+   "seed": 419,
+   "acuan": "perang.kontak#3"
+  },
+  {
+   "id": "s010-drum-pukul-0-3",
+   "shot": "s010",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 36000,
+   "frame": 18,
+   "pan": 0.076,
+   "gainDb": -2,
+   "seed": 420,
+   "acuan": "perang.kontak#4"
+  },
+  {
+   "id": "s010-drum-pukul-0-4",
+   "shot": "s010",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 48000,
+   "frame": 24,
+   "pan": 0.076,
+   "gainDb": -2,
+   "seed": 421,
+   "acuan": "perang.kontak#5"
+  },
+  {
+   "id": "s010-drum-pukul-0-5",
+   "shot": "s010",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 60000,
+   "frame": 30,
+   "pan": 0.076,
+   "gainDb": -2,
+   "seed": 422,
+   "acuan": "perang.kontak#6"
+  },
+  {
+   "id": "s010-drum-pukul-0-6",
+   "shot": "s010",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 72000,
+   "frame": 36,
+   "pan": 0.076,
+   "gainDb": -2,
+   "seed": 423,
+   "acuan": "perang.kontak#7"
+  },
+  {
+   "id": "s020-drum-pukul-0-0",
+   "shot": "s020",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 84000,
+   "frame": 42,
+   "pan": 0.248,
+   "gainDb": 0,
+   "seed": 517,
+   "acuan": "jatuh.kontak#1"
+  },
+  {
+   "id": "s020-drum-pukul-0-1",
+   "shot": "s020",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 96000,
+   "frame": 48,
+   "pan": 0.248,
+   "gainDb": 0,
+   "seed": 518,
+   "acuan": "jatuh.kontak#2"
+  },
+  {
+   "id": "s020-drum-pukul-0-2",
+   "shot": "s020",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 108000,
+   "frame": 54,
+   "pan": 0.248,
+   "gainDb": 0,
+   "seed": 519,
+   "acuan": "jatuh.kontak#3"
+  },
+  {
+   "id": "s020-drum-pukul-0-3",
+   "shot": "s020",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 120000,
+   "frame": 60,
+   "pan": 0.248,
+   "gainDb": 0,
+   "seed": 520,
+   "acuan": "jatuh.kontak#4"
+  },
+  {
+   "id": "s030-stik-jatuh-0",
+   "shot": "s030",
+   "sound": "stik-jatuh",
+   "stem": "foley",
+   "atSampel": 166000,
+   "frame": 83,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 617,
+   "acuan": "stik.jatuh"
+  },
+  {
+   "id": "s030-stik-jatuh-1",
+   "shot": "s030",
+   "sound": "stik-jatuh",
+   "stem": "foley",
+   "atSampel": 180000,
+   "frame": 90,
+   "pan": 0,
+   "gainDb": -4,
+   "seed": 627,
+   "acuan": "stik.pantul"
+  },
+  {
+   "id": "s030-stik-jatuh-2",
+   "shot": "s030",
+   "sound": "stik-jatuh",
+   "stem": "foley",
+   "atSampel": 188000,
+   "frame": 94,
+   "pan": 0,
+   "gainDb": -9,
+   "seed": 637,
+   "acuan": "stik.diam"
+  },
+  {
+   "id": "s040-kayu-derit-0",
+   "shot": "s040",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 216000,
+   "frame": 108,
+   "pan": 0.065,
+   "gainDb": -6,
+   "seed": 717,
+   "acuan": "beku.start"
+  },
+  {
+   "id": "s090-stik-jatuh-0",
+   "shot": "s090",
+   "sound": "stik-jatuh",
+   "stem": "foley",
+   "atSampel": 842000,
+   "frame": 421,
+   "pan": 0.7,
+   "gainDb": -6,
+   "seed": 1217,
+   "acuan": "ambil.raih"
+  },
+  {
+   "id": "s100-drum-pukul-0-0",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 866000,
+   "frame": 433,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1317,
+   "acuan": "genjot.kontak#1"
+  },
+  {
+   "id": "s100-drum-pukul-0-1",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 878000,
+   "frame": 439,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1318,
+   "acuan": "genjot.kontak#2"
+  },
+  {
+   "id": "s100-drum-pukul-0-2",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 884000,
+   "frame": 442,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1319,
+   "acuan": "genjot.kontak#3"
+  },
+  {
+   "id": "s100-drum-pukul-0-3",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 890000,
+   "frame": 445,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1320,
+   "acuan": "genjot.kontak#4"
+  },
+  {
+   "id": "s100-kayu-pecah-1",
+   "shot": "s100",
+   "sound": "kayu-pecah",
+   "stem": "efek",
+   "atSampel": 890000,
+   "frame": 445,
+   "pan": 0.034,
+   "gainDb": -6,
+   "seed": 1327,
+   "acuan": "genjot.pecah"
+  },
+  {
+   "id": "s100-drum-pukul-0-4",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 896000,
+   "frame": 448,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1321,
+   "acuan": "genjot.kontak#5"
+  },
+  {
+   "id": "s100-drum-pukul-0-5",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 902000,
+   "frame": 451,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1322,
+   "acuan": "genjot.kontak#6"
+  },
+  {
+   "id": "s100-drum-pukul-0-6",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 908000,
+   "frame": 454,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1323,
+   "acuan": "genjot.kontak#7"
+  },
+  {
+   "id": "s100-drum-pukul-0-7",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 914000,
+   "frame": 457,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1324,
+   "acuan": "genjot.kontak#8"
+  },
+  {
+   "id": "s100-drum-pukul-0-8",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 920000,
+   "frame": 460,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1325,
+   "acuan": "genjot.kontak#9"
+  },
+  {
+   "id": "s100-drum-pukul-0-9",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 926000,
+   "frame": 463,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1326,
+   "acuan": "genjot.kontak#10"
+  },
+  {
+   "id": "s100-drum-pukul-0-10",
+   "shot": "s100",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 932000,
+   "frame": 466,
+   "pan": -0.297,
+   "gainDb": -3,
+   "seed": 1327,
+   "acuan": "genjot.kontak#11"
+  },
+  {
+   "id": "s110-drum-pukul-0-0",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 938000,
+   "frame": 469,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1417,
+   "acuan": "pecah.kontak#1"
+  },
+  {
+   "id": "s110-drum-pukul-0-1",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 944000,
+   "frame": 472,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1418,
+   "acuan": "pecah.kontak#2"
+  },
+  {
+   "id": "s110-drum-pukul-0-2",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 950000,
+   "frame": 475,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1419,
+   "acuan": "pecah.kontak#3"
+  },
+  {
+   "id": "s110-drum-pukul-0-3",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 956000,
+   "frame": 478,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1420,
+   "acuan": "pecah.kontak#4"
+  },
+  {
+   "id": "s110-kayu-pecah-1",
+   "shot": "s110",
+   "sound": "kayu-pecah",
+   "stem": "efek",
+   "atSampel": 956000,
+   "frame": 478,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1427,
+   "acuan": "pecah.patah"
+  },
+  {
+   "id": "s110-drum-pukul-0-4",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 962000,
+   "frame": 481,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1421,
+   "acuan": "pecah.kontak#5"
+  },
+  {
+   "id": "s110-drum-pukul-0-5",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 968000,
+   "frame": 484,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1422,
+   "acuan": "pecah.kontak#6"
+  },
+  {
+   "id": "s110-drum-pukul-0-6",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 974000,
+   "frame": 487,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1423,
+   "acuan": "pecah.kontak#7"
+  },
+  {
+   "id": "s110-drum-pukul-0-7",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 980000,
+   "frame": 490,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1424,
+   "acuan": "pecah.kontak#8"
+  },
+  {
+   "id": "s110-drum-pukul-0-8",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 986000,
+   "frame": 493,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1425,
+   "acuan": "pecah.kontak#9"
+  },
+  {
+   "id": "s110-drum-pukul-0-9",
+   "shot": "s110",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 992000,
+   "frame": 496,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1426,
+   "acuan": "pecah.kontak#10"
+  },
+  {
+   "id": "s120-drum-pukul-0-0",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 998000,
+   "frame": 499,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1517,
+   "acuan": "desak.kontak#1"
+  },
+  {
+   "id": "s120-drum-pukul-0-1",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1004000,
+   "frame": 502,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1518,
+   "acuan": "desak.kontak#2"
+  },
+  {
+   "id": "s120-drum-pukul-0-2",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1010000,
+   "frame": 505,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1519,
+   "acuan": "desak.kontak#3"
+  },
+  {
+   "id": "s120-drum-pukul-0-3",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1016000,
+   "frame": 508,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1520,
+   "acuan": "desak.kontak#4"
+  },
+  {
+   "id": "s120-drum-pukul-0-4",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1022000,
+   "frame": 511,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1521,
+   "acuan": "desak.kontak#5"
+  },
+  {
+   "id": "s120-drum-pukul-0-5",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1028000,
+   "frame": 514,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1522,
+   "acuan": "desak.kontak#6"
+  },
+  {
+   "id": "s120-drum-pukul-0-6",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1034000,
+   "frame": 517,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1523,
+   "acuan": "desak.kontak#7"
+  },
+  {
+   "id": "s120-drum-pukul-0-7",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1040000,
+   "frame": 520,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1524,
+   "acuan": "desak.kontak#8"
+  },
+  {
+   "id": "s120-drum-pukul-0-8",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1046000,
+   "frame": 523,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1525,
+   "acuan": "desak.kontak#9"
+  },
+  {
+   "id": "s120-drum-pukul-0-9",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1052000,
+   "frame": 526,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1526,
+   "acuan": "desak.kontak#10"
+  },
+  {
+   "id": "s120-drum-pukul-0-10",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1058000,
+   "frame": 529,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1527,
+   "acuan": "desak.kontak#11"
+  },
+  {
+   "id": "s120-drum-pukul-0-11",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1064000,
+   "frame": 532,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1528,
+   "acuan": "desak.kontak#12"
+  },
+  {
+   "id": "s120-drum-pukul-0-12",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1070000,
+   "frame": 535,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1529,
+   "acuan": "desak.kontak#13"
+  },
+  {
+   "id": "s120-drum-pukul-0-13",
+   "shot": "s120",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1076000,
+   "frame": 538,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 1530,
+   "acuan": "desak.kontak#14"
+  },
+  {
+   "id": "s130-drum-pukul-0-0",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1082000,
+   "frame": 541,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1617,
+   "acuan": "mana.kontak#1"
+  },
+  {
+   "id": "s130-drum-pukul-0-1",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1088000,
+   "frame": 544,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1618,
+   "acuan": "mana.kontak#2"
+  },
+  {
+   "id": "s130-drum-pukul-0-2",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1094000,
+   "frame": 547,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1619,
+   "acuan": "mana.kontak#3"
+  },
+  {
+   "id": "s130-drum-pukul-0-3",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1100000,
+   "frame": 550,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1620,
+   "acuan": "mana.kontak#4"
+  },
+  {
+   "id": "s130-drum-pukul-0-4",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1106000,
+   "frame": 553,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1621,
+   "acuan": "mana.kontak#5"
+  },
+  {
+   "id": "s130-kayu-pecah-1",
+   "shot": "s130",
+   "sound": "kayu-pecah",
+   "stem": "efek",
+   "atSampel": 1106000,
+   "frame": 553,
+   "pan": -0.572,
+   "gainDb": -6,
+   "seed": 1627,
+   "acuan": "mana.sadar"
+  },
+  {
+   "id": "s130-drum-pukul-0-5",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1112000,
+   "frame": 556,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1622,
+   "acuan": "mana.kontak#6"
+  },
+  {
+   "id": "s130-drum-pukul-0-6",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1118000,
+   "frame": 559,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1623,
+   "acuan": "mana.kontak#7"
+  },
+  {
+   "id": "s130-drum-pukul-0-7",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1124000,
+   "frame": 562,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1624,
+   "acuan": "mana.kontak#8"
+  },
+  {
+   "id": "s130-drum-pukul-0-8",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1130000,
+   "frame": 565,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1625,
+   "acuan": "mana.kontak#9"
+  },
+  {
+   "id": "s130-drum-pukul-0-9",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1136000,
+   "frame": 568,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1626,
+   "acuan": "mana.kontak#10"
+  },
+  {
+   "id": "s130-drum-pukul-0-10",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1142000,
+   "frame": 571,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1627,
+   "acuan": "mana.kontak#11"
+  },
+  {
+   "id": "s130-drum-pukul-0-11",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1148000,
+   "frame": 574,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1628,
+   "acuan": "mana.kontak#12"
+  },
+  {
+   "id": "s130-drum-pukul-0-12",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1154000,
+   "frame": 577,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1629,
+   "acuan": "mana.kontak#13"
+  },
+  {
+   "id": "s130-drum-pukul-0-13",
+   "shot": "s130",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1160000,
+   "frame": 580,
+   "pan": -0.399,
+   "gainDb": -3,
+   "seed": 1630,
+   "acuan": "mana.kontak#14"
+  },
+  {
+   "id": "s140-drum-pukul-0-0",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1166000,
+   "frame": 583,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1717,
+   "acuan": "gas.kontak#1"
+  },
+  {
+   "id": "s140-drum-pukul-0-1",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1172000,
+   "frame": 586,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1718,
+   "acuan": "gas.kontak#2"
+  },
+  {
+   "id": "s140-drum-pukul-0-2",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1178000,
+   "frame": 589,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1719,
+   "acuan": "gas.kontak#3"
+  },
+  {
+   "id": "s140-drum-pukul-0-3",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1184000,
+   "frame": 592,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1720,
+   "acuan": "gas.kontak#4"
+  },
+  {
+   "id": "s140-drum-pukul-0-4",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1190000,
+   "frame": 595,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1721,
+   "acuan": "gas.kontak#5"
+  },
+  {
+   "id": "s140-drum-pukul-0-5",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1196000,
+   "frame": 598,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1722,
+   "acuan": "gas.kontak#6"
+  },
+  {
+   "id": "s140-drum-pukul-0-6",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1202000,
+   "frame": 601,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1723,
+   "acuan": "gas.kontak#7"
+  },
+  {
+   "id": "s140-drum-pukul-0-7",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1208000,
+   "frame": 604,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1724,
+   "acuan": "gas.kontak#8"
+  },
+  {
+   "id": "s140-drum-pukul-0-8",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1214000,
+   "frame": 607,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1725,
+   "acuan": "gas.kontak#9"
+  },
+  {
+   "id": "s140-drum-pukul-0-9",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1220000,
+   "frame": 610,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1726,
+   "acuan": "gas.kontak#10"
+  },
+  {
+   "id": "s140-drum-pukul-0-10",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1226000,
+   "frame": 613,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1727,
+   "acuan": "gas.kontak#11"
+  },
+  {
+   "id": "s140-drum-pukul-0-11",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1232000,
+   "frame": 616,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1728,
+   "acuan": "gas.kontak#12"
+  },
+  {
+   "id": "s140-drum-pukul-0-12",
+   "shot": "s140",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1238000,
+   "frame": 619,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1729,
+   "acuan": "gas.kontak#13"
+  },
+  {
+   "id": "s150-drum-pukul-0-0",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1244000,
+   "frame": 622,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1817,
+   "acuan": "roboh.kontak#1"
+  },
+  {
+   "id": "s150-drum-pukul-0-1",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1250000,
+   "frame": 625,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1818,
+   "acuan": "roboh.kontak#2"
+  },
+  {
+   "id": "s150-drum-pukul-0-2",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1256000,
+   "frame": 628,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1819,
+   "acuan": "roboh.kontak#3"
+  },
+  {
+   "id": "s150-kayu-tumbang-1",
+   "shot": "s150",
+   "sound": "kayu-tumbang",
+   "stem": "efek",
+   "atSampel": 1256000,
+   "frame": 628,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1827,
+   "acuan": "roboh.tumbang"
+  },
+  {
+   "id": "s150-kayu-pecah-3",
+   "shot": "s150",
+   "sound": "kayu-pecah",
+   "stem": "efek",
+   "atSampel": 1256000,
+   "frame": 628,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1847,
+   "acuan": "roboh.tumbang"
+  },
+  {
+   "id": "s150-drum-pukul-0-3",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1262000,
+   "frame": 631,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1820,
+   "acuan": "roboh.kontak#4"
+  },
+  {
+   "id": "s150-drum-pukul-0-4",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1268000,
+   "frame": 634,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1821,
+   "acuan": "roboh.kontak#5"
+  },
+  {
+   "id": "s150-drum-pukul-0-5",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1274000,
+   "frame": 637,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1822,
+   "acuan": "roboh.kontak#6"
+  },
+  {
+   "id": "s150-kayu-tumbang-2",
+   "shot": "s150",
+   "sound": "kayu-tumbang",
+   "stem": "efek",
+   "atSampel": 1274000,
+   "frame": 637,
+   "pan": 0,
+   "gainDb": 1,
+   "seed": 1837,
+   "acuan": "roboh.tumbang2"
+  },
+  {
+   "id": "s150-drum-pukul-0-6",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1280000,
+   "frame": 640,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1823,
+   "acuan": "roboh.kontak#7"
+  },
+  {
+   "id": "s150-drum-pukul-0-7",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1286000,
+   "frame": 643,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1824,
+   "acuan": "roboh.kontak#8"
+  },
+  {
+   "id": "s150-drum-pukul-0-8",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1292000,
+   "frame": 646,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1825,
+   "acuan": "roboh.kontak#9"
+  },
+  {
+   "id": "s150-drum-pukul-0-9",
+   "shot": "s150",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1298000,
+   "frame": 649,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1826,
+   "acuan": "roboh.kontak#10"
+  },
+  {
+   "id": "s160-drum-pukul-0-0",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1304000,
+   "frame": 652,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1917,
+   "acuan": "puncak.kontak#1"
+  },
+  {
+   "id": "s160-drum-pukul-0-1",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1310000,
+   "frame": 655,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1918,
+   "acuan": "puncak.kontak#2"
+  },
+  {
+   "id": "s160-drum-pukul-0-2",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1316000,
+   "frame": 658,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1919,
+   "acuan": "puncak.kontak#3"
+  },
+  {
+   "id": "s160-drum-pukul-0-3",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1322000,
+   "frame": 661,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1920,
+   "acuan": "puncak.kontak#4"
+  },
+  {
+   "id": "s160-drum-pukul-0-4",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1328000,
+   "frame": 664,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1921,
+   "acuan": "puncak.kontak#5"
+  },
+  {
+   "id": "s160-drum-pukul-0-5",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1334000,
+   "frame": 667,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1922,
+   "acuan": "puncak.kontak#6"
+  },
+  {
+   "id": "s160-drum-pukul-0-6",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1340000,
+   "frame": 670,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1923,
+   "acuan": "puncak.kontak#7"
+  },
+  {
+   "id": "s160-drum-pukul-0-7",
+   "shot": "s160",
+   "sound": "drum-pukul",
+   "stem": "foley",
+   "atSampel": 1346000,
+   "frame": 673,
+   "pan": 0.187,
+   "gainDb": 0,
+   "seed": 1924,
+   "acuan": "puncak.kontak#8"
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "angin",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 1352000,
+   "gainDb": -2,
+   "pan": 0,
+   "seed": 417
+  },
+  {
+   "sound": "riuh-perang",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 156000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 417
+  },
+  {
+   "sound": "riuh-perang",
+   "stem": "ambience",
+   "inSampel": 866000,
+   "outSampel": 1352000,
+   "gainDb": 1,
+   "pan": 0,
+   "seed": 417
+  }
+ ],
+ "music": [
+  {
+   "sound": "musik-perang",
+   "stem": "musik",
+   "inSampel": 0,
+   "outSampel": 156000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 417
+  },
+  {
+   "sound": "musik-kalut",
+   "stem": "musik",
+   "inSampel": 866000,
+   "outSampel": 1352000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 417
+  }
+ ],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ },
+ "peringatan": [
+  "l01: belum ada take, durasi 3.55 dtk hanya perkiraan",
+  "l02: belum ada take, durasi 1.62 dtk hanya perkiraan",
+  "l03: belum ada take, durasi 2.5 dtk hanya perkiraan",
+  "l04: belum ada take, durasi 2.11 dtk hanya perkiraan",
+  "l05: belum ada take, durasi 2.18 dtk hanya perkiraan",
+  "l06: belum ada take, durasi 1.13 dtk hanya perkiraan",
+  "l07: belum ada take, durasi 1.46 dtk hanya perkiraan",
+  "l08: belum ada take, durasi 1.32 dtk hanya perkiraan",
+  "l09: belum ada take, durasi 2.41 dtk hanya perkiraan"
+ ],
+ "sumber": "2456a30762bc5744595f64b526066a88df28f1162f6aaf1fae60d47ec35358d3"
+}

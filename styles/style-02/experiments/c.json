@@ -1,0 +1,98 @@
+{
+ "style": "style-02",
+ "status": "eksperimen",
+ "seed": 82,
+ "pal": {
+  "bare": "#c99258",
+  "skin": "#b9794a",
+  "skinDark": "#7d4a2a",
+  "shirt": "#1f3a66",
+  "stripeA": "#efd9a6",
+  "stripeB": "#d9822b",
+  "cloth": "#dd9426",
+  "clothA": "#7c2d1c",
+  "clothB": "#f3dfae",
+  "thread": "#f6e7c4",
+  "hair": "#cfc9bb",
+  "iris": "#7a4a1e",
+  "plank": "#77685a",
+  "post": "#4d3c35",
+  "thatch": "#4b392c",
+  "table": "#5d4636",
+  "trim": "#f0e2c0",
+  "roof": "#585062",
+  "houses": [
+   "#dd9a86",
+   "#7fb9a6",
+   "#e3c06c",
+   "#93a9d0"
+  ],
+  "boat": [
+   "#c8502f",
+   "#2f7f86"
+  ],
+  "leaf": "#4c7a3c",
+  "hill": "#7e93a8",
+  "water": "#3f8f8a",
+  "deep": "#123f44",
+  "box": "#a8352a",
+  "boxIn": "#e8c98a"
+ },
+ "nama": "Kain Malam",
+ "berubah": "bahan dan cahaya; bentuk sama dengan A",
+ "shape": "golek",
+ "kind": "felt",
+ "light": {
+  "lantern": true,
+  "sun": [
+   -3,
+   2.7,
+   2.3
+  ],
+  "key": "#ffb45e",
+  "keyI": 3.4,
+  "keyR": 0.05,
+  "zenith": "#0c1c48",
+  "horizon": "#3c5fa6",
+  "glow": "#7f9fe0",
+  "glowDir": [
+   0.1,
+   0.16,
+   -1
+  ],
+  "env": 0.5,
+  "fog": "#22386a",
+  "fogD": 0.03,
+  "domeI": 1.5,
+  "domeLow": "#2c4684",
+  "domeHigh": "#5877c4",
+  "domeWarm": "#6f8ad0",
+  "rim": "#8fb4ff",
+  "rimI": 3.0,
+  "rimDir": [
+   2.4,
+   2.2,
+   -4
+  ],
+  "bounce": "#7a4420",
+  "bounceI": 0.6
+ },
+ "grade": {
+  "exposure": 1.05,
+  "bloom": 0.3,
+  "bloomAt": 2.2,
+  "sat": 1.12,
+  "vignette": 0.55,
+  "grain": 0.02,
+  "shadow": [
+   0.9,
+   0.97,
+   1.15
+  ],
+  "light": [
+   1.04,
+   1,
+   0.95
+  ]
+ }
+}

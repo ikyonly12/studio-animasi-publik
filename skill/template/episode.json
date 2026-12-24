@@ -1,0 +1,170 @@
+{
+ "episode": "nama-episode",
+ "label": "DRAF",
+ "style": "style-02",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 82,
+ "samples": 20,
+ "cast": [
+  {
+   "id": "penjaga",
+   "rig": "keeper"
+  }
+ ],
+ "lines": [],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "penuh",
+   "intent": "Memperkenalkan tokoh dan tempat; tokoh berhenti karena sesuatu.",
+   "assets": [
+    "keeper"
+   ],
+   "motion": [
+    "jalan-berhenti"
+   ],
+   "durationFrames": 72,
+   "samples": 12,
+   "events": [
+    {
+     "at": "jalan-berhenti.kontak",
+     "sound": "bakiak"
+    },
+    {
+     "at": "jalan-berhenti.menoleh",
+     "sound": "kayu-derit",
+     "gainDb": -4
+    }
+   ],
+   "motivation": {
+    "because": "awal",
+    "action": "Ia berhenti karena mendengar bunyi dari arah meja",
+    "set": "Malam di dermaga saat orang lain sudah tidur",
+    "camera": {
+     "reason": "ikuti",
+     "on": "keeper",
+     "why": "Kita berjalan bersamanya supaya berhentinya terasa tiba-tiba",
+     "move": "Berjalan di sampingnya lalu ikut berhenti"
+    },
+    "elements": {
+     "keeper": "pelaku: pulang seperti biasa sampai ada yang janggal"
+    }
+   }
+  },
+  {
+   "id": "s020",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "depan",
+   "intent": "Kotak dibuka, kertas terbang; penonton melihatnya sebelum tokoh.",
+   "assets": [
+    "keeper",
+    "kotak",
+    "kertas"
+   ],
+   "motion": [
+    "buka-kotak"
+   ],
+   "durationFrames": 72,
+   "events": [
+    {
+     "at": "buka-kotak.tutup-gerak",
+     "sound": "kotak-buka"
+    },
+    {
+     "at": "buka-kotak.kertas-getar",
+     "sound": "kertas-kibar"
+    },
+    {
+     "at": "buka-kotak.kertas-terbang",
+     "sound": "angin-hembus"
+    },
+    {
+     "at": "buka-kotak.lihat-kertas",
+     "sound": "denting",
+     "offsetFrames": 2
+    }
+   ],
+   "motivation": {
+    "because": "s010.menoleh",
+    "action": "Ia membuka tutup kotak untuk mencari sumber bunyi",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak dan muka ada dalam satu bingkai, jadi penonton tahu lebih dulu"
+    },
+    "elements": {
+     "keeper": "pelaku: membuka kotak dengan hati-hati",
+     "kotak": "pemicu: bunyinya yang menghentikan langkah",
+     "kertas": "petunjuk: terbang sebelum ia sempat membaca",
+     "meja": "tempat: meja kerjanya, kotak itu bukan miliknya",
+     "lentera": "petunjuk: satu-satunya cahaya untuk melihat isi kotak"
+    }
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "muka",
+   "intent": "Reaksi tanpa kata: masih kaget, curiga, lalu lega.",
+   "assets": [
+    "keeper"
+   ],
+   "motion": [
+    "ekspresi"
+   ],
+   "expressions": [
+    "kaget",
+    "curiga",
+    "lega"
+   ],
+   "durationFrames": 72,
+   "samples": 12,
+   "events": [
+    {
+     "at": "ekspresi.curiga",
+     "sound": "denting",
+     "gainDb": -5
+    }
+   ],
+   "motivation": {
+    "because": "s020.kertas-terbang",
+    "action": "Ia menimbang apakah kertas itu berbahaya",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keeper",
+     "why": "Hanya mukanya yang bisa menjawab apa arti kertas itu"
+    },
+    "elements": {
+     "keeper": "pelaku: dari kaget menjadi curiga lalu lega"
+    }
+   }
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air"
+  },
+  {
+   "sound": "jangkrik",
+   "pan": 0.35
+  },
+  {
+   "sound": "angin",
+   "pan": -0.2
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-teduh"
+  }
+ ]
+}

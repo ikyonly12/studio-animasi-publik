@@ -1,0 +1,164 @@
+{
+ "id": "kampung-pulang",
+ "keterangan": "Pulang ke kampung saat fajar, perahu dan awak yang sama dengan laut-badai. Isi: `merapat` kampung menyambut; laut sudah tenang; `pulang` berjalan pulang bergandengan, membawa lentera yang sama.",
+ "stage": "scenes/kampung-pulang/stage.js",
+ "varian": "scenes/kampung-pulang/varian.js",
+ "gaya": [
+  "style-02"
+ ],
+ "rig": [
+  "keeper",
+  "pengantar"
+ ],
+ "aset": [
+  "keeper",
+  "pengantar",
+  "perahu",
+  "lentera"
+ ],
+ "kamera": {
+  "merapat": {
+   "pos": [
+    2.75,
+    2.1,
+    12.757
+   ],
+   "target": [
+    -0.15,
+    1.05,
+    4.357
+   ],
+   "fov": 42,
+   "ciri": {
+    "gerak": 2.81,
+    "ukuran": "sedang"
+   }
+  },
+  "pulang": {
+   "pos": [
+    -2.7,
+    1.12,
+    2.55
+   ],
+   "target": [
+    0.95,
+    0.98,
+    0.42
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0.5,
+    "ukuran": "dekat"
+   }
+  }
+ },
+ "aksi": {
+  "merapat": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3.6
+  },
+  "pulang": {
+   "rig": "keeper",
+   "benda": "keeper",
+   "durasi": 4.6,
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.03988,
+      "layar": -0.069
+     },
+     {
+      "t": 0.27,
+      "layar": 0.466
+     },
+     {
+      "t": 0.42976,
+      "layar": -0.329
+     },
+     {
+      "t": 0.81965,
+      "layar": -0.31
+     },
+     {
+      "t": 0.89,
+      "layar": 0.079
+     },
+     {
+      "t": 1.20953,
+      "layar": -0.595
+     },
+     {
+      "t": 1.51,
+      "layar": 0.095
+     },
+     {
+      "t": 1.59941,
+      "layar": -0.59
+     },
+     {
+      "t": 1.98929,
+      "layar": -0.905
+     },
+     {
+      "t": 2.13,
+      "layar": -0.364
+     },
+     {
+      "t": 2.37918,
+      "layar": -0.919
+     },
+     {
+      "t": 2.75,
+      "layar": -0.392
+     },
+     {
+      "t": 2.76906,
+      "layar": -1.269
+     },
+     {
+      "t": 3.15894,
+      "layar": -1.326
+     },
+     {
+      "t": 3.37,
+      "layar": -0.781
+     },
+     {
+      "t": 3.54882,
+      "layar": -1.537
+     },
+     {
+      "t": 3.99,
+      "layar": -0.57
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "merapat": {
+   "set": "kampung-dini",
+   "camera": "merapat",
+   "aksi": "merapat",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ]
+  },
+  "pulang": {
+   "set": "kampung-fajar",
+   "camera": "pulang",
+   "aksi": "pulang",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ]
+  }
+ }
+}

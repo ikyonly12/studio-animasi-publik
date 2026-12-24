@@ -1,0 +1,194 @@
+{
+ "id": "probe-03-dua-tokoh",
+ "keterangan": "Anak pengantar dan kakek penjaga di dermaga. Gerak `serah`: anak datang, menyerahkan kotak merah, kotak bergetar, keduanya kaget. Ekspresi di gerak `serah` sudah terikat.",
+ "stage": "scenes/probe-03-dua-tokoh/stage.js",
+ "varian": "scenes/probe-03-dua-tokoh/varian.js",
+ "gaya": [
+  "style-02"
+ ],
+ "rig": [
+  "keeper",
+  "pengantar"
+ ],
+ "aset": [
+  "keeper",
+  "pengantar",
+  "kotak"
+ ],
+ "kamera": {
+  "depan": {
+   "pos": [
+    0.12,
+    1.22,
+    4.15
+   ],
+   "target": [
+    -0.01,
+    0.93,
+    -0.3
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "samping": {
+   "pos": [
+    -1.7,
+    1.75,
+    3
+   ],
+   "target": [
+    0,
+    0.88,
+    -0.25
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "muka-anak": {
+   "pos": [
+    0.12,
+    1.12,
+    1.35
+   ],
+   "target": [
+    0,
+    1.03,
+    0
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  }
+ },
+ "posisi": {
+  "kotak": [
+   -0.064,
+   0.785,
+   -0.216
+  ],
+  "keeper": [
+   0.415,
+   1.5,
+   -0.446
+  ],
+  "pengantar": [
+   -0.4,
+   1,
+   -0.4
+  ]
+ },
+ "aksi": {
+  "serah": {
+   "rig": "pengantar",
+   "benda": "kotak",
+   "durasi": 6,
+   "titik": {
+    "sampai": 2.2,
+    "sodor": 2.62,
+    "raih": 3.22,
+    "pindah": 3.55,
+    "lepas": 3.86,
+    "dekap": 4.7,
+    "getar": 4.86
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": -1.398
+     },
+     {
+      "t": 0.38988,
+      "layar": -1.143
+     },
+     {
+      "t": 0.77976,
+      "layar": -0.967
+     },
+     {
+      "t": 1.16965,
+      "layar": -0.702
+     },
+     {
+      "t": 1.55953,
+      "layar": -0.555
+     },
+     {
+      "t": 1.94941,
+      "layar": -0.423
+     }
+    ]
+   },
+   "pegang": [
+    {
+     "benda": "kotak",
+     "oleh": "pengantar",
+     "dari": 0,
+     "sampai": 3.55
+    },
+    {
+     "benda": "kotak",
+     "oleh": "keeper",
+     "dari": 3.55,
+     "sampai": 6
+    }
+   ]
+  },
+  "ekspresi": {
+   "rig": "pengantar",
+   "benda": "pengantar",
+   "perEkspresi": 1,
+   "transisi": 0.46,
+   "bidangUrut": "urut"
+  }
+ },
+ "tampilan": {
+  "serah": {
+   "set": "dermaga-malam",
+   "camera": "depan",
+   "aksi": "serah",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "kotak"
+   ]
+  },
+  "serah-samping": {
+   "set": "dermaga-malam",
+   "camera": "samping",
+   "aksi": "serah",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "kotak"
+   ]
+  },
+  "serah-senja": {
+   "set": "dermaga-senja",
+   "camera": "depan",
+   "aksi": "serah",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "kotak"
+   ]
+  },
+  "anak-muka-malam": {
+   "set": "dermaga-malam",
+   "camera": "muka-anak",
+   "aksi": "ekspresi",
+   "aset": [
+    "pengantar"
+   ]
+  }
+ }
+}

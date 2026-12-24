@@ -1,0 +1,1088 @@
+{
+ "episode": "village-rent",
+ "label": "The Village Paid Rent in Memories",
+ "style": "style-02",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 2412,
+ "samples": 20,
+ "format": "narator-dan-tokoh",
+ "channel": "golek",
+ "captions": {
+  "mode": "phrase",
+  "y": 0.79
+ },
+ "cast": [
+  {
+   "id": "narator",
+   "role": "narrator",
+   "engine": "elevenlabs",
+   "preset": "Bill - Wise, Mature, Balanced",
+   "language": "en",
+   "voiceGender": "laki-laki"
+  },
+  {
+   "id": "kakek",
+   "rig": "keeper",
+   "engine": "elevenlabs",
+   "preset": "Rick - Raspy Narrator",
+   "language": "en",
+   "voiceGender": "laki-laki"
+  },
+  {
+   "id": "cucu",
+   "rig": "pengantar",
+   "voiceGender": "laki-laki",
+   "language": "en",
+   "engine": "elevenlabs",
+   "preset": "VALF - Child, Young, Playful & Sarcastic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narator",
+   "text": "Every house here pays rent. One memory a year.",
+   "durationSec": 2.5,
+   "intent": "aturan dinyatakan, alasannya ditahan",
+   "stress": [
+    "rent",
+    "memory"
+   ]
+  },
+  {
+   "id": "l02",
+   "speaker": "cucu",
+   "text": "What if yours is empty?",
+   "durationSec": 1.4,
+   "intent": "pertanyaan yang dipikirkan penonton",
+   "stress": [
+    "empty"
+   ]
+  },
+  {
+   "id": "l03",
+   "speaker": "kakek",
+   "text": "The river takes my house tonight.",
+   "durationSec": 1.6,
+   "intent": "taruhan dan tenggat malam ini",
+   "stress": [
+    "tonight"
+   ]
+  },
+  {
+   "id": "l04",
+   "speaker": "narator",
+   "text": "The baker forgot his mother's recipe.",
+   "durationSec": 2.2,
+   "intent": "harga sewa rumah pertama",
+   "stress": [
+    "forgot"
+   ]
+  },
+  {
+   "id": "l05",
+   "speaker": "narator",
+   "text": "The widow forgot her wedding song.",
+   "durationSec": 2.2,
+   "intent": "harga sewa rumah kedua",
+   "stress": [
+    "wedding song"
+   ]
+  },
+  {
+   "id": "l06",
+   "speaker": "narator",
+   "text": "The ferryman forgot the way home.",
+   "durationSec": 2.4,
+   "intent": "harga sewa rumah ketiga, lalu sunyi",
+   "stress": [
+    "home"
+   ]
+  },
+  {
+   "id": "l07",
+   "speaker": "cucu",
+   "text": "Can't you pay with a bad memory?",
+   "durationSec": 1.8,
+   "intent": "mencari jalan pintas",
+   "stress": [
+    "bad memory"
+   ]
+  },
+  {
+   "id": "l08",
+   "speaker": "kakek",
+   "text": "Write my name inside the lid.",
+   "durationSec": 1.8,
+   "intent": "menanam penyelamat tanpa menjelaskan",
+   "stress": [
+    "name",
+    "lid"
+   ]
+  },
+  {
+   "id": "l09",
+   "speaker": "cucu",
+   "text": "Why?",
+   "durationSec": 0.6,
+   "intent": "tidak mengerti perintah itu",
+   "stress": []
+  },
+  {
+   "id": "l10",
+   "speaker": "kakek",
+   "text": "Ink remembers.",
+   "durationSec": 1.0,
+   "intent": "pelan, hampir untuk dirinya sendiri",
+   "stress": [
+    "Ink"
+   ]
+  },
+  {
+   "id": "l11",
+   "speaker": "narator",
+   "text": "His was the first house. Every other house was tied to it.",
+   "durationSec": 3.6,
+   "intent": "taruhan naik ke seluruh kampung",
+   "stress": [
+    "first",
+    "tied"
+   ]
+  },
+  {
+   "id": "l12",
+   "speaker": "cucu",
+   "text": "So if yours goes…",
+   "durationSec": 1.2,
+   "intent": "menyadari akibatnya",
+   "stress": []
+  },
+  {
+   "id": "l13",
+   "speaker": "kakek",
+   "text": "We all go.",
+   "durationSec": 1.1,
+   "intent": "jawaban pendek tanpa hiburan",
+   "stress": [
+    "all"
+   ]
+  },
+  {
+   "id": "l14",
+   "speaker": "cucu",
+   "text": "Grandpa, the water's rising.",
+   "durationSec": 1.4,
+   "intent": "tenggat yang terlihat naik",
+   "stress": [
+    "rising"
+   ]
+  },
+  {
+   "id": "l15",
+   "speaker": "narator",
+   "text": "So he offered the night the river took his wife.",
+   "durationSec": 3.4,
+   "intent": "usaha pertama memakai saran anak",
+   "stress": [
+    "offered",
+    "wife"
+   ]
+  },
+  {
+   "id": "l16",
+   "speaker": "cucu",
+   "text": "It gave it back.",
+   "durationSec": 1.3,
+   "intent": "kegagalan yang memberi petunjuk",
+   "stress": [
+    "back"
+   ]
+  },
+  {
+   "id": "l17",
+   "speaker": "narator",
+   "text": "The river only keeps what you'd beg to keep.",
+   "durationSec": 3.4,
+   "intent": "aturan sebenarnya, satu kalimat",
+   "stress": [
+    "beg to keep"
+   ]
+  },
+  {
+   "id": "l18",
+   "speaker": "narator",
+   "text": "Two memories were left in that house.",
+   "durationSec": 2.8,
+   "intent": "pilihan menyempit jadi dua",
+   "stress": [
+    "Two"
+   ]
+  },
+  {
+   "id": "l19",
+   "speaker": "cucu",
+   "text": "What's left?",
+   "durationSec": 0.8,
+   "intent": "meminta pilihan itu diucapkan",
+   "stress": []
+  },
+  {
+   "id": "l20",
+   "speaker": "kakek",
+   "text": "Her face.",
+   "durationSec": 1.2,
+   "intent": "sangat pelan, menatap jendela",
+   "stress": [
+    "face"
+   ]
+  },
+  {
+   "id": "l21",
+   "speaker": "cucu",
+   "text": "Or your name.",
+   "durationSec": 1.1,
+   "intent": "pilihan kedua diucapkan anak",
+   "stress": [
+    "name"
+   ]
+  },
+  {
+   "id": "l22",
+   "speaker": "kakek",
+   "text": "I still see you.",
+   "durationSec": 1.8,
+   "intent": "hampir berbisik ke jendela",
+   "stress": [
+    "still see you"
+   ]
+  },
+  {
+   "id": "l23",
+   "speaker": "cucu",
+   "text": "They don't know you.",
+   "durationSec": 1.5,
+   "intent": "akibat pembayaran pertama kali terasa",
+   "stress": [
+    "don't know you"
+   ]
+  },
+  {
+   "id": "l24",
+   "speaker": "kakek",
+   "text": "Then introduce me.",
+   "durationSec": 1.3,
+   "intent": "menerima akibatnya dengan tenang",
+   "stress": [
+    "introduce"
+   ]
+  },
+  {
+   "id": "l25",
+   "speaker": "cucu",
+   "text": "Morning… Elias.",
+   "durationSec": 1.6,
+   "intent": "nama itu terdengar pertama dan satu-satunya kali",
+   "stress": [
+    "Elias"
+   ]
+  },
+  {
+   "id": "l26",
+   "speaker": "kakek",
+   "text": "Is that my name?",
+   "durationSec": 1.7,
+   "intent": "seperti mendengar nama orang asing",
+   "stress": [
+    "my name"
+   ]
+  },
+  {
+   "id": "l27",
+   "speaker": "cucu",
+   "text": "It is now.",
+   "durationSec": 1.1,
+   "intent": "nama kembali sebagai kata",
+   "stress": [
+    "now"
+   ]
+  },
+  {
+   "id": "l28",
+   "speaker": "narator",
+   "text": "I was the boy who wrote it down.",
+   "durationSec": 3.0,
+   "intent": "identitas narator dibuka",
+   "stress": [
+    "I was the boy"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-malam",
+   "camera": "depan",
+   "motion": [
+    "serah"
+   ],
+   "intent": "Kotak merah kosong berketuk dari dalam dan rumah kakek yang kosong ditagih malam ini",
+   "motivation": {
+    "because": "awal",
+    "action": "Anak menyerahkan kotak tagihan karena giliran rumah kakek tiba malam ini",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kotak",
+     "why": "Kotak kosong dan dua muka terbaca sekaligus sebelum aturannya dijelaskan"
+    },
+    "elements": {
+     "keeper": "pelaku: menerima tagihan untuk rumahnya sendiri",
+     "pengantar": "tanam: anak yang kelak menuliskan nama itu",
+     "kotak": "tanam: kosong sekarang, berisi nama pada akhir cerita"
+    },
+    "set": "Malam di dermaga karena tagihan sungai datang sesudah kampung tidur"
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "kotak"
+   ],
+   "lines": [
+    "l01",
+    "l02",
+    "l03"
+   ],
+   "leadFrames": 6,
+   "gapFrames": 4,
+   "durationFrames": 144,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "denting",
+     "gainDb": -3
+    },
+    {
+     "at": "shot.start",
+     "sound": "denting",
+     "offsetFrames": 12,
+     "gainDb": -6
+    },
+    {
+     "at": "serah.kontak",
+     "sound": "bakiak"
+    },
+    {
+     "at": "serah.getar",
+     "sound": "denting",
+     "gainDb": -4
+    }
+   ],
+   "note": "Ketukan dari kotak kosong membuka cerita; nama tidak pernah terlihat tertulis, hanya diucapkan di s150."
+  },
+  {
+   "id": "s020",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam",
+   "camera": "tinggi",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Kampung di atas air membayar satu per satu dan tukang roti kehilangan resep ibunya",
+   "motivation": {
+    "because": "s010.getar",
+    "action": "Kakek menagih rumah lain dulu berharap kotaknya cukup penuh untuk rumahnya",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "keeper",
+     "why": "Seluruh kampung terlihat supaya sewa terasa menimpa semua rumah, bukan satu orang"
+    },
+    "elements": {
+     "keeper": "pelaku: berkeliling menagih sebelum giliran rumahnya"
+    },
+    "set": "Kampung malam hari karena penagihan berjalan dari rumah ke rumah yang menyala"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "lines": [
+    "l04"
+   ],
+   "leadFrames": 8,
+   "durationFrames": 64,
+   "events": [
+    {
+     "at": "l04.start",
+     "sound": "lampu-padam",
+     "gainDb": -7
+    }
+   ]
+  },
+  {
+   "id": "s030",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam",
+   "camera": "gerak",
+   "motion": [
+    "jalan-pulang"
+   ],
+   "intent": "Janda itu kehilangan lagu pernikahannya dan kampung kehilangan satu bunyinya",
+   "motivation": {
+    "because": "s020",
+    "action": "Ia lanjut ke rumah berikutnya karena kotak belum cukup untuk menyelamatkan rumahnya",
+    "camera": {
+     "reason": "ikuti",
+     "on": "keeper",
+     "why": "Kita berjalan bersamanya supaya tiap rumah yang dilewati terasa dibayar",
+     "move": "Melacak langkahnya melewati rumah yang baru saja membayar"
+    },
+    "elements": {
+     "keeper": "pelaku: meneruskan ronda tagihan dari warung ke dermaga"
+    }
+   },
+   "assets": [
+    "keeper"
+   ],
+   "lines": [
+    "l05"
+   ],
+   "leadFrames": 10,
+   "durationFrames": 82,
+   "events": [
+    {
+     "at": "jalan-pulang.kontak",
+     "sound": "bakiak"
+    },
+    {
+     "at": "l05.start",
+     "sound": "lampu-padam",
+     "gainDb": -8
+    }
+   ]
+  },
+  {
+   "id": "s040",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam",
+   "camera": "rumah",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Penyeberang lupa jalan pulang dan kampung yang tadi hidup menjadi sunyi",
+   "motivation": {
+    "because": "s030",
+    "action": "Ia berhenti di tangga rumah terakhir yang membayar karena tidak ada lagi yang bisa ditagih",
+    "camera": {
+     "reason": "ungkap",
+     "on": "keeper",
+     "why": "Tangga dan siluet jendela menunjukkan rumah yang baru kehilangan ingatannya"
+    },
+    "elements": {
+     "keeper": "pelaku: mendengarkan kampung yang makin sepi sesudah tagihannya"
+    }
+   },
+   "assets": [
+    "keeper"
+   ],
+   "lines": [
+    "l06"
+   ],
+   "leadFrames": 8,
+   "tailFrames": 8,
+   "durationFrames": 72,
+   "events": [
+    {
+     "at": "l06.start",
+     "sound": "lampu-padam",
+     "gainDb": -9
+    }
+   ]
+  },
+  {
+   "id": "s050",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-malam",
+   "camera": "samping",
+   "motion": [
+    "serah"
+   ],
+   "intent": "Anak mengusulkan ingatan buruk dan kakek menyuruh namanya ditulis di dalam tutup kotak",
+   "motivation": {
+    "because": "s040",
+    "action": "Anak mencari jalan pintas karena rumah kakek tidak punya ingatan yang bisa dibayar",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak berpindah tangan saat perintah menulis itu diucapkan, jadi tintanya tertanam pada bendanya"
+    },
+    "elements": {
+     "keeper": "pelaku: menanam jalan keluar tanpa memberi tahu alasannya",
+     "pengantar": "pelaku: menanyakan jalan pintas yang dipikirkan penonton",
+     "kotak": "tanam: tutupnya menyimpan nama yang ditulis anak itu"
+    },
+    "set": "Kembali ke dermaga malam karena kotak harus berpindah ke tangan anak"
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "kotak"
+   ],
+   "lines": [
+    "l07",
+    "l08",
+    "l09",
+    "l10"
+   ],
+   "leadFrames": 8,
+   "gapFrames": 4,
+   "durationFrames": 152,
+   "events": [
+    {
+     "at": "serah.kontak",
+     "sound": "bakiak"
+    },
+    {
+     "at": "serah.getar",
+     "sound": "denting",
+     "gainDb": -5
+    }
+   ],
+   "note": "Menulis nama cukup diucapkan; tidak ada tulisan yang terlihat di kotak."
+  },
+  {
+   "id": "s060",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam-hujan",
+   "camera": "rumah",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Rumah kakek adalah rumah pertama dan semua rumah lain terikat padanya",
+   "motivation": {
+    "because": "s050.getar",
+    "action": "Ia memandang rumahnya sendiri karena rumah itulah yang menahan seluruh kampung",
+    "camera": {
+     "reason": "tekan",
+     "on": "keeper",
+     "why": "Rumah pertama memenuhi bingkai selagi hujan mulai menekan dari atas"
+    },
+    "elements": {
+     "keeper": "taruhan: rumahnya menahan semua rumah lain di kampung ini"
+    },
+    "set": "Hujan turun di kampung karena sungai mulai menagih dengan air yang naik"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "lines": [
+    "l11"
+   ],
+   "leadFrames": 8,
+   "durationFrames": 94,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "guntur",
+     "offsetFrames": 60,
+     "gainDb": -9
+    }
+   ]
+  },
+  {
+   "id": "s070",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-malam",
+   "camera": "muka-anak",
+   "motion": [
+    "ekspresi"
+   ],
+   "intent": "Bila rumah kakek pergi seluruh kampung ikut pergi dan air sudah naik",
+   "motivation": {
+    "because": "s060",
+    "action": "Anak menyadari akibatnya lalu melihat air naik di dekat dermaga",
+    "camera": {
+     "reason": "reaksi",
+     "on": "pengantar",
+     "why": "Muka anak menjawab besarnya taruhan sebelum kakek mengakuinya"
+    },
+    "elements": {
+     "pengantar": "pelaku: menghitung siapa saja yang rugi bila kakek gagal"
+    },
+    "set": "Dermaga malam lagi karena air yang naik terlihat dari tempat anak berdiri"
+   },
+   "assets": [
+    "pengantar"
+   ],
+   "expressions": [
+    "kaget",
+    "takut",
+    "curiga"
+   ],
+   "lines": [
+    "l12",
+    "l13",
+    "l14"
+   ],
+   "leadFrames": 6,
+   "gapFrames": 4,
+   "durationFrames": 84,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "kayu-derit",
+     "gainDb": -6
+    }
+   ]
+  },
+  {
+   "id": "s080",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "depan",
+   "motion": [
+    "buka-kotak"
+   ],
+   "intent": "Kakek menawarkan malam sungai mengambil istrinya dan kertas ingatan itu terlempar kembali",
+   "motivation": {
+    "because": "s070",
+    "action": "Ia mencoba saran anak karena ingatan terburuknya adalah satu-satunya yang rela ia lepas",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak dan muka ada dalam satu bingkai jadi penolakan sungai terlihat sebelum ia mengakuinya"
+    },
+    "elements": {
+     "keeper": "pelaku: menawarkan ingatan yang paling ingin ia buang",
+     "kotak": "pemicu: mengembalikan pembayaran yang tidak diterima sungai",
+     "kertas": "petunjuk: terbang kembali sebagai tanda penolakan",
+     "meja": "tempat: meja kerjanya di dermaga tempat tagihan dihitung",
+     "lentera": "tanam: cahaya kecil yang kelak menemaninya pulang"
+    }
+   },
+   "assets": [
+    "keeper",
+    "kotak",
+    "kertas",
+    "meja",
+    "lentera"
+   ],
+   "lines": [
+    "l15"
+   ],
+   "leadFrames": 14,
+   "durationFrames": 96,
+   "events": [
+    {
+     "at": "buka-kotak.tutup-gerak",
+     "sound": "kotak-buka"
+    },
+    {
+     "at": "buka-kotak.kertas-getar",
+     "sound": "kertas-kibar"
+    },
+    {
+     "at": "buka-kotak.kertas-terbang",
+     "sound": "angin-hembus"
+    },
+    {
+     "at": "buka-kotak.lihat-kertas",
+     "sound": "denting",
+     "offsetFrames": 2,
+     "gainDb": -4
+    }
+   ]
+  },
+  {
+   "id": "s090",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "muka",
+   "motion": [
+    "ekspresi"
+   ],
+   "intent": "Sungai mengembalikan ingatan buruk itu dan kakek mulai mengerti sebabnya",
+   "motivation": {
+    "because": "s080.kertas-terbang",
+    "action": "Ia menimbang penolakan itu karena kegagalannya memberi petunjuk baru",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keeper",
+     "why": "Hanya mukanya yang bisa menjawab apa arti kertas yang kembali itu"
+    },
+    "elements": {
+     "keeper": "pelaku: dari kaget menjadi curiga lalu takut pada pilihannya"
+    }
+   },
+   "assets": [
+    "keeper"
+   ],
+   "expressions": [
+    "kaget",
+    "curiga",
+    "takut"
+   ],
+   "lines": [
+    "l16"
+   ],
+   "leadFrames": 28,
+   "durationFrames": 64,
+   "events": [
+    {
+     "at": "ekspresi.curiga",
+     "sound": "denting",
+     "gainDb": -6
+    }
+   ]
+  },
+  {
+   "id": "s100",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam-hujan",
+   "camera": "dekat",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Sungai hanya menyimpan ingatan yang akan dimohon pemiliknya untuk tetap dimiliki",
+   "motivation": {
+    "because": "s090.curiga",
+    "action": "Ia diam di bawah hujan karena aturan sebenarnya baru saja mengubah masalahnya",
+    "camera": {
+     "reason": "tekan",
+     "on": "keeper",
+     "why": "Muka dan serat kayu memenuhi bingkai selagi pilihan menyempit di kepalanya"
+    },
+    "elements": {
+     "keeper": "pelaku: mengerti kenapa ingatan buruk tidak pernah bisa membayar"
+    },
+    "set": "Hujan di kampung lagi karena tenggatnya tidak berhenti selagi ia berpikir"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "lines": [
+    "l17"
+   ],
+   "leadFrames": 10,
+   "durationFrames": 92,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "sinar-hangat",
+     "offsetFrames": 48,
+     "gainDb": -10
+    }
+   ]
+  },
+  {
+   "id": "s110",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam-hujan",
+   "camera": "mata",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Hanya dua ingatan tersisa di rumah itu dan satu jendela hangat masih menyala",
+   "motivation": {
+    "because": "s100",
+    "action": "Ia memandang rumahnya karena dua ingatan terakhir tinggal di sana",
+    "camera": {
+     "reason": "ungkap",
+     "on": "keeper",
+     "why": "Rumahnya dan lenteranya terlihat bersama supaya yang tersisa terasa tinggal sedikit"
+    },
+    "elements": {
+     "keeper": "taruhan: dua ingatan terakhirnya tinggal di rumah yang menyala itu"
+    }
+   },
+   "assets": [
+    "keeper"
+   ],
+   "lines": [
+    "l18"
+   ],
+   "leadFrames": 10,
+   "tailFrames": 4,
+   "durationFrames": 80,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "api-nyala",
+     "offsetFrames": 40,
+     "gainDb": -9
+    }
+   ]
+  },
+  {
+   "id": "s120",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-malam",
+   "camera": "muka-anak",
+   "motion": [
+    "ekspresi"
+   ],
+   "intent": "Pilihannya wajah istrinya atau namanya sendiri dan ia masih melihat wajah itu",
+   "motivation": {
+    "because": "s110",
+    "action": "Anak memaksa pilihan itu diucapkan karena kakek tidak sanggup menyebutnya sendiri",
+    "camera": {
+     "reason": "reaksi",
+     "on": "pengantar",
+     "why": "Muka anak menampung pilihan yang tidak bisa ditatap kakek langsung"
+    },
+    "elements": {
+     "pengantar": "pelaku: mengucapkan pilihan kedua yang dihindari kakek"
+    },
+    "set": "Dermaga malam karena pilihan itu harus diucapkan berhadapan dengan anak"
+   },
+   "assets": [
+    "pengantar"
+   ],
+   "expressions": [
+    "curiga",
+    "netral",
+    "lega"
+   ],
+   "lines": [
+    "l19",
+    "l20",
+    "l21",
+    "l22"
+   ],
+   "leadFrames": 8,
+   "gapFrames": 7,
+   "durationFrames": 144,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "kayu-derit",
+     "offsetFrames": 70,
+     "gainDb": -8
+    }
+   ]
+  },
+  {
+   "id": "s130",
+   "scene": "probe-04-kampung",
+   "set": "kampung-dini",
+   "camera": "tinggi",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Tanpa kata ia membayar dengan namanya dan jendela kampung menyala kembali satu per satu",
+   "motivation": {
+    "because": "s120",
+    "action": "Ia membisikkan namanya ke kotak supaya wajah istrinya tetap tinggal di rumah itu",
+    "camera": {
+     "reason": "lega",
+     "on": "keeper",
+     "why": "Seluruh kampung terlihat supaya akibat pembayaran terbaca tanpa penjelasan"
+    },
+    "elements": {
+     "keeper": "pelaku: membayar dengan namanya dalam diam yang panjang"
+    },
+    "set": "Dini hari di kampung karena pembayaran selesai sebelum fajar dan rumah-rumah selamat"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "durationFrames": 84,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "denting",
+     "offsetFrames": 36,
+     "gainDb": -7
+    },
+    {
+     "at": "shot.start",
+     "sound": "api-nyala",
+     "offsetFrames": 62,
+     "gainDb": -6
+    }
+   ],
+   "note": "Diam tanpa ucapan di kejadian terbesar; bisikan nama tidak terdengar penonton."
+  },
+  {
+   "id": "s140",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-malam",
+   "camera": "muka-anak",
+   "motion": [
+    "ekspresi"
+   ],
+   "intent": "Kampung selamat tetapi tidak seorang pun lagi mengenal kakek itu",
+   "motivation": {
+    "because": "s130",
+    "action": "Anak melihat orang-orang menyambut kakek seperti orang asing",
+    "camera": {
+     "reason": "reaksi",
+     "on": "pengantar",
+     "why": "Muka anak yang pertama menyadari harga pembayaran itu"
+    },
+    "elements": {
+     "pengantar": "pelaku: menyadari kakeknya tidak lagi dikenal siapa pun"
+    },
+    "set": "Dermaga masih gelap karena akibat pembayaran terasa sebelum fajar tiba"
+   },
+   "assets": [
+    "pengantar"
+   ],
+   "expressions": [
+    "kaget",
+    "curiga",
+    "lega"
+   ],
+   "lines": [
+    "l23",
+    "l24"
+   ],
+   "leadFrames": 10,
+   "gapFrames": 8,
+   "durationFrames": 84,
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "kayu-derit",
+     "gainDb": -7
+    }
+   ]
+  },
+  {
+   "id": "s150",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-senja",
+   "camera": "depan",
+   "motion": [
+    "serah"
+   ],
+   "intent": "Anak membaca nama dari dalam tutup kotak dan mengembalikannya sebagai kata",
+   "motivation": {
+    "because": "s140",
+    "action": "Anak menyerahkan kotak itu kembali karena nama di tutupnya adalah satu-satunya yang tersisa",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak yang sama kembali ke tangan kakek saat namanya diucapkan pertama kali"
+    },
+    "elements": {
+     "keeper": "pelaku: mendengar namanya seperti nama orang asing",
+     "pengantar": "pelaku: memperkenalkan kakeknya kepada dirinya sendiri",
+     "kotak": "bayar: nama yang ditulis anak itu kembali dari tutupnya"
+    },
+    "set": "Dermaga menghangat menjelang pagi karena nama itu dikembalikan sesudah malam tagihan lewat"
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "kotak"
+   ],
+   "lines": [
+    "l25",
+    "l26",
+    "l27"
+   ],
+   "leadFrames": 10,
+   "gapFrames": 10,
+   "durationFrames": 144,
+   "events": [
+    {
+     "at": "serah.kontak",
+     "sound": "bakiak"
+    },
+    {
+     "at": "serah.getar",
+     "sound": "denting",
+     "gainDb": -6
+    }
+   ],
+   "note": "Nama hanya diucapkan anak; tulisan di tutup kotak tidak diperlihatkan."
+  },
+  {
+   "id": "s160",
+   "scene": "kampung-pulang",
+   "set": "kampung-fajar",
+   "camera": "pulang",
+   "motion": [
+    "pulang"
+   ],
+   "intent": "Narator ternyata anak yang menuliskan nama itu dan mereka pulang bergandengan saat fajar",
+   "motivation": {
+    "because": "s150.getar",
+    "action": "Mereka berjalan pulang karena kampung yang selamat kini menyambut orang asing itu",
+    "camera": {
+     "reason": "lega",
+     "on": "keeper",
+     "why": "Keduanya terlihat bersama supaya pengakuan narator menempel pada anak di gambar",
+     "move": "Mengikuti langkah pulang mereka selagi ketegangan dilepas"
+    },
+    "elements": {
+     "keeper": "pelaku: pulang ke kampung yang tidak lagi mengenalnya",
+     "pengantar": "bayar: anak yang menulis nama itu kini menuntunnya pulang",
+     "perahu": "tempat: perahu tambat menandai dermaga yang mereka tinggalkan",
+     "lentera": "bayar: cahaya yang sama menemaninya pulang sesudah malam tagihan"
+    },
+    "set": "Fajar di kampung karena cerita berhenti di akibat pembayaran, bukan di penjelasannya"
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "lines": [
+    "l28"
+   ],
+   "leadFrames": 24,
+   "durationFrames": 111,
+   "events": [
+    {
+     "at": "shot.end",
+     "sound": "denting",
+     "offsetFrames": -10,
+     "gainDb": -5
+    }
+   ],
+   "note": "Satu ketukan pelan dari kotak menutup lingkaran ketukan pembuka; tanpa kata lagi sesudahnya."
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air"
+  },
+  {
+   "sound": "jangkrik",
+   "pan": 0.35,
+   "fromShot": "s010",
+   "toShot": "s050"
+  },
+  {
+   "sound": "hujan",
+   "gainDb": -4,
+   "fromShot": "s060",
+   "toShot": "s110"
+  },
+  {
+   "sound": "kampung-pagi",
+   "fromShot": "s150",
+   "toShot": "s160"
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-teduh",
+   "gainDb": -3,
+   "fromShot": "s020",
+   "toShot": "s110"
+  },
+  {
+   "sound": "musik-fajar",
+   "gainDb": -2,
+   "fromShot": "s130",
+   "toShot": "s160"
+  }
+ ]
+}

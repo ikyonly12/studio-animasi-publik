@@ -1,0 +1,184 @@
+{
+ "skema": 1,
+ "episode": "uji-asap",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-02",
+ "revision": "r003",
+ "fps": 24,
+ "size": [
+  360,
+  640
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 5,
+ "totalFrames": 36,
+ "totalSampel": 72000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 24,
+   "scene": "probe-04-kampung",
+   "stage": "scenes/probe-04-kampung/stage.js",
+   "varianBerkas": "scenes/probe-04-kampung/varian.js",
+   "varian": "malam-mata-hujan",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kampung-malam-hujan",
+   "camera": {
+    "id": "mata",
+    "pos": [
+     1.56,
+     1.341,
+     5.51
+    ],
+    "target": [
+     0.08,
+     1.02,
+     -0.423
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Uji murah jalur render: kampung dan hujan.",
+   "motivasi": {
+    "because": "awal",
+    "action": "Kakek diam menunggu hujan reda",
+    "set": "Hujan malam menahan semua orang di rumah",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "keeper",
+     "why": "Setinggi mata supaya hujan dan rumah terbaca bersama"
+    },
+    "elements": {
+     "keeper": "pelaku: menunggu seseorang datang"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "samples": 4,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "diam",
+     "in": 0,
+     "out": 24
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 24,
+   "inSampel": 0,
+   "outSampel": 48000
+  },
+  {
+   "id": "s020",
+   "in": 24,
+   "out": 36,
+   "scene": "probe-03-dua-tokoh",
+   "stage": "scenes/probe-03-dua-tokoh/stage.js",
+   "varianBerkas": "scenes/probe-03-dua-tokoh/varian.js",
+   "varian": "anak-muka-malam",
+   "timpa": {
+    "urut": [
+     "kaget"
+    ]
+   },
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "muka-anak",
+    "pos": [
+     0.12,
+     1.12,
+     1.35
+    ],
+    "target": [
+     0,
+     1.03,
+     0
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Uji murah jalur render: potongan ke adegan lain.",
+   "motivasi": {
+    "because": "s010",
+    "action": "Anak itu kaget melihat ada yang menunggunya",
+    "set": "Dermaga kering di seberang, tempat anak itu tiba",
+    "camera": {
+     "reason": "reaksi",
+     "on": "pengantar",
+     "why": "Dekat karena hanya mukanya yang berubah"
+    },
+    "elements": {
+     "pengantar": "pelaku: baru sadar ia ditunggu"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "pengantar"
+   ],
+   "samples": 4,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "ekspresi",
+     "in": 24,
+     "out": 36
+    }
+   ],
+   "ekspresi": [
+    {
+     "nama": "kaget",
+     "frame": 24
+    }
+   ],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 12,
+   "inSampel": 48000,
+   "outSampel": 72000
+  }
+ ],
+ "lines": [],
+ "cues": [],
+ "ambience": [
+  {
+   "sound": "riak-air",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 72000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 5
+  }
+ ],
+ "music": [],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ },
+ "peringatan": [],
+ "sumber": "4357a4b7935044a3a7fc2c2bfbd3425d705883a39c1a53dcc4462b67c5570fde"
+}

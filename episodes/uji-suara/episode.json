@@ -1,0 +1,147 @@
+{
+ "episode": "uji-suara",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-02",
+ "revision": "r003",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 82,
+ "samples": 20,
+ "cast": [
+  {
+   "id": "penjaga",
+   "rig": "keeper",
+   "engine": "uji",
+   "preset": "netral"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "penjaga",
+   "text": "ma ba pa la na sa",
+   "durationSec": 1.506
+  },
+  {
+   "id": "l02",
+   "speaker": "penjaga",
+   "text": "bi pu mo",
+   "durationSec": 0.804
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "muka",
+   "motion": [
+    "ekspresi"
+   ],
+   "expressions": [
+    "netral",
+    "curiga"
+   ],
+   "line": "l01",
+   "leadFrames": 10,
+   "tailFrames": 8,
+   "motivation": {
+    "because": "awal",
+    "action": "Ia berbicara sendiri karena mengira tidak ada orang",
+    "set": "Malam di dermaga yang sepi",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "keeper",
+     "why": "Muka penuh supaya gerak mulutnya bisa diperiksa"
+    },
+    "elements": {
+     "keeper": "pelaku: mengucapkan kalimat uji pertama"
+    }
+   },
+   "intent": "Penjaga berbicara sendiri lalu mendengar sesuatu."
+  },
+  {
+   "id": "s020",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "depan",
+   "motion": [
+    "buka-kotak"
+   ],
+   "line": "l02",
+   "leadFrames": 24,
+   "tailFrames": 20,
+   "events": [
+    {
+     "at": "l02.start",
+     "offsetFrames": -2,
+     "sound": "kotak-buka"
+    }
+   ],
+   "durationFrames": 72,
+   "motivation": {
+    "because": "s010.curiga",
+    "action": "Ia membuka kotak sambil menyelesaikan kalimatnya",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak baru terlihat sesudah ia curiga"
+    },
+    "elements": {
+     "keeper": "pelaku: tangannya bekerja selagi berbicara",
+     "kotak": "pemicu: alasan ia curiga tadi",
+     "kertas": "petunjuk: membuktikan kotak itu ada isinya",
+     "meja": "tempat: menahan kotak supaya tangannya bebas",
+     "lentera": "petunjuk: menerangi bibir dan kotak sekaligus"
+    }
+   },
+   "intent": "Isi kotak terbang sebelum ia selesai bicara."
+  },
+  {
+   "id": "s030",
+   "scene": "probe-01",
+   "set": "dermaga-malam",
+   "camera": "muka",
+   "motion": [
+    "ekspresi"
+   ],
+   "expressions": [
+    "netral",
+    "lega"
+   ],
+   "durationFrames": 48,
+   "events": [
+    {
+     "at": "ekspresi.lega",
+     "sound": "denting"
+    }
+   ],
+   "motivation": {
+    "because": "s020.kertas-terbang",
+    "action": "Ia menenangkan diri setelah kertas lewat",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keeper",
+     "why": "Kembali ke muka untuk melihat akibat kertas tadi"
+    },
+    "elements": {
+     "keeper": "pelaku: berhenti berbicara dan lega"
+    }
+   },
+   "intent": "Ia tahu tidak ada bahaya dan lega."
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air"
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-teduh"
+  }
+ ]
+}

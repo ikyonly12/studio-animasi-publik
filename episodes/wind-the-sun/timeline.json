@@ -1,0 +1,2396 @@
+{
+ "skema": 1,
+ "episode": "wind-the-sun",
+ "label": "WIND THE SUN",
+ "style": "style-02",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 82,
+ "totalFrames": 1124,
+ "totalSampel": 2248000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 77,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "macet",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-luar",
+   "camera": {
+    "id": "macet",
+    "pos": [
+     -9.3,
+     0.55,
+     26
+    ],
+    "target": [
+     -4.15,
+     1.45,
+     -1.5
+    ],
+    "fov": 28,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Matahari ternyata mesin kayu, dan pagi ini mesin itu macet setengah jalan.",
+   "motivasi": {
+    "because": "awal",
+    "action": "Murid bersorak menyambut matahari yang memang ditunggunya tiap pagi",
+    "set": "Menara di atas awan adalah tempat matahari ditarik naik",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "matahari",
+     "why": "Penonton melihat ukuran masalahnya dibanding satu anak kecil di balkon"
+    },
+    "elements": {
+     "murid": "pelaku: satu-satunya orang yang sedang berjaga",
+     "matahari": "tanam: mukanya tertidur dan akan terbuka saat ia benar-benar terbit",
+     "menara": "tempat: rel dan bangunannya menjelaskan matahari ini digerakkan mesin",
+     "kota": "taruhan: semua rumah di bawah hidup dari cahayanya"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "murid",
+    "matahari",
+    "menara",
+    "kota"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "macet",
+     "in": 0,
+     "out": 77
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "macet": 40,
+    "merosot": 48
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 9.6
+    },
+    {
+     "frame": 19.2
+    },
+    {
+     "frame": 28.8
+    },
+    {
+     "frame": 38.4
+    }
+   ],
+   "frames": 77,
+   "inSampel": 0,
+   "outSampel": 154000
+  },
+  {
+   "id": "s020",
+   "in": 77,
+   "out": 130,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "murid",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-galeri",
+   "camera": {
+    "id": "murid",
+    "pos": [
+     -2.95,
+     1.24,
+     -3.75
+    ],
+    "target": [
+     -3.1,
+     0.97,
+     -1.5
+    ],
+    "fov": 31,
+    "ciri": {
+     "gerak": 0.25,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Harapan di muka murid berubah menjadi takut karena ia yang harus membereskannya.",
+   "motivasi": {
+    "because": "s010.macet",
+    "action": "Murid menarik tangannya dari pagar begitu cahaya di mukanya meredup",
+    "set": "Balkon ini tempat jaga murid, menghadap langsung ke matahari",
+    "camera": {
+     "reason": "reaksi",
+     "on": "murid",
+     "why": "Arti matahari yang macet terbaca di mukanya, bukan dari tulisan",
+     "move": "Mendekat pelan bersama napasnya yang tertahan"
+    },
+    "elements": {
+     "murid": "pelaku: mukanya berubah dari senang ke takut",
+     "menara": "tempat: pagar yang tadi ia pegang dengan yakin kini dilepasnya"
+    }
+   },
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "murid",
+    "menara"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "murid",
+     "in": 77,
+     "out": 130
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 53,
+   "inSampel": 154000,
+   "outSampel": 260000
+  },
+  {
+   "id": "s030",
+   "in": 130,
+   "out": 193,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "kota",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-kota",
+   "camera": {
+    "id": "kota",
+    "pos": [
+     -1.8,
+     1.2,
+     -1.2
+    ],
+    "target": [
+     -0.4,
+     -6,
+     -15.5
+    ],
+    "fov": 46,
+    "ciri": {
+     "gerak": 1.3,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Tanpa matahari kota membeku dan jendelanya padam satu per satu.",
+   "motivasi": {
+    "because": "s010.macet",
+    "action": "Embun beku merambat karena panas pagi tidak pernah datang",
+    "set": "Kota di bawah menara menanggung akibatnya lebih dulu",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kota",
+     "why": "Penonton melihat siapa yang rugi bila anak ini gagal",
+     "move": "Turun menyusur atap searah rambatan embun"
+    },
+    "elements": {
+     "kota": "taruhan: tiap jendela padam berarti satu keluarga kedinginan"
+    }
+   },
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "kota"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "kota",
+     "in": 130,
+     "out": 193
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "padam1": 138,
+    "padam2": 148,
+    "padam3": 158,
+    "padam4": 167,
+    "padam5": 177
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 63,
+   "inSampel": 260000,
+   "outSampel": 386000
+  },
+  {
+   "id": "s040",
+   "in": 193,
+   "out": 265,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "gantungan",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-roda",
+   "camera": {
+    "id": "gantungan",
+    "pos": [
+     0.62,
+     1.22,
+     0.55
+    ],
+    "target": [
+     -1.5,
+     0.93,
+     2.25
+    ],
+    "fov": 37,
+    "ciri": {
+     "gerak": 0.3,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Kunci pemutar matahari hilang; yang tersisa hanya bekas bentuknya.",
+   "motivasi": {
+    "because": "s030.padam5",
+    "action": "Murid berlari mengambil kunci karena begitulah matahari diputar",
+    "set": "Ruang mesin menyimpan kunci di papan gantungan",
+    "camera": {
+     "reason": "ungkap",
+     "on": "gantungan",
+     "why": "Bekas bentuk kunci di papan menjawab apa yang dicari dan memberi tahu bahwa itu tidak ada",
+     "move": "Bergeser dari papan ke muka murid saat tangannya kosong"
+    },
+    "elements": {
+     "murid": "pelaku: meraih benda yang selalu ada di sana",
+     "gantungan": "petunjuk: siluet kunci menunjukkan bentuk benda yang hilang",
+     "menara": "tempat: ruang mesin tepat di belakang balkon"
+    }
+   },
+   "ciri": {
+    "gerak": 0.3,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "gantungan",
+    "menara"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "gantungan",
+     "in": 193,
+     "out": 265
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "raih": 226,
+    "tepuk": 241
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 198.04
+    },
+    {
+     "frame": 203.08
+    },
+    {
+     "frame": 208.12
+    },
+    {
+     "frame": 213.16
+    },
+    {
+     "frame": 218.2
+    }
+   ],
+   "frames": 72,
+   "inSampel": 386000,
+   "outSampel": 530000
+  },
+  {
+   "id": "s050",
+   "in": 265,
+   "out": 354,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "putar",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-roda",
+   "camera": {
+    "id": "putar",
+    "pos": [
+     1.95,
+     1.55,
+     -1.5
+    ],
+    "target": [
+     0.02,
+     0.86,
+     -0.42
+    ],
+    "fov": 40,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Memutar roda dengan tangan mustahil; roda membalas dan melempar murid.",
+   "motivasi": {
+    "because": "s040.tepuk",
+    "action": "Tanpa kunci murid mencoba menarik rodanya dengan badan sendiri",
+    "camera": {
+     "reason": "tekan",
+     "on": "murid",
+     "why": "Roda besar di depan membuat tubuh murid tampak kalah tenaga, lalu kamera menoleh ke arah ia terlempar",
+     "cover": "Roda menutup sebagian muka karena ia bersembunyi di balik beratnya"
+    },
+    "elements": {
+     "murid": "pelaku: mengerahkan seluruh berat badannya",
+     "roda": "lawan: bergerak sedikit lalu berbalik lebih kuat",
+     "menara": "tempat: lantai kosong tempat ia akan jatuh"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "roda",
+    "menara"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "putar",
+     "in": 265,
+     "out": 354
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "tarik1": 272,
+    "tarik2": 288,
+    "tarik3": 302,
+    "lepas": 318,
+    "jatuh": 330
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 89,
+   "inSampel": 530000,
+   "outSampel": 708000
+  },
+  {
+   "id": "s060",
+   "in": 354,
+   "out": 422,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "jejak",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-roda",
+   "camera": {
+    "id": "jejak",
+    "pos": [
+     2.05,
+     1.12,
+     1.95
+    ],
+    "target": [
+     0.3,
+     0.33,
+     1.08
+    ],
+    "fov": 43,
+    "ciri": {
+     "gerak": 0.18,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Ada jejak sepatu berembun dari papan kunci menuju tangga loteng.",
+   "motivasi": {
+    "because": "s050.jatuh",
+    "action": "Jatuh ke lantai membuat matanya sejajar dengan jejak itu",
+    "camera": {
+     "reason": "ungkap",
+     "on": "jejak",
+     "why": "Dari tinggi mata murid jejaknya baru terlihat jelas",
+     "move": "Bergeser sedikit searah jejak menuju tangga"
+    },
+    "elements": {
+     "murid": "pelaku: rasa sakitnya berganti menjadi curiga",
+     "jejak": "petunjuk: ada orang yang membawa kunci itu ke atas",
+     "menara": "tempat: cahaya hangat jatuh dari lubang tangga loteng"
+    }
+   },
+   "ciri": {
+    "gerak": 0.18,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "jejak",
+    "menara"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "jejak",
+     "in": 354,
+     "out": 422
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "lihat": 373,
+    "atas": 395
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 68,
+   "inSampel": 708000,
+   "outSampel": 844000
+  },
+  {
+   "id": "s070",
+   "in": 422,
+   "out": 494,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "loteng",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-loteng",
+   "camera": {
+    "id": "loteng",
+    "pos": [
+     -1.03,
+     1.82,
+     -1.1
+    ],
+    "target": [
+     0.1,
+     1,
+     0.72
+    ],
+    "fov": 45,
+    "ciri": {
+     "gerak": 0.27,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Kunci matahari menancap di punggung gurunya, dan ikut berputar.",
+   "motivasi": {
+    "because": "s060.atas",
+    "action": "Murid mengikuti jejak ke atas sambil membawa lentera",
+    "set": "Loteng jam adalah tempat gurunya bekerja diam-diam",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kunci",
+     "why": "Kamera berada di balik bahu guru sehingga kunci dan muka murid terlihat bersama",
+     "move": "Maju sampai kuncinya memisahkan guru dan murid"
+    },
+    "elements": {
+     "murid": "pelaku: lega menemukan gurunya lalu terkejut",
+     "guru": "taruhan: orang yang ia sayangi ternyata mainan putar",
+     "kunci": "tanam: benda yang dicari menjadi nyawa orang lain",
+     "lentera": "pemicu: cahayanya membuat kunci terlihat dalam gelap"
+    }
+   },
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "guru",
+    "kunci",
+    "lentera"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "loteng",
+     "in": 422,
+     "out": 494
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "lihat": 462
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 432.08
+    },
+    {
+     "frame": 442.16
+    },
+    {
+     "frame": 452.24
+    },
+    {
+     "frame": 462.32
+    }
+   ],
+   "frames": 72,
+   "inSampel": 844000,
+   "outSampel": 988000
+  },
+  {
+   "id": "s080",
+   "in": 494,
+   "out": 562,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "jari",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-loteng",
+   "camera": {
+    "id": "jari",
+    "pos": [
+     0.92,
+     1.14,
+     -1.32
+    ],
+    "target": [
+     0.32,
+     0.88,
+     -0.5
+    ],
+    "fov": 38,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Jari guru bergerak hanya selama cahaya menyentuhnya.",
+   "motivasi": {
+    "because": "s070.lihat",
+    "action": "Murid mendekatkan lentera untuk memastikan apa yang ia lihat",
+    "camera": {
+     "reason": "detail",
+     "on": "guru",
+     "why": "Hanya tangan yang terlihat supaya hubungan cahaya dan gerak tidak terlewat"
+    },
+    "elements": {
+     "guru": "tanam: jarinya hidup oleh cahaya, bukan oleh kunci",
+     "lentera": "pemicu: datang lalu menjauh, dan jarinya mengikuti"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "guru",
+    "lentera"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "jari",
+     "in": 494,
+     "out": 562
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "cahaya": 512,
+    "gerak1": 519,
+    "gerak2": 529,
+    "gelap": 544
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 68,
+   "inSampel": 988000,
+   "outSampel": 1124000
+  },
+  {
+   "id": "s090",
+   "in": 562,
+   "out": 634,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "pilih",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-loteng",
+   "camera": {
+    "id": "pilih",
+    "pos": [
+     3.45,
+     1.32,
+     0.5
+    ],
+    "target": [
+     0,
+     1,
+     0.22
+    ],
+    "fov": 39,
+    "ciri": {
+     "gerak": 0.25,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Mengambil kunci berarti menghentikan gurunya, padahal matahari di jendela tetap macet.",
+   "motivasi": {
+    "because": "s080.gerak2",
+    "action": "Murid menyentuh kunci, gurunya tersendat, lalu ia tidak tega",
+    "camera": {
+     "reason": "tekan",
+     "on": "murid",
+     "why": "Dari samping terlihat murid terjepit di antara kunci guru dan matahari di jendela",
+     "move": "Merapat supaya jarak antara tangan dan kunci terasa"
+    },
+    "elements": {
+     "murid": "pelaku: menarik tangannya kembali",
+     "guru": "taruhan: badannya langsung melemah saat kunci tersentuh",
+     "kunci": "lawan: menolong kota berarti melukai guru"
+    }
+   },
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "guru",
+    "kunci"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "pilih",
+     "in": 562,
+     "out": 634
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "sentuh": 577,
+    "lepas": 586,
+    "jendela": 599
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 571.6
+    },
+    {
+     "frame": 590.8
+    },
+    {
+     "frame": 600.4
+    },
+    {
+     "frame": 610
+    },
+    {
+     "frame": 619.6
+    },
+    {
+     "frame": 629.2
+    }
+   ],
+   "frames": 72,
+   "inSampel": 1124000,
+   "outSampel": 1268000
+  },
+  {
+   "id": "s100",
+   "in": 634,
+   "out": 738,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "cabut",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-loteng",
+   "camera": {
+    "id": "cabut",
+    "pos": [
+     3.2,
+     1.32,
+     -0.15
+    ],
+    "target": [
+     0.02,
+     1.02,
+     0.12
+    ],
+    "fov": 41,
+    "ciri": {
+     "gerak": 1.66,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Guru yang memilih: ia mencabut kuncinya sendiri dan memberikannya.",
+   "motivasi": {
+    "because": "s090.jendela",
+    "action": "Guru melihat murid menangisi matahari lalu mengambil keputusan untuknya",
+    "camera": {
+     "reason": "ikuti",
+     "on": "guru",
+     "why": "Kita ikut berputar bersama kunci dari punggung ke tangan murid",
+     "move": "Mengitari guru mengikuti kunci yang berpindah"
+    },
+    "elements": {
+     "murid": "taruhan: harus menerima hadiah yang tidak ia minta",
+     "guru": "pelaku: tersenyum selagi tenaganya habis",
+     "kunci": "pemicu: berpindah tangan dan membawa hidup guru bersamanya"
+    }
+   },
+   "ciri": {
+    "gerak": 1.66,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "guru",
+    "kunci"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "cabut",
+     "in": 634,
+     "out": 738
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "cabut": 665,
+    "terima": 700,
+    "beku": 717
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 643.6
+    },
+    {
+     "frame": 653.2
+    },
+    {
+     "frame": 662.8
+    },
+    {
+     "frame": 671.099
+    },
+    {
+     "frame": 679.401
+    },
+    {
+     "frame": 688.3
+    },
+    {
+     "frame": 698.399
+    },
+    {
+     "frame": 711.299
+    }
+   ],
+   "frames": 104,
+   "inSampel": 1268000,
+   "outSampel": 1476000
+  },
+  {
+   "id": "s110",
+   "in": 738,
+   "out": 806,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "pasang",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-roda",
+   "camera": {
+    "id": "pasang",
+    "pos": [
+     1.8,
+     1.5,
+     -1.5
+    ],
+    "target": [
+     0.02,
+     0.9,
+     -0.36
+    ],
+    "fov": 37,
+    "ciri": {
+     "gerak": 0.17,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Dengan kunci itu mesinnya akhirnya mau berputar.",
+   "motivasi": {
+    "because": "s100.beku",
+    "action": "Murid memutar kunci supaya pemberian gurunya tidak sia-sia",
+    "set": "Kembali ke ruang mesin, kali ini dengan kuncinya",
+    "camera": {
+     "reason": "reaksi",
+     "on": "murid",
+     "why": "Cahaya yang naik di mukanya memberi tahu mesinnya bekerja sebelum matahari terlihat",
+     "move": "Mendekat mengikuti kunci yang masuk ke poros",
+     "cover": "Topinya menutup muka sebentar karena ia menunduk memasang kunci"
+    },
+    "elements": {
+     "murid": "pelaku: sedih, lalu berani berharap",
+     "kunci": "bayar: akhirnya masuk ke lubang yang benar",
+     "roda": "lawan: yang tadi melemparnya kini menurut"
+    }
+   },
+   "ciri": {
+    "gerak": 0.17,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "kunci",
+    "roda"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "pasang",
+     "in": 738,
+     "out": 806
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "masuk": 750,
+    "putar1": 755,
+    "putar2": 771,
+    "putar3": 786
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 68,
+   "inSampel": 1476000,
+   "outSampel": 1612000
+  },
+  {
+   "id": "s120",
+   "in": 806,
+   "out": 895,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "terbit",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-fajar",
+   "camera": {
+    "id": "terbit",
+    "pos": [
+     0.5,
+     0.95,
+     2.25
+    ],
+    "target": [
+     0,
+     0.75,
+     -8
+    ],
+    "fov": 46,
+    "ciri": {
+     "gerak": 0.27,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Matahari terangkat penuh, membuka mata, dan kota mencair.",
+   "motivasi": {
+    "because": "s110.putar3",
+    "action": "Murid berhenti memutar karena mataharinya sudah naik sendiri",
+    "set": "Dari dalam ruang mesin langit fajar terbuka lebar",
+    "camera": {
+     "reason": "lega",
+     "on": "matahari",
+     "why": "Kamera ikut mendongak sehingga penonton merasakan naiknya matahari",
+     "move": "Mendongak bersama matahari sampai mukanya terbuka"
+    },
+    "elements": {
+     "murid": "petunjuk: punggung kecilnya menunjukkan besarnya matahari",
+     "matahari": "bayar: muka yang tertidur di awal kini membuka mata",
+     "kota": "taruhan: embunnya hilang dan jendelanya menyala lagi"
+    }
+   },
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "matahari",
+    "kota"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "terbit",
+     "in": 806,
+     "out": 895
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "naik": 812,
+    "buka": 854
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 821.6
+    },
+    {
+     "frame": 831.2
+    },
+    {
+     "frame": 840.8
+    },
+    {
+     "frame": 850.4
+    }
+   ],
+   "frames": 89,
+   "inSampel": 1612000,
+   "outSampel": 1790000
+  },
+  {
+   "id": "s130",
+   "in": 895,
+   "out": 1001,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "bangun",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-loteng",
+   "camera": {
+    "id": "bangun",
+    "pos": [
+     -0.62,
+     1.28,
+     2.02
+    ],
+    "target": [
+     0.05,
+     1.13,
+     0.18
+    ],
+    "fov": 43,
+    "ciri": {
+     "gerak": 0.33,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Cahaya matahari sendiri yang menghidupkan guru lagi, tanpa kunci.",
+   "motivasi": {
+    "because": "s120.buka",
+    "action": "Jari guru bergerak begitu sinar menyentuh tangannya",
+    "set": "Loteng yang tadi gelap kini punya jendela menghadap fajar",
+    "camera": {
+     "reason": "detail",
+     "on": "guru",
+     "why": "Kita menunggu di dekat tangan dan muka yang membeku sampai ada yang bergerak",
+     "move": "Masuk ke tangan yang pernah bergerak oleh lentera, lalu naik ke mata ketika ia terbangun",
+     "cover": "Kelopaknya tertutup karena pegasnya habis",
+     "dark": "Muka gelap sampai sinar matahari masuk"
+    },
+    "elements": {
+     "guru": "bayar: jarinya bergerak karena cahaya seperti saat lentera mendekat",
+     "loteng": "tempat: jam yang diam dan jendela bundar tempat sinar masuk"
+    }
+   },
+   "ciri": {
+    "gerak": 0.33,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "guru",
+    "loteng"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "bangun",
+     "in": 895,
+     "out": 1001
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "sinar": 908,
+    "jari1": 947,
+    "jari2": 956,
+    "mata": 968
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 106,
+   "inSampel": 1790000,
+   "outSampel": 2002000
+  },
+  {
+   "id": "s140",
+   "in": 1001,
+   "out": 1066,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "berdua",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-pagi",
+   "camera": {
+    "id": "berdua",
+    "pos": [
+     -1.75,
+     1.62,
+     -2.35
+    ],
+    "target": [
+     0.06,
+     1.13,
+     -0.3
+    ],
+    "fov": 39,
+    "ciri": {
+     "gerak": 0.2,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Sekarang mereka memutar matahari bersama.",
+   "motivasi": {
+    "because": "s130.mata",
+    "action": "Guru tidak lagi butuh kunci itu, jadi ia menemani muridnya memutar",
+    "set": "Pagi yang terang di ruang mesin yang sama",
+    "camera": {
+     "reason": "lega",
+     "on": "murid",
+     "why": "Dari depan roda terlihat dua muka dan dua tangan di satu kunci",
+     "move": "Bergeser kecil mengikuti ayunan mereka",
+     "cover": "Mereka saling menoleh sehingga muka sesekali menyamping"
+    },
+    "elements": {
+     "murid": "pelaku: tertawa karena tidak sendirian lagi",
+     "guru": "pelaku: memutar tanpa kunci di punggungnya",
+     "kunci": "petunjuk: satu kunci kini dipegang dua orang",
+     "roda": "petunjuk: berputar ringan tanpa perlawanan"
+    }
+   },
+   "ciri": {
+    "gerak": 0.2,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "murid",
+    "guru",
+    "kunci",
+    "roda"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "berdua",
+     "in": 1001,
+     "out": 1066
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "putar1": 1003,
+    "putar2": 1019,
+    "putar3": 1035
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 65,
+   "inSampel": 2002000,
+   "outSampel": 2132000
+  },
+  {
+   "id": "s150",
+   "in": 1066,
+   "out": 1124,
+   "scene": "menara-matahari",
+   "stage": "scenes/menara-matahari/stage.js",
+   "varianBerkas": "scenes/menara-matahari/varian.js",
+   "varian": "ulang",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "menara-luar",
+   "camera": {
+    "id": "ulang",
+    "pos": [
+     -9.3,
+     0.55,
+     26
+    ],
+    "target": [
+     -4.15,
+     1.45,
+     -1.5
+    ],
+    "fov": 28,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Fajar berikutnya mereka menunggu bersama, dan matahari mulai berderak lagi.",
+   "motivasi": {
+    "because": "s140.putar3",
+    "action": "Keduanya berjaga di balkon karena matahari harus diputar tiap pagi",
+    "set": "Balkon yang sama sebelum fajar, kini berisi dua orang",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "matahari",
+     "why": "Gambar pertama terulang supaya bedanya terlihat: ada guru di sampingnya"
+    },
+    "elements": {
+     "murid": "pelaku: bersiap menyambut matahari lagi",
+     "guru": "petunjuk: kehadirannya membedakan pagi ini dari pagi pertama",
+     "matahari": "pemicu: deraknya memulai cerita dari depan",
+     "menara": "tempat: menara yang sama menutup lingkaran cerita"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "murid",
+    "guru",
+    "matahari",
+    "menara"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "ulang",
+     "in": 1066,
+     "out": 1124
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 1075.6
+    },
+    {
+     "frame": 1085.2
+    },
+    {
+     "frame": 1094.8
+    },
+    {
+     "frame": 1104.4
+    },
+    {
+     "frame": 1114
+    }
+   ],
+   "frames": 58,
+   "inSampel": 2132000,
+   "outSampel": 2248000
+  }
+ ],
+ "lines": [],
+ "cues": [
+  {
+   "id": "s010-derak-gigi-0-0",
+   "shot": "s010",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 19200,
+   "frame": 9,
+   "pan": 0,
+   "gainDb": 3,
+   "seed": 82,
+   "acuan": "macet.kontak#1"
+  },
+  {
+   "id": "s010-derak-gigi-0-1",
+   "shot": "s010",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 38400,
+   "frame": 19,
+   "pan": 0,
+   "gainDb": 3,
+   "seed": 83,
+   "acuan": "macet.kontak#2"
+  },
+  {
+   "id": "s010-derak-gigi-0-2",
+   "shot": "s010",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 57600,
+   "frame": 28,
+   "pan": 0,
+   "gainDb": 3,
+   "seed": 84,
+   "acuan": "macet.kontak#3"
+  },
+  {
+   "id": "s010-derak-gigi-0-3",
+   "shot": "s010",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 76800,
+   "frame": 38,
+   "pan": 0,
+   "gainDb": 3,
+   "seed": 85,
+   "acuan": "macet.kontak#4"
+  },
+  {
+   "id": "s010-macet-1",
+   "shot": "s010",
+   "sound": "macet",
+   "stem": "efek",
+   "atSampel": 80640,
+   "frame": 40,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 92,
+   "acuan": "macet.macet"
+  },
+  {
+   "id": "s010-kayu-derit-2",
+   "shot": "s010",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 100960,
+   "frame": 50,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 102,
+   "acuan": "macet.merosot"
+  },
+  {
+   "id": "s020-kayu-derit-0",
+   "shot": "s020",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 186000,
+   "frame": 93,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 182,
+   "acuan": "shot.start"
+  },
+  {
+   "id": "s020-embun-beku-1",
+   "shot": "s020",
+   "sound": "embun-beku",
+   "stem": "efek",
+   "atSampel": 234000,
+   "frame": 117,
+   "pan": 0,
+   "gainDb": -2,
+   "seed": 192,
+   "acuan": "shot.start"
+  },
+  {
+   "id": "s030-lampu-padam-0",
+   "shot": "s030",
+   "sound": "lampu-padam",
+   "stem": "foley",
+   "atSampel": 276800,
+   "frame": 138,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 282,
+   "acuan": "kota.padam1"
+  },
+  {
+   "id": "s030-lampu-padam-1",
+   "shot": "s030",
+   "sound": "lampu-padam",
+   "stem": "foley",
+   "atSampel": 296000,
+   "frame": 148,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 292,
+   "acuan": "kota.padam2"
+  },
+  {
+   "id": "s030-lampu-padam-2",
+   "shot": "s030",
+   "sound": "lampu-padam",
+   "stem": "foley",
+   "atSampel": 315200,
+   "frame": 157,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 302,
+   "acuan": "kota.padam3"
+  },
+  {
+   "id": "s030-embun-beku-5",
+   "shot": "s030",
+   "sound": "embun-beku",
+   "stem": "efek",
+   "atSampel": 315200,
+   "frame": 157,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 332,
+   "acuan": "kota.padam3"
+  },
+  {
+   "id": "s030-lampu-padam-3",
+   "shot": "s030",
+   "sound": "lampu-padam",
+   "stem": "foley",
+   "atSampel": 334400,
+   "frame": 167,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 312,
+   "acuan": "kota.padam4"
+  },
+  {
+   "id": "s030-lampu-padam-4",
+   "shot": "s030",
+   "sound": "lampu-padam",
+   "stem": "foley",
+   "atSampel": 353600,
+   "frame": 176,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 322,
+   "acuan": "kota.padam5"
+  },
+  {
+   "id": "s040-bakiak-0-0",
+   "shot": "s040",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 396080,
+   "frame": 198,
+   "pan": 0.7,
+   "gainDb": -2,
+   "seed": 382,
+   "acuan": "gantungan.kontak#1"
+  },
+  {
+   "id": "s040-bakiak-0-1",
+   "shot": "s040",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 406160,
+   "frame": 203,
+   "pan": 0.7,
+   "gainDb": -2,
+   "seed": 383,
+   "acuan": "gantungan.kontak#2"
+  },
+  {
+   "id": "s040-bakiak-0-2",
+   "shot": "s040",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 416240,
+   "frame": 208,
+   "pan": 0.494,
+   "gainDb": -2,
+   "seed": 384,
+   "acuan": "gantungan.kontak#3"
+  },
+  {
+   "id": "s040-bakiak-0-3",
+   "shot": "s040",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 426320,
+   "frame": 213,
+   "pan": 0.098,
+   "gainDb": -2,
+   "seed": 385,
+   "acuan": "gantungan.kontak#4"
+  },
+  {
+   "id": "s040-bakiak-0-4",
+   "shot": "s040",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 436400,
+   "frame": 218,
+   "pan": 0.101,
+   "gainDb": -2,
+   "seed": 386,
+   "acuan": "gantungan.kontak#5"
+  },
+  {
+   "id": "s040-lampu-padam-1",
+   "shot": "s040",
+   "sound": "lampu-padam",
+   "stem": "foley",
+   "atSampel": 452240,
+   "frame": 226,
+   "pan": 0,
+   "gainDb": -13,
+   "seed": 392,
+   "acuan": "gantungan.raih"
+  },
+  {
+   "id": "s040-bakiak-2",
+   "shot": "s040",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 481040,
+   "frame": 240,
+   "pan": 0,
+   "gainDb": -4,
+   "seed": 402,
+   "acuan": "gantungan.tepuk"
+  },
+  {
+   "id": "s050-kayu-derit-0",
+   "shot": "s050",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 544400,
+   "frame": 272,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 482,
+   "acuan": "putar.tarik1"
+  },
+  {
+   "id": "s050-derak-gigi-3",
+   "shot": "s050",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 554400,
+   "frame": 277,
+   "pan": 0,
+   "gainDb": -1,
+   "seed": 512,
+   "acuan": "putar.tarik1"
+  },
+  {
+   "id": "s050-kayu-derit-1",
+   "shot": "s050",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 575600,
+   "frame": 287,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 492,
+   "acuan": "putar.tarik2"
+  },
+  {
+   "id": "s050-derak-gigi-4",
+   "shot": "s050",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 589600,
+   "frame": 294,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 522,
+   "acuan": "putar.tarik2"
+  },
+  {
+   "id": "s050-kayu-derit-2",
+   "shot": "s050",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 604400,
+   "frame": 302,
+   "pan": 0,
+   "gainDb": 4,
+   "seed": 502,
+   "acuan": "putar.tarik3"
+  },
+  {
+   "id": "s050-roda-balik-5",
+   "shot": "s050",
+   "sound": "roda-balik",
+   "stem": "foley",
+   "atSampel": 635600,
+   "frame": 317,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 532,
+   "acuan": "putar.lepas"
+  },
+  {
+   "id": "s050-bruk-6",
+   "shot": "s050",
+   "sound": "bruk",
+   "stem": "foley",
+   "atSampel": 660560,
+   "frame": 330,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 542,
+   "acuan": "putar.jatuh"
+  },
+  {
+   "id": "s060-denting-0",
+   "shot": "s060",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 746400,
+   "frame": 373,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 582,
+   "acuan": "jejak.lihat"
+  },
+  {
+   "id": "s060-derak-gigi-1",
+   "shot": "s060",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 789600,
+   "frame": 394,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 592,
+   "acuan": "jejak.atas"
+  },
+  {
+   "id": "s060-kayu-derit-3",
+   "shot": "s060",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 797600,
+   "frame": 398,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 612,
+   "acuan": "jejak.atas"
+  },
+  {
+   "id": "s060-derak-gigi-2",
+   "shot": "s060",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 809600,
+   "frame": 404,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 602,
+   "acuan": "jejak.atas"
+  },
+  {
+   "id": "s070-bakiak-0-0",
+   "shot": "s070",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 864160,
+   "frame": 432,
+   "pan": 0.154,
+   "gainDb": -7,
+   "seed": 682,
+   "acuan": "loteng.kontak#1"
+  },
+  {
+   "id": "s070-bakiak-0-1",
+   "shot": "s070",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 884320,
+   "frame": 442,
+   "pan": -0.013,
+   "gainDb": -7,
+   "seed": 683,
+   "acuan": "loteng.kontak#2"
+  },
+  {
+   "id": "s070-bakiak-0-2",
+   "shot": "s070",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 904480,
+   "frame": 452,
+   "pan": 0.066,
+   "gainDb": -7,
+   "seed": 684,
+   "acuan": "loteng.kontak#3"
+  },
+  {
+   "id": "s070-denting-1",
+   "shot": "s070",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 923200,
+   "frame": 461,
+   "pan": 0,
+   "gainDb": -3,
+   "seed": 692,
+   "acuan": "loteng.lihat"
+  },
+  {
+   "id": "s070-bakiak-0-3",
+   "shot": "s070",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 924640,
+   "frame": 462,
+   "pan": -0.067,
+   "gainDb": -7,
+   "seed": 685,
+   "acuan": "loteng.kontak#4"
+  },
+  {
+   "id": "s080-sinar-hangat-3",
+   "shot": "s080",
+   "sound": "sinar-hangat",
+   "stem": "efek",
+   "atSampel": 1008000,
+   "frame": 504,
+   "pan": 0,
+   "gainDb": -3,
+   "seed": 812,
+   "acuan": "jari.cahaya"
+  },
+  {
+   "id": "s080-jari-kayu-0",
+   "shot": "s080",
+   "sound": "jari-kayu",
+   "stem": "foley",
+   "atSampel": 1038400,
+   "frame": 519,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 782,
+   "acuan": "jari.gerak1"
+  },
+  {
+   "id": "s080-jari-kayu-1",
+   "shot": "s080",
+   "sound": "jari-kayu",
+   "stem": "foley",
+   "atSampel": 1057600,
+   "frame": 528,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 792,
+   "acuan": "jari.gerak2"
+  },
+  {
+   "id": "s080-pegas-habis-2",
+   "shot": "s080",
+   "sound": "pegas-habis",
+   "stem": "foley",
+   "atSampel": 1088800,
+   "frame": 544,
+   "pan": 0,
+   "gainDb": -7,
+   "seed": 802,
+   "acuan": "jari.gelap"
+  },
+  {
+   "id": "s090-derak-gigi-2-0",
+   "shot": "s090",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1143200,
+   "frame": 571,
+   "pan": 0,
+   "gainDb": -10,
+   "seed": 902,
+   "acuan": "pilih.kontak#1"
+  },
+  {
+   "id": "s090-cabut-kunci-0",
+   "shot": "s090",
+   "sound": "cabut-kunci",
+   "stem": "foley",
+   "atSampel": 1153760,
+   "frame": 576,
+   "pan": 0,
+   "gainDb": -9,
+   "seed": 882,
+   "acuan": "pilih.sentuh"
+  },
+  {
+   "id": "s090-pegas-habis-1",
+   "shot": "s090",
+   "sound": "pegas-habis",
+   "stem": "foley",
+   "atSampel": 1155760,
+   "frame": 577,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 892,
+   "acuan": "pilih.sentuh"
+  },
+  {
+   "id": "s090-derak-gigi-2-1",
+   "shot": "s090",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1181600,
+   "frame": 590,
+   "pan": 0,
+   "gainDb": -10,
+   "seed": 903,
+   "acuan": "pilih.kontak#2"
+  },
+  {
+   "id": "s090-kayu-derit-3",
+   "shot": "s090",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 1198400,
+   "frame": 599,
+   "pan": 0,
+   "gainDb": -9,
+   "seed": 912,
+   "acuan": "pilih.jendela"
+  },
+  {
+   "id": "s090-derak-gigi-2-2",
+   "shot": "s090",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1200800,
+   "frame": 600,
+   "pan": 0,
+   "gainDb": -10,
+   "seed": 904,
+   "acuan": "pilih.kontak#3"
+  },
+  {
+   "id": "s090-derak-gigi-2-3",
+   "shot": "s090",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1220000,
+   "frame": 610,
+   "pan": 0,
+   "gainDb": -10,
+   "seed": 905,
+   "acuan": "pilih.kontak#4"
+  },
+  {
+   "id": "s090-derak-gigi-2-4",
+   "shot": "s090",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1239200,
+   "frame": 619,
+   "pan": 0,
+   "gainDb": -10,
+   "seed": 906,
+   "acuan": "pilih.kontak#5"
+  },
+  {
+   "id": "s090-derak-gigi-2-5",
+   "shot": "s090",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1258400,
+   "frame": 629,
+   "pan": 0,
+   "gainDb": -10,
+   "seed": 907,
+   "acuan": "pilih.kontak#6"
+  },
+  {
+   "id": "s100-derak-gigi-0-0",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1287200,
+   "frame": 643,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 982,
+   "acuan": "cabut.kontak#1"
+  },
+  {
+   "id": "s100-derak-gigi-0-1",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1306400,
+   "frame": 653,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 983,
+   "acuan": "cabut.kontak#2"
+  },
+  {
+   "id": "s100-derak-gigi-0-2",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1325600,
+   "frame": 662,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 984,
+   "acuan": "cabut.kontak#3"
+  },
+  {
+   "id": "s100-cabut-kunci-1",
+   "shot": "s100",
+   "sound": "cabut-kunci",
+   "stem": "foley",
+   "atSampel": 1330400,
+   "frame": 665,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 992,
+   "acuan": "cabut.cabut"
+  },
+  {
+   "id": "s100-derak-gigi-0-3",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1342198,
+   "frame": 671,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 985,
+   "acuan": "cabut.kontak#4"
+  },
+  {
+   "id": "s100-derak-gigi-0-4",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1358802,
+   "frame": 679,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 986,
+   "acuan": "cabut.kontak#5"
+  },
+  {
+   "id": "s100-derak-gigi-0-5",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1376600,
+   "frame": 688,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 987,
+   "acuan": "cabut.kontak#6"
+  },
+  {
+   "id": "s100-derak-gigi-0-6",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1396798,
+   "frame": 698,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 988,
+   "acuan": "cabut.kontak#7"
+  },
+  {
+   "id": "s100-bakiak-2",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1400000,
+   "frame": 700,
+   "pan": 0,
+   "gainDb": -9,
+   "seed": 1002,
+   "acuan": "cabut.terima"
+  },
+  {
+   "id": "s100-derak-gigi-0-7",
+   "shot": "s100",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1422598,
+   "frame": 711,
+   "pan": 0,
+   "gainDb": -8,
+   "seed": 989,
+   "acuan": "cabut.kontak#8"
+  },
+  {
+   "id": "s100-pegas-habis-3",
+   "shot": "s100",
+   "sound": "pegas-habis",
+   "stem": "foley",
+   "atSampel": 1433600,
+   "frame": 716,
+   "pan": 0,
+   "gainDb": 1,
+   "seed": 1012,
+   "acuan": "cabut.beku"
+  },
+  {
+   "id": "s110-cabut-kunci-0",
+   "shot": "s110",
+   "sound": "cabut-kunci",
+   "stem": "foley",
+   "atSampel": 1490000,
+   "frame": 745,
+   "pan": 0,
+   "gainDb": -3,
+   "seed": 1082,
+   "acuan": "pasang.masuk"
+  },
+  {
+   "id": "s110-putar-kunci-1",
+   "shot": "s110",
+   "sound": "putar-kunci",
+   "stem": "foley",
+   "atSampel": 1509600,
+   "frame": 754,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1092,
+   "acuan": "pasang.putar1"
+  },
+  {
+   "id": "s110-putar-kunci-2",
+   "shot": "s110",
+   "sound": "putar-kunci",
+   "stem": "foley",
+   "atSampel": 1541280,
+   "frame": 770,
+   "pan": 0,
+   "gainDb": 1,
+   "seed": 1102,
+   "acuan": "pasang.putar2"
+  },
+  {
+   "id": "s110-putar-kunci-3",
+   "shot": "s110",
+   "sound": "putar-kunci",
+   "stem": "foley",
+   "atSampel": 1572960,
+   "frame": 786,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1112,
+   "acuan": "pasang.putar3"
+  },
+  {
+   "id": "s120-kayu-derit-1",
+   "shot": "s120",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 1624000,
+   "frame": 812,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1192,
+   "acuan": "terbit.naik"
+  },
+  {
+   "id": "s120-derak-gigi-0-0",
+   "shot": "s120",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1643200,
+   "frame": 821,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1182,
+   "acuan": "terbit.kontak#1"
+  },
+  {
+   "id": "s120-derak-gigi-0-1",
+   "shot": "s120",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1662400,
+   "frame": 831,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1183,
+   "acuan": "terbit.kontak#2"
+  },
+  {
+   "id": "s120-derak-gigi-0-2",
+   "shot": "s120",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1681600,
+   "frame": 840,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1184,
+   "acuan": "terbit.kontak#3"
+  },
+  {
+   "id": "s120-derak-gigi-0-3",
+   "shot": "s120",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 1700800,
+   "frame": 850,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1185,
+   "acuan": "terbit.kontak#4"
+  },
+  {
+   "id": "s120-matahari-bangun-2",
+   "shot": "s120",
+   "sound": "matahari-bangun",
+   "stem": "efek",
+   "atSampel": 1708000,
+   "frame": 854,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1202,
+   "acuan": "terbit.buka"
+  },
+  {
+   "id": "s130-sinar-hangat-0",
+   "shot": "s130",
+   "sound": "sinar-hangat",
+   "stem": "efek",
+   "atSampel": 1816400,
+   "frame": 908,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1282,
+   "acuan": "bangun.sinar"
+  },
+  {
+   "id": "s130-jari-kayu-1",
+   "shot": "s130",
+   "sound": "jari-kayu",
+   "stem": "foley",
+   "atSampel": 1893200,
+   "frame": 946,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 1292,
+   "acuan": "bangun.jari1"
+  },
+  {
+   "id": "s130-jari-kayu-2",
+   "shot": "s130",
+   "sound": "jari-kayu",
+   "stem": "foley",
+   "atSampel": 1912400,
+   "frame": 956,
+   "pan": 0,
+   "gainDb": -4,
+   "seed": 1302,
+   "acuan": "bangun.jari2"
+  },
+  {
+   "id": "s130-jari-kayu-3",
+   "shot": "s130",
+   "sound": "jari-kayu",
+   "stem": "foley",
+   "atSampel": 1932400,
+   "frame": 966,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 1312,
+   "acuan": "bangun.jari2"
+  },
+  {
+   "id": "s130-denting-4",
+   "shot": "s130",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 1936400,
+   "frame": 968,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1322,
+   "acuan": "bangun.mata"
+  },
+  {
+   "id": "s140-putar-kunci-0",
+   "shot": "s140",
+   "sound": "putar-kunci",
+   "stem": "foley",
+   "atSampel": 2006800,
+   "frame": 1003,
+   "pan": 0,
+   "gainDb": -1,
+   "seed": 1382,
+   "acuan": "berdua.putar1"
+  },
+  {
+   "id": "s140-putar-kunci-1",
+   "shot": "s140",
+   "sound": "putar-kunci",
+   "stem": "foley",
+   "atSampel": 2038480,
+   "frame": 1019,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1392,
+   "acuan": "berdua.putar2"
+  },
+  {
+   "id": "s140-putar-kunci-2",
+   "shot": "s140",
+   "sound": "putar-kunci",
+   "stem": "foley",
+   "atSampel": 2070160,
+   "frame": 1035,
+   "pan": 0,
+   "gainDb": 1,
+   "seed": 1402,
+   "acuan": "berdua.putar3"
+  },
+  {
+   "id": "s150-derak-gigi-0-0",
+   "shot": "s150",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 2151200,
+   "frame": 1075,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1482,
+   "acuan": "ulang.kontak#1"
+  },
+  {
+   "id": "s150-derak-gigi-0-1",
+   "shot": "s150",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 2170400,
+   "frame": 1085,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1483,
+   "acuan": "ulang.kontak#2"
+  },
+  {
+   "id": "s150-derak-gigi-0-2",
+   "shot": "s150",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 2189600,
+   "frame": 1094,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1484,
+   "acuan": "ulang.kontak#3"
+  },
+  {
+   "id": "s150-derak-gigi-0-3",
+   "shot": "s150",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 2208800,
+   "frame": 1104,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1485,
+   "acuan": "ulang.kontak#4"
+  },
+  {
+   "id": "s150-derak-gigi-0-4",
+   "shot": "s150",
+   "sound": "derak-gigi",
+   "stem": "foley",
+   "atSampel": 2228000,
+   "frame": 1114,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 1486,
+   "acuan": "ulang.kontak#5"
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "angin",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 844000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "mesin-menara",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 154000,
+   "gainDb": -6,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "detak-loteng",
+   "stem": "ambience",
+   "inSampel": 708000,
+   "outSampel": 1476000,
+   "gainDb": 11,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "mesin-menara",
+   "stem": "ambience",
+   "inSampel": 1476000,
+   "outSampel": 1790000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "angin",
+   "stem": "ambience",
+   "inSampel": 1790000,
+   "outSampel": 2002000,
+   "gainDb": -6,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "mesin-menara",
+   "stem": "ambience",
+   "inSampel": 2002000,
+   "outSampel": 2132000,
+   "gainDb": -4,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "angin",
+   "stem": "ambience",
+   "inSampel": 2132000,
+   "outSampel": 2248000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  }
+ ],
+ "music": [
+  {
+   "sound": "musik-genting",
+   "stem": "musik",
+   "inSampel": 0,
+   "outSampel": 988000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "musik-habis",
+   "stem": "musik",
+   "inSampel": 1124000,
+   "outSampel": 1476000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "musik-fajar",
+   "stem": "musik",
+   "inSampel": 1476000,
+   "outSampel": 1790000,
+   "gainDb": 3,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "musik-penuh",
+   "stem": "musik",
+   "inSampel": 2002000,
+   "outSampel": 2248000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  }
+ ],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ },
+ "peringatan": [],
+ "sumber": "a2c3fb5cdc3f4e16ab59b96f8a5fb12f35d52ffbeb7da90419ec79e5a72e7712"
+}

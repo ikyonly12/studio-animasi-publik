@@ -1,0 +1,1515 @@
+{
+ "id": "laut-badai",
+ "keterangan": "Laut lepas malam hari: kakek dan cucu di perahu bercadik. Badai sampai reda. Motion dan camera boleh dicampur; campuran yang membuat kamera masuk air atau muka tertutup sudah dibuang. Isi motion, dan sudut camera bernama sama: `luas` betapa kecil perahu di hadapan laut; `haluan` haluan menghantam ombak, keduanya melawan; `cucu` rasa takut cucu, dilihat dari dekat; `kakek` kakek mengerahkan tenaga, lalu melihat sesuatu; `raja` ombak raja berdiri di depan mereka; `hantam` puncak ombak pecah di atas perahu, lentera padam; `nyala` lentera hidup lagi; mereka masih bersama; `lampu` lampu rumah terlihat di ujung laut. Acuan `kontak` = tiap kayuhan masuk air, `haluanN` = haluan menghantam ombak, `kilatN` = sambaran kilat.",
+ "stage": "scenes/laut-badai/stage.js",
+ "varian": "scenes/laut-badai/varian.js",
+ "gaya": [
+  "style-02"
+ ],
+ "rig": [
+  "keeper",
+  "pengantar"
+ ],
+ "aset": [
+  "keeper",
+  "pengantar",
+  "perahu",
+  "lentera"
+ ],
+ "kamera": {
+  "luas": {
+   "pos": [
+    -11.6,
+    3.7,
+    -12.6
+   ],
+   "target": [
+    -0.2,
+    2.9,
+    1.6
+   ],
+   "fov": 42
+  },
+  "haluan": {
+   "pos": [
+    -2.3,
+    2,
+    4.3
+   ],
+   "target": [
+    0.1,
+    0.95,
+    -0.1
+   ],
+   "fov": 40
+  },
+  "cucu": {
+   "pos": [
+    -0.74,
+    0.98,
+    1.74
+   ],
+   "target": [
+    0.02,
+    0.95,
+    0.45
+   ],
+   "fov": 40
+  },
+  "kakek": {
+   "pos": [
+    -1.5,
+    0.95,
+    0.95
+   ],
+   "target": [
+    0.08,
+    1.24,
+    -0.86
+   ],
+   "fov": 36
+  },
+  "raja": {
+   "pos": [
+    1.2,
+    2.3,
+    -4.5
+   ],
+   "target": [
+    -0.35,
+    1.5,
+    5
+   ],
+   "fov": 48
+  },
+  "hantam": {
+   "pos": [
+    -1.6,
+    2.25,
+    2.6
+   ],
+   "target": [
+    0.02,
+    0.98,
+    -0.1
+   ],
+   "fov": 44
+  },
+  "nyala": {
+   "pos": [
+    -0.62,
+    1.45,
+    3
+   ],
+   "target": [
+    0.1,
+    1.08,
+    -0.2
+   ],
+   "fov": 36
+  },
+  "lampu": {
+   "pos": [
+    1.3,
+    2,
+    -4.4
+   ],
+   "target": [
+    -0.45,
+    1.3,
+    5
+   ],
+   "fov": 45
+  }
+ },
+ "aksi": {
+  "luas": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3.5,
+   "titik": {
+    "kilat1": 1.25,
+    "kilat2": 2.75,
+    "haluan1": 0.738,
+    "haluan2": 1.446,
+    "haluan3": 2.425,
+    "haluan4": 3.258
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.4,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 1.85,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 3.3,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  },
+  "haluan": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3,
+   "titik": {
+    "kilat1": 2.1,
+    "haluan1": 0.675,
+    "haluan2": 1.55
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 1.35,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 2.8,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  },
+  "cucu": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 2.6,
+   "titik": {
+    "kilat1": 1.05,
+    "haluan1": 0.196,
+    "haluan2": 1.446
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.15,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 1.6,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  },
+  "kakek": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3,
+   "titik": {
+    "kilat1": 1.95,
+    "haluan1": 0.362,
+    "haluan2": 1.467
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.7,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 2.15,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  },
+  "raja": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3.4,
+   "titik": {
+    "kilat1": 0.55,
+    "kilat2": 2.35,
+    "haluan1": 1.592
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.75,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 2.2,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  },
+  "hantam": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3,
+   "titik": {
+    "kilat1": 1.75,
+    "hantam": 0.8,
+    "haluan1": 0.404,
+    "haluan2": 1.425,
+    "haluan3": 2.342
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.05,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 1.5,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 2.95,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  },
+  "nyala": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3.3,
+   "titik": {
+    "kilat1": 0.25,
+    "haluan1": 1.05,
+    "haluan2": 2.529
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.45,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 1.9,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  },
+  "lampu": {
+   "rig": "keeper",
+   "benda": "perahu",
+   "durasi": 3.2,
+   "titik": {},
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.7,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     },
+     {
+      "t": 2.6,
+      "p": [
+       -1.1,
+       0.2,
+       -0.6
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "luas": {
+   "set": "laut-badai",
+   "camera": "luas",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "luas@haluan": {
+   "set": "laut-badai",
+   "camera": "haluan",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.4,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "luas@cucu": {
+   "set": "laut-badai",
+   "camera": "cucu",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 1
+    }
+   }
+  },
+  "luas@kakek": {
+   "set": "laut-badai",
+   "camera": "kakek",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   }
+  },
+  "luas@raja": {
+   "set": "laut-badai",
+   "camera": "raja",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "luas@hantam": {
+   "set": "laut-badai",
+   "camera": "hantam",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "luas@nyala": {
+   "set": "laut-badai",
+   "camera": "nyala",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "luas@lampu": {
+   "set": "laut-badai",
+   "camera": "lampu",
+   "aksi": "luas",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "haluan@luas": {
+   "set": "laut-badai",
+   "camera": "luas",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "haluan": {
+   "set": "laut-badai",
+   "camera": "haluan",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.4,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "haluan@cucu": {
+   "set": "laut-badai",
+   "camera": "cucu",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 1
+    }
+   }
+  },
+  "haluan@kakek": {
+   "set": "laut-badai",
+   "camera": "kakek",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   }
+  },
+  "haluan@raja": {
+   "set": "laut-badai",
+   "camera": "raja",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "haluan@hantam": {
+   "set": "laut-badai",
+   "camera": "hantam",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "haluan@nyala": {
+   "set": "laut-badai",
+   "camera": "nyala",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0.92
+    }
+   }
+  },
+  "haluan@lampu": {
+   "set": "laut-badai",
+   "camera": "lampu",
+   "aksi": "haluan",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "cucu@luas": {
+   "set": "laut-badai",
+   "camera": "luas",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "cucu@haluan": {
+   "set": "laut-badai",
+   "camera": "haluan",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.4,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "cucu": {
+   "set": "laut-badai",
+   "camera": "cucu",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 1
+    }
+   }
+  },
+  "cucu@kakek": {
+   "set": "laut-badai",
+   "camera": "kakek",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   }
+  },
+  "cucu@raja": {
+   "set": "laut-badai",
+   "camera": "raja",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "cucu@hantam": {
+   "set": "laut-badai",
+   "camera": "hantam",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "cucu@nyala": {
+   "set": "laut-badai",
+   "camera": "nyala",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "cucu@lampu": {
+   "set": "laut-badai",
+   "camera": "lampu",
+   "aksi": "cucu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "kakek@luas": {
+   "set": "laut-badai",
+   "camera": "luas",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "kakek@haluan": {
+   "set": "laut-badai",
+   "camera": "haluan",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.4,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "kakek@cucu": {
+   "set": "laut-badai",
+   "camera": "cucu",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 1
+    }
+   }
+  },
+  "kakek": {
+   "set": "laut-badai",
+   "camera": "kakek",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   }
+  },
+  "kakek@raja": {
+   "set": "laut-badai",
+   "camera": "raja",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "kakek@hantam": {
+   "set": "laut-badai",
+   "camera": "hantam",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "kakek@nyala": {
+   "set": "laut-badai",
+   "camera": "nyala",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0.89
+    }
+   }
+  },
+  "kakek@lampu": {
+   "set": "laut-badai",
+   "camera": "lampu",
+   "aksi": "kakek",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "raja@luas": {
+   "set": "laut-badai",
+   "camera": "luas",
+   "aksi": "raja",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "raja@cucu": {
+   "set": "laut-badai",
+   "camera": "cucu",
+   "aksi": "raja",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0.73
+    }
+   }
+  },
+  "raja@kakek": {
+   "set": "laut-badai",
+   "camera": "kakek",
+   "aksi": "raja",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   }
+  },
+  "raja": {
+   "set": "laut-badai",
+   "camera": "raja",
+   "aksi": "raja",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "raja@hantam": {
+   "set": "laut-badai",
+   "camera": "hantam",
+   "aksi": "raja",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0.59
+    }
+   }
+  },
+  "raja@nyala": {
+   "set": "laut-badai",
+   "camera": "nyala",
+   "aksi": "raja",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "raja@lampu": {
+   "set": "laut-badai",
+   "camera": "lampu",
+   "aksi": "raja",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "hantam@luas": {
+   "set": "laut-badai",
+   "camera": "luas",
+   "aksi": "hantam",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "hantam@raja": {
+   "set": "laut-badai",
+   "camera": "raja",
+   "aksi": "hantam",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "hantam": {
+   "set": "laut-badai",
+   "camera": "hantam",
+   "aksi": "hantam",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0.95,
+     "pengantar": 0.76
+    }
+   }
+  },
+  "hantam@lampu": {
+   "set": "laut-badai",
+   "camera": "lampu",
+   "aksi": "hantam",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "nyala@luas": {
+   "set": "laut-badai",
+   "camera": "luas",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "nyala@haluan": {
+   "set": "laut-badai",
+   "camera": "haluan",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.4,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "nyala@cucu": {
+   "set": "laut-badai",
+   "camera": "cucu",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 1
+    }
+   }
+  },
+  "nyala@kakek": {
+   "set": "laut-badai",
+   "camera": "kakek",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   }
+  },
+  "nyala@raja": {
+   "set": "laut-badai",
+   "camera": "raja",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "nyala@hantam": {
+   "set": "laut-badai",
+   "camera": "hantam",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "nyala": {
+   "set": "laut-badai",
+   "camera": "nyala",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "nyala@lampu": {
+   "set": "laut-badai",
+   "camera": "lampu",
+   "aksi": "nyala",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "lampu@luas": {
+   "set": "laut-reda",
+   "camera": "luas",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "lampu@haluan": {
+   "set": "laut-reda",
+   "camera": "haluan",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.4,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0.92
+    }
+   }
+  },
+  "lampu@cucu": {
+   "set": "laut-reda",
+   "camera": "cucu",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0.74
+    }
+   }
+  },
+  "lampu@kakek": {
+   "set": "laut-reda",
+   "camera": "kakek",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   }
+  },
+  "lampu@raja": {
+   "set": "laut-reda",
+   "camera": "raja",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  },
+  "lampu@hantam": {
+   "set": "laut-reda",
+   "camera": "hantam",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0.74
+    }
+   }
+  },
+  "lampu@nyala": {
+   "set": "laut-reda",
+   "camera": "nyala",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   }
+  },
+  "lampu": {
+   "set": "laut-reda",
+   "camera": "lampu",
+   "aksi": "lampu",
+   "aset": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   }
+  }
+ }
+}

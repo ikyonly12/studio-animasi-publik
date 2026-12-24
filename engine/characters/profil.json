@@ -1,0 +1,15 @@
+{
+ "tokoh": {
+  "keeper": { "sebutan": "Kakek penjaga", "gender": "laki-laki", "umur": "tua" },
+  "pengantar": { "sebutan": "Cucu bercaping", "gender": "laki-laki", "umur": "anak" },
+  "murid": { "sebutan": "Murid menara", "gender": "laki-laki", "umur": "anak" },
+  "guru": { "sebutan": "Guru penjaga menara", "gender": "laki-laki", "umur": "tua" },
+  "drummer": { "sebutan": "Penabuh drum", "gender": "perempuan", "umur": "anak" },
+  "jenderal": { "sebutan": "Jenderal", "gender": "laki-laki", "umur": "dewasa" }
+ },
+ "suara": {
+  "vidiq/George": { "gender": "laki-laki" },
+  "vidiq/Harry": { "gender": "laki-laki" },
+  "vidiq/Jessica": { "gender": "perempuan" }
+ }
+}

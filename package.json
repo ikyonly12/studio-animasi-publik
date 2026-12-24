@@ -1,0 +1,32 @@
+{
+  "name": "studio-animasi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "draft": "node tools/draft.mjs",
+    "still": "node tools/still.mjs",
+    "direct": "node tools/direct.mjs",
+    "animatic": "node tools/animatic.mjs",
+    "biaya": "node tools/biaya.mjs",
+    "nilai": "node tools/nilai.mjs",
+    "adegan": "node tools/adegan.mjs",
+    "paket": "node tools/paket.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:audio": "python -m unittest discover -s tests/unit -p \"test_*.py\"",
+    "uji": "node tools/uji.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "gsap": "3.15.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

@@ -1,0 +1,71 @@
+{
+ "light": {
+  "lantern": true,
+  "sun": [
+   -2,
+   3,
+   2
+  ],
+  "key": "#ffb45e",
+  "keyI": 7.5,
+  "keyR": 0.05,
+  "zenith": "#0a1322",
+  "horizon": "#263d55",
+  "glow": "#58788f",
+  "glowDir": [
+   0.3,
+   0.2,
+   -1
+  ],
+  "env": 0.5,
+  "fog": "#1b2e42",
+  "fogD": 0.026,
+  "domeI": 1.35,
+  "domeLow": "#28405c",
+  "domeHigh": "#5f83a6",
+  "domeWarm": "#5f83a6",
+  "rim": "#a9cdee",
+  "rimI": 2.0,
+  "rimDir": [
+   2.6,
+   2.4,
+   -3.4
+  ],
+  "bounce": "#1c4a50",
+  "bounceI": 0.6,
+  "kilau": 0.28,
+  "air": "#04141c",
+  "kabut": "#6f93ad",
+  "kabutD": 0.05,
+  "kabutH": 1.5,
+  "lampu": 1,
+  "airTembus": "#1b6a68",
+  "buih": 1,
+  "awan": 1,
+  "kilatArah": [
+   -0.42,
+   0.42,
+   1
+  ],
+  "hujanTerang": 0.42,
+  "cipratTerang": 0.55
+ },
+ "grade": {
+  "exposure": 1.22,
+  "bloom": 0.34,
+  "bloomAt": 2.2,
+  "sat": 1.08,
+  "vignette": 0.6,
+  "grain": 0.024,
+  "shadow": [
+   0.92,
+   1.0,
+   1.1
+  ],
+  "light": [
+   1,
+   1,
+   0.98
+  ]
+ }
+}

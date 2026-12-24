@@ -1,0 +1,1708 @@
+{
+ "skema": 1,
+ "episode": "pulang",
+ "label": "PULANG",
+ "style": "style-02",
+ "revision": "r002",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 82,
+ "totalFrames": 800,
+ "totalSampel": 1600000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 84,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "luas",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-badai",
+   "camera": {
+    "id": "luas",
+    "pos": [
+     -11.6,
+     3.7,
+     -12.6
+    ],
+    "target": [
+     -0.2,
+     2.9,
+     1.6
+    ],
+    "fov": 42
+   },
+   "intent": "Perahu kecil di hadapan dinding ombak; hanya satu lentera yang hangat.",
+   "motivasi": {
+    "because": "awal",
+    "action": "Mereka mendayung karena berhenti berarti terbalik",
+    "set": "Badai malam menutup jalan pulang",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "perahu",
+     "why": "Dari jauh penonton melihat laut lebih tinggi daripada perahunya",
+     "move": "Mendekat pelan seperti ombak mendorong kita ke arah mereka"
+    },
+    "elements": {
+     "keeper": "pelaku: ia satu-satunya yang bisa membawa pulang",
+     "pengantar": "taruhan: anak kecil ikut dalam bahaya ini",
+     "perahu": "tempat: satu-satunya pijakan di tengah laut",
+     "lentera": "tanam: cahaya kecil yang akan padam dan menyala lagi"
+    }
+   },
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "luas",
+     "in": 0,
+     "out": 84
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "kilat1": 30,
+    "kilat2": 66,
+    "haluan1": 18,
+    "haluan2": 35,
+    "haluan3": 58,
+    "haluan4": 78
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 9.6
+    },
+    {
+     "frame": 44.4
+    },
+    {
+     "frame": 79.2
+    }
+   ],
+   "frames": 84,
+   "inSampel": 0,
+   "outSampel": 168000
+  },
+  {
+   "id": "s020",
+   "in": 84,
+   "out": 156,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "haluan",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-badai",
+   "camera": {
+    "id": "haluan",
+    "pos": [
+     -2.3,
+     2,
+     4.3
+    ],
+    "target": [
+     0.1,
+     0.95,
+     -0.1
+    ],
+    "fov": 40
+   },
+   "intent": "Haluan menghantam ombak; keduanya bertahan.",
+   "motivasi": {
+    "because": "s010.haluan2",
+    "action": "Kakek melawan hantaman dengan dayung, cucu berpegangan",
+    "camera": {
+     "reason": "tekan",
+     "on": "perahu",
+     "why": "Haluan menghantam ke arah kita sehingga ombak terasa mengenai penonton",
+     "move": "Merapat supaya ruang aman di sekitar mereka berkurang"
+    },
+    "elements": {
+     "keeper": "pelaku: menahan arah perahu melawan ombak",
+     "pengantar": "taruhan: tubuh kecilnya terlempar tiap hantaman",
+     "perahu": "lawan: haluannya terangkat dan sulit dikuasai",
+     "lentera": "petunjuk: ayunannya menunjukkan kerasnya hantaman"
+    }
+   },
+   "ciri": {
+    "gerak": 0.4,
+    "ukuran": "sedang",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "haluan",
+     "in": 84,
+     "out": 156
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "kilat1": 134,
+    "haluan1": 100,
+    "haluan2": 121
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 116.4
+    },
+    {
+     "frame": 151.2
+    }
+   ],
+   "frames": 72,
+   "inSampel": 168000,
+   "outSampel": 312000
+  },
+  {
+   "id": "s030",
+   "in": 156,
+   "out": 219,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "cucu",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-badai",
+   "camera": {
+    "id": "cucu",
+    "pos": [
+     -0.74,
+     0.98,
+     1.74
+    ],
+    "target": [
+     0.02,
+     0.95,
+     0.45
+    ],
+    "fov": 40
+   },
+   "intent": "Rasa takut cucu dari dekat, cahaya lentera berayun di mukanya.",
+   "motivasi": {
+    "because": "s020.haluan2",
+    "action": "Cucu menahan napas dan tersentak oleh kilat",
+    "camera": {
+     "reason": "reaksi",
+     "on": "pengantar",
+     "why": "Penonton perlu melihat takutnya sebelum bahaya yang lebih besar",
+     "move": "Mendekat sedikit mengikuti napasnya yang tertahan"
+    },
+    "elements": {
+     "keeper": "tempat: ada di belakangnya, jadi ia tidak sendirian",
+     "pengantar": "pelaku: takut tetapi tidak melepas pegangan",
+     "perahu": "petunjuk: palang yang digenggam erat menunjukkan takutnya",
+     "lentera": "petunjuk: cahayanya menggeser bayangan di mukanya"
+    }
+   },
+   "ciri": {
+    "gerak": 0.23,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 1
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "cucu",
+     "in": 156,
+     "out": 219
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "kilat1": 181,
+    "haluan1": 161,
+    "haluan2": 191
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 159.6
+    },
+    {
+     "frame": 194.4
+    }
+   ],
+   "frames": 63,
+   "inSampel": 312000,
+   "outSampel": 438000
+  },
+  {
+   "id": "s040",
+   "in": 219,
+   "out": 291,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "kakek",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-badai",
+   "camera": {
+    "id": "kakek",
+    "pos": [
+     -1.5,
+     0.95,
+     0.95
+    ],
+    "target": [
+     0.08,
+     1.24,
+     -0.86
+    ],
+    "fov": 36
+   },
+   "intent": "Kakek mengerahkan tenaga, lalu melihat sesuatu yang lebih besar.",
+   "motivasi": {
+    "because": "s030",
+    "action": "Kakek menambah tenaga setelah melihat cucunya takut",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keeper",
+     "why": "Kita membaca di matanya bahwa ada sesuatu di depan",
+     "move": "Merendah ke bawah dagu supaya arah matanya ke atas terasa"
+    },
+    "elements": {
+     "keeper": "pelaku: usahanya berubah menjadi kaget",
+     "pengantar": "pemicu: takutnya membuat kakek mendayung lebih keras",
+     "perahu": "lawan: oleng dan melawan setiap kayuhan",
+     "lentera": "petunjuk: satu-satunya cahaya untuk membaca muka kakek"
+    }
+   },
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 0
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "kakek",
+     "in": 219,
+     "out": 291
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "kilat1": 266,
+    "haluan1": 228,
+    "haluan2": 254
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 235.8
+    },
+    {
+     "frame": 270.6
+    }
+   ],
+   "frames": 72,
+   "inSampel": 438000,
+   "outSampel": 582000
+  },
+  {
+   "id": "s050",
+   "in": 291,
+   "out": 373,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "raja",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-badai",
+   "camera": {
+    "id": "raja",
+    "pos": [
+     1.2,
+     2.3,
+     -4.5
+    ],
+    "target": [
+     -0.35,
+     1.5,
+     5
+    ],
+    "fov": 48
+   },
+   "intent": "Ombak raja berdiri di depan mereka.",
+   "motivasi": {
+    "because": "s040.kilat1",
+    "action": "Mereka berhenti melawan dan hanya menatap",
+    "camera": {
+     "reason": "ungkap",
+     "on": "perahu",
+     "why": "Dari belakang mereka kita melihat apa yang dilihat kakek",
+     "move": "Mendongak bersama mereka sampai puncak ombak terlihat"
+    },
+    "elements": {
+     "keeper": "petunjuk: punggungnya diam, tanda ia tidak punya jawaban",
+     "pengantar": "petunjuk: menoleh ke kakek mencari kepastian",
+     "perahu": "taruhan: haluannya kecil di kaki ombak raja",
+     "lentera": "petunjuk: titik hangat sebagai ukuran tinggi ombak"
+    }
+   },
+   "ciri": {
+    "gerak": 0.46,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "raja",
+     "in": 291,
+     "out": 373
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "kilat1": 304,
+    "kilat2": 347,
+    "haluan1": 329
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 309
+    },
+    {
+     "frame": 343.8
+    }
+   ],
+   "frames": 82,
+   "inSampel": 582000,
+   "outSampel": 746000
+  },
+  {
+   "id": "s060",
+   "in": 373,
+   "out": 445,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "hantam",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-badai",
+   "camera": {
+    "id": "hantam",
+    "pos": [
+     -1.6,
+     2.25,
+     2.6
+    ],
+    "target": [
+     0.02,
+     0.98,
+     -0.1
+    ],
+    "fov": 44
+   },
+   "intent": "Puncaknya pecah di atas perahu; lentera padam.",
+   "motivasi": {
+    "because": "s050.haluan1",
+    "action": "Keduanya merunduk ketika puncak ombak runtuh",
+    "camera": {
+     "reason": "tekan",
+     "on": "keeper",
+     "why": "Kamera ikut di dalam perahu supaya air jatuh menimpa kita juga",
+     "move": "Terdorong maju oleh arah jatuhnya ombak"
+    },
+    "elements": {
+     "keeper": "pelaku: menahan perahu dengan tubuhnya",
+     "pengantar": "taruhan: meringkuk di bawah caping",
+     "perahu": "taruhan: hampir penuh air dan bisa terbalik",
+     "lentera": "pemicu: padam, dan bersama itu harapan mereka"
+    }
+   },
+   "ciri": {
+    "gerak": 0.32,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0.95,
+     "pengantar": 0.76
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "hantam",
+     "in": 373,
+     "out": 445
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "kilat1": 415,
+    "hantam": 392,
+    "haluan1": 383,
+    "haluan2": 407,
+    "haluan3": 429
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 374.2
+    },
+    {
+     "frame": 409
+    },
+    {
+     "frame": 443.8
+    }
+   ],
+   "frames": 72,
+   "inSampel": 746000,
+   "outSampel": 890000
+  },
+  {
+   "id": "s070",
+   "in": 445,
+   "out": 525,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "nyala",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-badai",
+   "camera": {
+    "id": "nyala",
+    "pos": [
+     -0.62,
+     1.45,
+     3
+    ],
+    "target": [
+     0.1,
+     1.08,
+     -0.2
+    ],
+    "fov": 36
+   },
+   "intent": "Lentera hidup lagi; mereka masih bersama.",
+   "motivasi": {
+    "because": "s060.hantam",
+    "action": "Keduanya menengadah karena nyala lentera kembali sendiri",
+    "camera": {
+     "reason": "lega",
+     "on": "pengantar",
+     "why": "Muka keduanya dalam satu bingkai membuktikan mereka masih bersama",
+     "move": "Mendekat ketika cahaya kembali"
+    },
+    "elements": {
+     "keeper": "pelaku: takutnya berubah menjadi lega",
+     "pengantar": "pelaku: dari gelap ia menengadah dan tersenyum",
+     "perahu": "tempat: masih mengapung sesudah hantaman",
+     "lentera": "bayar: menyala lagi dan mengembalikan muka mereka"
+    }
+   },
+   "ciri": {
+    "gerak": 0.28,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 1,
+     "pengantar": 1
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "nyala",
+     "in": 445,
+     "out": 525
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "kilat1": 451,
+    "haluan1": 470,
+    "haluan2": 506
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 455.8
+    },
+    {
+     "frame": 490.6
+    }
+   ],
+   "frames": 80,
+   "inSampel": 890000,
+   "outSampel": 1050000
+  },
+  {
+   "id": "s080",
+   "in": 525,
+   "out": 602,
+   "scene": "laut-badai",
+   "stage": "scenes/laut-badai/stage.js",
+   "varianBerkas": "scenes/laut-badai/varian.js",
+   "varian": "lampu",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "laut-reda",
+   "camera": {
+    "id": "lampu",
+    "pos": [
+     1.3,
+     2,
+     -4.4
+    ],
+    "target": [
+     -0.45,
+     1.3,
+     5
+    ],
+    "fov": 45
+   },
+   "intent": "Lampu rumah terlihat di ujung laut.",
+   "motivasi": {
+    "because": "s070.end",
+    "action": "Cucu menunjuk karena ia yang pertama melihat rumah",
+    "set": "Badai reda karena mereka berhasil melewatinya",
+    "camera": {
+     "reason": "pandang",
+     "on": "pengantar",
+     "why": "Kita berada di belakang mereka supaya melihat lampu bersama mereka",
+     "move": "Naik sedikit sampai lampu ufuk terbuka"
+    },
+    "elements": {
+     "keeper": "petunjuk: ikut menoleh, tanda ia percaya pada cucunya",
+     "pengantar": "pelaku: menunjuk, sekarang ia yang menuntun",
+     "perahu": "petunjuk: haluannya mengarah lurus ke lampu",
+     "lentera": "petunjuk: warnanya sama dengan lampu di ufuk"
+    }
+   },
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat",
+    "muka": {
+     "keeper": 0,
+     "pengantar": 0
+    }
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "lampu",
+     "in": 525,
+     "out": 602
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 541.8
+    },
+    {
+     "frame": 587.4
+    }
+   ],
+   "frames": 77,
+   "inSampel": 1050000,
+   "outSampel": 1204000
+  },
+  {
+   "id": "s090",
+   "in": 602,
+   "out": 689,
+   "scene": "kampung-pulang",
+   "stage": "scenes/kampung-pulang/stage.js",
+   "varianBerkas": "scenes/kampung-pulang/varian.js",
+   "varian": "merapat",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kampung-dini",
+   "camera": {
+    "id": "merapat",
+    "pos": [
+     2.75,
+     2.1,
+     12.757
+    ],
+    "target": [
+     -0.15,
+     1.05,
+     4.357
+    ],
+    "fov": 42,
+    "ciri": {
+     "gerak": 2.81,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Kampung menyambut; laut sudah tenang.",
+   "motivasi": {
+    "because": "s080",
+    "action": "Perahu dibiarkan meluncur karena tidak ada lagi yang dilawan",
+    "set": "Fajar datang bersama kepulangan mereka",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "perahu",
+     "why": "Rumah yang tadi hanya titik lampu sekarang berdiri di depan",
+     "move": "Mengikuti luncuran perahu sampai dermaga terlihat"
+    },
+    "elements": {
+     "keeper": "pelaku: dayungnya pelan, tubuhnya lelah",
+     "pengantar": "pelaku: memandang rumah tanpa takut lagi",
+     "perahu": "petunjuk: meluncur rata sesudah tadi terlempar",
+     "lentera": "petunjuk: menyatu dengan cahaya rumah"
+    }
+   },
+   "ciri": {
+    "gerak": 2.81,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "merapat",
+     "in": 602,
+     "out": 689
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 87,
+   "inSampel": 1204000,
+   "outSampel": 1378000
+  },
+  {
+   "id": "s100",
+   "in": 689,
+   "out": 800,
+   "scene": "kampung-pulang",
+   "stage": "scenes/kampung-pulang/stage.js",
+   "varianBerkas": "scenes/kampung-pulang/varian.js",
+   "varian": "pulang",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kampung-fajar",
+   "camera": {
+    "id": "pulang",
+    "pos": [
+     -2.7,
+     1.12,
+     2.55
+    ],
+    "target": [
+     0.95,
+     0.98,
+     0.42
+    ],
+    "fov": 36,
+    "ciri": {
+     "gerak": 0.5,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Berjalan pulang bergandengan, membawa lentera yang sama.",
+   "motivasi": {
+    "because": "s090",
+    "action": "Mereka bergandengan karena malam itu mengubah keduanya",
+    "set": "Hari sudah terang saat mereka turun dari perahu",
+    "camera": {
+     "reason": "lega",
+     "on": "pengantar",
+     "why": "Setinggi mata cucu supaya tangan yang bergandengan terbaca",
+     "move": "Mundur seirama langkah mereka"
+    },
+    "elements": {
+     "keeper": "pelaku: memperlambat langkah untuk cucunya",
+     "pengantar": "pelaku: berjalan tegak di samping kakek",
+     "perahu": "petunjuk: ditinggal di dermaga, tugasnya selesai",
+     "lentera": "petunjuk: dibawa pulang karena telah menjaga mereka"
+    }
+   },
+   "ciri": {
+    "gerak": 0.5,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "perahu",
+    "lentera"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "pulang",
+     "in": 689,
+     "out": 800
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 689.957
+    },
+    {
+     "frame": 695.48
+    },
+    {
+     "frame": 699.314
+    },
+    {
+     "frame": 708.672
+    },
+    {
+     "frame": 710.36
+    },
+    {
+     "frame": 718.029
+    },
+    {
+     "frame": 725.24
+    },
+    {
+     "frame": 727.386
+    },
+    {
+     "frame": 736.743
+    },
+    {
+     "frame": 740.12
+    },
+    {
+     "frame": 746.1
+    },
+    {
+     "frame": 755
+    },
+    {
+     "frame": 755.457
+    },
+    {
+     "frame": 764.815
+    },
+    {
+     "frame": 769.88
+    },
+    {
+     "frame": 774.172
+    },
+    {
+     "frame": 784.76
+    }
+   ],
+   "frames": 111,
+   "inSampel": 1378000,
+   "outSampel": 1600000
+  }
+ ],
+ "lines": [],
+ "cues": [
+  {
+   "id": "s010-dayung-2-0",
+   "shot": "s010",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 19200,
+   "frame": 9,
+   "pan": -0.136,
+   "gainDb": -9,
+   "seed": 102,
+   "acuan": "luas.kontak#1"
+  },
+  {
+   "id": "s010-hantam-air-1",
+   "shot": "s010",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 69408,
+   "frame": 34,
+   "pan": 0,
+   "gainDb": -9,
+   "seed": 92,
+   "acuan": "luas.haluan2"
+  },
+  {
+   "id": "s010-guntur-0",
+   "shot": "s010",
+   "sound": "guntur",
+   "stem": "efek",
+   "atSampel": 70000,
+   "frame": 35,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 82,
+   "acuan": "luas.kilat1"
+  },
+  {
+   "id": "s010-dayung-2-1",
+   "shot": "s010",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 88800,
+   "frame": 44,
+   "pan": -0.136,
+   "gainDb": -9,
+   "seed": 103,
+   "acuan": "luas.kontak#2"
+  },
+  {
+   "id": "s010-dayung-2-2",
+   "shot": "s010",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 158400,
+   "frame": 79,
+   "pan": -0.136,
+   "gainDb": -9,
+   "seed": 104,
+   "acuan": "luas.kontak#3"
+  },
+  {
+   "id": "s020-hantam-air-0",
+   "shot": "s020",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 200400,
+   "frame": 100,
+   "pan": 0,
+   "gainDb": -3,
+   "seed": 182,
+   "acuan": "haluan.haluan1"
+  },
+  {
+   "id": "s020-kayu-derit-5",
+   "shot": "s020",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 204400,
+   "frame": 102,
+   "pan": 0,
+   "gainDb": -2,
+   "seed": 232,
+   "acuan": "haluan.haluan1"
+  },
+  {
+   "id": "s020-dayung-3-0",
+   "shot": "s020",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 232800,
+   "frame": 116,
+   "pan": -0.7,
+   "gainDb": 0,
+   "seed": 212,
+   "acuan": "haluan.kontak#1"
+  },
+  {
+   "id": "s020-hantam-air-1",
+   "shot": "s020",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 242400,
+   "frame": 121,
+   "pan": 0,
+   "gainDb": -3,
+   "seed": 192,
+   "acuan": "haluan.haluan2"
+  },
+  {
+   "id": "s020-percik-2",
+   "shot": "s020",
+   "sound": "percik",
+   "stem": "foley",
+   "atSampel": 270400,
+   "frame": 135,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 202,
+   "acuan": "haluan.haluan2"
+  },
+  {
+   "id": "s020-guntur-4",
+   "shot": "s020",
+   "sound": "guntur",
+   "stem": "efek",
+   "atSampel": 274800,
+   "frame": 137,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 222,
+   "acuan": "haluan.kilat1"
+  },
+  {
+   "id": "s020-dayung-3-1",
+   "shot": "s020",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 302400,
+   "frame": 151,
+   "pan": -0.7,
+   "gainDb": 0,
+   "seed": 213,
+   "acuan": "haluan.kontak#2"
+  },
+  {
+   "id": "s030-dayung-3-0",
+   "shot": "s030",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 319200,
+   "frame": 159,
+   "pan": -0.7,
+   "gainDb": -3,
+   "seed": 312,
+   "acuan": "cucu.kontak#1"
+  },
+  {
+   "id": "s030-hantam-air-0",
+   "shot": "s030",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 321408,
+   "frame": 160,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 282,
+   "acuan": "cucu.haluan1"
+  },
+  {
+   "id": "s030-guntur-2",
+   "shot": "s030",
+   "sound": "guntur",
+   "stem": "efek",
+   "atSampel": 364400,
+   "frame": 182,
+   "pan": 0,
+   "gainDb": 1,
+   "seed": 302,
+   "acuan": "cucu.kilat1"
+  },
+  {
+   "id": "s030-hantam-air-1",
+   "shot": "s030",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 381408,
+   "frame": 190,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 292,
+   "acuan": "cucu.haluan2"
+  },
+  {
+   "id": "s030-dayung-3-1",
+   "shot": "s030",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 388800,
+   "frame": 194,
+   "pan": -0.7,
+   "gainDb": -3,
+   "seed": 313,
+   "acuan": "cucu.kontak#2"
+  },
+  {
+   "id": "s040-kayu-derit-2",
+   "shot": "s040",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 455376,
+   "frame": 227,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 402,
+   "acuan": "kakek.haluan1"
+  },
+  {
+   "id": "s040-dayung-0-0",
+   "shot": "s040",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 471600,
+   "frame": 235,
+   "pan": -0.7,
+   "gainDb": 2,
+   "seed": 382,
+   "acuan": "kakek.kontak#1"
+  },
+  {
+   "id": "s040-hantam-air-1",
+   "shot": "s040",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 508416,
+   "frame": 254,
+   "pan": 0,
+   "gainDb": -6,
+   "seed": 392,
+   "acuan": "kakek.haluan2"
+  },
+  {
+   "id": "s040-guntur-3",
+   "shot": "s040",
+   "sound": "guntur",
+   "stem": "efek",
+   "atSampel": 533600,
+   "frame": 266,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 412,
+   "acuan": "kakek.kilat1"
+  },
+  {
+   "id": "s040-dayung-0-1",
+   "shot": "s040",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 541200,
+   "frame": 270,
+   "pan": -0.7,
+   "gainDb": 2,
+   "seed": 383,
+   "acuan": "kakek.kontak#2"
+  },
+  {
+   "id": "s050-guntur-0",
+   "shot": "s050",
+   "sound": "guntur",
+   "stem": "efek",
+   "atSampel": 616400,
+   "frame": 308,
+   "pan": 0,
+   "gainDb": -3,
+   "seed": 482,
+   "acuan": "raja.kilat1"
+  },
+  {
+   "id": "s050-dayung-2-0",
+   "shot": "s050",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 618000,
+   "frame": 309,
+   "pan": 0.7,
+   "gainDb": -3,
+   "seed": 502,
+   "acuan": "raja.kontak#1"
+  },
+  {
+   "id": "s050-kayu-derit-1",
+   "shot": "s050",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 658416,
+   "frame": 329,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 492,
+   "acuan": "raja.haluan1"
+  },
+  {
+   "id": "s050-dayung-2-1",
+   "shot": "s050",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 687600,
+   "frame": 343,
+   "pan": 0.7,
+   "gainDb": -3,
+   "seed": 503,
+   "acuan": "raja.kontak#2"
+  },
+  {
+   "id": "s050-guntur-3",
+   "shot": "s050",
+   "sound": "guntur",
+   "stem": "efek",
+   "atSampel": 696800,
+   "frame": 348,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 512,
+   "acuan": "raja.kilat2"
+  },
+  {
+   "id": "s060-hantam-air-0",
+   "shot": "s060",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 784400,
+   "frame": 392,
+   "pan": 0,
+   "gainDb": 6,
+   "seed": 582,
+   "acuan": "hantam.hantam"
+  },
+  {
+   "id": "s060-percik-1",
+   "shot": "s060",
+   "sound": "percik",
+   "stem": "foley",
+   "atSampel": 794400,
+   "frame": 397,
+   "pan": 0,
+   "gainDb": 3,
+   "seed": 592,
+   "acuan": "hantam.hantam"
+  },
+  {
+   "id": "s060-hantam-air-2",
+   "shot": "s060",
+   "sound": "hantam-air",
+   "stem": "efek",
+   "atSampel": 814400,
+   "frame": 407,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 602,
+   "acuan": "hantam.haluan2"
+  },
+  {
+   "id": "s060-guntur-3",
+   "shot": "s060",
+   "sound": "guntur",
+   "stem": "efek",
+   "atSampel": 838000,
+   "frame": 419,
+   "pan": 0,
+   "gainDb": -2,
+   "seed": 612,
+   "acuan": "hantam.kilat1"
+  },
+  {
+   "id": "s060-percik-4",
+   "shot": "s060",
+   "sound": "percik",
+   "stem": "foley",
+   "atSampel": 858416,
+   "frame": 429,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 622,
+   "acuan": "hantam.haluan3"
+  },
+  {
+   "id": "s070-dayung-3-0",
+   "shot": "s070",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 911600,
+   "frame": 455,
+   "pan": -0.7,
+   "gainDb": -6,
+   "seed": 712,
+   "acuan": "nyala.kontak#1"
+  },
+  {
+   "id": "s070-api-nyala-0",
+   "shot": "s070",
+   "sound": "api-nyala",
+   "stem": "efek",
+   "atSampel": 920000,
+   "frame": 460,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 682,
+   "acuan": "nyala.start"
+  },
+  {
+   "id": "s070-denting-1",
+   "shot": "s070",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 954000,
+   "frame": 477,
+   "pan": 0,
+   "gainDb": 2,
+   "seed": 692,
+   "acuan": "nyala.start"
+  },
+  {
+   "id": "s070-dayung-3-1",
+   "shot": "s070",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 981200,
+   "frame": 490,
+   "pan": -0.7,
+   "gainDb": -6,
+   "seed": 713,
+   "acuan": "nyala.kontak#2"
+  },
+  {
+   "id": "s070-percik-2",
+   "shot": "s070",
+   "sound": "percik",
+   "stem": "foley",
+   "atSampel": 1011392,
+   "frame": 505,
+   "pan": 0,
+   "gainDb": -3,
+   "seed": 702,
+   "acuan": "nyala.haluan2"
+  },
+  {
+   "id": "s080-dayung-0-0",
+   "shot": "s080",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 1083600,
+   "frame": 541,
+   "pan": 0.7,
+   "gainDb": -1,
+   "seed": 782,
+   "acuan": "lampu.kontak#1"
+  },
+  {
+   "id": "s080-denting-1",
+   "shot": "s080",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 1086000,
+   "frame": 543,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 792,
+   "acuan": "lampu.start"
+  },
+  {
+   "id": "s080-dayung-0-1",
+   "shot": "s080",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 1174800,
+   "frame": 587,
+   "pan": 0.7,
+   "gainDb": -1,
+   "seed": 783,
+   "acuan": "lampu.kontak#2"
+  },
+  {
+   "id": "s090-dayung-0",
+   "shot": "s090",
+   "sound": "dayung",
+   "stem": "foley",
+   "atSampel": 1224000,
+   "frame": 612,
+   "pan": 0,
+   "gainDb": -4,
+   "seed": 882,
+   "acuan": "merapat.start"
+  },
+  {
+   "id": "s090-kayu-derit-1",
+   "shot": "s090",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 1324000,
+   "frame": 662,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 892,
+   "acuan": "merapat.start"
+  },
+  {
+   "id": "s100-bakiak-0-0",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1379914,
+   "frame": 689,
+   "pan": -0.048,
+   "gainDb": -5,
+   "seed": 982,
+   "acuan": "pulang.kontak#1"
+  },
+  {
+   "id": "s100-bakiak-0-1",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1390960,
+   "frame": 695,
+   "pan": 0.326,
+   "gainDb": -5,
+   "seed": 983,
+   "acuan": "pulang.kontak#2"
+  },
+  {
+   "id": "s100-bakiak-0-2",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1398628,
+   "frame": 699,
+   "pan": -0.23,
+   "gainDb": -5,
+   "seed": 984,
+   "acuan": "pulang.kontak#3"
+  },
+  {
+   "id": "s100-bakiak-0-3",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1417343,
+   "frame": 708,
+   "pan": -0.217,
+   "gainDb": -5,
+   "seed": 985,
+   "acuan": "pulang.kontak#4"
+  },
+  {
+   "id": "s100-bakiak-0-4",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1420720,
+   "frame": 710,
+   "pan": 0.055,
+   "gainDb": -5,
+   "seed": 986,
+   "acuan": "pulang.kontak#5"
+  },
+  {
+   "id": "s100-bakiak-0-5",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1436057,
+   "frame": 718,
+   "pan": -0.416,
+   "gainDb": -5,
+   "seed": 987,
+   "acuan": "pulang.kontak#6"
+  },
+  {
+   "id": "s100-bakiak-0-6",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1450480,
+   "frame": 725,
+   "pan": 0.066,
+   "gainDb": -5,
+   "seed": 988,
+   "acuan": "pulang.kontak#7"
+  },
+  {
+   "id": "s100-bakiak-0-7",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1454772,
+   "frame": 727,
+   "pan": -0.413,
+   "gainDb": -5,
+   "seed": 989,
+   "acuan": "pulang.kontak#8"
+  },
+  {
+   "id": "s100-bakiak-0-8",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1473486,
+   "frame": 736,
+   "pan": -0.633,
+   "gainDb": -5,
+   "seed": 990,
+   "acuan": "pulang.kontak#9"
+  },
+  {
+   "id": "s100-bakiak-0-9",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1480240,
+   "frame": 740,
+   "pan": -0.255,
+   "gainDb": -5,
+   "seed": 991,
+   "acuan": "pulang.kontak#10"
+  },
+  {
+   "id": "s100-denting-1",
+   "shot": "s100",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 1490000,
+   "frame": 745,
+   "pan": 0,
+   "gainDb": -4,
+   "seed": 992,
+   "acuan": "pulang.start"
+  },
+  {
+   "id": "s100-bakiak-0-10",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1492201,
+   "frame": 746,
+   "pan": -0.643,
+   "gainDb": -5,
+   "seed": 992,
+   "acuan": "pulang.kontak#11"
+  },
+  {
+   "id": "s100-bakiak-0-11",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1510000,
+   "frame": 755,
+   "pan": -0.274,
+   "gainDb": -5,
+   "seed": 993,
+   "acuan": "pulang.kontak#12"
+  },
+  {
+   "id": "s100-bakiak-0-12",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1510915,
+   "frame": 755,
+   "pan": -0.7,
+   "gainDb": -5,
+   "seed": 994,
+   "acuan": "pulang.kontak#13"
+  },
+  {
+   "id": "s100-bakiak-0-13",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1529629,
+   "frame": 764,
+   "pan": -0.7,
+   "gainDb": -5,
+   "seed": 995,
+   "acuan": "pulang.kontak#14"
+  },
+  {
+   "id": "s100-bakiak-0-14",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1539760,
+   "frame": 769,
+   "pan": -0.547,
+   "gainDb": -5,
+   "seed": 996,
+   "acuan": "pulang.kontak#15"
+  },
+  {
+   "id": "s100-bakiak-0-15",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1548343,
+   "frame": 774,
+   "pan": -0.7,
+   "gainDb": -5,
+   "seed": 997,
+   "acuan": "pulang.kontak#16"
+  },
+  {
+   "id": "s100-bakiak-0-16",
+   "shot": "s100",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 1569520,
+   "frame": 784,
+   "pan": -0.399,
+   "gainDb": -5,
+   "seed": 998,
+   "acuan": "pulang.kontak#17"
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "ombak-besar",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 1050000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "angin-ribut",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 1050000,
+   "gainDb": 0,
+   "pan": -0.2,
+   "seed": 82
+  },
+  {
+   "sound": "hujan",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 1050000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "riak-air",
+   "stem": "ambience",
+   "inSampel": 1050000,
+   "outSampel": 1600000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "kampung-pagi",
+   "stem": "ambience",
+   "inSampel": 1204000,
+   "outSampel": 1600000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-badai",
+   "stem": "musik",
+   "inSampel": 0,
+   "outSampel": 890000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "gending-teduh",
+   "stem": "musik",
+   "inSampel": 890000,
+   "outSampel": 1600000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  }
+ ],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ },
+ "peringatan": [
+  "s100: dua \"bakiak\" berjarak kurang dari satu frame"
+ ],
+ "sumber": "382e006308d3aa349e34460fe82026486b41bf8e9263403c696521b03f6fd447"
+}

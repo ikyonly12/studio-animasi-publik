@@ -1,0 +1,133 @@
+{
+ "episode": "uji-dua-lokasi",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-02",
+ "revision": "r005",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 91,
+ "cast": [
+  {
+   "id": "kakek",
+   "rig": "keeper"
+  },
+  {
+   "id": "anak",
+   "rig": "pengantar"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam",
+   "camera": "tinggi",
+   "motion": [
+    "diam"
+   ],
+   "durationFrames": 48,
+   "samples": 12,
+   "intent": "Memperkenalkan kampung di atas air.",
+   "motivation": {
+    "because": "awal",
+    "action": "Kakek berdiri di jembatan menunggu kiriman",
+    "set": "Malam saat perahu kiriman biasanya tiba",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "keeper",
+     "why": "Dari atas supaya jalur dermaga, jembatan, dan warung terbaca"
+    },
+    "elements": {
+     "keeper": "pelaku: menunggu di tengah jalur pulang"
+    }
+   }
+  },
+  {
+   "id": "s020",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-malam",
+   "camera": "depan",
+   "motion": [
+    "serah"
+   ],
+   "durationFrames": 144,
+   "samples": 12,
+   "intent": "Anak menyerahkan kotak; kotak bergetar.",
+   "events": [
+    {
+     "at": "serah.kontak",
+     "sound": "bakiak"
+    },
+    {
+     "at": "serah.getar",
+     "sound": "kayu-derit"
+    }
+   ],
+   "motivation": {
+    "because": "s010",
+    "action": "Anak menyerahkan kotak karena diminta mengantarnya",
+    "set": "Dermaga tempat perahu kiriman bersandar",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak berada tepat di antara dua tokoh"
+    },
+    "elements": {
+     "keeper": "pelaku: menerima tanpa tahu isinya",
+     "pengantar": "pelaku: ingin segera lepas dari kotak itu",
+     "kotak": "pemicu: bergetar begitu berpindah tangan"
+    }
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam-hujan",
+   "camera": "gerak",
+   "motion": [
+    "jalan-pulang"
+   ],
+   "durationFrames": 84,
+   "samples": 12,
+   "intent": "Kakek pulang menembus hujan.",
+   "events": [
+    {
+     "at": "jalan-pulang.kontak",
+     "sound": "bakiak"
+    }
+   ],
+   "motivation": {
+    "because": "s020.getar",
+    "action": "Kakek buru-buru pulang membawa rasa curiga",
+    "set": "Hujan turun sesudah kotak itu bergetar",
+    "camera": {
+     "reason": "ikuti",
+     "on": "keeper",
+     "why": "Kita berjalan di depannya sehingga warung tertinggal di belakang",
+     "move": "Mundur seirama langkahnya"
+    },
+    "elements": {
+     "keeper": "pelaku: mempercepat langkah menembus hujan"
+    }
+   }
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air"
+  },
+  {
+   "sound": "hujan",
+   "fromShot": "s030",
+   "toShot": "s030"
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-teduh"
+  }
+ ]
+}

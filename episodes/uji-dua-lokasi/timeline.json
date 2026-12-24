@@ -1,0 +1,483 @@
+{
+ "skema": 1,
+ "episode": "uji-dua-lokasi",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-02",
+ "revision": "r005",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 91,
+ "totalFrames": 276,
+ "totalSampel": 552000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 48,
+   "scene": "probe-04-kampung",
+   "stage": "scenes/probe-04-kampung/stage.js",
+   "varianBerkas": "scenes/probe-04-kampung/varian.js",
+   "varian": "malam-tinggi",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kampung-malam",
+   "camera": {
+    "id": "tinggi",
+    "pos": [
+     -3.7,
+     7.1,
+     7.1
+    ],
+    "target": [
+     3.3,
+     0.15,
+     -1.75
+    ],
+    "fov": 42,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Memperkenalkan kampung di atas air.",
+   "motivasi": {
+    "because": "awal",
+    "action": "Kakek berdiri di jembatan menunggu kiriman",
+    "set": "Malam saat perahu kiriman biasanya tiba",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "keeper",
+     "why": "Dari atas supaya jalur dermaga, jembatan, dan warung terbaca"
+    },
+    "elements": {
+     "keeper": "pelaku: menunggu di tengah jalur pulang"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "samples": 12,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "diam",
+     "in": 0,
+     "out": 24
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 48,
+   "inSampel": 0,
+   "outSampel": 96000
+  },
+  {
+   "id": "s020",
+   "in": 48,
+   "out": 192,
+   "scene": "probe-03-dua-tokoh",
+   "stage": "scenes/probe-03-dua-tokoh/stage.js",
+   "varianBerkas": "scenes/probe-03-dua-tokoh/varian.js",
+   "varian": "serah",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "depan",
+    "pos": [
+     0.12,
+     1.22,
+     4.15
+    ],
+    "target": [
+     -0.01,
+     0.93,
+     -0.3
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Anak menyerahkan kotak; kotak bergetar.",
+   "motivasi": {
+    "because": "s010",
+    "action": "Anak menyerahkan kotak karena diminta mengantarnya",
+    "set": "Dermaga tempat perahu kiriman bersandar",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak berada tepat di antara dua tokoh"
+    },
+    "elements": {
+     "keeper": "pelaku: menerima tanpa tahu isinya",
+     "pengantar": "pelaku: ingin segera lepas dari kotak itu",
+     "kotak": "pemicu: bergetar begitu berpindah tangan"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "keeper",
+    "pengantar",
+    "kotak"
+   ],
+   "samples": 12,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "serah",
+     "in": 48,
+     "out": 192
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "sampai": 101,
+    "sodor": 111,
+    "raih": 125,
+    "pindah": 133,
+    "lepas": 141,
+    "dekap": 161,
+    "getar": 165
+   },
+   "pegang": [
+    {
+     "benda": "kotak",
+     "oleh": "pengantar",
+     "in": 48,
+     "out": 133
+    },
+    {
+     "benda": "kotak",
+     "oleh": "keeper",
+     "in": 133,
+     "out": 192
+    }
+   ],
+   "kontak": [
+    {
+     "frame": 48
+    },
+    {
+     "frame": 57.357
+    },
+    {
+     "frame": 66.714
+    },
+    {
+     "frame": 76.072
+    },
+    {
+     "frame": 85.429
+    },
+    {
+     "frame": 94.786
+    }
+   ],
+   "frames": 144,
+   "inSampel": 96000,
+   "outSampel": 384000
+  },
+  {
+   "id": "s030",
+   "in": 192,
+   "out": 276,
+   "scene": "probe-04-kampung",
+   "stage": "scenes/probe-04-kampung/stage.js",
+   "varianBerkas": "scenes/probe-04-kampung/varian.js",
+   "varian": "malam-gerak-hujan",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kampung-malam-hujan",
+   "camera": {
+    "id": "gerak",
+    "pos": [
+     -0.136,
+     3.03,
+     4.761
+    ],
+    "target": [
+     3.436,
+     1.264,
+     -1.356
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 2.96,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Kakek pulang menembus hujan.",
+   "motivasi": {
+    "because": "s020.getar",
+    "action": "Kakek buru-buru pulang membawa rasa curiga",
+    "set": "Hujan turun sesudah kotak itu bergetar",
+    "camera": {
+     "reason": "ikuti",
+     "on": "keeper",
+     "why": "Kita berjalan di depannya sehingga warung tertinggal di belakang",
+     "move": "Mundur seirama langkahnya"
+    },
+    "elements": {
+     "keeper": "pelaku: mempercepat langkah menembus hujan"
+    }
+   },
+   "ciri": {
+    "gerak": 2.96,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "samples": 12,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "jalan-pulang",
+     "in": 192,
+     "out": 274
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [
+    {
+     "frame": 192
+    },
+    {
+     "frame": 203.52
+    },
+    {
+     "frame": 215.04
+    },
+    {
+     "frame": 226.56
+    },
+    {
+     "frame": 238.08
+    },
+    {
+     "frame": 249.6
+    }
+   ],
+   "frames": 84,
+   "inSampel": 384000,
+   "outSampel": 552000
+  }
+ ],
+ "lines": [],
+ "cues": [
+  {
+   "id": "s020-bakiak-0-0",
+   "shot": "s020",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 96000,
+   "frame": 48,
+   "pan": -0.7,
+   "gainDb": 0,
+   "seed": 191,
+   "acuan": "serah.kontak#1"
+  },
+  {
+   "id": "s020-bakiak-0-1",
+   "shot": "s020",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 114714,
+   "frame": 57,
+   "pan": -0.7,
+   "gainDb": 0,
+   "seed": 192,
+   "acuan": "serah.kontak#2"
+  },
+  {
+   "id": "s020-bakiak-0-2",
+   "shot": "s020",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 133428,
+   "frame": 66,
+   "pan": -0.677,
+   "gainDb": 0,
+   "seed": 193,
+   "acuan": "serah.kontak#3"
+  },
+  {
+   "id": "s020-bakiak-0-3",
+   "shot": "s020",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 152143,
+   "frame": 76,
+   "pan": -0.491,
+   "gainDb": 0,
+   "seed": 194,
+   "acuan": "serah.kontak#4"
+  },
+  {
+   "id": "s020-bakiak-0-4",
+   "shot": "s020",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 170857,
+   "frame": 85,
+   "pan": -0.389,
+   "gainDb": 0,
+   "seed": 195,
+   "acuan": "serah.kontak#5"
+  },
+  {
+   "id": "s020-bakiak-0-5",
+   "shot": "s020",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 189572,
+   "frame": 94,
+   "pan": -0.296,
+   "gainDb": 0,
+   "seed": 196,
+   "acuan": "serah.kontak#6"
+  },
+  {
+   "id": "s020-kayu-derit-1",
+   "shot": "s020",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 329280,
+   "frame": 164,
+   "pan": -0.052,
+   "gainDb": 0,
+   "seed": 201,
+   "acuan": "serah.getar"
+  },
+  {
+   "id": "s030-bakiak-0-0",
+   "shot": "s030",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 384000,
+   "frame": 192,
+   "pan": 0.083,
+   "gainDb": 0,
+   "seed": 291,
+   "acuan": "jalan-pulang.kontak#1"
+  },
+  {
+   "id": "s030-bakiak-0-1",
+   "shot": "s030",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 407040,
+   "frame": 203,
+   "pan": 0.083,
+   "gainDb": 0,
+   "seed": 292,
+   "acuan": "jalan-pulang.kontak#2"
+  },
+  {
+   "id": "s030-bakiak-0-2",
+   "shot": "s030",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 430080,
+   "frame": 215,
+   "pan": 0.078,
+   "gainDb": 0,
+   "seed": 293,
+   "acuan": "jalan-pulang.kontak#3"
+  },
+  {
+   "id": "s030-bakiak-0-3",
+   "shot": "s030",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 453120,
+   "frame": 226,
+   "pan": 0.069,
+   "gainDb": 0,
+   "seed": 294,
+   "acuan": "jalan-pulang.kontak#4"
+  },
+  {
+   "id": "s030-bakiak-0-4",
+   "shot": "s030",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 476160,
+   "frame": 238,
+   "pan": 0.051,
+   "gainDb": 0,
+   "seed": 295,
+   "acuan": "jalan-pulang.kontak#5"
+  },
+  {
+   "id": "s030-bakiak-0-5",
+   "shot": "s030",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 499200,
+   "frame": 249,
+   "pan": 0.039,
+   "gainDb": 0,
+   "seed": 296,
+   "acuan": "jalan-pulang.kontak#6"
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 552000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 91
+  },
+  {
+   "sound": "hujan",
+   "stem": "ambience",
+   "inSampel": 384000,
+   "outSampel": 552000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 91
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-teduh",
+   "stem": "musik",
+   "inSampel": 0,
+   "outSampel": 552000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 91
+  }
+ ],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ },
+ "peringatan": [],
+ "sumber": "72e580c2b50072af1089eb657b3486c77f798f9cf38747bc949ec9df27f190a3"
+}

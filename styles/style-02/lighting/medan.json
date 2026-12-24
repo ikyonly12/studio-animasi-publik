@@ -1,0 +1,9 @@
+{
+ "light": {
+  "zenith": "#101a3e", "horizon": "#7a4a5e", "glow": "#ff8a3c", "glowDir": [-0.25, 0.03, -1], "env": 0.4,
+  "fog": "#5a4258", "fogD": 0.02, "domeI": 1.15, "domeLow": "#4a4470", "domeHigh": "#5f78c0", "domeWarm": "#c08468",
+  "rim": "#8fb0ff", "rimI": 1.7, "rimDir": [3, 3.2, 4], "bounce": "#6a4026", "bounceI": 0.6,
+  "bintang": 0.6, "awan": 0.6, "kabut": "#c08a72", "kabutD": 0.035, "kabutH": 1.1
+ },
+ "grade": { "exposure": 1.08, "bloom": 0.32, "bloomAt": 1.7, "sat": 1.12, "vignette": 0.55, "grain": 0.02, "shadow": [0.92, 0.96, 1.12], "light": [1.04, 1, 0.94] }
+}

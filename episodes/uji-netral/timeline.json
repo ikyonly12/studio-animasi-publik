@@ -1,0 +1,510 @@
+{
+ "skema": 1,
+ "episode": "uji-netral",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-02",
+ "revision": "r003",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 82,
+ "totalFrames": 216,
+ "totalSampel": 432000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 72,
+   "scene": "probe-01",
+   "stage": "scenes/probe-01/stage.js",
+   "varianBerkas": "styles/index.js",
+   "varian": "jalan-malam",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "penuh",
+    "pos": [
+     0.35,
+     1.35,
+     3.6
+    ],
+    "target": [
+     0,
+     0.98,
+     -0.4
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 1.5,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Memperkenalkan tokoh dan tempat; tokoh berhenti karena sesuatu.",
+   "motivasi": {
+    "because": "awal",
+    "action": "Ia berhenti karena mendengar bunyi dari arah meja",
+    "set": "Malam di dermaga saat orang lain sudah tidur",
+    "camera": {
+     "reason": "ikuti",
+     "on": "keeper",
+     "why": "Kita berjalan bersamanya supaya berhentinya terasa tiba-tiba",
+     "move": "Berjalan di sampingnya lalu ikut berhenti"
+    },
+    "elements": {
+     "keeper": "pelaku: pulang seperti biasa sampai ada yang janggal"
+    }
+   },
+   "ciri": {
+    "gerak": 1.5,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "samples": 12,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "jalan-berhenti",
+     "in": 0,
+     "out": 66
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [
+    {
+     "ke": "arah-jalan",
+     "frame": 0
+    },
+    {
+     "ke": "penonton",
+     "frame": 49
+    }
+   ],
+   "titik": {
+    "berhenti": 46,
+    "menoleh": 53
+   },
+   "pegang": [],
+   "kontak": [
+    {
+     "kaki": 0,
+     "frame": 0
+    },
+    {
+     "kaki": 1,
+     "frame": 11.52
+    },
+    {
+     "kaki": 0,
+     "frame": 23.04
+    },
+    {
+     "kaki": 1,
+     "frame": 34.56
+    },
+    {
+     "kaki": 0,
+     "frame": 46.08
+    },
+    {
+     "kaki": 1,
+     "frame": 57.6
+    }
+   ],
+   "frames": 72,
+   "inSampel": 0,
+   "outSampel": 144000
+  },
+  {
+   "id": "s020",
+   "in": 72,
+   "out": 144,
+   "scene": "probe-01",
+   "stage": "scenes/probe-01/stage.js",
+   "varianBerkas": "styles/index.js",
+   "varian": "malam",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "depan",
+    "pos": [
+     0.26,
+     1.8,
+     3.15
+    ],
+    "target": [
+     0.02,
+     1.35,
+     -0.1
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Kotak dibuka, kertas terbang; penonton melihatnya sebelum tokoh.",
+   "motivasi": {
+    "because": "s010.menoleh",
+    "action": "Ia membuka tutup kotak untuk mencari sumber bunyi",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak dan muka ada dalam satu bingkai, jadi penonton tahu lebih dulu"
+    },
+    "elements": {
+     "keeper": "pelaku: membuka kotak dengan hati-hati",
+     "kotak": "pemicu: bunyinya yang menghentikan langkah",
+     "kertas": "petunjuk: terbang sebelum ia sempat membaca",
+     "meja": "tempat: meja kerjanya, kotak itu bukan miliknya",
+     "lentera": "petunjuk: satu-satunya cahaya untuk melihat isi kotak"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "keeper",
+    "kotak",
+    "kertas"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "buka-kotak",
+     "in": 72,
+     "out": 144
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [
+    {
+     "ke": "kotak",
+     "frame": 72
+    },
+    {
+     "ke": "kertas",
+     "frame": 97
+    },
+    {
+     "ke": "kotak",
+     "frame": 122
+    },
+    {
+     "ke": "kertas",
+     "frame": 134
+    }
+   ],
+   "titik": {
+    "tutup-gerak": 75,
+    "tutup-terbuka": 92,
+    "kertas-getar": 85,
+    "kertas-terbang": 90,
+    "lihat-kertas": 97,
+    "tangan-naik": 102,
+    "lirik-kotak": 122,
+    "lihat-lagi": 134
+   },
+   "pegang": [
+    {
+     "benda": "tutup-kotak",
+     "oleh": "keeper.kanan",
+     "in": 72,
+     "out": 144
+    }
+   ],
+   "kontak": [],
+   "frames": 72,
+   "inSampel": 144000,
+   "outSampel": 288000
+  },
+  {
+   "id": "s030",
+   "in": 144,
+   "out": 216,
+   "scene": "probe-01",
+   "stage": "scenes/probe-01/stage.js",
+   "varianBerkas": "styles/index.js",
+   "varian": "ekspresi",
+   "timpa": {
+    "urut": [
+     "kaget",
+     "curiga",
+     "lega"
+    ]
+   },
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "muka",
+    "pos": [
+     0.12,
+     1.5,
+     2.12
+    ],
+    "target": [
+     0,
+     1.4,
+     -0.35
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Reaksi tanpa kata: masih kaget, curiga, lalu lega.",
+   "motivasi": {
+    "because": "s020.kertas-terbang",
+    "action": "Ia menimbang apakah kertas itu berbahaya",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keeper",
+     "why": "Hanya mukanya yang bisa menjawab apa arti kertas itu"
+    },
+    "elements": {
+     "keeper": "pelaku: dari kaget menjadi curiga lalu lega"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "samples": 12,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "ekspresi",
+     "in": 144,
+     "out": 204
+    }
+   ],
+   "ekspresi": [
+    {
+     "nama": "kaget",
+     "frame": 144
+    },
+    {
+     "nama": "curiga",
+     "frame": 168
+    },
+    {
+     "nama": "lega",
+     "frame": 192
+    }
+   ],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 72,
+   "inSampel": 288000,
+   "outSampel": 432000
+  }
+ ],
+ "lines": [],
+ "cues": [
+  {
+   "id": "s010-bakiak-0-0",
+   "shot": "s010",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 0,
+   "frame": 0,
+   "pan": -0.041,
+   "gainDb": 0,
+   "seed": 82,
+   "acuan": "jalan-berhenti.kontak#1"
+  },
+  {
+   "id": "s010-bakiak-0-1",
+   "shot": "s010",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 23040,
+   "frame": 11,
+   "pan": 0.003,
+   "gainDb": 0,
+   "seed": 83,
+   "acuan": "jalan-berhenti.kontak#2"
+  },
+  {
+   "id": "s010-bakiak-0-2",
+   "shot": "s010",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 46080,
+   "frame": 23,
+   "pan": 0.048,
+   "gainDb": 0,
+   "seed": 84,
+   "acuan": "jalan-berhenti.kontak#3"
+  },
+  {
+   "id": "s010-bakiak-0-3",
+   "shot": "s010",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 69120,
+   "frame": 34,
+   "pan": 0.093,
+   "gainDb": 0,
+   "seed": 85,
+   "acuan": "jalan-berhenti.kontak#4"
+  },
+  {
+   "id": "s010-bakiak-0-4",
+   "shot": "s010",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 92160,
+   "frame": 46,
+   "pan": 0.095,
+   "gainDb": 0,
+   "seed": 86,
+   "acuan": "jalan-berhenti.kontak#5"
+  },
+  {
+   "id": "s010-kayu-derit-1",
+   "shot": "s010",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 105600,
+   "frame": 52,
+   "pan": -0.004,
+   "gainDb": -4,
+   "seed": 92,
+   "acuan": "jalan-berhenti.menoleh"
+  },
+  {
+   "id": "s010-bakiak-0-5",
+   "shot": "s010",
+   "sound": "bakiak",
+   "stem": "foley",
+   "atSampel": 115200,
+   "frame": 57,
+   "pan": 0.013,
+   "gainDb": 0,
+   "seed": 87,
+   "acuan": "jalan-berhenti.kontak#6"
+  },
+  {
+   "id": "s020-kotak-buka-0",
+   "shot": "s020",
+   "sound": "kotak-buka",
+   "stem": "foley",
+   "atSampel": 149760,
+   "frame": 74,
+   "pan": -0.205,
+   "gainDb": 0,
+   "seed": 182,
+   "acuan": "buka-kotak.tutup-gerak"
+  },
+  {
+   "id": "s020-kertas-kibar-1",
+   "shot": "s020",
+   "sound": "kertas-kibar",
+   "stem": "foley",
+   "atSampel": 170880,
+   "frame": 85,
+   "pan": 0.448,
+   "gainDb": 0,
+   "seed": 192,
+   "acuan": "buka-kotak.kertas-getar"
+  },
+  {
+   "id": "s020-angin-hembus-2",
+   "shot": "s020",
+   "sound": "angin-hembus",
+   "stem": "efek",
+   "atSampel": 179520,
+   "frame": 89,
+   "pan": 0.448,
+   "gainDb": 0,
+   "seed": 202,
+   "acuan": "buka-kotak.kertas-terbang"
+  },
+  {
+   "id": "s020-denting-3",
+   "shot": "s020",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 198400,
+   "frame": 99,
+   "pan": -0.205,
+   "gainDb": 0,
+   "seed": 212,
+   "acuan": "buka-kotak.lihat-kertas"
+  },
+  {
+   "id": "s030-denting-0",
+   "shot": "s030",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 336000,
+   "frame": 168,
+   "pan": 0,
+   "gainDb": -5,
+   "seed": 282,
+   "acuan": "ekspresi.curiga"
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 432000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  },
+  {
+   "sound": "jangkrik",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 432000,
+   "gainDb": 0,
+   "pan": 0.35,
+   "seed": 82
+  },
+  {
+   "sound": "angin",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 432000,
+   "gainDb": 0,
+   "pan": -0.2,
+   "seed": 82
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-teduh",
+   "stem": "musik",
+   "inSampel": 0,
+   "outSampel": 432000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  }
+ ],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ },
+ "peringatan": [],
+ "sumber": "b7202e17c5be665491c44d66d80aa50a75486e78e8b66c340231ecf7fe24b651"
+}

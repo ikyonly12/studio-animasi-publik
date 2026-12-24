@@ -1,0 +1,33 @@
+import * as THREE from 'three';
+import { V, taper } from '../core/util.js';
+import { rig, mesh, ell, ukuran } from './rig.js';
+import { BENTUK as ANAK } from './pengantar.js';
+import { telapak } from './murid.js';
+// Penabuh drum: anak perempuan dalam seragam kebesaran. Dua kepang samping berpita, bulu mata, pipi lebar dengan dagu kecil, dan seragam yang melebar seperti rok. Topi tentara melorot ke alis, sabuk putih menyilang, kerah tinggi.
+export const BENTUK = { ...ANAK, lenganPendek: false, arm: [0.186, 0.18, 0.036], alisTebal: 0.55, eye: { x: 0.076, y: -0.012, r: 0.047 }, bulu: [[0.3, 0.019], [0.62, 0.021], [0.95, 0.017]],
+  head: { ...ANAK.head, prof: [[-1, 0], [-0.97, 0.27], [-0.86, 0.52], [-0.6, 0.83], [-0.25, 1.01], [0.15, 1], [0.5, 0.87], [0.8, 0.61], [0.95, 0.32], [1, 0]] },
+  panggul: { ...ANAK.panggul, prof: [[-1, 1.24], [-0.4, 1.12], [0.3, 1.0], [1, 0.9]] } };
+export const DRUMMER = ukuran(BENTUK), MATA_DRUMMER = 1.07;
+const warna = (pal) => ({ ...pal, skin: '#e4b48a', skinDark: '#a5684a', bibir: '#b3473a', hair: '#7a3216', iris: '#3f6f8a', baju: '#b5302a', putih: '#ece0c4', topi: '#1f2430', emas: '#d9a441', celana: '#e2d3ae', bot: '#231c1e', ...pal.drummer });
+const bahan = (s, p) => ({ shirt: s(p.baju, { wear: 0.3 }), sleeve: s(p.baju, { wear: 0.3 }), cloth: s(p.baju, { wear: 0.35, side: THREE.DoubleSide }), trim: s(p.emas, { wear: 0.1 }), vtrim: s(p.putih, { wear: 0.2 }), pants: s(p.celana, { wear: 0.3, side: THREE.DoubleSide }), pantsTrim: s(p.celana, { wear: 0.1 }), stoking: s(p.putih, { wear: 0.2 }), bot: s(p.bot, { wear: 0.35 }), sol: s('#160f0d', { axis: 'z', wear: 0.2 }), putih: s(p.putih, { wear: 0.25, side: THREE.DoubleSide }), topi: s(p.topi, { wear: 0.35, side: THREE.DoubleSide }), jambul: s('#c8372a', { wear: 0.1 }), pipi: s('#e0705a', { wear: 0.15 }), bibir: s(p.bibir, { wear: 0 }), pita: s(p.emas, { wear: 0.05 }) });
+// Topi tentara tegak: r jari-jari dasar, t tinggi; dipakai anak ini dan prajurit
+export function topiTegak(M, r, t, ke) { const g = new THREE.Group(); ke.add(g); mesh(new THREE.CylinderGeometry(r * 1.1, r, t, 48, 1).translate(0, t / 2, 0), M.topi, g); for (const [y, q, k, m] of [[0.012, 1.0, 0.013, M.trim], [t, 1.1, 0.012, M.trim]]) { const o = mesh(new THREE.TorusGeometry(r * q, k, 10, 56), m, g, V(0, y, 0)); o.rotation.x = Math.PI / 2; }
+  const lidah = mesh(new THREE.SphereGeometry(1, 36, 10, 0, Math.PI, 0, Math.PI / 2).scale(r * 0.98, 0.022, r * 0.52), M.topi, g, V(0, 0.004, r * 0.72)); lidah.rotation.x = 0.28; const p = mesh(new THREE.CylinderGeometry(0.052, 0.052, 0.014, 6), M.brass, g, V(0, t * 0.5, r * 1.06)); p.rotation.x = Math.PI / 2; mesh(ell(0.02, 0.02, 0.012), M.jambul, g, V(0, t * 0.5, r * 1.06 + 0.01));
+  const j = new THREE.Group(); j.position.set(0, t, r * 0.8); g.add(j); mesh(taper([V(0, -0.02, 0), V(0, 0.05, 0.006), V(0, 0.11, -0.004), V(0, 0.165, -0.022)], (u) => 0.012 + 0.022 * Math.sin(Math.PI * Math.min(1, u * 0.95)), 22, 14), M.jambul, j); return { g, j }; }
+function hias({ S, M, T, H, body, hd }) {
+  for (const q of [-1, 1]) mesh(taper([0.86, 0.6, 0.3, 0, -0.3, -0.6].map((y, i) => T.at(q * (0.75 - i * 0.29), y, 0.006)), () => 0.0135, 60, 8), M.putih, body).scale.z = 1;
+  const pl = mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.008, 24), M.brass, body, T.at(0, 0.12, 0.016)); pl.rotation.x = Math.PI / 2; for (const y of [0.55, -0.22, -0.5]) mesh(ell(0.011, 0.011, 0.008, 14, 10), M.brass, body, T.at(0, y, 0.006));
+  mesh(taper(Array.from({ length: 30 }, (_, i) => T.at((i / 29) * 6.2832, 0.9, 0.014)), () => 0.021, 70, 10), M.trim, body); mesh(taper(Array.from({ length: 34 }, (_, i) => T.at((i / 33) * 6.2832, -0.7, 0.007)), () => 0.015, 70, 10), M.putih, body);
+  for (const q of [-1, 1]) { const e = new THREE.Group(); e.position.set(q * S.sh[0], S.sh[1] - S.torsoY + 0.022, 0); body.add(e); mesh(ell(0.05, 0.014, 0.046), M.trim, e); }
+  const batas = (a) => { const d = Math.abs(((a + Math.PI) % 6.28318) - Math.PI); return d < 1.1 ? 0.5 + 0.04 * Math.sin(a * 11) : d < 1.5 ? 0.5 - (d - 1.1) * 1.4 : -0.35; };
+  mesh(H.geo({ y0: batas, y1: 1, off: (a, t) => 0.004 + 0.01 * Math.min(1, t * 6), seg: 128, rows: 26 }), M.hair, hd);
+  for (const sd of [-1, 1]) { const f = H.face(sd * 0.112, -0.074, -0.0032), p = mesh(ell(0.026, 0.02, 0.0052), M.pipi, hd, f.p); p.quaternion.setFromUnitVectors(V(0, 0, 1), f.n); p.castShadow = false; for (const [dx, dy] of [[0, 0.022], [-0.014, 0.014], [0.014, 0.015]]) { const b = H.face(sd * 0.1 + dx, -0.062 + dy, 0.001); mesh(ell(0.0032, 0.0032, 0.002, 8, 6), M.dark, hd, b.p).castShadow = false; } }
+  const { g, j } = topiTegak(M, 0.196, 0.235, hd); g.position.set(0.004, S.head.hy * 0.52, -0.012); g.scale.z = 0.93; g.rotation.set(-0.1, 0, 0.07);
+  mesh(taper([-1.35, -0.9, -0.45, 0, 0.45, 0.9, 1.35].map((a) => H.at(a, 0.2 - 1.12 * Math.cos(a * 0.98), 0.005)), () => 0.0042, 60, 6), M.trim, hd);
+  // Helai samping membingkai muka; kepang dari ruas kayu, ujungnya diikat pita dan berayun melawan gerak kepala
+  for (const sd of [-1, 1]) mesh(taper([[0.93, 0.5], [1.02, 0.28], [1.1, 0.04], [1.13, -0.2], [1.06, -0.4]].map(([a, y]) => H.at(sd * a, y, 0.006)), (t) => 0.0155 * Math.sin(Math.PI * (0.25 + 0.75 * t)) + 0.001, 30, 10), M.hair, hd);
+  const kepang = [-1, 1].map((sd) => { const k = new THREE.Group(); k.position.copy(H.at(sd * 1.95, -0.12, 0.004)); hd.add(k); const pita = (p, u) => { const b = new THREE.Group(); b.position.copy(p); k.add(b); mesh(ell(0.0125 * u, 0.011 * u, 0.012 * u, 14, 10), M.pita, b); for (const q of [-1, 1]) { const d = mesh(ell(0.022 * u, 0.0135 * u, 0.0075 * u, 18, 12), M.pita, b, V(q * 0.022 * u, 0.004 * u, 0)); d.rotation.z = q * 0.4; } };
+    [[0.012, -0.004, 0.027], [0.037, -0.03, 0.03], [0.052, -0.066, 0.029], [0.057, -0.103, 0.026], [0.053, -0.137, 0.022]].forEach(([x, y, q], i) => { const m = mesh(ell(q, q * 0.78, q * 0.92, 22, 16), M.hair, k, V(sd * x, y, 0)); m.rotation.z = sd * (i % 2 ? 0.55 : -0.35); }); mesh(taper([V(sd * 0.05, -0.152, 0), V(sd * 0.049, -0.178, 0.002), V(sd * 0.042, -0.205, 0.004)], (t) => 0.019 * Math.sin(Math.PI * (0.3 + 0.7 * t)) + 0.001, 16, 12), M.hair, k); pita(V(sd * 0.051, -0.155, 0.018), 1.05); return { k, sd }; });
+  return { set(P) { for (const { k, sd } of kepang) k.rotation.set(-0.7 * (P.pitch ?? 0) - 0.3 * (P.badan?.[0] ?? 0), 0, -0.7 * (P.roll ?? 0) - 0.1 * (P.wind ?? 0) + sd * 0.12 * Math.abs(P.yaw ?? 0)); g.rotation.z = 0.07 + 0.35 * (P.topi ?? 0); g.rotation.x = -0.1 + 0.25 * (P.topi ?? 0); j.rotation.set(-0.25 * (P.wind ?? 0), 0, -0.3 * (P.wind ?? 0)); } };
+}
+export const drummer = ({ kind, pal }) => { const K = rig({ S: BENTUK, kind, pal: warna(pal), pakai: { bahan, telapak, hias } }); K.root.name = 'drummer'; return K; };

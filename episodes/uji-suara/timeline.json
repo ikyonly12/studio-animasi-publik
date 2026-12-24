@@ -1,0 +1,1014 @@
+{
+ "skema": 1,
+ "episode": "uji-suara",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-02",
+ "revision": "r003",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 82,
+ "totalFrames": 175,
+ "totalSampel": 350000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 55,
+   "scene": "probe-01",
+   "stage": "scenes/probe-01/stage.js",
+   "varianBerkas": "styles/index.js",
+   "varian": "ekspresi",
+   "timpa": {
+    "urut": [
+     "netral",
+     "curiga"
+    ],
+    "ucapan": [
+     {
+      "baris": "l01",
+      "rig": "keeper",
+      "mulai": 10,
+      "fpsAdegan": 24,
+      "fps": 30,
+      "frames": 46,
+      "kunci": [
+       "w",
+       "up",
+       "dn",
+       "c",
+       "gigi",
+       "lidah"
+      ],
+      "nilai": [
+       [
+        0.0279,
+        0.00325,
+        0.00331,
+        -0.00012,
+        0.00224,
+        0.00383
+       ],
+       [
+        0.02772,
+        0.00321,
+        0.00349,
+        -0.00036,
+        0.00963,
+        0.0165
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.02982,
+        0.00783,
+        0.01778,
+        -0.00028,
+        0.24408,
+        0.41842
+       ],
+       [
+        0.03053,
+        0.00997,
+        0.0239,
+        -0.00009,
+        0.30482,
+        0.52255
+       ],
+       [
+        0.0304,
+        0.00949,
+        0.02223,
+        -0.00004,
+        0.28478,
+        0.48819
+       ],
+       [
+        0.02951,
+        0.00662,
+        0.01349,
+        -0.00009,
+        0.18629,
+        0.31935
+       ],
+       [
+        0.0284,
+        0.00397,
+        0.00595,
+        -0.00027,
+        0.07903,
+        0.13547
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.02962,
+        0.00739,
+        0.01651,
+        -0.00032,
+        0.22665,
+        0.38855
+       ],
+       [
+        0.03047,
+        0.00985,
+        0.02359,
+        -0.00011,
+        0.30057,
+        0.51527
+       ],
+       [
+        0.03048,
+        0.0097,
+        0.02293,
+        -0.00004,
+        0.29391,
+        0.50384
+       ],
+       [
+        0.0297,
+        0.00705,
+        0.01484,
+        -0.00007,
+        0.207,
+        0.35485
+       ],
+       [
+        0.02856,
+        0.00415,
+        0.00647,
+        -0.00023,
+        0.09229,
+        0.15821
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.02932,
+        0.00662,
+        0.01427,
+        -0.00039,
+        0.19981,
+        0.3427
+       ],
+       [
+        0.03034,
+        0.00952,
+        0.02259,
+        -0.00014,
+        0.28888,
+        0.49593
+       ],
+       [
+        0.03048,
+        0.00968,
+        0.02274,
+        -0.00004,
+        0.295,
+        0.50877
+       ],
+       [
+        0.02992,
+        0.00721,
+        0.01495,
+        -0.00001,
+        0.23163,
+        0.4097
+       ],
+       [
+        0.02948,
+        0.00482,
+        0.00767,
+        0,
+        0.1974,
+        0.38237
+       ],
+       [
+        0.03001,
+        0.00651,
+        0.01064,
+        0,
+        0.29009,
+        0.59564
+       ],
+       [
+        0.03066,
+        0.00806,
+        0.01474,
+        0,
+        0.37657,
+        0.76433
+       ],
+       [
+        0.03089,
+        0.00829,
+        0.01716,
+        0,
+        0.38129,
+        0.73094
+       ],
+       [
+        0.0309,
+        0.01005,
+        0.02333,
+        0,
+        0.35457,
+        0.63472
+       ],
+       [
+        0.03067,
+        0.01002,
+        0.0236,
+        0,
+        0.31888,
+        0.54784
+       ],
+       [
+        0.03003,
+        0.00765,
+        0.01632,
+        0,
+        0.25334,
+        0.41001
+       ],
+       [
+        0.02949,
+        0.00463,
+        0.00743,
+        0,
+        0.22821,
+        0.29838
+       ],
+       [
+        0.02993,
+        0.00544,
+        0.00854,
+        0,
+        0.354,
+        0.38652
+       ],
+       [
+        0.03061,
+        0.00673,
+        0.01204,
+        0,
+        0.4672,
+        0.52143
+       ],
+       [
+        0.03088,
+        0.00749,
+        0.01548,
+        0,
+        0.44487,
+        0.57421
+       ],
+       [
+        0.03089,
+        0.00971,
+        0.02257,
+        0,
+        0.37713,
+        0.57105
+       ],
+       [
+        0.03066,
+        0.00969,
+        0.02256,
+        0.00002,
+        0.32149,
+        0.50529
+       ],
+       [
+        0.0302,
+        0.00706,
+        0.01431,
+        0.00008,
+        0.26233,
+        0.33182
+       ],
+       [
+        0.03056,
+        0.00451,
+        0.00653,
+        0.00027,
+        0.30754,
+        0.13944
+       ],
+       [
+        0.03235,
+        0.00518,
+        0.00668,
+        0.00057,
+        0.52605,
+        0.07355
+       ],
+       [
+        0.0333,
+        0.00614,
+        0.00928,
+        0.00065,
+        0.63991,
+        0.1455
+       ],
+       [
+        0.03251,
+        0.00762,
+        0.01501,
+        0.0004,
+        0.53962,
+        0.33818
+       ],
+       [
+        0.03145,
+        0.00994,
+        0.02292,
+        0.00014,
+        0.40671,
+        0.49235
+       ],
+       [
+        0.03075,
+        0.00988,
+        0.02317,
+        0.00004,
+        0.32225,
+        0.4996
+       ],
+       [
+        0.02985,
+        0.0073,
+        0.01534,
+        0.00001,
+        0.21554,
+        0.35711
+       ],
+       [
+        0.02878,
+        0.00431,
+        0.00656,
+        0,
+        0.09105,
+        0.15325
+       ],
+       [
+        0.02822,
+        0.0036,
+        0.00424,
+        0,
+        0.02578,
+        0.04355
+       ],
+       [
+        0.02805,
+        0.00339,
+        0.00355,
+        0,
+        0.00621,
+        0.0105
+       ]
+      ]
+     }
+    ]
+   },
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "muka",
+    "pos": [
+     0.12,
+     1.5,
+     2.12
+    ],
+    "target": [
+     0,
+     1.4,
+     -0.35
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Penjaga berbicara sendiri lalu mendengar sesuatu.",
+   "motivasi": {
+    "because": "awal",
+    "action": "Ia berbicara sendiri karena mengira tidak ada orang",
+    "set": "Malam di dermaga yang sepi",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "keeper",
+     "why": "Muka penuh supaya gerak mulutnya bisa diperiksa"
+    },
+    "elements": {
+     "keeper": "pelaku: mengucapkan kalimat uji pertama"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "ekspresi",
+     "in": 0,
+     "out": 36
+    }
+   ],
+   "ekspresi": [
+    {
+     "nama": "netral",
+     "frame": 0
+    },
+    {
+     "nama": "curiga",
+     "frame": 24
+    }
+   ],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 55,
+   "inSampel": 0,
+   "outSampel": 110000
+  },
+  {
+   "id": "s020",
+   "in": 55,
+   "out": 127,
+   "scene": "probe-01",
+   "stage": "scenes/probe-01/stage.js",
+   "varianBerkas": "styles/index.js",
+   "varian": "malam",
+   "timpa": {
+    "ucapan": [
+     {
+      "baris": "l02",
+      "rig": "keeper",
+      "mulai": 24,
+      "fpsAdegan": 24,
+      "fps": 30,
+      "frames": 25,
+      "kunci": [
+       "w",
+       "up",
+       "dn",
+       "c",
+       "gigi",
+       "lidah"
+      ],
+      "nilai": [
+       [
+        0.02796,
+        0.00324,
+        0.00324,
+        -0.0001,
+        0.00383,
+        0.00224
+       ],
+       [
+        0.02799,
+        0.00314,
+        0.00317,
+        -0.00025,
+        0.0165,
+        0.00963
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.03679,
+        0.00538,
+        0.00665,
+        0.00251,
+        0.41838,
+        0.24407
+       ],
+       [
+        0.03923,
+        0.00648,
+        0.00823,
+        0.0034,
+        0.52239,
+        0.30478
+       ],
+       [
+        0.03851,
+        0.00628,
+        0.00786,
+        0.00321,
+        0.48751,
+        0.28461
+       ],
+       [
+        0.03471,
+        0.00485,
+        0.00569,
+        0.00202,
+        0.31637,
+        0.18554
+       ],
+       [
+        0.03012,
+        0.00349,
+        0.00374,
+        0.00052,
+        0.12258,
+        0.0758
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.01998,
+        0.00621,
+        0.00734,
+        -0.00095,
+        0.00181,
+        0.12998
+       ],
+       [
+        0.01761,
+        0.00814,
+        0.00985,
+        -0.00096,
+        0.00043,
+        0.17191
+       ],
+       [
+        0.01789,
+        0.00808,
+        0.00975,
+        -0.00088,
+        0.00017,
+        0.16817
+       ],
+       [
+        0.02086,
+        0.00613,
+        0.00713,
+        -0.00066,
+        0.00038,
+        0.11918
+       ],
+       [
+        0.02471,
+        0.00388,
+        0.00423,
+        -0.00048,
+        0.00155,
+        0.05661
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.027,
+        0.0025,
+        0.0025,
+        -0.001,
+        0,
+        0
+       ],
+       [
+        0.02473,
+        0.0068,
+        0.01082,
+        -0.00039,
+        0.05658,
+        0.2554
+       ],
+       [
+        0.02376,
+        0.00971,
+        0.01649,
+        -0.00014,
+        0.08193,
+        0.36885
+       ],
+       [
+        0.02386,
+        0.00983,
+        0.01658,
+        -0.00004,
+        0.082,
+        0.36904
+       ],
+       [
+        0.02515,
+        0.00718,
+        0.01115,
+        -0.00001,
+        0.05678,
+        0.25552
+       ],
+       [
+        0.02683,
+        0.00435,
+        0.00551,
+        0,
+        0.02343,
+        0.10542
+       ],
+       [
+        0.02767,
+        0.00361,
+        0.00393,
+        0,
+        0.00652,
+        0.02936
+       ],
+       [
+        0.02792,
+        0.00339,
+        0.00347,
+        0,
+        0.00156,
+        0.00703
+       ]
+      ]
+     }
+    ]
+   },
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "depan",
+    "pos": [
+     0.26,
+     1.8,
+     3.15
+    ],
+    "target": [
+     0.02,
+     1.35,
+     -0.1
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Isi kotak terbang sebelum ia selesai bicara.",
+   "motivasi": {
+    "because": "s010.curiga",
+    "action": "Ia membuka kotak sambil menyelesaikan kalimatnya",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak",
+     "why": "Kotak baru terlihat sesudah ia curiga"
+    },
+    "elements": {
+     "keeper": "pelaku: tangannya bekerja selagi berbicara",
+     "kotak": "pemicu: alasan ia curiga tadi",
+     "kertas": "petunjuk: membuktikan kotak itu ada isinya",
+     "meja": "tempat: menahan kotak supaya tangannya bebas",
+     "lentera": "petunjuk: menerangi bibir dan kotak sekaligus"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "keeper",
+    "kotak",
+    "kertas",
+    "meja",
+    "lentera"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "buka-kotak",
+     "in": 55,
+     "out": 127
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [
+    {
+     "ke": "kotak",
+     "frame": 55
+    },
+    {
+     "ke": "kertas",
+     "frame": 80
+    },
+    {
+     "ke": "kotak",
+     "frame": 105
+    },
+    {
+     "ke": "kertas",
+     "frame": 117
+    }
+   ],
+   "titik": {
+    "tutup-gerak": 58,
+    "tutup-terbuka": 75,
+    "kertas-getar": 68,
+    "kertas-terbang": 73,
+    "lihat-kertas": 80,
+    "tangan-naik": 85,
+    "lirik-kotak": 105,
+    "lihat-lagi": 117
+   },
+   "pegang": [
+    {
+     "benda": "tutup-kotak",
+     "oleh": "keeper.kanan",
+     "in": 55,
+     "out": 127
+    }
+   ],
+   "kontak": [],
+   "frames": 72,
+   "inSampel": 110000,
+   "outSampel": 254000
+  },
+  {
+   "id": "s030",
+   "in": 127,
+   "out": 175,
+   "scene": "probe-01",
+   "stage": "scenes/probe-01/stage.js",
+   "varianBerkas": "styles/index.js",
+   "varian": "ekspresi",
+   "timpa": {
+    "urut": [
+     "netral",
+     "lega"
+    ]
+   },
+   "frameLokal": 0,
+   "set": "dermaga-malam",
+   "camera": {
+    "id": "muka",
+    "pos": [
+     0.12,
+     1.5,
+     2.12
+    ],
+    "target": [
+     0,
+     1.4,
+     -0.35
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Ia tahu tidak ada bahaya dan lega.",
+   "motivasi": {
+    "because": "s020.kertas-terbang",
+    "action": "Ia menenangkan diri setelah kertas lewat",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keeper",
+     "why": "Kembali ke muka untuk melihat akibat kertas tadi"
+    },
+    "elements": {
+     "keeper": "pelaku: berhenti berbicara dan lega"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "keeper"
+   ],
+   "samples": 20,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "ekspresi",
+     "in": 127,
+     "out": 163
+    }
+   ],
+   "ekspresi": [
+    {
+     "nama": "netral",
+     "frame": 127
+    },
+    {
+     "nama": "lega",
+     "frame": 151
+    }
+   ],
+   "tatapan": [],
+   "titik": {},
+   "pegang": [],
+   "kontak": [],
+   "frames": 48,
+   "inSampel": 254000,
+   "outSampel": 350000
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "penjaga",
+   "diLuar": false,
+   "text": "ma ba pa la na sa",
+   "stress": [],
+   "shot": "s010",
+   "in": 10,
+   "out": 47,
+   "inSampel": 20000,
+   "outSampel": 92295,
+   "gainDb": 0,
+   "pan": 0,
+   "take": {
+    "berkas": "audio/selected/l01.wav",
+    "sha256": "e3c2896145fa176886ce5a12ffada8f69a5762db832ca97f86200ed60d9280fe",
+    "laju": 48000,
+    "sumber": "wav",
+    "jejakMulut": "audio/selected/l01.json"
+   }
+  },
+  {
+   "id": "l02",
+   "speaker": "penjaga",
+   "diLuar": false,
+   "text": "bi pu mo",
+   "stress": [],
+   "shot": "s020",
+   "in": 79,
+   "out": 99,
+   "inSampel": 158000,
+   "outSampel": 196572,
+   "gainDb": 0,
+   "pan": -0.001,
+   "take": {
+    "berkas": "audio/selected/l02.wav",
+    "sha256": "bcaa095e09e3f1e81d9fc668d0e65cefd36b98a7057200036d203153ed9c0054",
+    "laju": 48000,
+    "sumber": "wav",
+    "jejakMulut": "audio/selected/l02.json"
+   }
+  }
+ ],
+ "teks": [
+  {
+   "in": 10,
+   "out": 47,
+   "text": "ma ba pa la na sa",
+   "baris": "l01",
+   "suara": "tokoh"
+  },
+  {
+   "in": 79,
+   "out": 99,
+   "text": "bi pu mo",
+   "baris": "l02",
+   "suara": "tokoh"
+  }
+ ],
+ "teksY": 0.7,
+ "cues": [
+  {
+   "id": "s020-kotak-buka-0",
+   "shot": "s020",
+   "sound": "kotak-buka",
+   "stem": "foley",
+   "atSampel": 154000,
+   "frame": 77,
+   "pan": -0.205,
+   "gainDb": 0,
+   "seed": 182,
+   "acuan": "l02.start"
+  },
+  {
+   "id": "s030-denting-0",
+   "shot": "s030",
+   "sound": "denting",
+   "stem": "efek",
+   "atSampel": 302000,
+   "frame": 151,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 282,
+   "acuan": "ekspresi.lega"
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air",
+   "stem": "ambience",
+   "inSampel": 0,
+   "outSampel": 350000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-teduh",
+   "stem": "musik",
+   "inSampel": 0,
+   "outSampel": 350000,
+   "gainDb": 0,
+   "pan": 0,
+   "seed": 82
+  }
+ ],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ },
+ "peringatan": [],
+ "sumber": "59bedad4ae4aaf3f14adcaf511a6c1b297a0c5186883d6dfcdad01035cf85562"
+}

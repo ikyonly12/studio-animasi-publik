@@ -1,0 +1,54 @@
+{
+ "light": {
+  "sun": [
+   -3.4,
+   2.5,
+   1.5
+  ],
+  "key": "#ffd9ae",
+  "keyI": 7.4,
+  "keyR": 0.8,
+  "zenith": "#2f7fc4",
+  "horizon": "#ffb886",
+  "glow": "#ff8f5a",
+  "glowDir": [
+   -0.18,
+   0.08,
+   -1
+  ],
+  "env": 0.4,
+  "fog": "#f0b9a0",
+  "fogD": 0.016,
+  "domeI": 1.0,
+  "domeLow": "#c9a6a0",
+  "domeHigh": "#8db4ee",
+  "domeWarm": "#ffc98f",
+  "rim": "#ffc27a",
+  "rimI": 1.5,
+  "rimDir": [
+   2.4,
+   2.2,
+   -4
+  ],
+  "bounce": "#8a6248",
+  "bounceI": 0.45
+ },
+ "grade": {
+  "exposure": 0.9,
+  "bloom": 0.28,
+  "bloomAt": 1.1,
+  "sat": 1.1,
+  "vignette": 0.55,
+  "grain": 0.02,
+  "shadow": [
+   0.93,
+   0.98,
+   1.12
+  ],
+  "light": [
+   1.0,
+   1,
+   0.99
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "style": "style-02",
+ "status": "eksperimen",
+ "seed": 82,
+ "pal": {
+  "bare": "#c99258",
+  "skin": "#b97f55",
+  "skinDark": "#7d4a2a",
+  "shirt": "#1f3a66",
+  "stripeA": "#efd9a6",
+  "stripeB": "#d9822b",
+  "cloth": "#dd9426",
+  "clothA": "#7c2d1c",
+  "clothB": "#f3dfae",
+  "thread": "#f6e7c4",
+  "hair": "#cfc9bb",
+  "iris": "#7a4a1e",
+  "plank": "#77685a",
+  "post": "#4d3c35",
+  "thatch": "#4b392c",
+  "table": "#5d4636",
+  "trim": "#f0e2c0",
+  "roof": "#585062",
+  "houses": [
+   "#dd9a86",
+   "#7fb9a6",
+   "#e3c06c",
+   "#93a9d0"
+  ],
+  "boat": [
+   "#c8502f",
+   "#2f7f86"
+  ],
+  "leaf": "#4c7a3c",
+  "hill": "#6d86b8",
+  "water": "#2f8f92",
+  "deep": "#123f44",
+  "box": "#a8352a",
+  "boxIn": "#e8c98a"
+ },
+ "nama": "Lempung",
+ "berubah": "bentuk (dan bahan mengikuti bentuk); cahaya sama dengan A",
+ "shape": "labu",
+ "kind": "lempung",
+ "light": {
+  "sun": [
+   -3.4,
+   2.5,
+   1.5
+  ],
+  "key": "#ffd9ae",
+  "keyI": 7.4,
+  "keyR": 0.8,
+  "zenith": "#2f7fc4",
+  "horizon": "#ffb886",
+  "glow": "#ff8f5a",
+  "glowDir": [
+   -0.18,
+   0.08,
+   -1
+  ],
+  "env": 0.4,
+  "fog": "#f0b9a0",
+  "fogD": 0.016,
+  "domeI": 1.0,
+  "domeLow": "#c9a6a0",
+  "domeHigh": "#8db4ee",
+  "domeWarm": "#ffc98f",
+  "rim": "#ffc27a",
+  "rimI": 1.5,
+  "rimDir": [
+   2.4,
+   2.2,
+   -4
+  ],
+  "bounce": "#8a6248",
+  "bounceI": 0.45
+ },
+ "grade": {
+  "exposure": 0.9,
+  "bloom": 0.28,
+  "bloomAt": 1.1,
+  "sat": 1.1,
+  "vignette": 0.55,
+  "grain": 0.02,
+  "shadow": [
+   0.93,
+   0.98,
+   1.12
+  ],
+  "light": [
+   1.0,
+   1,
+   0.99
+  ]
+ }
+}

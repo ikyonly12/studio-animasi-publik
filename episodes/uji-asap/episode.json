@@ -1,0 +1,83 @@
+{
+ "episode": "uji-asap",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-02",
+ "revision": "r003",
+ "fps": 24,
+ "size": [
+  360,
+  640
+ ],
+ "seed": 5,
+ "cast": [
+  {
+   "id": "kakek",
+   "rig": "keeper"
+  },
+  {
+   "id": "anak",
+   "rig": "pengantar"
+  }
+ ],
+ "lines": [],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "probe-04-kampung",
+   "set": "kampung-malam-hujan",
+   "camera": "mata",
+   "motion": [
+    "diam"
+   ],
+   "durationFrames": 24,
+   "samples": 4,
+   "intent": "Uji murah jalur render: kampung dan hujan.",
+   "motivation": {
+    "because": "awal",
+    "action": "Kakek diam menunggu hujan reda",
+    "set": "Hujan malam menahan semua orang di rumah",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "keeper",
+     "why": "Setinggi mata supaya hujan dan rumah terbaca bersama"
+    },
+    "elements": {
+     "keeper": "pelaku: menunggu seseorang datang"
+    }
+   }
+  },
+  {
+   "id": "s020",
+   "scene": "probe-03-dua-tokoh",
+   "set": "dermaga-malam",
+   "camera": "muka-anak",
+   "motion": [
+    "ekspresi"
+   ],
+   "expressions": [
+    "kaget"
+   ],
+   "durationFrames": 12,
+   "samples": 4,
+   "intent": "Uji murah jalur render: potongan ke adegan lain.",
+   "motivation": {
+    "because": "s010",
+    "action": "Anak itu kaget melihat ada yang menunggunya",
+    "set": "Dermaga kering di seberang, tempat anak itu tiba",
+    "camera": {
+     "reason": "reaksi",
+     "on": "pengantar",
+     "why": "Dekat karena hanya mukanya yang berubah"
+    },
+    "elements": {
+     "pengantar": "pelaku: baru sadar ia ditunggu"
+    }
+   }
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "riak-air"
+  }
+ ]
+}

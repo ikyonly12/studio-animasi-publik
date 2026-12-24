@@ -1,0 +1,795 @@
+{
+ "episode": "wind-the-sun",
+ "label": "WIND THE SUN",
+ "style": "style-02",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 82,
+ "samples": 20,
+ "cast": [
+  {
+   "id": "murid",
+   "rig": "murid"
+  },
+  {
+   "id": "guru",
+   "rig": "guru"
+  }
+ ],
+ "lines": [],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "menara-matahari",
+   "set": "menara-luar",
+   "camera": "macet",
+   "motion": [
+    "macet"
+   ],
+   "durationFrames": 77,
+   "intent": "Matahari ternyata mesin kayu, dan pagi ini mesin itu macet setengah jalan.",
+   "events": [
+    {
+     "at": "macet.kontak",
+     "sound": "derak-gigi",
+     "gainDb": 3
+    },
+    {
+     "at": "macet.macet",
+     "sound": "macet",
+     "gainDb": 2
+    },
+    {
+     "at": "macet.merosot",
+     "sound": "kayu-derit",
+     "offsetFrames": 2
+    }
+   ],
+   "motivation": {
+    "because": "awal",
+    "action": "Murid bersorak menyambut matahari yang memang ditunggunya tiap pagi",
+    "set": "Menara di atas awan adalah tempat matahari ditarik naik",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "matahari",
+     "why": "Penonton melihat ukuran masalahnya dibanding satu anak kecil di balkon"
+    },
+    "elements": {
+     "murid": "pelaku: satu-satunya orang yang sedang berjaga",
+     "matahari": "tanam: mukanya tertidur dan akan terbuka saat ia benar-benar terbit",
+     "menara": "tempat: rel dan bangunannya menjelaskan matahari ini digerakkan mesin",
+     "kota": "taruhan: semua rumah di bawah hidup dari cahayanya"
+    }
+   }
+  },
+  {
+   "id": "s020",
+   "scene": "menara-matahari",
+   "set": "menara-galeri",
+   "camera": "murid",
+   "motion": [
+    "murid"
+   ],
+   "durationFrames": 53,
+   "intent": "Harapan di muka murid berubah menjadi takut karena ia yang harus membereskannya.",
+   "events": [
+    {
+     "at": "shot.start",
+     "sound": "kayu-derit",
+     "gainDb": -5,
+     "offsetFrames": 16
+    },
+    {
+     "at": "shot.start",
+     "sound": "embun-beku",
+     "gainDb": -2,
+     "offsetFrames": 40
+    }
+   ],
+   "motivation": {
+    "because": "s010.macet",
+    "action": "Murid menarik tangannya dari pagar begitu cahaya di mukanya meredup",
+    "set": "Balkon ini tempat jaga murid, menghadap langsung ke matahari",
+    "camera": {
+     "reason": "reaksi",
+     "on": "murid",
+     "why": "Arti matahari yang macet terbaca di mukanya, bukan dari tulisan",
+     "move": "Mendekat pelan bersama napasnya yang tertahan"
+    },
+    "elements": {
+     "murid": "pelaku: mukanya berubah dari senang ke takut",
+     "menara": "tempat: pagar yang tadi ia pegang dengan yakin kini dilepasnya"
+    }
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "menara-matahari",
+   "set": "menara-kota",
+   "camera": "kota",
+   "motion": [
+    "kota"
+   ],
+   "durationFrames": 63,
+   "intent": "Tanpa matahari kota membeku dan jendelanya padam satu per satu.",
+   "events": [
+    {
+     "at": "kota.padam1",
+     "sound": "lampu-padam",
+     "gainDb": -7
+    },
+    {
+     "at": "kota.padam2",
+     "sound": "lampu-padam",
+     "gainDb": -6
+    },
+    {
+     "at": "kota.padam3",
+     "sound": "lampu-padam",
+     "gainDb": -7
+    },
+    {
+     "at": "kota.padam4",
+     "sound": "lampu-padam",
+     "gainDb": -6
+    },
+    {
+     "at": "kota.padam5",
+     "sound": "lampu-padam",
+     "gainDb": -5
+    },
+    {
+     "at": "kota.padam3",
+     "sound": "embun-beku"
+    }
+   ],
+   "motivation": {
+    "because": "s010.macet",
+    "action": "Embun beku merambat karena panas pagi tidak pernah datang",
+    "set": "Kota di bawah menara menanggung akibatnya lebih dulu",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kota",
+     "why": "Penonton melihat siapa yang rugi bila anak ini gagal",
+     "move": "Turun menyusur atap searah rambatan embun"
+    },
+    "elements": {
+     "kota": "taruhan: tiap jendela padam berarti satu keluarga kedinginan"
+    }
+   }
+  },
+  {
+   "id": "s040",
+   "scene": "menara-matahari",
+   "set": "menara-roda",
+   "camera": "gantungan",
+   "motion": [
+    "gantungan"
+   ],
+   "durationFrames": 72,
+   "intent": "Kunci pemutar matahari hilang; yang tersisa hanya bekas bentuknya.",
+   "events": [
+    {
+     "at": "gantungan.kontak",
+     "sound": "bakiak",
+     "gainDb": -2
+    },
+    {
+     "at": "gantungan.raih",
+     "sound": "lampu-padam",
+     "gainDb": -13
+    },
+    {
+     "at": "gantungan.tepuk",
+     "sound": "bakiak",
+     "gainDb": -4
+    }
+   ],
+   "motivation": {
+    "because": "s030.padam5",
+    "action": "Murid berlari mengambil kunci karena begitulah matahari diputar",
+    "set": "Ruang mesin menyimpan kunci di papan gantungan",
+    "camera": {
+     "reason": "ungkap",
+     "on": "gantungan",
+     "why": "Bekas bentuk kunci di papan menjawab apa yang dicari dan memberi tahu bahwa itu tidak ada",
+     "move": "Bergeser dari papan ke muka murid saat tangannya kosong"
+    },
+    "elements": {
+     "murid": "pelaku: meraih benda yang selalu ada di sana",
+     "gantungan": "petunjuk: siluet kunci menunjukkan bentuk benda yang hilang",
+     "menara": "tempat: ruang mesin tepat di belakang balkon"
+    }
+   }
+  },
+  {
+   "id": "s050",
+   "scene": "menara-matahari",
+   "set": "menara-roda",
+   "camera": "putar",
+   "motion": [
+    "putar"
+   ],
+   "durationFrames": 89,
+   "intent": "Memutar roda dengan tangan mustahil; roda membalas dan melempar murid.",
+   "events": [
+    {
+     "at": "putar.tarik1",
+     "sound": "kayu-derit"
+    },
+    {
+     "at": "putar.tarik2",
+     "sound": "kayu-derit",
+     "gainDb": 2
+    },
+    {
+     "at": "putar.tarik3",
+     "sound": "kayu-derit",
+     "gainDb": 4
+    },
+    {
+     "at": "putar.tarik1",
+     "sound": "derak-gigi",
+     "gainDb": -1,
+     "offsetFrames": 5
+    },
+    {
+     "at": "putar.tarik2",
+     "sound": "derak-gigi",
+     "offsetFrames": 7
+    },
+    {
+     "at": "putar.lepas",
+     "sound": "roda-balik"
+    },
+    {
+     "at": "putar.jatuh",
+     "sound": "bruk"
+    }
+   ],
+   "motivation": {
+    "because": "s040.tepuk",
+    "action": "Tanpa kunci murid mencoba menarik rodanya dengan badan sendiri",
+    "camera": {
+     "reason": "tekan",
+     "on": "murid",
+     "why": "Roda besar di depan membuat tubuh murid tampak kalah tenaga, lalu kamera menoleh ke arah ia terlempar",
+     "cover": "Roda menutup sebagian muka karena ia bersembunyi di balik beratnya"
+    },
+    "elements": {
+     "murid": "pelaku: mengerahkan seluruh berat badannya",
+     "roda": "lawan: bergerak sedikit lalu berbalik lebih kuat",
+     "menara": "tempat: lantai kosong tempat ia akan jatuh"
+    }
+   }
+  },
+  {
+   "id": "s060",
+   "scene": "menara-matahari",
+   "set": "menara-roda",
+   "camera": "jejak",
+   "motion": [
+    "jejak"
+   ],
+   "durationFrames": 68,
+   "intent": "Ada jejak sepatu berembun dari papan kunci menuju tangga loteng.",
+   "events": [
+    {
+     "at": "jejak.lihat",
+     "sound": "denting",
+     "gainDb": -7
+    },
+    {
+     "at": "jejak.atas",
+     "sound": "derak-gigi",
+     "gainDb": -7
+    },
+    {
+     "at": "jejak.atas",
+     "sound": "derak-gigi",
+     "gainDb": -6,
+     "offsetFrames": 10
+    },
+    {
+     "at": "jejak.atas",
+     "sound": "kayu-derit",
+     "gainDb": -8,
+     "offsetFrames": 4
+    }
+   ],
+   "motivation": {
+    "because": "s050.jatuh",
+    "action": "Jatuh ke lantai membuat matanya sejajar dengan jejak itu",
+    "camera": {
+     "reason": "ungkap",
+     "on": "jejak",
+     "why": "Dari tinggi mata murid jejaknya baru terlihat jelas",
+     "move": "Bergeser sedikit searah jejak menuju tangga"
+    },
+    "elements": {
+     "murid": "pelaku: rasa sakitnya berganti menjadi curiga",
+     "jejak": "petunjuk: ada orang yang membawa kunci itu ke atas",
+     "menara": "tempat: cahaya hangat jatuh dari lubang tangga loteng"
+    }
+   }
+  },
+  {
+   "id": "s070",
+   "scene": "menara-matahari",
+   "set": "menara-loteng",
+   "camera": "loteng",
+   "motion": [
+    "loteng"
+   ],
+   "durationFrames": 72,
+   "intent": "Kunci matahari menancap di punggung gurunya, dan ikut berputar.",
+   "events": [
+    {
+     "at": "loteng.kontak",
+     "sound": "bakiak",
+     "gainDb": -7
+    },
+    {
+     "at": "loteng.lihat",
+     "sound": "denting",
+     "gainDb": -3
+    }
+   ],
+   "motivation": {
+    "because": "s060.atas",
+    "action": "Murid mengikuti jejak ke atas sambil membawa lentera",
+    "set": "Loteng jam adalah tempat gurunya bekerja diam-diam",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kunci",
+     "why": "Kamera berada di balik bahu guru sehingga kunci dan muka murid terlihat bersama",
+     "move": "Maju sampai kuncinya memisahkan guru dan murid"
+    },
+    "elements": {
+     "murid": "pelaku: lega menemukan gurunya lalu terkejut",
+     "guru": "taruhan: orang yang ia sayangi ternyata mainan putar",
+     "kunci": "tanam: benda yang dicari menjadi nyawa orang lain",
+     "lentera": "pemicu: cahayanya membuat kunci terlihat dalam gelap"
+    }
+   }
+  },
+  {
+   "id": "s080",
+   "scene": "menara-matahari",
+   "set": "menara-loteng",
+   "camera": "jari",
+   "motion": [
+    "jari"
+   ],
+   "durationFrames": 68,
+   "intent": "Jari guru bergerak hanya selama cahaya menyentuhnya.",
+   "events": [
+    {
+     "at": "jari.gerak1",
+     "sound": "jari-kayu",
+     "gainDb": -8
+    },
+    {
+     "at": "jari.gerak2",
+     "sound": "jari-kayu",
+     "gainDb": -8
+    },
+    {
+     "at": "jari.gelap",
+     "sound": "pegas-habis",
+     "gainDb": -7
+    },
+    {
+     "at": "jari.cahaya",
+     "sound": "sinar-hangat",
+     "gainDb": -3,
+     "offsetFrames": -8
+    }
+   ],
+   "motivation": {
+    "because": "s070.lihat",
+    "action": "Murid mendekatkan lentera untuk memastikan apa yang ia lihat",
+    "camera": {
+     "reason": "detail",
+     "on": "guru",
+     "why": "Hanya tangan yang terlihat supaya hubungan cahaya dan gerak tidak terlewat"
+    },
+    "elements": {
+     "guru": "tanam: jarinya hidup oleh cahaya, bukan oleh kunci",
+     "lentera": "pemicu: datang lalu menjauh, dan jarinya mengikuti"
+    }
+   }
+  },
+  {
+   "id": "s090",
+   "scene": "menara-matahari",
+   "set": "menara-loteng",
+   "camera": "pilih",
+   "motion": [
+    "pilih"
+   ],
+   "durationFrames": 72,
+   "intent": "Mengambil kunci berarti menghentikan gurunya, padahal matahari di jendela tetap macet.",
+   "events": [
+    {
+     "at": "pilih.sentuh",
+     "sound": "cabut-kunci",
+     "gainDb": -9
+    },
+    {
+     "at": "pilih.sentuh",
+     "sound": "pegas-habis",
+     "gainDb": -5,
+     "offsetFrames": 1
+    },
+    {
+     "at": "pilih.kontak",
+     "sound": "derak-gigi",
+     "gainDb": -10
+    },
+    {
+     "at": "pilih.jendela",
+     "sound": "kayu-derit",
+     "gainDb": -9
+    }
+   ],
+   "motivation": {
+    "because": "s080.gerak2",
+    "action": "Murid menyentuh kunci, gurunya tersendat, lalu ia tidak tega",
+    "camera": {
+     "reason": "tekan",
+     "on": "murid",
+     "why": "Dari samping terlihat murid terjepit di antara kunci guru dan matahari di jendela",
+     "move": "Merapat supaya jarak antara tangan dan kunci terasa"
+    },
+    "elements": {
+     "murid": "pelaku: menarik tangannya kembali",
+     "guru": "taruhan: badannya langsung melemah saat kunci tersentuh",
+     "kunci": "lawan: menolong kota berarti melukai guru"
+    }
+   }
+  },
+  {
+   "id": "s100",
+   "scene": "menara-matahari",
+   "set": "menara-loteng",
+   "camera": "cabut",
+   "motion": [
+    "cabut"
+   ],
+   "durationFrames": 104,
+   "intent": "Guru yang memilih: ia mencabut kuncinya sendiri dan memberikannya.",
+   "events": [
+    {
+     "at": "cabut.kontak",
+     "sound": "derak-gigi",
+     "gainDb": -8
+    },
+    {
+     "at": "cabut.cabut",
+     "sound": "cabut-kunci",
+     "gainDb": 2
+    },
+    {
+     "at": "cabut.terima",
+     "sound": "bakiak",
+     "gainDb": -9
+    },
+    {
+     "at": "cabut.beku",
+     "sound": "pegas-habis",
+     "gainDb": 1
+    }
+   ],
+   "motivation": {
+    "because": "s090.jendela",
+    "action": "Guru melihat murid menangisi matahari lalu mengambil keputusan untuknya",
+    "camera": {
+     "reason": "ikuti",
+     "on": "guru",
+     "why": "Kita ikut berputar bersama kunci dari punggung ke tangan murid",
+     "move": "Mengitari guru mengikuti kunci yang berpindah"
+    },
+    "elements": {
+     "murid": "taruhan: harus menerima hadiah yang tidak ia minta",
+     "guru": "pelaku: tersenyum selagi tenaganya habis",
+     "kunci": "pemicu: berpindah tangan dan membawa hidup guru bersamanya"
+    }
+   }
+  },
+  {
+   "id": "s110",
+   "scene": "menara-matahari",
+   "set": "menara-roda",
+   "camera": "pasang",
+   "motion": [
+    "pasang"
+   ],
+   "durationFrames": 68,
+   "intent": "Dengan kunci itu mesinnya akhirnya mau berputar.",
+   "events": [
+    {
+     "at": "pasang.masuk",
+     "sound": "cabut-kunci",
+     "gainDb": -3,
+     "offsetFrames": -5
+    },
+    {
+     "at": "pasang.putar1",
+     "sound": "putar-kunci"
+    },
+    {
+     "at": "pasang.putar2",
+     "sound": "putar-kunci",
+     "gainDb": 1
+    },
+    {
+     "at": "pasang.putar3",
+     "sound": "putar-kunci",
+     "gainDb": 2
+    }
+   ],
+   "motivation": {
+    "because": "s100.beku",
+    "action": "Murid memutar kunci supaya pemberian gurunya tidak sia-sia",
+    "set": "Kembali ke ruang mesin, kali ini dengan kuncinya",
+    "camera": {
+     "reason": "reaksi",
+     "on": "murid",
+     "why": "Cahaya yang naik di mukanya memberi tahu mesinnya bekerja sebelum matahari terlihat",
+     "move": "Mendekat mengikuti kunci yang masuk ke poros",
+     "cover": "Topinya menutup muka sebentar karena ia menunduk memasang kunci"
+    },
+    "elements": {
+     "murid": "pelaku: sedih, lalu berani berharap",
+     "kunci": "bayar: akhirnya masuk ke lubang yang benar",
+     "roda": "lawan: yang tadi melemparnya kini menurut"
+    }
+   }
+  },
+  {
+   "id": "s120",
+   "scene": "menara-matahari",
+   "set": "menara-fajar",
+   "camera": "terbit",
+   "motion": [
+    "terbit"
+   ],
+   "durationFrames": 89,
+   "intent": "Matahari terangkat penuh, membuka mata, dan kota mencair.",
+   "events": [
+    {
+     "at": "terbit.kontak",
+     "sound": "derak-gigi"
+    },
+    {
+     "at": "terbit.naik",
+     "sound": "kayu-derit"
+    },
+    {
+     "at": "terbit.buka",
+     "sound": "matahari-bangun",
+     "gainDb": 2
+    }
+   ],
+   "motivation": {
+    "because": "s110.putar3",
+    "action": "Murid berhenti memutar karena mataharinya sudah naik sendiri",
+    "set": "Dari dalam ruang mesin langit fajar terbuka lebar",
+    "camera": {
+     "reason": "lega",
+     "on": "matahari",
+     "why": "Kamera ikut mendongak sehingga penonton merasakan naiknya matahari",
+     "move": "Mendongak bersama matahari sampai mukanya terbuka"
+    },
+    "elements": {
+     "murid": "petunjuk: punggung kecilnya menunjukkan besarnya matahari",
+     "matahari": "bayar: muka yang tertidur di awal kini membuka mata",
+     "kota": "taruhan: embunnya hilang dan jendelanya menyala lagi"
+    }
+   }
+  },
+  {
+   "id": "s130",
+   "scene": "menara-matahari",
+   "set": "menara-loteng",
+   "camera": "bangun",
+   "motion": [
+    "bangun"
+   ],
+   "durationFrames": 106,
+   "intent": "Cahaya matahari sendiri yang menghidupkan guru lagi, tanpa kunci.",
+   "events": [
+    {
+     "at": "bangun.sinar",
+     "sound": "sinar-hangat",
+     "gainDb": -5
+    },
+    {
+     "at": "bangun.jari1",
+     "sound": "jari-kayu",
+     "gainDb": -5
+    },
+    {
+     "at": "bangun.jari2",
+     "sound": "jari-kayu",
+     "gainDb": -4
+    },
+    {
+     "at": "bangun.jari2",
+     "sound": "jari-kayu",
+     "gainDb": -6,
+     "offsetFrames": 10
+    },
+    {
+     "at": "bangun.mata",
+     "sound": "denting"
+    }
+   ],
+   "motivation": {
+    "because": "s120.buka",
+    "action": "Jari guru bergerak begitu sinar menyentuh tangannya",
+    "set": "Loteng yang tadi gelap kini punya jendela menghadap fajar",
+    "camera": {
+     "reason": "detail",
+     "on": "guru",
+     "why": "Kita menunggu di dekat tangan dan muka yang membeku sampai ada yang bergerak",
+     "move": "Masuk ke tangan yang pernah bergerak oleh lentera, lalu naik ke mata ketika ia terbangun",
+     "cover": "Kelopaknya tertutup karena pegasnya habis",
+     "dark": "Muka gelap sampai sinar matahari masuk"
+    },
+    "elements": {
+     "guru": "bayar: jarinya bergerak karena cahaya seperti saat lentera mendekat",
+     "loteng": "tempat: jam yang diam dan jendela bundar tempat sinar masuk"
+    }
+   }
+  },
+  {
+   "id": "s140",
+   "scene": "menara-matahari",
+   "set": "menara-pagi",
+   "camera": "berdua",
+   "motion": [
+    "berdua"
+   ],
+   "durationFrames": 65,
+   "intent": "Sekarang mereka memutar matahari bersama.",
+   "events": [
+    {
+     "at": "berdua.putar1",
+     "sound": "putar-kunci",
+     "gainDb": -1
+    },
+    {
+     "at": "berdua.putar2",
+     "sound": "putar-kunci"
+    },
+    {
+     "at": "berdua.putar3",
+     "sound": "putar-kunci",
+     "gainDb": 1
+    }
+   ],
+   "motivation": {
+    "because": "s130.mata",
+    "action": "Guru tidak lagi butuh kunci itu, jadi ia menemani muridnya memutar",
+    "set": "Pagi yang terang di ruang mesin yang sama",
+    "camera": {
+     "reason": "lega",
+     "on": "murid",
+     "why": "Dari depan roda terlihat dua muka dan dua tangan di satu kunci",
+     "move": "Bergeser kecil mengikuti ayunan mereka",
+     "cover": "Mereka saling menoleh sehingga muka sesekali menyamping"
+    },
+    "elements": {
+     "murid": "pelaku: tertawa karena tidak sendirian lagi",
+     "guru": "pelaku: memutar tanpa kunci di punggungnya",
+     "kunci": "petunjuk: satu kunci kini dipegang dua orang",
+     "roda": "petunjuk: berputar ringan tanpa perlawanan"
+    }
+   }
+  },
+  {
+   "id": "s150",
+   "scene": "menara-matahari",
+   "set": "menara-luar",
+   "camera": "ulang",
+   "motion": [
+    "ulang"
+   ],
+   "durationFrames": 58,
+   "intent": "Fajar berikutnya mereka menunggu bersama, dan matahari mulai berderak lagi.",
+   "events": [
+    {
+     "at": "ulang.kontak",
+     "sound": "derak-gigi",
+     "gainDb": 2
+    }
+   ],
+   "motivation": {
+    "because": "s140.putar3",
+    "action": "Keduanya berjaga di balkon karena matahari harus diputar tiap pagi",
+    "set": "Balkon yang sama sebelum fajar, kini berisi dua orang",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "matahari",
+     "why": "Gambar pertama terulang supaya bedanya terlihat: ada guru di sampingnya"
+    },
+    "elements": {
+     "murid": "pelaku: bersiap menyambut matahari lagi",
+     "guru": "petunjuk: kehadirannya membedakan pagi ini dari pagi pertama",
+     "matahari": "pemicu: deraknya memulai cerita dari depan",
+     "menara": "tempat: menara yang sama menutup lingkaran cerita"
+    }
+   }
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "angin",
+   "fromShot": "s010",
+   "toShot": "s060"
+  },
+  {
+   "sound": "mesin-menara",
+   "fromShot": "s010",
+   "toShot": "s010",
+   "gainDb": -6
+  },
+  {
+   "sound": "detak-loteng",
+   "fromShot": "s060",
+   "toShot": "s100",
+   "gainDb": 11
+  },
+  {
+   "sound": "mesin-menara",
+   "fromShot": "s110",
+   "toShot": "s120"
+  },
+  {
+   "sound": "angin",
+   "fromShot": "s130",
+   "toShot": "s130",
+   "gainDb": -6
+  },
+  {
+   "sound": "mesin-menara",
+   "fromShot": "s140",
+   "toShot": "s140",
+   "gainDb": -4
+  },
+  {
+   "sound": "angin",
+   "fromShot": "s150",
+   "toShot": "s150"
+  }
+ ],
+ "music": [
+  {
+   "sound": "musik-genting",
+   "fromShot": "s010",
+   "toShot": "s070"
+  },
+  {
+   "sound": "musik-habis",
+   "fromShot": "s090",
+   "toShot": "s100"
+  },
+  {
+   "sound": "musik-fajar",
+   "fromShot": "s110",
+   "toShot": "s120",
+   "gainDb": 3
+  },
+  {
+   "sound": "musik-penuh",
+   "fromShot": "s140",
+   "toShot": "s150"
+  }
+ ]
+}

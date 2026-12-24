@@ -1,0 +1,560 @@
+{
+ "episode": "pulang",
+ "label": "PULANG",
+ "style": "style-02",
+ "revision": "r002",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 82,
+ "samples": 20,
+ "cast": [
+  {
+   "id": "kakek",
+   "rig": "keeper"
+  },
+  {
+   "id": "cucu",
+   "rig": "pengantar"
+  }
+ ],
+ "lines": [],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "laut-badai",
+   "set": "laut-badai",
+   "camera": "luas",
+   "motion": [
+    "luas"
+   ],
+   "durationFrames": 84,
+   "intent": "Perahu kecil di hadapan dinding ombak; hanya satu lentera yang hangat.",
+   "events": [
+    {
+     "at": "luas.kilat1",
+     "sound": "guntur",
+     "gainDb": 0,
+     "offsetFrames": 5
+    },
+    {
+     "at": "luas.haluan2",
+     "sound": "hantam-air",
+     "gainDb": -9
+    },
+    {
+     "at": "luas.kontak",
+     "sound": "dayung",
+     "gainDb": -9
+    }
+   ],
+   "samples": 16,
+   "motivation": {
+    "because": "awal",
+    "action": "Mereka mendayung karena berhenti berarti terbalik",
+    "set": "Badai malam menutup jalan pulang",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "perahu",
+     "why": "Dari jauh penonton melihat laut lebih tinggi daripada perahunya",
+     "move": "Mendekat pelan seperti ombak mendorong kita ke arah mereka"
+    },
+    "elements": {
+     "keeper": "pelaku: ia satu-satunya yang bisa membawa pulang",
+     "pengantar": "taruhan: anak kecil ikut dalam bahaya ini",
+     "perahu": "tempat: satu-satunya pijakan di tengah laut",
+     "lentera": "tanam: cahaya kecil yang akan padam dan menyala lagi"
+    }
+   }
+  },
+  {
+   "id": "s020",
+   "scene": "laut-badai",
+   "set": "laut-badai",
+   "camera": "haluan",
+   "motion": [
+    "haluan"
+   ],
+   "durationFrames": 72,
+   "intent": "Haluan menghantam ombak; keduanya bertahan.",
+   "events": [
+    {
+     "at": "haluan.haluan1",
+     "sound": "hantam-air",
+     "gainDb": -3
+    },
+    {
+     "at": "haluan.haluan2",
+     "sound": "hantam-air",
+     "gainDb": -3
+    },
+    {
+     "at": "haluan.haluan2",
+     "sound": "percik",
+     "offsetFrames": 14
+    },
+    {
+     "at": "haluan.kontak",
+     "sound": "dayung"
+    },
+    {
+     "at": "haluan.kilat1",
+     "sound": "guntur",
+     "gainDb": -5,
+     "offsetFrames": 3
+    },
+    {
+     "at": "haluan.haluan1",
+     "sound": "kayu-derit",
+     "gainDb": -2,
+     "offsetFrames": 2
+    }
+   ],
+   "samples": 16,
+   "motivation": {
+    "because": "s010.haluan2",
+    "action": "Kakek melawan hantaman dengan dayung, cucu berpegangan",
+    "camera": {
+     "reason": "tekan",
+     "on": "perahu",
+     "why": "Haluan menghantam ke arah kita sehingga ombak terasa mengenai penonton",
+     "move": "Merapat supaya ruang aman di sekitar mereka berkurang"
+    },
+    "elements": {
+     "keeper": "pelaku: menahan arah perahu melawan ombak",
+     "pengantar": "taruhan: tubuh kecilnya terlempar tiap hantaman",
+     "perahu": "lawan: haluannya terangkat dan sulit dikuasai",
+     "lentera": "petunjuk: ayunannya menunjukkan kerasnya hantaman"
+    }
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "laut-badai",
+   "set": "laut-badai",
+   "camera": "cucu",
+   "motion": [
+    "cucu"
+   ],
+   "durationFrames": 63,
+   "intent": "Rasa takut cucu dari dekat, cahaya lentera berayun di mukanya.",
+   "events": [
+    {
+     "at": "cucu.haluan1",
+     "sound": "hantam-air",
+     "gainDb": -6
+    },
+    {
+     "at": "cucu.haluan2",
+     "sound": "hantam-air",
+     "gainDb": -6
+    },
+    {
+     "at": "cucu.kilat1",
+     "sound": "guntur",
+     "gainDb": 1,
+     "offsetFrames": 1
+    },
+    {
+     "at": "cucu.kontak",
+     "sound": "dayung",
+     "gainDb": -3
+    }
+   ],
+   "samples": 16,
+   "motivation": {
+    "because": "s020.haluan2",
+    "action": "Cucu menahan napas dan tersentak oleh kilat",
+    "camera": {
+     "reason": "reaksi",
+     "on": "pengantar",
+     "why": "Penonton perlu melihat takutnya sebelum bahaya yang lebih besar",
+     "move": "Mendekat sedikit mengikuti napasnya yang tertahan"
+    },
+    "elements": {
+     "keeper": "tempat: ada di belakangnya, jadi ia tidak sendirian",
+     "pengantar": "pelaku: takut tetapi tidak melepas pegangan",
+     "perahu": "petunjuk: palang yang digenggam erat menunjukkan takutnya",
+     "lentera": "petunjuk: cahayanya menggeser bayangan di mukanya"
+    }
+   }
+  },
+  {
+   "id": "s040",
+   "scene": "laut-badai",
+   "set": "laut-badai",
+   "camera": "kakek",
+   "motion": [
+    "kakek"
+   ],
+   "durationFrames": 72,
+   "intent": "Kakek mengerahkan tenaga, lalu melihat sesuatu yang lebih besar.",
+   "events": [
+    {
+     "at": "kakek.kontak",
+     "sound": "dayung",
+     "gainDb": 2
+    },
+    {
+     "at": "kakek.haluan2",
+     "sound": "hantam-air",
+     "gainDb": -6
+    },
+    {
+     "at": "kakek.haluan1",
+     "sound": "kayu-derit"
+    },
+    {
+     "at": "kakek.kilat1",
+     "sound": "guntur",
+     "gainDb": 2,
+     "offsetFrames": 1
+    }
+   ],
+   "samples": 16,
+   "motivation": {
+    "because": "s030",
+    "action": "Kakek menambah tenaga setelah melihat cucunya takut",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keeper",
+     "why": "Kita membaca di matanya bahwa ada sesuatu di depan",
+     "move": "Merendah ke bawah dagu supaya arah matanya ke atas terasa"
+    },
+    "elements": {
+     "keeper": "pelaku: usahanya berubah menjadi kaget",
+     "pengantar": "pemicu: takutnya membuat kakek mendayung lebih keras",
+     "perahu": "lawan: oleng dan melawan setiap kayuhan",
+     "lentera": "petunjuk: satu-satunya cahaya untuk membaca muka kakek"
+    }
+   }
+  },
+  {
+   "id": "s050",
+   "scene": "laut-badai",
+   "set": "laut-badai",
+   "camera": "raja",
+   "motion": [
+    "raja"
+   ],
+   "durationFrames": 82,
+   "intent": "Ombak raja berdiri di depan mereka.",
+   "events": [
+    {
+     "at": "raja.kilat1",
+     "sound": "guntur",
+     "gainDb": -3,
+     "offsetFrames": 4
+    },
+    {
+     "at": "raja.haluan1",
+     "sound": "kayu-derit",
+     "gainDb": 2
+    },
+    {
+     "at": "raja.kontak",
+     "sound": "dayung",
+     "gainDb": -3
+    },
+    {
+     "at": "raja.kilat2",
+     "sound": "guntur",
+     "gainDb": 2,
+     "offsetFrames": 1
+    }
+   ],
+   "samples": 16,
+   "motivation": {
+    "because": "s040.kilat1",
+    "action": "Mereka berhenti melawan dan hanya menatap",
+    "camera": {
+     "reason": "ungkap",
+     "on": "perahu",
+     "why": "Dari belakang mereka kita melihat apa yang dilihat kakek",
+     "move": "Mendongak bersama mereka sampai puncak ombak terlihat"
+    },
+    "elements": {
+     "keeper": "petunjuk: punggungnya diam, tanda ia tidak punya jawaban",
+     "pengantar": "petunjuk: menoleh ke kakek mencari kepastian",
+     "perahu": "taruhan: haluannya kecil di kaki ombak raja",
+     "lentera": "petunjuk: titik hangat sebagai ukuran tinggi ombak"
+    }
+   }
+  },
+  {
+   "id": "s060",
+   "scene": "laut-badai",
+   "set": "laut-badai",
+   "camera": "hantam",
+   "motion": [
+    "hantam"
+   ],
+   "durationFrames": 72,
+   "intent": "Puncaknya pecah di atas perahu; lentera padam.",
+   "events": [
+    {
+     "at": "hantam.hantam",
+     "sound": "hantam-air",
+     "gainDb": 6
+    },
+    {
+     "at": "hantam.hantam",
+     "sound": "percik",
+     "gainDb": 3,
+     "offsetFrames": 5
+    },
+    {
+     "at": "hantam.haluan2",
+     "sound": "hantam-air",
+     "gainDb": 0
+    },
+    {
+     "at": "hantam.kilat1",
+     "sound": "guntur",
+     "gainDb": -2,
+     "offsetFrames": 4
+    },
+    {
+     "at": "hantam.haluan3",
+     "sound": "percik",
+     "gainDb": 2
+    }
+   ],
+   "samples": 16,
+   "motivation": {
+    "because": "s050.haluan1",
+    "action": "Keduanya merunduk ketika puncak ombak runtuh",
+    "camera": {
+     "reason": "tekan",
+     "on": "keeper",
+     "why": "Kamera ikut di dalam perahu supaya air jatuh menimpa kita juga",
+     "move": "Terdorong maju oleh arah jatuhnya ombak"
+    },
+    "elements": {
+     "keeper": "pelaku: menahan perahu dengan tubuhnya",
+     "pengantar": "taruhan: meringkuk di bawah caping",
+     "perahu": "taruhan: hampir penuh air dan bisa terbalik",
+     "lentera": "pemicu: padam, dan bersama itu harapan mereka"
+    }
+   }
+  },
+  {
+   "id": "s070",
+   "scene": "laut-badai",
+   "set": "laut-badai",
+   "camera": "nyala",
+   "motion": [
+    "nyala"
+   ],
+   "durationFrames": 80,
+   "intent": "Lentera hidup lagi; mereka masih bersama.",
+   "events": [
+    {
+     "at": "nyala.start",
+     "sound": "api-nyala",
+     "gainDb": 2,
+     "offsetFrames": 15
+    },
+    {
+     "at": "nyala.start",
+     "sound": "denting",
+     "gainDb": 2,
+     "offsetFrames": 32
+    },
+    {
+     "at": "nyala.haluan2",
+     "sound": "percik",
+     "gainDb": -3
+    },
+    {
+     "at": "nyala.kontak",
+     "sound": "dayung",
+     "gainDb": -6
+    }
+   ],
+   "samples": 16,
+   "motivation": {
+    "because": "s060.hantam",
+    "action": "Keduanya menengadah karena nyala lentera kembali sendiri",
+    "camera": {
+     "reason": "lega",
+     "on": "pengantar",
+     "why": "Muka keduanya dalam satu bingkai membuktikan mereka masih bersama",
+     "move": "Mendekat ketika cahaya kembali"
+    },
+    "elements": {
+     "keeper": "pelaku: takutnya berubah menjadi lega",
+     "pengantar": "pelaku: dari gelap ia menengadah dan tersenyum",
+     "perahu": "tempat: masih mengapung sesudah hantaman",
+     "lentera": "bayar: menyala lagi dan mengembalikan muka mereka"
+    }
+   }
+  },
+  {
+   "id": "s080",
+   "scene": "laut-badai",
+   "set": "laut-reda",
+   "camera": "lampu",
+   "motion": [
+    "lampu"
+   ],
+   "durationFrames": 77,
+   "intent": "Lampu rumah terlihat di ujung laut.",
+   "events": [
+    {
+     "at": "lampu.kontak",
+     "sound": "dayung",
+     "gainDb": -1
+    },
+    {
+     "at": "lampu.start",
+     "sound": "denting",
+     "gainDb": 0,
+     "offsetFrames": 18
+    }
+   ],
+   "motivation": {
+    "because": "s070.end",
+    "action": "Cucu menunjuk karena ia yang pertama melihat rumah",
+    "set": "Badai reda karena mereka berhasil melewatinya",
+    "camera": {
+     "reason": "pandang",
+     "on": "pengantar",
+     "why": "Kita berada di belakang mereka supaya melihat lampu bersama mereka",
+     "move": "Naik sedikit sampai lampu ufuk terbuka"
+    },
+    "elements": {
+     "keeper": "petunjuk: ikut menoleh, tanda ia percaya pada cucunya",
+     "pengantar": "pelaku: menunjuk, sekarang ia yang menuntun",
+     "perahu": "petunjuk: haluannya mengarah lurus ke lampu",
+     "lentera": "petunjuk: warnanya sama dengan lampu di ufuk"
+    }
+   }
+  },
+  {
+   "id": "s090",
+   "scene": "kampung-pulang",
+   "set": "kampung-dini",
+   "camera": "merapat",
+   "motion": [
+    "merapat"
+   ],
+   "durationFrames": 87,
+   "intent": "Kampung menyambut; laut sudah tenang.",
+   "events": [
+    {
+     "at": "merapat.start",
+     "sound": "dayung",
+     "gainDb": -4,
+     "offsetFrames": 10
+    },
+    {
+     "at": "merapat.start",
+     "sound": "kayu-derit",
+     "gainDb": -5,
+     "offsetFrames": 60
+    }
+   ],
+   "motivation": {
+    "because": "s080",
+    "action": "Perahu dibiarkan meluncur karena tidak ada lagi yang dilawan",
+    "set": "Fajar datang bersama kepulangan mereka",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "perahu",
+     "why": "Rumah yang tadi hanya titik lampu sekarang berdiri di depan",
+     "move": "Mengikuti luncuran perahu sampai dermaga terlihat"
+    },
+    "elements": {
+     "keeper": "pelaku: dayungnya pelan, tubuhnya lelah",
+     "pengantar": "pelaku: memandang rumah tanpa takut lagi",
+     "perahu": "petunjuk: meluncur rata sesudah tadi terlempar",
+     "lentera": "petunjuk: menyatu dengan cahaya rumah"
+    }
+   }
+  },
+  {
+   "id": "s100",
+   "scene": "kampung-pulang",
+   "set": "kampung-fajar",
+   "camera": "pulang",
+   "motion": [
+    "pulang"
+   ],
+   "durationFrames": 111,
+   "intent": "Berjalan pulang bergandengan, membawa lentera yang sama.",
+   "events": [
+    {
+     "at": "pulang.kontak",
+     "sound": "bakiak",
+     "gainDb": -5
+    },
+    {
+     "at": "pulang.start",
+     "sound": "denting",
+     "gainDb": -4,
+     "offsetFrames": 56
+    }
+   ],
+   "motivation": {
+    "because": "s090",
+    "action": "Mereka bergandengan karena malam itu mengubah keduanya",
+    "set": "Hari sudah terang saat mereka turun dari perahu",
+    "camera": {
+     "reason": "lega",
+     "on": "pengantar",
+     "why": "Setinggi mata cucu supaya tangan yang bergandengan terbaca",
+     "move": "Mundur seirama langkah mereka"
+    },
+    "elements": {
+     "keeper": "pelaku: memperlambat langkah untuk cucunya",
+     "pengantar": "pelaku: berjalan tegak di samping kakek",
+     "perahu": "petunjuk: ditinggal di dermaga, tugasnya selesai",
+     "lentera": "petunjuk: dibawa pulang karena telah menjaga mereka"
+    }
+   }
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "ombak-besar",
+   "fromShot": "s010",
+   "toShot": "s070"
+  },
+  {
+   "sound": "angin-ribut",
+   "fromShot": "s010",
+   "toShot": "s070",
+   "pan": -0.2
+  },
+  {
+   "sound": "hujan",
+   "fromShot": "s010",
+   "toShot": "s070"
+  },
+  {
+   "sound": "riak-air",
+   "fromShot": "s080",
+   "toShot": "s100"
+  },
+  {
+   "sound": "kampung-pagi",
+   "fromShot": "s090",
+   "toShot": "s100"
+  }
+ ],
+ "music": [
+  {
+   "sound": "gending-badai",
+   "fromShot": "s010",
+   "toShot": "s060"
+  },
+  {
+   "sound": "gending-teduh",
+   "fromShot": "s070",
+   "toShot": "s100"
+  }
+ ]
+}

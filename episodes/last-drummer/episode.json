@@ -1,0 +1,673 @@
+{
+ "episode": "last-drummer",
+ "label": "The Last Drummer, babak 1 dan 2",
+ "style": "style-02",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 417,
+ "samples": 20,
+ "format": "narator-dan-tokoh",
+ "channel": "golek",
+ "captions": {
+  "mode": "phrase",
+  "y": 0.79
+ },
+ "cast": [
+  {
+   "id": "narator",
+   "role": "narrator",
+   "engine": "vidiq",
+   "preset": "George",
+   "language": "en"
+  },
+  {
+   "id": "penabuh",
+   "rig": "drummer",
+   "engine": "vidiq",
+   "preset": "Jessica",
+   "language": "en"
+  },
+  {
+   "id": "jenderal",
+   "rig": "jenderal",
+   "engine": "vidiq",
+   "preset": "Harry",
+   "language": "en"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narator",
+   "text": "The war was going well, until the drummer dropped a stick.",
+   "durationSec": 3.55
+  },
+  {
+   "id": "l02",
+   "speaker": "penabuh",
+   "text": "Why did everyone stop?",
+   "durationSec": 1.62
+  },
+  {
+   "id": "l03",
+   "speaker": "narator",
+   "text": "Wooden soldiers only move to a drum.",
+   "durationSec": 2.5
+  },
+  {
+   "id": "l04",
+   "speaker": "penabuh",
+   "text": "So what if I don't pick it up?",
+   "durationSec": 2.11
+  },
+  {
+   "id": "l05",
+   "speaker": "jenderal",
+   "text": "Drummer! Play! Faster!",
+   "durationSec": 2.18
+  },
+  {
+   "id": "l06",
+   "speaker": "penabuh",
+   "text": "They're breaking!",
+   "durationSec": 1.13
+  },
+  {
+   "id": "l07",
+   "speaker": "jenderal",
+   "text": "Then break them first!",
+   "durationSec": 1.46
+  },
+  {
+   "id": "l08",
+   "speaker": "penabuh",
+   "text": "Which ones are ours?",
+   "durationSec": 1.32
+  },
+  {
+   "id": "l09",
+   "speaker": "jenderal",
+   "text": "The ones still standing! Faster!",
+   "durationSec": 2.41
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "perang",
+   "motion": [
+    "perang"
+   ],
+   "intent": "Dua pasukan kayu bertempur dan yang memimpinnya seorang anak dengan drum",
+   "events": [
+    {
+     "at": "perang.kontak",
+     "sound": "drum-pukul",
+     "gainDb": -2
+    }
+   ],
+   "motivation": {
+    "because": "awal",
+    "action": "Anak itu menabuh mantap karena pasukannya sedang menang",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "pasukan",
+     "why": "Dari pihak musuh kita melihat dua pasukan dan satu anak yang memimpin iramanya",
+     "move": "Maju menembus pertempuran menuju sumber iramanya"
+    },
+    "elements": {
+     "drummer": "pelaku: tabuhannya menggerakkan semua orang di sini",
+     "pasukan": "taruhan: merekalah yang hidup dan rusak karena drum",
+     "drum": "tanam: satu-satunya sumber gerak seluruh medan"
+    },
+    "set": "Senja penghabisan karena perang ini sudah lama dan hampir berakhir"
+   },
+   "line": "l01",
+   "leadFrames": 0,
+   "endAt": {
+    "at": "shot.start",
+    "offsetFrames": 42
+   },
+   "allowCut": true
+  },
+  {
+   "id": "s020",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "jatuh",
+   "motion": [
+    "jatuh"
+   ],
+   "intent": "Satu stik lepas dari tangan si anak",
+   "events": [
+    {
+     "at": "jatuh.kontak",
+     "sound": "drum-pukul",
+     "gainDb": 0
+    }
+   ],
+   "motivation": {
+    "because": "s010.benturan",
+    "action": "Ia menabuh terlalu semangat sampai pegangannya lepas",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Muka riangnya harus terlihat sebelum berubah menjadi terkejut"
+    },
+    "elements": {
+     "drummer": "pelaku: tangannya kosong di tengah lagu",
+     "drum": "pemicu: kulitnya memantulkan stik terlalu keras",
+     "stik": "pemicu: benda kecil yang menghentikan perang"
+    }
+   },
+   "durationFrames": 36
+  },
+  {
+   "id": "s030",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "stik",
+   "motion": [
+    "stik"
+   ],
+   "intent": "Begitu stik menyentuh papan seluruh pasukan berhenti",
+   "events": [
+    {
+     "at": "stik.jatuh",
+     "sound": "stik-jatuh",
+     "gainDb": 2
+    },
+    {
+     "at": "stik.pantul",
+     "sound": "stik-jatuh",
+     "gainDb": -4
+    },
+    {
+     "at": "stik.diam",
+     "sound": "stik-jatuh",
+     "gainDb": -9
+    }
+   ],
+   "motivation": {
+    "because": "s020.lepas",
+    "action": "Stik memantul lalu diam di papan menara",
+    "camera": {
+     "reason": "detail",
+     "on": "stik",
+     "why": "Setinggi lantai supaya stik dan pasukan di belakangnya terbaca bersama"
+    },
+    "elements": {
+     "stik": "pemicu: bunyinya menggantikan bunyi perang",
+     "pasukan": "petunjuk: berhenti pada saat yang sama dengan stik"
+    }
+   },
+   "durationFrames": 30
+  },
+  {
+   "id": "s040",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "beku",
+   "motion": [
+    "beku"
+   ],
+   "intent": "Tidak ada yang terluka atau menyerah; semua hanya berhenti",
+   "events": [
+    {
+     "at": "beku.start",
+     "sound": "kayu-derit",
+     "gainDb": -6
+    }
+   ],
+   "motivation": {
+    "because": "s030.jatuh",
+    "action": "Ia mencari penjelasan ke kiri dan ke kanan",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "drummer",
+     "why": "Ia satu-satunya yang bergerak di tengah patung-patung yang mengayun pedang"
+    },
+    "elements": {
+     "drummer": "pelaku: kepalanya satu-satunya gerak di medan",
+     "pasukan": "lawan: diam di tengah tebasan tanpa penjelasan"
+    }
+   },
+   "durationFrames": 42
+  },
+  {
+   "id": "s050",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "tanya",
+   "motion": [
+    "tanya"
+   ],
+   "intent": "Si anak belum tahu bahwa penyebabnya dirinya sendiri",
+   "events": [],
+   "motivation": {
+    "because": "s040.hening",
+    "action": "Ia bertanya kepada siapa pun yang mungkin menjawab",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Kita perlu melihat bingungnya sebelum mendengar jawabannya"
+    },
+    "elements": {
+     "drummer": "pelaku: mengucapkan pertanyaan yang juga dipikirkan penonton",
+     "drum": "petunjuk: diam di depannya sebagai jawabannya"
+    }
+   },
+   "line": "l02",
+   "leadFrames": 7,
+   "durationFrames": 54
+  },
+  {
+   "id": "s060",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "kayu",
+   "motion": [
+    "kayu"
+   ],
+   "intent": "Mereka memang bukan orang; mereka mainan yang digerakkan drum",
+   "events": [],
+   "motivation": {
+    "because": "s050.cari",
+    "action": "Prajurit musuh ini diam karena tidak ada irama",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pasukan",
+     "why": "Dari dekat terlihat matanya cat dan kulitnya serat kayu",
+     "move": "Mendekat pelan untuk memastikan matanya tidak berkedip"
+    },
+    "elements": {
+     "pasukan": "petunjuk: prajurit musuh inilah yang sedang bercerita"
+    }
+   },
+   "line": "l03",
+   "leadFrames": 6,
+   "durationFrames": 76
+  },
+  {
+   "id": "s070",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "pikir",
+   "motion": [
+    "pikir"
+   ],
+   "intent": "Ia sadar bisa menghentikan perang dengan tidak berbuat apa-apa",
+   "events": [],
+   "motivation": {
+    "because": "s060",
+    "action": "Ia menimbang stik di lantai dan membiarkannya",
+    "camera": {
+     "reason": "pandang",
+     "on": "stik",
+     "why": "Dari tempat stik tergeletak keputusan si anak terlihat besar"
+    },
+    "elements": {
+     "drummer": "pelaku: untuk pertama kali punya pilihan",
+     "stik": "taruhan: diambil berarti perang berjalan lagi",
+     "drum": "tempat: menahannya di posisi penabuh"
+    }
+   },
+   "line": "l04",
+   "leadFrames": 8,
+   "durationFrames": 72
+  },
+  {
+   "id": "s080",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "teriak",
+   "motion": [
+    "teriak"
+   ],
+   "intent": "Jenderal ikut kaku tetapi mulutnya masih bisa memerintah",
+   "events": [],
+   "motivation": {
+    "because": "s070.tunduk",
+    "action": "Ia membentak karena perang yang hampir menang terhenti",
+    "camera": {
+     "reason": "ungkap",
+     "on": "jenderal",
+     "why": "Baru sekarang terlihat siapa yang memerintah dan bahwa ia pun membeku"
+    },
+    "elements": {
+     "jenderal": "lawan: hanya mulut dan matanya yang bisa menekan si anak"
+    }
+   },
+   "line": "l05",
+   "leadFrames": 5,
+   "durationFrames": 60
+  },
+  {
+   "id": "s090",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "ambil",
+   "motion": [
+    "ambil"
+   ],
+   "intent": "Si anak menurut dan memungut stiknya",
+   "events": [
+    {
+     "at": "ambil.raih",
+     "sound": "stik-jatuh",
+     "gainDb": -6
+    }
+   ],
+   "motivation": {
+    "because": "s080.lirik",
+    "action": "Ia takut kepada jenderal sehingga menyambar stik",
+    "camera": {
+     "reason": "detail",
+     "on": "stik",
+     "why": "Keputusannya terjadi di tangan, bukan di muka"
+    },
+    "elements": {
+     "drummer": "pelaku: menurut sebelum sempat berpikir",
+     "stik": "pemicu: diambil berarti semuanya mulai lagi"
+    }
+   },
+   "durationFrames": 21
+  },
+  {
+   "id": "s100",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "genjot",
+   "motion": [
+    "genjot"
+   ],
+   "intent": "Irama yang dipercepat mulai menghancurkan prajurit",
+   "events": [
+    {
+     "at": "genjot.kontak",
+     "sound": "drum-pukul",
+     "gainDb": -3
+    },
+    {
+     "at": "genjot.pecah",
+     "sound": "kayu-pecah",
+     "gainDb": -6
+    }
+   ],
+   "motivation": {
+    "because": "s090.raih",
+    "action": "Ia menabuh secepat yang diperintahkan jenderal",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Ketakutannya tumbuh selagi tangannya makin cepat"
+    },
+    "elements": {
+     "drummer": "pelaku: melihat akibat tabuhannya sendiri",
+     "drum": "bayar: drum yang tadi menghidupkan sekarang merusak",
+     "stik": "petunjuk: ayunannya dua kali lebih cepat dari semula"
+    }
+   },
+   "line": "l06",
+   "leadFrames": 7,
+   "durationFrames": 36
+  },
+  {
+   "id": "s110",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "pecah",
+   "motion": [
+    "pecah"
+   ],
+   "intent": "Lengan prajurit patah karena dipaksa menebas terlalu cepat",
+   "events": [
+    {
+     "at": "pecah.kontak",
+     "sound": "drum-pukul",
+     "gainDb": -6
+    },
+    {
+     "at": "pecah.patah",
+     "sound": "kayu-pecah",
+     "gainDb": 2
+    }
+   ],
+   "motivation": {
+    "because": "s100.pecah",
+    "action": "Prajurit menebas mengikuti drum sampai sendinya lepas",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pasukan",
+     "why": "Setinggi dada supaya patahnya lengan terlihat jelas"
+    },
+    "elements": {
+     "pasukan": "taruhan: tubuhnya terkikis menjadi serpihan"
+    }
+   },
+   "durationFrames": 30
+  },
+  {
+   "id": "s120",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "desak",
+   "motion": [
+    "desak"
+   ],
+   "intent": "Bagi jenderal kerusakan itu harga yang wajar",
+   "events": [
+    {
+     "at": "desak.kontak",
+     "sound": "drum-pukul",
+     "gainDb": -7
+    }
+   ],
+   "motivation": {
+    "because": "s110.patah",
+    "action": "Ia menunjuk musuh karena hanya kemenangan yang penting",
+    "camera": {
+     "reason": "reaksi",
+     "on": "jenderal",
+     "why": "Mukanya tidak menunjukkan sesal sedikit pun"
+    },
+    "elements": {
+     "jenderal": "lawan: mendorong irama lebih cepat lagi"
+    }
+   },
+   "line": "l07",
+   "leadFrames": 2,
+   "durationFrames": 42
+  },
+  {
+   "id": "s130",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "mana",
+   "motion": [
+    "mana"
+   ],
+   "intent": "Cat semua prajurit habis sehingga kawan dan lawan sama saja",
+   "events": [
+    {
+     "at": "mana.kontak",
+     "sound": "drum-pukul",
+     "gainDb": -3
+    },
+    {
+     "at": "mana.sadar",
+     "sound": "kayu-pecah",
+     "gainDb": -6
+    }
+   ],
+   "motivation": {
+    "because": "s120.tunjuk",
+    "action": "Ia mencari pasukannya sendiri dan tidak menemukannya",
+    "camera": {
+     "reason": "pandang",
+     "on": "drummer",
+     "why": "Dari balik bahunya kita melihat persis yang ia lihat",
+     "move": "Condong ke depan mengikuti matanya yang mencari"
+    },
+    "elements": {
+     "drummer": "pelaku: pertanyaannya menjadi inti cerita",
+     "pasukan": "petunjuk: tanpa cat tidak ada lagi dua pihak",
+     "drum": "pemicu: iramanya yang mengikis cat mereka"
+    }
+   },
+   "line": "l08",
+   "leadFrames": 4,
+   "durationFrames": 42
+  },
+  {
+   "id": "s140",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "gas",
+   "motion": [
+    "gas"
+   ],
+   "intent": "Jenderal tidak peduli siapa yang tersisa",
+   "events": [
+    {
+     "at": "gas.kontak",
+     "sound": "drum-pukul",
+     "gainDb": -6
+    }
+   ],
+   "motivation": {
+    "because": "s130.sadar",
+    "action": "Ia menjawab sambil tertawa karena merasa sudah menang",
+    "camera": {
+     "reason": "tekan",
+     "on": "jenderal",
+     "why": "Muka jenderal memenuhi layar seperti memenuhi pikiran si anak",
+     "move": "Merapat ke mukanya seiring desakannya"
+    },
+    "elements": {
+     "jenderal": "lawan: memerintah tanpa melihat siapa yang jatuh"
+    }
+   },
+   "line": "l09",
+   "leadFrames": 2,
+   "endAt": {
+    "at": "shot.start",
+    "offsetFrames": 39
+   },
+   "allowCut": true
+  },
+  {
+   "id": "s150",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "roboh",
+   "motion": [
+    "roboh"
+   ],
+   "intent": "Perintah lebih cepat justru merobohkan semua orang",
+   "events": [
+    {
+     "at": "roboh.kontak",
+     "sound": "drum-pukul",
+     "gainDb": -5
+    },
+    {
+     "at": "roboh.tumbang",
+     "sound": "kayu-tumbang",
+     "gainDb": 0
+    },
+    {
+     "at": "roboh.tumbang2",
+     "sound": "kayu-tumbang",
+     "gainDb": 1
+    },
+    {
+     "at": "roboh.tumbang",
+     "sound": "kayu-pecah",
+     "gainDb": -5
+    }
+   ],
+   "motivation": {
+    "because": "s140",
+    "action": "Prajurit tumbang karena kakinya tidak lagi mengejar irama",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pasukan",
+     "why": "Dari tanah terlihat barisan jatuh satu demi satu",
+     "move": "Menyusuri barisan yang sedang jatuh"
+    },
+    "elements": {
+     "pasukan": "taruhan: hampir habis di kedua pihak"
+    }
+   },
+   "durationFrames": 30
+  },
+  {
+   "id": "s160",
+   "scene": "medan-perang",
+   "set": "medan-senja",
+   "camera": "puncak",
+   "motion": [
+    "puncak"
+   ],
+   "intent": "Ia melihat sesuatu di barisan musuh yang belum kita ketahui",
+   "events": [
+    {
+     "at": "puncak.kontak",
+     "sound": "drum-pukul",
+     "gainDb": 0
+    }
+   ],
+   "motivation": {
+    "because": "s150.tumbang",
+    "action": "Tangannya masih menurut sementara matanya berhenti",
+    "camera": {
+     "reason": "reaksi",
+     "on": "drummer",
+     "why": "Tangan dan mata harus terlihat bersama karena keduanya mulai berlawanan"
+    },
+    "elements": {
+     "drummer": "pelaku: mulai menyadari sesuatu",
+     "drum": "petunjuk: masih berbunyi walau pemukulnya sudah ragu",
+     "stik": "taruhan: masih bergerak menuruti perintah"
+    }
+   },
+   "durationFrames": 24
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "angin",
+   "gainDb": -2
+  },
+  {
+   "sound": "riuh-perang",
+   "fromShot": "s010",
+   "toShot": "s020"
+  },
+  {
+   "sound": "riuh-perang",
+   "gainDb": 1,
+   "fromShot": "s100",
+   "toShot": "s160"
+  }
+ ],
+ "music": [
+  {
+   "sound": "musik-perang",
+   "fromShot": "s010",
+   "toShot": "s020"
+  },
+  {
+   "sound": "musik-kalut",
+   "fromShot": "s100",
+   "toShot": "s160"
+  }
+ ]
+}

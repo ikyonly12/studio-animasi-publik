@@ -1,0 +1,758 @@
+{
+ "id": "menara-matahari",
+ "keterangan": "Menara tempat matahari kayu diputar naik tiap fajar: murid, guru yang ternyata mainan putar, kunci, roda, dan loteng. Tanpa dialog. Isi: `macet` matahari kayu naik berderak lalu macet di ufuk; `murid` harapan di muka murid berubah menjadi takut saat cahaya meredup; `kota` embun beku merambat ke kota dan jendelanya padam satu per satu; `gantungan` kuncinya tidak ada di gantungan; hanya bayangannya tertinggal; `putar` memutar roda dengan tangan; roda berbalik dan melempar murid; `jejak` jejak embun dari gantungan menuju tangga loteng; `loteng` kunci matahari menancap di punggung gurunya sendiri; `jari` jari guru bergerak hanya selama tersentuh cahaya; `pilih` mencabut kunci berarti menghentikan gurunya; `cabut` guru mencabut kuncinya sendiri, memberikannya, lalu berhenti; `pasang` dengan kunci itu mesinnya mau berputar; `terbit` matahari terangkat penuh dan membuka mata; `bangun` cahaya matahari menyentuh guru dan jarinya bergerak lagi; `berdua` mereka memutar matahari bersama; `ulang` fajar berikutnya mereka menunggu bersama; matahari mulai berderak lagi. Acuan `kontak` = langkah kaki (gantungan, loteng) atau ketukan mesin (macet, pilih, cabut, terbit, ulang).",
+ "stage": "scenes/menara-matahari/stage.js",
+ "varian": "scenes/menara-matahari/varian.js",
+ "gaya": [
+  "style-02"
+ ],
+ "rig": [
+  "murid",
+  "guru"
+ ],
+ "aset": [
+  "murid",
+  "guru",
+  "kunci",
+  "lentera",
+  "matahari",
+  "menara",
+  "kota",
+  "gantungan",
+  "roda",
+  "jejak",
+  "loteng"
+ ],
+ "kamera": {
+  "macet": {
+   "pos": [
+    -9.3,
+    0.55,
+    26
+   ],
+   "target": [
+    -4.15,
+    1.45,
+    -1.5
+   ],
+   "fov": 28,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "murid": {
+   "pos": [
+    -2.95,
+    1.24,
+    -3.75
+   ],
+   "target": [
+    -3.1,
+    0.97,
+    -1.5
+   ],
+   "fov": 31,
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "dekat"
+   }
+  },
+  "kota": {
+   "pos": [
+    -1.8,
+    1.2,
+    -1.2
+   ],
+   "target": [
+    -0.4,
+    -6,
+    -15.5
+   ],
+   "fov": 46,
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas"
+   }
+  },
+  "gantungan": {
+   "pos": [
+    0.62,
+    1.22,
+    0.55
+   ],
+   "target": [
+    -1.5,
+    0.93,
+    2.25
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0.3,
+    "ukuran": "sedang"
+   }
+  },
+  "putar": {
+   "pos": [
+    1.95,
+    1.55,
+    -1.5
+   ],
+   "target": [
+    0.02,
+    0.86,
+    -0.42
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "jejak": {
+   "pos": [
+    2.05,
+    1.12,
+    1.95
+   ],
+   "target": [
+    0.3,
+    0.33,
+    1.08
+   ],
+   "fov": 43,
+   "ciri": {
+    "gerak": 0.18,
+    "ukuran": "sedang"
+   }
+  },
+  "loteng": {
+   "pos": [
+    -1.03,
+    1.82,
+    -1.1
+   ],
+   "target": [
+    0.1,
+    1,
+    0.72
+   ],
+   "fov": 45,
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "sedang"
+   }
+  },
+  "jari": {
+   "pos": [
+    0.92,
+    1.14,
+    -1.32
+   ],
+   "target": [
+    0.32,
+    0.88,
+    -0.5
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "pilih": {
+   "pos": [
+    3.45,
+    1.32,
+    0.5
+   ],
+   "target": [
+    0,
+    1,
+    0.22
+   ],
+   "fov": 39,
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   }
+  },
+  "cabut": {
+   "pos": [
+    3.2,
+    1.32,
+    -0.15
+   ],
+   "target": [
+    0.02,
+    1.02,
+    0.12
+   ],
+   "fov": 41,
+   "ciri": {
+    "gerak": 1.66,
+    "ukuran": "sedang"
+   }
+  },
+  "pasang": {
+   "pos": [
+    1.8,
+    1.5,
+    -1.5
+   ],
+   "target": [
+    0.02,
+    0.9,
+    -0.36
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0.17,
+    "ukuran": "sedang"
+   }
+  },
+  "terbit": {
+   "pos": [
+    0.5,
+    0.95,
+    2.25
+   ],
+   "target": [
+    0,
+    0.75,
+    -8
+   ],
+   "fov": 46,
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "sedang"
+   }
+  },
+  "bangun": {
+   "pos": [
+    -0.62,
+    1.28,
+    2.02
+   ],
+   "target": [
+    0.05,
+    1.13,
+    0.18
+   ],
+   "fov": 43,
+   "ciri": {
+    "gerak": 0.33,
+    "ukuran": "dekat"
+   }
+  },
+  "berdua": {
+   "pos": [
+    -1.75,
+    1.62,
+    -2.35
+   ],
+   "target": [
+    0.06,
+    1.13,
+    -0.3
+   ],
+   "fov": 39,
+   "ciri": {
+    "gerak": 0.2,
+    "ukuran": "sedang"
+   }
+  },
+  "ulang": {
+   "pos": [
+    -9.3,
+    0.55,
+    26
+   ],
+   "target": [
+    -4.15,
+    1.45,
+    -1.5
+   ],
+   "fov": 28,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "macet": {
+   "rig": "murid",
+   "benda": "matahari",
+   "durasi": 3.2,
+   "titik": {
+    "macet": 1.68,
+    "merosot": 2.02
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.4,
+      "layar": 0
+     },
+     {
+      "t": 0.8,
+      "layar": 0
+     },
+     {
+      "t": 1.2,
+      "layar": 0
+     },
+     {
+      "t": 1.6,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "murid": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 2.2,
+   "titik": {}
+  },
+  "kota": {
+   "rig": "murid",
+   "benda": "kota",
+   "durasi": 2.6,
+   "titik": {
+    "padam1": 0.35,
+    "padam2": 0.75,
+    "padam3": 1.15,
+    "padam4": 1.55,
+    "padam5": 1.95
+   }
+  },
+  "gantungan": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 3,
+   "titik": {
+    "raih": 1.38,
+    "tepuk": 1.98
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.21,
+      "layar": 1.978
+     },
+     {
+      "t": 0.42,
+      "layar": 1.337
+     },
+     {
+      "t": 0.63,
+      "layar": 0.706
+     },
+     {
+      "t": 0.84,
+      "layar": 0.14
+     },
+     {
+      "t": 1.05,
+      "layar": 0.145
+     }
+    ]
+   }
+  },
+  "putar": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 3.7,
+   "titik": {
+    "tarik1": 0.3,
+    "tarik2": 0.95,
+    "tarik3": 1.55,
+    "lepas": 2.2,
+    "jatuh": 2.72
+   }
+  },
+  "jejak": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 2.8,
+   "titik": {
+    "lihat": 0.8,
+    "atas": 1.7
+   }
+  },
+  "loteng": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 3,
+   "titik": {
+    "lihat": 1.65
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.42,
+      "layar": 0.22
+     },
+     {
+      "t": 0.84,
+      "layar": -0.018
+     },
+     {
+      "t": 1.26,
+      "layar": 0.094
+     },
+     {
+      "t": 1.68,
+      "layar": -0.096
+     }
+    ]
+   }
+  },
+  "jari": {
+   "rig": "guru",
+   "benda": "guru",
+   "durasi": 2.8,
+   "titik": {
+    "cahaya": 0.75,
+    "gerak1": 1.05,
+    "gerak2": 1.45,
+    "gelap": 2.1
+   }
+  },
+  "pilih": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 3,
+   "titik": {
+    "sentuh": 0.62,
+    "lepas": 0.98,
+    "jendela": 1.55
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.4,
+      "layar": 0
+     },
+     {
+      "t": 1.2,
+      "layar": 0
+     },
+     {
+      "t": 1.6,
+      "layar": 0
+     },
+     {
+      "t": 2,
+      "layar": 0
+     },
+     {
+      "t": 2.4,
+      "layar": 0
+     },
+     {
+      "t": 2.8,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "cabut": {
+   "rig": "murid",
+   "benda": "guru",
+   "durasi": 4.3,
+   "titik": {
+    "cabut": 1.3,
+    "terima": 2.75,
+    "beku": 3.45
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.4,
+      "layar": 0
+     },
+     {
+      "t": 0.8,
+      "layar": 0
+     },
+     {
+      "t": 1.2,
+      "layar": 0
+     },
+     {
+      "t": 1.5458,
+      "layar": 0
+     },
+     {
+      "t": 1.8917,
+      "layar": 0
+     },
+     {
+      "t": 2.2625,
+      "layar": 0
+     },
+     {
+      "t": 2.6833,
+      "layar": 0
+     },
+     {
+      "t": 3.2208,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "pasang": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 2.8,
+   "titik": {
+    "masuk": 0.5,
+    "putar1": 0.7,
+    "putar2": 1.3599999999999999,
+    "putar3": 2.02
+   }
+  },
+  "terbit": {
+   "rig": "murid",
+   "benda": "matahari",
+   "durasi": 3.7,
+   "titik": {
+    "naik": 0.25,
+    "buka": 2
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.65,
+      "layar": 0
+     },
+     {
+      "t": 1.05,
+      "layar": 0
+     },
+     {
+      "t": 1.45,
+      "layar": 0
+     },
+     {
+      "t": 1.85,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "bangun": {
+   "rig": "guru",
+   "benda": "guru",
+   "durasi": 4.4,
+   "titik": {
+    "sinar": 0.55,
+    "jari1": 2.15,
+    "jari2": 2.55,
+    "mata": 3.05
+   }
+  },
+  "berdua": {
+   "rig": "murid",
+   "benda": "murid",
+   "durasi": 2.7,
+   "titik": {
+    "putar1": 0.1,
+    "putar2": 0.76,
+    "putar3": 1.4200000000000002
+   }
+  },
+  "ulang": {
+   "rig": "murid",
+   "benda": "matahari",
+   "durasi": 2.4,
+   "titik": {},
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.4,
+      "layar": 0
+     },
+     {
+      "t": 0.8,
+      "layar": 0
+     },
+     {
+      "t": 1.2,
+      "layar": 0
+     },
+     {
+      "t": 1.6,
+      "layar": 0
+     },
+     {
+      "t": 2,
+      "layar": 0
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "macet": {
+   "set": "menara-luar",
+   "camera": "macet",
+   "aksi": "macet",
+   "aset": [
+    "murid",
+    "matahari",
+    "menara",
+    "kota"
+   ]
+  },
+  "murid": {
+   "set": "menara-galeri",
+   "camera": "murid",
+   "aksi": "murid",
+   "aset": [
+    "murid",
+    "menara"
+   ]
+  },
+  "kota": {
+   "set": "menara-kota",
+   "camera": "kota",
+   "aksi": "kota",
+   "aset": [
+    "kota"
+   ]
+  },
+  "gantungan": {
+   "set": "menara-roda",
+   "camera": "gantungan",
+   "aksi": "gantungan",
+   "aset": [
+    "murid",
+    "gantungan",
+    "menara"
+   ]
+  },
+  "putar": {
+   "set": "menara-roda",
+   "camera": "putar",
+   "aksi": "putar",
+   "aset": [
+    "murid",
+    "roda",
+    "menara"
+   ]
+  },
+  "jejak": {
+   "set": "menara-roda",
+   "camera": "jejak",
+   "aksi": "jejak",
+   "aset": [
+    "murid",
+    "jejak",
+    "menara"
+   ]
+  },
+  "loteng": {
+   "set": "menara-loteng",
+   "camera": "loteng",
+   "aksi": "loteng",
+   "aset": [
+    "murid",
+    "guru",
+    "kunci",
+    "lentera"
+   ]
+  },
+  "jari": {
+   "set": "menara-loteng",
+   "camera": "jari",
+   "aksi": "jari",
+   "aset": [
+    "guru",
+    "lentera"
+   ]
+  },
+  "pilih": {
+   "set": "menara-loteng",
+   "camera": "pilih",
+   "aksi": "pilih",
+   "aset": [
+    "murid",
+    "guru",
+    "kunci"
+   ]
+  },
+  "cabut": {
+   "set": "menara-loteng",
+   "camera": "cabut",
+   "aksi": "cabut",
+   "aset": [
+    "murid",
+    "guru",
+    "kunci"
+   ]
+  },
+  "pasang": {
+   "set": "menara-roda",
+   "camera": "pasang",
+   "aksi": "pasang",
+   "aset": [
+    "murid",
+    "kunci",
+    "roda"
+   ]
+  },
+  "terbit": {
+   "set": "menara-fajar",
+   "camera": "terbit",
+   "aksi": "terbit",
+   "aset": [
+    "murid",
+    "matahari",
+    "kota"
+   ]
+  },
+  "bangun": {
+   "set": "menara-loteng",
+   "camera": "bangun",
+   "aksi": "bangun",
+   "aset": [
+    "guru",
+    "loteng"
+   ]
+  },
+  "berdua": {
+   "set": "menara-pagi",
+   "camera": "berdua",
+   "aksi": "berdua",
+   "aset": [
+    "murid",
+    "guru",
+    "kunci",
+    "roda"
+   ]
+  },
+  "ulang": {
+   "set": "menara-luar",
+   "camera": "ulang",
+   "aksi": "ulang",
+   "aset": [
+    "murid",
+    "guru",
+    "matahari",
+    "menara"
+   ]
+  }
+ }
+}

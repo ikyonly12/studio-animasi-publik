@@ -1,0 +1,992 @@
+{
+ "id": "medan-perang",
+ "keterangan": "Medan perang mainan: penabuh drum cilik, jenderal, dan dua pasukan kayu yang hanya bergerak saat drum berbunyi. Boleh berdialog (rig drummer dan jenderal). Isi: `perang` dua pasukan kayu bertempur mengikuti drum seorang anak di atas menara; `jatuh` stik terlepas dari tangan penabuh di tengah pukulan; `stik` stik menghantam papan dan di belakangnya semua prajurit berhenti serentak; `beku` seluruh medan membeku di tengah tebasan, hanya si anak yang masih bergerak; `tanya` si anak bertanya kenapa semua berhenti; `kayu` muka prajurit musuh dari dekat: cat dan kayu, bukan orang; `pikir` si anak menimbang untuk tidak mengambil stiknya; `teriak` jenderal ikut membeku; hanya mulut dan matanya yang bisa memerintah; `ambil` tangan kecil menyambar stik; `genjot` si anak memukul makin cepat dan melihat prajurit mulai pecah; `pecah` tebasan terlalu cepat mematahkan lengan prajurit; `desak` jenderal yang bergerak lagi menyuruh memecahkan musuh lebih dulu; `mana` cat semua prajurit sudah terkelupas; kawan dan lawan sama saja; `gas` jenderal tidak peduli siapa yang tersisa; `roboh` barisan prajurit bertumbangan mengikuti drum yang terlalu cepat; `puncak` tangan masih menabuh sekuat tenaga, tetapi mata si anak berhenti di barisan musuh. Acuan `kontak` = tiap pukulan drum.",
+ "stage": "scenes/medan-perang/stage.js",
+ "varian": "scenes/medan-perang/varian.js",
+ "gaya": [
+  "style-02"
+ ],
+ "rig": [
+  "drummer",
+  "jenderal"
+ ],
+ "aset": [
+  "drummer",
+  "jenderal",
+  "pasukan",
+  "drum",
+  "stik"
+ ],
+ "posisi": {
+  "drummer": [
+   0,
+   2.27,
+   0
+  ],
+  "jenderal": [
+   -2.05,
+   2.1,
+   -0.35
+  ]
+ },
+ "kamera": {
+  "perang": {
+   "pos": [
+    -2.295,
+    3.001,
+    -11.6
+   ],
+   "target": [
+    0,
+    1.25,
+    -1.5
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.94,
+    "ukuran": "luas"
+   }
+  },
+  "jatuh": {
+   "pos": [
+    0.42,
+    2.42,
+    -2.05
+   ],
+   "target": [
+    0.02,
+    2.14,
+    0
+   ],
+   "fov": 32,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "stik": {
+   "pos": [
+    0.98,
+    1.4,
+    0.62
+   ],
+   "target": [
+    0.33,
+    1.32,
+    -0.6
+   ],
+   "fov": 42,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "beku": {
+   "pos": [
+    0.35,
+    0.95,
+    -6.6
+   ],
+   "target": [
+    0.12,
+    1.72,
+    0
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "tanya": {
+   "pos": [
+    -0.34,
+    2.36,
+    -1.62
+   ],
+   "target": [
+    0,
+    2.21,
+    0
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "kayu": {
+   "pos": [
+    2.32,
+    1.3,
+    -2.75
+   ],
+   "target": [
+    1.62,
+    1.06,
+    -4
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0.37,
+    "ukuran": "dekat"
+   }
+  },
+  "pikir": {
+   "pos": [
+    1,
+    1.29,
+    -0.8
+   ],
+   "target": [
+    0.2,
+    1.73,
+    0.02
+   ],
+   "fov": 66,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teriak": {
+   "pos": [
+    -1.63,
+    2.1,
+    -2.35
+   ],
+   "target": [
+    -1.99,
+    2.13,
+    -0.35
+   ],
+   "fov": 32,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "ambil": {
+   "pos": [
+    1,
+    1.62,
+    -0.72
+   ],
+   "target": [
+    0.36,
+    1.36,
+    -0.08
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "genjot": {
+   "pos": [
+    -0.624,
+    1.974,
+    -1.75
+   ],
+   "target": [
+    0.02,
+    2.05,
+    0
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 0.02,
+    "ukuran": "sedang"
+   }
+  },
+  "pecah": {
+   "pos": [
+    4.1,
+    1.261,
+    -3.75
+   ],
+   "target": [
+    1.5,
+    1.2,
+    -3.38
+   ],
+   "fov": 46,
+   "ciri": {
+    "gerak": 0.03,
+    "ukuran": "sedang"
+   }
+  },
+  "desak": {
+   "pos": [
+    -1.295,
+    1.956,
+    -2.2
+   ],
+   "target": [
+    -1.97,
+    2.1,
+    -0.35
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0.02,
+    "ukuran": "dekat"
+   }
+  },
+  "mana": {
+   "pos": [
+    0.616,
+    3.087,
+    1.9
+   ],
+   "target": [
+    0,
+    1.35,
+    -3.4
+   ],
+   "fov": 44,
+   "ciri": {
+    "gerak": 0.3,
+    "ukuran": "luas"
+   }
+  },
+  "gas": {
+   "pos": [
+    -1.849,
+    1.8,
+    -1.95
+   ],
+   "target": [
+    -2.01,
+    2.12,
+    -0.35
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0.27,
+    "ukuran": "dekat"
+   }
+  },
+  "roboh": {
+   "pos": [
+    -3.598,
+    0.725,
+    -9.4
+   ],
+   "target": [
+    0.4,
+    0.95,
+    -3.4
+   ],
+   "fov": 42,
+   "ciri": {
+    "gerak": 1,
+    "ukuran": "luas"
+   }
+  },
+  "puncak": {
+   "pos": [
+    0.294,
+    2.497,
+    -1.5
+   ],
+   "target": [
+    0,
+    2.1,
+    -0.08
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 0.02,
+    "ukuran": "sedang"
+   }
+  }
+ },
+ "aksi": {
+  "perang": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 1.75,
+   "titik": {
+    "benturan": 0.5
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0.108
+     },
+     {
+      "t": 0.25,
+      "layar": 0.108
+     },
+     {
+      "t": 0.5,
+      "layar": 0.108
+     },
+     {
+      "t": 0.75,
+      "layar": 0.108
+     },
+     {
+      "t": 1,
+      "layar": 0.108
+     },
+     {
+      "t": 1.25,
+      "layar": 0.108
+     },
+     {
+      "t": 1.5,
+      "layar": 0.108
+     }
+    ]
+   }
+  },
+  "jatuh": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 1.5,
+   "titik": {
+    "lepas": 0.83333,
+    "sadar": 1.125
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0.355
+     },
+     {
+      "t": 0.25,
+      "layar": 0.355
+     },
+     {
+      "t": 0.5,
+      "layar": 0.355
+     },
+     {
+      "t": 0.75,
+      "layar": 0.355
+     }
+    ]
+   }
+  },
+  "stik": {
+   "rig": "drummer",
+   "benda": "stik",
+   "durasi": 1.25,
+   "titik": {
+    "jatuh": 0.20833,
+    "pantul": 0.5,
+    "diam": 0.66667
+   }
+  },
+  "beku": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 1.75,
+   "titik": {
+    "hening": 0.33333
+   }
+  },
+  "tanya": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 2.25,
+   "titik": {
+    "cari": 0.9
+   }
+  },
+  "kayu": {
+   "rig": "drummer",
+   "benda": "pasukan",
+   "durasi": 3.16667,
+   "titik": {}
+  },
+  "pikir": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 3,
+   "titik": {
+    "tunduk": 0.3
+   }
+  },
+  "teriak": {
+   "rig": "jenderal",
+   "benda": "jenderal",
+   "durasi": 2.5,
+   "titik": {
+    "lirik": 0.25
+   }
+  },
+  "ambil": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 0.875,
+   "titik": {
+    "raih": 0.375
+   }
+  },
+  "genjot": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 1.5,
+   "titik": {
+    "mulai": 0,
+    "pecah": 0.5
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": -0.424
+     },
+     {
+      "t": 0.25,
+      "layar": -0.424
+     },
+     {
+      "t": 0.375,
+      "layar": -0.424
+     },
+     {
+      "t": 0.5,
+      "layar": -0.424
+     },
+     {
+      "t": 0.625,
+      "layar": -0.424
+     },
+     {
+      "t": 0.75,
+      "layar": -0.424
+     },
+     {
+      "t": 0.875,
+      "layar": -0.424
+     },
+     {
+      "t": 1,
+      "layar": -0.424
+     },
+     {
+      "t": 1.125,
+      "layar": -0.424
+     },
+     {
+      "t": 1.25,
+      "layar": -0.424
+     },
+     {
+      "t": 1.375,
+      "layar": -0.424
+     }
+    ]
+   }
+  },
+  "pecah": {
+   "rig": "drummer",
+   "benda": "pasukan",
+   "durasi": 1.25,
+   "titik": {
+    "patah": 0.375
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0
+     },
+     {
+      "t": 0.125,
+      "layar": 0
+     },
+     {
+      "t": 0.25,
+      "layar": 0
+     },
+     {
+      "t": 0.375,
+      "layar": 0
+     },
+     {
+      "t": 0.5,
+      "layar": 0
+     },
+     {
+      "t": 0.625,
+      "layar": 0
+     },
+     {
+      "t": 0.75,
+      "layar": 0
+     },
+     {
+      "t": 0.875,
+      "layar": 0
+     },
+     {
+      "t": 1,
+      "layar": 0
+     },
+     {
+      "t": 1.125,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "desak": {
+   "rig": "jenderal",
+   "benda": "jenderal",
+   "durasi": 1.75,
+   "titik": {
+    "tunjuk": 0.5
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0
+     },
+     {
+      "t": 0.125,
+      "layar": 0
+     },
+     {
+      "t": 0.25,
+      "layar": 0
+     },
+     {
+      "t": 0.375,
+      "layar": 0
+     },
+     {
+      "t": 0.5,
+      "layar": 0
+     },
+     {
+      "t": 0.625,
+      "layar": 0
+     },
+     {
+      "t": 0.75,
+      "layar": 0
+     },
+     {
+      "t": 0.875,
+      "layar": 0
+     },
+     {
+      "t": 1,
+      "layar": 0
+     },
+     {
+      "t": 1.125,
+      "layar": 0
+     },
+     {
+      "t": 1.25,
+      "layar": 0
+     },
+     {
+      "t": 1.375,
+      "layar": 0
+     },
+     {
+      "t": 1.5,
+      "layar": 0
+     },
+     {
+      "t": 1.625,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "mana": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 1.75,
+   "titik": {
+    "sadar": 0.5
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": -0.57
+     },
+     {
+      "t": 0.125,
+      "layar": -0.57
+     },
+     {
+      "t": 0.25,
+      "layar": -0.57
+     },
+     {
+      "t": 0.375,
+      "layar": -0.57
+     },
+     {
+      "t": 0.5,
+      "layar": -0.57
+     },
+     {
+      "t": 0.625,
+      "layar": -0.57
+     },
+     {
+      "t": 0.75,
+      "layar": -0.57
+     },
+     {
+      "t": 0.875,
+      "layar": -0.57
+     },
+     {
+      "t": 1,
+      "layar": -0.57
+     },
+     {
+      "t": 1.125,
+      "layar": -0.57
+     },
+     {
+      "t": 1.25,
+      "layar": -0.57
+     },
+     {
+      "t": 1.375,
+      "layar": -0.57
+     },
+     {
+      "t": 1.5,
+      "layar": -0.57
+     },
+     {
+      "t": 1.625,
+      "layar": -0.57
+     }
+    ]
+   }
+  },
+  "gas": {
+   "rig": "jenderal",
+   "benda": "jenderal",
+   "durasi": 1.625,
+   "titik": {},
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0
+     },
+     {
+      "t": 0.125,
+      "layar": 0
+     },
+     {
+      "t": 0.25,
+      "layar": 0
+     },
+     {
+      "t": 0.375,
+      "layar": 0
+     },
+     {
+      "t": 0.5,
+      "layar": 0
+     },
+     {
+      "t": 0.625,
+      "layar": 0
+     },
+     {
+      "t": 0.75,
+      "layar": 0
+     },
+     {
+      "t": 0.875,
+      "layar": 0
+     },
+     {
+      "t": 1,
+      "layar": 0
+     },
+     {
+      "t": 1.125,
+      "layar": 0
+     },
+     {
+      "t": 1.25,
+      "layar": 0
+     },
+     {
+      "t": 1.375,
+      "layar": 0
+     },
+     {
+      "t": 1.5,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "roboh": {
+   "rig": "drummer",
+   "benda": "pasukan",
+   "durasi": 1.25,
+   "titik": {
+    "tumbang": 0.25,
+    "tumbang2": 0.625
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0
+     },
+     {
+      "t": 0.125,
+      "layar": 0
+     },
+     {
+      "t": 0.25,
+      "layar": 0
+     },
+     {
+      "t": 0.375,
+      "layar": 0
+     },
+     {
+      "t": 0.5,
+      "layar": 0
+     },
+     {
+      "t": 0.625,
+      "layar": 0
+     },
+     {
+      "t": 0.75,
+      "layar": 0
+     },
+     {
+      "t": 0.875,
+      "layar": 0
+     },
+     {
+      "t": 1,
+      "layar": 0
+     },
+     {
+      "t": 1.125,
+      "layar": 0
+     }
+    ]
+   }
+  },
+  "puncak": {
+   "rig": "drummer",
+   "benda": "drummer",
+   "durasi": 1,
+   "titik": {
+    "lihat": 0.375
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0,
+      "layar": 0.267
+     },
+     {
+      "t": 0.125,
+      "layar": 0.267
+     },
+     {
+      "t": 0.25,
+      "layar": 0.267
+     },
+     {
+      "t": 0.375,
+      "layar": 0.267
+     },
+     {
+      "t": 0.5,
+      "layar": 0.267
+     },
+     {
+      "t": 0.625,
+      "layar": 0.267
+     },
+     {
+      "t": 0.75,
+      "layar": 0.267
+     },
+     {
+      "t": 0.875,
+      "layar": 0.267
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "perang": {
+   "set": "medan-senja",
+   "camera": "perang",
+   "aksi": "perang",
+   "aset": [
+    "drummer",
+    "pasukan",
+    "drum"
+   ]
+  },
+  "jatuh": {
+   "set": "medan-senja",
+   "camera": "jatuh",
+   "aksi": "jatuh",
+   "aset": [
+    "drummer",
+    "drum",
+    "stik"
+   ]
+  },
+  "stik": {
+   "set": "medan-senja",
+   "camera": "stik",
+   "aksi": "stik",
+   "aset": [
+    "stik",
+    "pasukan"
+   ]
+  },
+  "beku": {
+   "set": "medan-senja",
+   "camera": "beku",
+   "aksi": "beku",
+   "aset": [
+    "drummer",
+    "pasukan"
+   ]
+  },
+  "tanya": {
+   "set": "medan-senja",
+   "camera": "tanya",
+   "aksi": "tanya",
+   "aset": [
+    "drummer",
+    "drum"
+   ]
+  },
+  "kayu": {
+   "set": "medan-senja",
+   "camera": "kayu",
+   "aksi": "kayu",
+   "aset": [
+    "pasukan"
+   ]
+  },
+  "pikir": {
+   "set": "medan-senja",
+   "camera": "pikir",
+   "aksi": "pikir",
+   "aset": [
+    "drummer",
+    "stik",
+    "drum"
+   ]
+  },
+  "teriak": {
+   "set": "medan-senja",
+   "camera": "teriak",
+   "aksi": "teriak",
+   "aset": [
+    "jenderal"
+   ]
+  },
+  "ambil": {
+   "set": "medan-senja",
+   "camera": "ambil",
+   "aksi": "ambil",
+   "aset": [
+    "drummer",
+    "stik"
+   ]
+  },
+  "genjot": {
+   "set": "medan-senja",
+   "camera": "genjot",
+   "aksi": "genjot",
+   "aset": [
+    "drummer",
+    "drum",
+    "stik"
+   ]
+  },
+  "pecah": {
+   "set": "medan-senja",
+   "camera": "pecah",
+   "aksi": "pecah",
+   "aset": [
+    "pasukan"
+   ]
+  },
+  "desak": {
+   "set": "medan-senja",
+   "camera": "desak",
+   "aksi": "desak",
+   "aset": [
+    "jenderal"
+   ]
+  },
+  "mana": {
+   "set": "medan-senja",
+   "camera": "mana",
+   "aksi": "mana",
+   "aset": [
+    "drummer",
+    "pasukan",
+    "drum"
+   ]
+  },
+  "gas": {
+   "set": "medan-senja",
+   "camera": "gas",
+   "aksi": "gas",
+   "aset": [
+    "jenderal"
+   ]
+  },
+  "roboh": {
+   "set": "medan-senja",
+   "camera": "roboh",
+   "aksi": "roboh",
+   "aset": [
+    "pasukan"
+   ]
+  },
+  "puncak": {
+   "set": "medan-senja",
+   "camera": "puncak",
+   "aksi": "puncak",
+   "aset": [
+    "drummer",
+    "drum",
+    "stik"
+   ]
+  }
+ }
+}
