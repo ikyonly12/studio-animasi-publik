@@ -17,6 +17,15 @@ void main(){vec3 n=normalize(datar>.5?cross(dFdx(vP),dFdy(vP)):vN);if(!gl_FrontF
  if(tp==8.){vec4 t=texture(map,(vR.xy-vec2(-.32,.1))/.64);float m=t.a*step(.02,vR.z);c=mix(c,t.rgb,m);}
  if(tp==9.){vec3 r=normalize(vR);float d=acos(clamp(r.z,-1.,1.));c=mix(vec3(.82,.8,.78),col,smoothstep(.46,.43,d));c=mix(c,col*.25,smoothstep(.36,.45,d)*step(d,.46));c=mix(c,vec3(.01),smoothstep(.2,.18,d));c+=vec3(1.)*smoothstep(.11,.08,length(r.xy-vec2(-.13,.17)));}
  if(tp==10.){c=mix(col,col2,smoothstep(.3,.65,fb(vP*sk*vec3(1.,.4,1.))));c=mix(c,c*.5,smoothstep(.02,.0,abs(fract(q.y*.5)-.5)-.0));}
+ vec3 tn=vec3(.13,.05,.14);
+ if(tp==11.){vec2 i=floor(q),f=fract(q);float a1=9.,a2=9.;vec2 id2=i;for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){vec2 g=vec2(x,y),o=vec2(h1(vec3(i+g,1.)),h1(vec3(i+g,2.)))*.8+.1;float d=length(g+o-f);if(d<a1){a2=a1;a1=d;id2=i+g;}else a2=min(a2,d);}float w=.05+.05*n3(vP*1.3);c=mix(col2,col*(.82+.34*h1(vec3(id2,3.))),smoothstep(w,w+.035,a2-a1));g*=mix(1.,.8,step(w,a2-a1));}
+ if(tp==12.){vec2 b=vec2(q.x*1.9,q.y*4.2);b.x+=.5*mod(floor(b.y),2.);vec2 f=fract(b);float m=step(.07,f.x)*step(.13,f.y),k=n3(vP*vec3(.55,.5,.55)*sk*1.8+4.)*.72+n3(vP*1.9)*.28;vec3 br=mix(col*.42,col2*(.75+.5*h1(vec3(floor(b),2.))),m);c=col*(.86+.2*fb(vP*vec3(1.6,.5,1.6)));float s1=n3(vP*vec3(3.,.25,3.));c*=1.-.22*smoothstep(.55,.8,s1);float cr=abs(n3(vP*.9+20.)-.5);c=mix(c,tn*1.6,step(cr,.006)*step(.5,n3(vP*.6+2.)));c=mix(c,tn,smoothstep(.655,.668,k));c=mix(c,br,smoothstep(.678,.69,k));}
+ if(tp==14.){vec2 p=vR.xy*sk;vec2 f=abs(fract(p)-.5);float s=step(.30,f.x)*.5+step(.30,f.y)*.5;c=mix(col,col2,s);c=mix(c,vec3(.95,.72,.25),max(step(f.x,.035),step(f.y,.035))*.8);}
+ if(tp==17.){float m=abs(vU.x-.5);c=col*(.85+.35*vU.y);c=mix(c,col2,smoothstep(.035,.02,m));c=mix(c,col2,.5*smoothstep(.12,.05,abs(fract(vU.y*7.-m*2.)-.5)));}
+ if(tp==18.){vec2 b=vec2(vU.x*8.*sk,vU.y*26.*sk);if(a.y<.35&&a.x>.6)b=b.yx;b.x+=.5*mod(floor(b.y),2.);vec2 f=fract(b);c=col*(.75+.45*h1(vec3(floor(b),2.)))*(.8+.3*f.y);c=mix(col2,c,step(.13,f.y+.10*cos((f.x-.5)*6.28))*step(.06,f.x));}
+ if(tp==19.){vec2 b=vec2(q.x*.8,q.y*1.4);b.x+=.37*floor(b.y);vec2 f=fract(b);c=col*(.82+.32*h1(vec3(floor(b),4.)));c=mix(c,col2,1.-step(.035,f.x)*step(.0,f.y));if(a.y>.6)c*=1.14;}
+ if(tp==20.){float f=fract(vP.y*sk);c=mix(col2,col*(.75+.4*f),step(.2,f));if(abs(vU.x-.5)>.42||abs(vU.y-.5)>.465)c=col*1.05;}
+ if(tp==21.){c=mix(col,col2,step(.5,fract(vU.x*6.)));}
  if(bp>0.){vec3 p=vR*bp;float k=.3;vec3 d=vec3(n3(p+vec3(k,0,0)),n3(p+vec3(0,k,0)),n3(p+vec3(0,0,k)))-n3(p);n=normalize(n-d*(bp>60.?.38:.5));}
  g0=vec4(c,id/255.);g1=vec4(n,g);g2=vec4(vP,e);}`;
 let nid=1;const putih=new THREE.DataTexture(new Uint8Array([255,255,255,255]),1,1);putih.needsUpdate=true;

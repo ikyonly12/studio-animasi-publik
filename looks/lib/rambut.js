@@ -8,6 +8,7 @@ function helai(P,w,t,out,N=9,M=8){const c=new THREE.CatmullRomCurve3(P,false,'ce
   for(let j=0;j<M;j++){const a=j/M*Math.PI*2,x=Math.cos(a),y=Math.sin(a);const v=p.clone().addScaledVector(s,x*W).addScaledVector(n,(y>0?y*H:y*H*.45)-x*x*W*.28);out.p.push(v.x,v.y,v.z);const m=s.clone().multiplyScalar(x*.75/1).addScaledVector(n,y*1.1).normalize();out.n.push(m.x,m.y,m.z);out.u.push(j/M,u)}}
  for(let i=0;i<N;i++)for(let j=0;j<M;j++){const a=b+i*M+j,d=b+i*M+(j+1)%M;out.i.push(a,d,a+M,d,d+M,a+M)}}
 export const GAYA={
+ liar:{},jambul:{},kribo:{},
  acak:{poni:[74,97],samping:107,blk:116,lebar:.098,tebal:.055,liar:.34,n:11,naik:.2},
  belah:{poni:[92,104],samping:118,blk:124,lebar:.09,tebal:.045,liar:.14,n:12,naik:.14,belah:1},
  sisir:{sisir:1,samping:100,blk:122,lebar:.06,tebal:.045,liar:.1,n:9,naik:.09},
@@ -17,8 +18,14 @@ export function rambut(nama='acak',seed=3,o={}){const g={...GAYA[nama],...o},r=r
  const T=(az,po,rad)=>titik(az,po,rad,L);
  // tudung kulit kepala, dipotong garis rambut
  const tud=jala([elip([0,.625,-.075],[.338*L,.39,.415],{}),elip([0,g.sisir?.36:.4,.36],[.262*L,g.sisir?.31:.36,.33],{op:'-',k:.03}),elip([0,.1,.1],[.5,.31,.42],{op:'-',k:.03}),elip([.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02}),elip([-.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02})],.0125);
+ if(nama=='kribo'){const o=[];for(let i=0;i<120;i++){const po=8+q(0,104),a=q(0,360),dp=Math.abs(((a+180)%360)-180);if(dp<62&&po>58)continue;if(dp<98&&po>92)continue;const p=T(a,po,1.12);o.push(elip([p.x,p.y+.03,p.z],Array(3).fill(q(.1,.145)),{k:.025}))}return{tudung:tud,helai:jala(o,.013)}}
  if(!g.cepak){
-  if(g.sisir){for(let k=0;k<2;k++)for(let i=0;i<g.n;i++){const x=((i+k*.5)/(g.n-1)*2-1)*(k?.86:1),ax=Math.abs(x),w=x*.335*L*(1-.08*ax),h=1-.42*Math.pow(ax,2.2),up=g.naik*(1-ax*ax)+q(-.01,.03)+k*.02;const p0=V(w*.88,.6+.225*h-.1*ax,.2+.075*(1-ax)-.12*ax*ax),p1=V(w*.98,.66+.36*h+up,.13-.1*ax),p2=V(w,.66+.36*h+up*.7,-.2),p3=V(w*.96,.42+.3*h,-.47),p4=V(w*.8+q(-.03,.03),.2+.2*h-q(0,.1),-.5-q(0,.08));helai([p0,p1,p2,p3,p4],.082*q(.9,1.2)*L,.075,out,16)}
+  if(nama=='jambul'){for(let k=0;k<2;k++)for(let i=0;i<7;i++){const x=((i+k*.5)/6*2-1)*(k?.84:1),b=1-x*x,X=x*L;helai([V(X*.27,.79+.05*b,.23-.12*x*x),V(X*.34,.94+.10*b,.46-.18*x*x+k*.03),V(X*.33+.04,1.10+.15*b+k*.03,.34-.12*x*x),V(X*.29+.08,1.13+.10*b,-.04),V(X*.24+.08,.98,-.38),V(X*.2,.7,-.52)],.12*q(.9,1.15)*L,.085,out,18)}
+   helai([V(-.12,1.0,.42),V(.0,1.24,.46),V(.2,1.32,.32),V(.36,1.24,.3),V(.38,1.13,.4)],.12,.09,out,16,10);helai([V(.02,.9,.33),V(.1,.88,.42),V(.16,.76,.42),V(.13,.67,.38)],.05,.04,out,12);
+   for(const s of[-1,1])for(let i=0;i<6;i++){const y=.5+i*.075;helai([V(s*.29*L,y+.02,.15-.02*i),V(s*.36*L,y+.05,-.08),V(s*.32*L,y+.01,-.36),V(s*.2*L,y-.04,-.6)],.075,.05,out)}for(let i=0;i<12;i++){const a=lerp(110,250,i/11);helai([T(a,50,1.03),T(a,82,1.12),T(a,116+q(-5,8),1.16)],.1,.06,out)}}
+  else if(nama=='liar'){for(const[po,n,l]of[[12,5,.34],[34,10,.4],[58,14,.4],[84,14,.3],[106,12,.2]])for(let i=0;i<n;i++){const a=(i+(po%4)/4+q(-.2,.2))/n*360,dp=Math.abs(((a+180)%360)-180);if(dp<64&&po>40)continue;if(dp<95&&po>90)continue;const e=l*q(.75,1.2)*(dp<70?.62:1),p0=T(a,Math.max(2,po-22),.98),p1=T(a,po,1.12),p2=T(a+q(-8,8),po+9,1.2+e*.55),p3=T(a+q(-14,14)+(dp<90?14:0),po+(po<60?4:22),1.24+e);p2.y+=.05;p3.y+=po<70?.12:.02;helai([p0,p1,p2,p3],.125*q(.85,1.2)*L,.09,out,12)}
+   for(let i=0;i<8;i++){const a=-62+i*17.7,s=q(12,24);helai([T(a*.6-4,6,1.02),T(a*.8,34,1.24+q(0,.07)),T(a+s*.45,64,1.28+q(0,.05)),T(a+s,q(84,95)+Math.abs(a)*.18,1.12)],.10*q(.85,1.2)*L,.07,out,14)}}
+  else if(g.sisir){for(let k=0;k<2;k++)for(let i=0;i<g.n;i++){const x=((i+k*.5)/(g.n-1)*2-1)*(k?.86:1),ax=Math.abs(x),w=x*.335*L*(1-.08*ax),h=1-.42*Math.pow(ax,2.2),up=g.naik*(1-ax*ax)+q(-.01,.03)+k*.02;const p0=V(w*.88,.6+.225*h-.1*ax,.2+.075*(1-ax)-.12*ax*ax),p1=V(w*.98,.66+.36*h+up,.13-.1*ax),p2=V(w,.66+.36*h+up*.7,-.2),p3=V(w*.96,.42+.3*h,-.47),p4=V(w*.8+q(-.03,.03),.2+.2*h-q(0,.1),-.5-q(0,.08));helai([p0,p1,p2,p3,p4],.082*q(.9,1.2)*L,.075,out,16)}
    for(let i=0;i<16;i++){const a=lerp(95,265,i/15);helai([T(a,62,1.02),T(a,88,1.1),T(a+q(-6,6),g.blk+q(-8,6),1.1+q(0,.12))],g.lebar*1.1,g.tebal,out)}}
   else for(let lap=0;lap<3;lap++)for(let i=0,n=g.n+(2-lap)*5;i<n;i++){const a=(i+.5*(lap%2)+q(-.25,.25))/n*360;const f=Math.cos(a*D),dp=Math.abs(((a+180)%360)-180);
    let end=dp<52?q(...g.poni):dp<100?g.samping+q(-8,6):g.blk+q(-9,8);end-=lap*(dp<52?9:17);let az2=a+q(-1,1)*g.liar*60;let aa=((a+180)%360)-180;
