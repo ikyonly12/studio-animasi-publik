@@ -24,7 +24,7 @@ anime:{judul:'LAYAR TV',set:'atap',kunci:[-.55,.75,.75],lembut:.004,nk:4,na:32,c
  akhir:`c+=B(v,2.)*.10;c=mix(c,c*c*(3.-2.*c),.25);float f=smoothstep(.95,.1,length(v-vec2(.05,1.)));c+=f*vec3(.16,.13,.08);`},
 // 2 ---------------------------------------------------------------
 lukis:{judul:'SAPUAN KUAS',set:'kolong',kunci:[.75,.45,.35],lembut:.05,nk:10,na:48,cam:{p:[-1.7,6.1,6.1],l:[.12,6.28,0],f:33},kulit:['#d99a72','#b9805e'],vox:.012,titik:[[5.4,5,-6,1,.45,.14,60],[-7,7,4,.18,.42,.62,60]],
- wajah:{rahang:1.12,dagu:1.05,hidung:1.12,cekung:1.05,bibir:1.05,alis:1.25,pipi:1,bola:1.08,miring:.14,buka:.86,leher:1.02},raut:{jenis:'x',alis:'#1c1310',ta:.022,marah:.024,lm:0,pipi:'rgba(190,70,50,.18)'},mata:'#2f4a60',bentuk:{lengan:1.03,bahu:1.04,lipat:1.25},
+ wajah:{rahang:1.12,dagu:1.05,hidung:1.12,cekung:1.05,bibir:1.05,alis:1.25,pipi:1,bola:1.08,miring:.14,buka:.86,leher:1.02},raut:{jenis:'x',alis:'#1c1310',ta:.022,marah:.024,lm:0,pipi:'rgba(190,70,50,.18)'},mata:'#5f93b8',bentuk:{lengan:1.03,bahu:1.04,lipat:1.25},
  olah:`vec3 c=tint(A.rgb,1.15);float l=pow(clamp(L.x*1.15,0.,1.),.8);float st=floor(l*5.+fb(P*3.)*.9)/5.;l=mix(l,st,.65);o3=c*(L.y*vec3(.13,.21,.34)*1.0+l*vec3(1.75,.86,.36)+LT*1.5);float r=pow(1.-max(dot(N,Vw),0.),3.);o3+=L.z*vec3(.16,.52,.72)*(.35+r*1.6)*(c+.12);if(G>.3)o3+=pow(max(dot(reflect(-Vw,N),normalize(vec3(.75,.35,.45))),0.),12.)*vec3(1.,.6,.3)*.35*G;o3+=A.rgb*E;o3=mix(o3,vec3(.055,.09,.13),1.-exp(-max(0.,D-15.)*.017));`,tepiCahaya:[-.9,.35,-.45],
  langit:`o3=mix(vec3(.20,.13,.13),vec3(.03,.07,.12),clamp(R.y*2.2+.2+fb(R*5.)*.3,0.,1.));`,kuas:1,akhir:`c=c*1.32;c=c/(1.+c*.32);c=pow(c,vec3(.95,1.,1.04));c*=1.-.35*pow(length(v-.5)*1.25,2.5);`},
 // 3 ---------------------------------------------------------------
@@ -58,7 +58,7 @@ manga:{judul:'MANGA 3D',set:'koridor',tembus:1,kunci:[-.35,.6,.8],lembut:.004,nk
  if(mk&&a<.62)w=a<.3?0.:step(.4,dt);float g=max(tepi(mix(1.1,2.5,ch),ch),0.);w=mix(w,0.,g*mix(.8,1.,ch));o3=vec3(w*.965+.0);`,
  langit:`o3=vec3(.965);`,akhir:`c*=vec3(1.,.992,.972);`},
 // 8 ---------------------------------------------------------------
-grafis:{judul:'GRAFIS TAJAM',set:'tangga',bulat:.45,kunci:[.72,.5,.52],lembut:.002,nk:2,na:24,cam:{p:[-1.5,2.2,11.2],l:[.2,5.5,0],f:38},kulit:['#f2a06a','#c96f4c'],vox:.016,
+grafis:{judul:'GRAFIS TAJAM',set:'tangga',bulat:.45,kunci:[.80,.44,.44],lembut:.002,nk:2,na:24,cam:{p:[-1.4,2.8,9.2],l:[.2,5.75,0],f:38},kulit:['#f2a06a','#c96f4c'],vox:.016,
  wajah:{rahang:1.3,dagu:1.7,hidung:1.9,cekung:1.1,bibir:.25,alis:1.4,leher:1.15,pipi:1,telinga:.9},raut:{jenis:'datar',w:.07,h:.026,hb:.016,ir:.024,iry:.024,ta:.03,al:.085,marah:.028,lm:.05,tm:.012,putih:'#ffe9c9'},bentuk:{kepala:.92,bahu:1.42,dada:1.32,pinggang:.8,kaki:1.24,lengan:1.16,tangan:1.45,tebal:1.02,longgar:1.05,lipat:.0},rambut:{tebal:.1,lebar:.15,n:7,liar:.1},
  olah:`float ch=step(id,120.5)*step(.5,id);float l=smoothstep(.10,.12,L.x);float a=dot(A.rgb,vec3(.3,.6,.1));vec3 hi=mix(vec3(.90,.22,.12),vec3(1.,.60,.24),smoothstep(.05,.55,a));hi=mix(hi,A.rgb*vec3(1.35,.98,.78),ch*.86);vec3 lo=mix(vec3(.055,.030,.115),vec3(.24,.085,.22),smoothstep(.02,.7,a));lo=mix(lo,A.rgb*vec3(.30,.16,.38)+vec3(.022,.008,.045),ch*.85);o3=mix(lo,hi,l);if(ch>.5&&kulit>.5&&l>.5)o3=mix(o3,vec3(1.,.70,.40),smoothstep(.72,.74,L.x));if(ch<.5)o3=mix(o3,vec3(.96,.40,.22),(1.-exp(-max(0.,D-20.)*.012))*.75);`,
  langit:`float s=length((R.xy-vec2(.02,.44))*vec2(1.,1.));vec3 b=R.y>.50?vec3(.80,.16,.17):R.y>.36?vec3(.93,.28,.16):vec3(1.,.44,.18);o3=mix(vec3(1.,.83,.45),b,step(.155,s));`,akhir:``},
