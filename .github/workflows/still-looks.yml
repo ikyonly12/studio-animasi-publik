@@ -1,0 +1,14 @@
+name: still-looks
+on: { push: { branches: [looks-geng-sekolah] } }
+permissions: { contents: read }
+concurrency: { group: still-looks, cancel-in-progress: true }
+jobs:
+  still:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: { fail-fast: false, matrix: { g: [anime, lukis, sinema, plastisin, vinil, poli, manga, grafis, air, ova] } }
+    steps:
+      - uses: actions/checkout@v7
+      - run: cd looks && time DIAM=1500000 node jalan.mjs "m=still&g=${{ matrix.g }}&w=1080&ss=1.5&out=${{ matrix.g }}"
+      - uses: actions/upload-artifact@v7
+        with: { name: 'still-${{ matrix.g }}', path: looks/out, if-no-files-found: error, retention-days: 5 }

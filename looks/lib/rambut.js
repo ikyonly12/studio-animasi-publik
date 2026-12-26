@@ -1,0 +1,28 @@
+// Rambut: gumpalan helai meruncing yang tumbuh dari kulit kepala.
+import * as THREE from 'three';
+import {V,lerp,rng,elip,jala,sm} from './pahat.js';
+const C=[0,.62,-.07],R=[.325,.375,.4],D=Math.PI/180;
+const titik=(az,po,rad,s=1)=>{const a=az*D,p=po*D;return V(Math.sin(a)*Math.sin(p)*R[0]*rad*s+C[0],Math.cos(p)*R[1]*rad+C[1],Math.cos(a)*Math.sin(p)*R[2]*rad+C[2])};
+function helai(P,w,t,out,N=9,M=8){const c=new THREE.CatmullRomCurve3(P,false,'centripetal'),b=out.p.length/3,ctr=V(0,.5,-.05);
+ for(let i=0;i<=N;i++){const u=i/N,p=c.getPoint(u),T=c.getTangent(u),n=p.clone().sub(ctr);n.addScaledVector(T,-n.dot(T)).normalize();const s=n.clone().cross(T),W=w*Math.pow(Math.sin(Math.PI*Math.min(1,.28+u*.72)),.75)*(u>.999?.02:1),H=t*(1-u*.8);
+  for(let j=0;j<M;j++){const a=j/M*Math.PI*2,x=Math.cos(a),y=Math.sin(a);const v=p.clone().addScaledVector(s,x*W).addScaledVector(n,(y>0?y*H:y*H*.45)-x*x*W*.28);out.p.push(v.x,v.y,v.z);const m=s.clone().multiplyScalar(x*.75/1).addScaledVector(n,y*1.1).normalize();out.n.push(m.x,m.y,m.z);out.u.push(j/M,u)}}
+ for(let i=0;i<N;i++)for(let j=0;j<M;j++){const a=b+i*M+j,d=b+i*M+(j+1)%M;out.i.push(a,d,a+M,d,d+M,a+M)}}
+export const GAYA={
+ acak:{poni:[74,97],samping:107,blk:116,lebar:.098,tebal:.055,liar:.34,n:11,naik:.2},
+ belah:{poni:[92,104],samping:118,blk:124,lebar:.09,tebal:.045,liar:.14,n:12,naik:.14,belah:1},
+ sisir:{sisir:1,samping:100,blk:122,lebar:.06,tebal:.045,liar:.1,n:9,naik:.09},
+ cepak:{cepak:1},jabrik:{poni:[60,70],samping:92,blk:104,lebar:.07,tebal:.055,liar:.3,n:14,naik:.42},
+ panjang:{poni:[90,100],samping:135,blk:150,lebar:.085,tebal:.04,liar:.06,n:16,naik:.07,belah:.6}};
+export function rambut(nama='acak',seed=3,o={}){const g={...GAYA[nama],...o},r=rng(seed),L=o.lebarKepala||1,out={p:[],n:[],i:[],u:[]};const q=(a,b)=>lerp(a,b,r());
+ const T=(az,po,rad)=>titik(az,po,rad,L);
+ // tudung kulit kepala, dipotong garis rambut
+ const tud=jala([elip([0,.625,-.075],[.338*L,.39,.415],{}),elip([0,.4,.36],[.262*L,.36,.33],{op:'-',k:.03}),elip([0,.1,.1],[.5,.31,.42],{op:'-',k:.03}),elip([.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02}),elip([-.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02})],.0125);
+ if(!g.cepak){
+  if(g.sisir){for(let k=0;k<2;k++)for(let i=0;i<g.n;i++){const x=((i+k*.5)/(g.n-1)*2-1)*(k?.86:1),ax=Math.abs(x),w=x*.335*L*(1-.08*ax),h=1-.42*Math.pow(ax,2.2),up=g.naik*(1-ax*ax)+q(-.01,.03)+k*.02;const p0=V(w*.88,.6+.225*h-.1*ax,.2+.075*(1-ax)-.12*ax*ax),p1=V(w*.98,.66+.36*h+up,.13-.1*ax),p2=V(w,.66+.36*h+up*.7,-.2),p3=V(w*.96,.42+.3*h,-.47),p4=V(w*.8+q(-.03,.03),.2+.2*h-q(0,.1),-.5-q(0,.08));helai([p0,p1,p2,p3,p4],.082*q(.9,1.2)*L,.075,out,16)}
+   for(let i=0;i<16;i++){const a=lerp(95,265,i/15);helai([T(a,62,1.02),T(a,88,1.1),T(a+q(-6,6),g.blk+q(-8,6),1.1+q(0,.12))],g.lebar*1.1,g.tebal,out)}}
+  else for(let lap=0;lap<3;lap++)for(let i=0,n=g.n+(2-lap)*5;i<n;i++){const a=(i+.5*(lap%2)+q(-.25,.25))/n*360;const f=Math.cos(a*D),dp=Math.abs(((a+180)%360)-180);
+   let end=dp<52?q(...g.poni):dp<100?g.samping+q(-8,6):g.blk+q(-9,8);end-=lap*(dp<52?9:17);let az2=a+q(-1,1)*g.liar*60;let aa=((a+180)%360)-180;
+   if(g.belah&&dp<62){const s=aa>=0?1:-1;az2=s*lerp(26,68,dp/62)*g.belah+q(-4,4);end+=dp<25?3:10}
+   const rad=1.07+lap*.05,p0=T(a,10+lap*4,1.0),p1=T(lerp(a,az2,.35),lerp(10,end,.4),rad+g.naik+q(0,.05)),p2=T(lerp(a,az2,.75),lerp(10,end,.75),rad+g.naik*.75+q(-.01,.05)),p3=T(az2,end,rad+.02+q(-.02,.1)+g.liar*q(0,.5)*(dp<52?.25:1)*(lap?1:.6)+(g.naik>.3?.25:0));if(g.naik>.3)p3.y+=.12;
+   helai([p0,p1,p2,p3],g.lebar*q(.8,1.25)*(dp<52?.85:1.1),g.tebal*q(.8,1.2),out)}}
+ const h=new THREE.BufferGeometry();h.setAttribute('position',new THREE.Float32BufferAttribute(out.p,3));h.setAttribute('normal',new THREE.Float32BufferAttribute(out.n,3));h.setAttribute('uv',new THREE.Float32BufferAttribute(out.u,2));h.setIndex(out.i);return{tudung:tud,helai:g.cepak?null:h}}
