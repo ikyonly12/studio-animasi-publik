@@ -1,0 +1,40 @@
+name: render-gaya
+on: { push: { branches: [gaya-bertarung] } }
+permissions: { contents: read }
+concurrency: { group: render-gaya, cancel-in-progress: true }
+jobs:
+  siap:
+    runs-on: ubuntu-latest
+    outputs: { daftar: '${{ steps.m.outputs.daftar }}', uji: '${{ steps.m.outputs.uji }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - id: m
+        env: { PESAN: '${{ github.event.head_commit.message }}' }
+        run: node daftar.mjs
+  render:
+    needs: siap
+    name: ${{ matrix.s.klip }} ${{ matrix.s.shard }}/${{ matrix.s.of }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: { fail-fast: false, max-parallel: 40, matrix: { s: '${{ fromJson(needs.siap.outputs.daftar) }}' } }
+    env: { K: '${{ matrix.s.klip }}', S: '${{ matrix.s.shard }}', N: '${{ matrix.s.of }}', UJI: '${{ needs.siap.outputs.uji }}', DIAM: '900000' }
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          if [ "$UJI" = true ]; then time node jalan.mjs "klip=$K&mode=sheet&w=1080&n=3&col=3&sw=720&a=40&b=130&out=uji-$K"
+          else time node jalan.mjs "klip=$K&w=1080&shard=$S&of=$N"; fi
+      - uses: actions/upload-artifact@v7
+        with: { name: 'f-${{ matrix.s.klip }}-${{ matrix.s.shard }}', path: out, if-no-files-found: error, retention-days: 3 }
+  gabung:
+    needs: [siap, render]
+    if: needs.siap.outputs.uji != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { pattern: f-*, path: out, merge-multiple: true }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --break-system-packages -q numpy scipy
+      - run: python3 rakit.py
+      - uses: actions/upload-artifact@v7
+        with: { name: video, path: 'out/*.mp4', if-no-files-found: error, retention-days: 14 }

@@ -1,0 +1,10 @@
+// node jalan.mjs "klip=bara&mode=sheet"   (merender lewat Chrome tanpa layar)
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import os from 'node:os';import{spawn}from'node:child_process';
+const root=import.meta.dirname,q=process.argv[2]||'klip=bara&mode=sheet',out=path.join(root,'out');
+const chrome=process.env.CHROME||(process.platform=='win32'?'C:/Program Files/Google/Chrome/Application/chrome.exe':'google-chrome');
+const prof=fs.mkdtempSync(path.join(os.tmpdir(),'gaya-'));let ch,n=0,last=Date.now();
+const end=c=>{clearInterval(tm);ch?.kill();srv.close();srv.closeAllConnections?.();setTimeout(()=>{try{fs.rmSync(prof,{recursive:true,force:true})}catch{}process.exit(c)},700)};
+const srv=http.createServer((q,s)=>{const u=new URL(q.url,'http://x');last=Date.now();if(q.method=='POST'){const b=[];q.on('data',d=>b.push(d));q.on('end',()=>{s.end('ok');const d=Buffer.concat(b);if(u.pathname=='/done')return end(0);if(u.pathname=='/log'){console.log(d.toString());return end(1)}const f=path.join(out,u.pathname.replace('/save/',''));fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,d);n++;if(n%20==0)console.log(n,'berkas')});return}
+ const f=path.join(root,u.pathname=='/'?'index.html':u.pathname);if(!f.startsWith(root)||!fs.existsSync(f)){s.statusCode=404;return s.end()}s.setHeader('content-type',{'.js':'text/javascript','.html':'text/html'}[path.extname(f)]||'application/octet-stream');s.end(fs.readFileSync(f))});
+const tm=setInterval(()=>{if(Date.now()-last>+(process.env.DIAM||300000)){console.log('macet: tidak ada kemajuan');end(2)}},5000);
+srv.listen(0,'127.0.0.1',()=>{const gl=process.platform=='win32'?['--use-angle=d3d11']:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--no-sandbox'];ch=spawn(chrome,['--headless=new',...gl,'--ignore-gpu-blocklist','--no-first-run','--disable-extensions','--disable-background-timer-throttling','--user-data-dir='+prof,`http://127.0.0.1:${srv.address().port}/?${q}`],{stdio:'ignore'})});
