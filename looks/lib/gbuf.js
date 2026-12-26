@@ -17,7 +17,7 @@ void main(){vec3 n=normalize(datar>.5?cross(dFdx(vP),dFdy(vP)):vN);if(!gl_FrontF
  if(tp==8.){vec4 t=texture(map,(vR.xy-vec2(-.32,.1))/.64);float m=t.a*step(.02,vR.z);c=mix(c,t.rgb,m);}
  if(tp==9.){vec3 r=normalize(vR);float d=acos(clamp(r.z,-1.,1.));c=mix(vec3(.82,.8,.78),col,smoothstep(.46,.43,d));c=mix(c,col*.25,smoothstep(.36,.45,d)*step(d,.46));c=mix(c,vec3(.01),smoothstep(.2,.18,d));c+=vec3(1.)*smoothstep(.11,.08,length(r.xy-vec2(-.13,.17)));}
  if(tp==10.){c=mix(col,col2,smoothstep(.3,.65,fb(vP*sk*vec3(1.,.4,1.))));c=mix(c,c*.5,smoothstep(.02,.0,abs(fract(q.y*.5)-.5)-.0));}
- if(bp>0.){vec3 p=vR*bp;float k=.3;vec3 d=vec3(n3(p+vec3(k,0,0)),n3(p+vec3(0,k,0)),n3(p+vec3(0,0,k)))-n3(p);n=normalize(n-d*(bp>60.?.38:1.1));}
+ if(bp>0.){vec3 p=vR*bp;float k=.3;vec3 d=vec3(n3(p+vec3(k,0,0)),n3(p+vec3(0,k,0)),n3(p+vec3(0,0,k)))-n3(p);n=normalize(n-d*(bp>60.?.38:.5));}
  g0=vec4(c,id/255.);g1=vec4(n,g);g2=vec4(vP,e);}`;
 let nid=1;const putih=new THREE.DataTexture(new Uint8Array([255,255,255,255]),1,1);putih.needsUpdate=true;
 export const mulai=()=>nid=1;

@@ -5,11 +5,11 @@ export function kepala(p={}){p={...KEPALA,...p};const s=p.lebar,J=p.rahang,ey=p.
  o.push(elip([0,.62,-.07],[.325*s,.375,.4],{k:.02}));
  o.push(elip([0,.47,.08],[.268*s,.33,.262],{k:.1}));
  o.push(elip([0,.24,.09],[.2*s*J,.17,.2],{k:.1}));
- dua(q=>kap([q*.205*s*J,.25,-.03],[q*.05*p.dagu,.07,.235],.062,.05,{k:.09}));           // garis rahang
- dua(q=>kap([q*.215*s*J,.25,-.03],[q*.235*s,.48,-.05],.055,.06,{k:.09}));
+ dua(q=>kap([q*.178*s*J,.265,-.02],[q*.05*p.dagu,.065,.235],.055,.047,{k:.09}));           // garis rahang
+ dua(q=>kap([q*.186*s*J,.265,-.02],[q*.235*s,.48,-.05],.052,.06,{k:.09}));
  o.push(elip([0,.058,.25],[.068*p.dagu,.05,.052],{k:.06}));                              // dagu
  dua(q=>elip([q*.178*s,.385,.185],[.075,.06,.08],{k:.09}));                              // tulang pipi
- dua(q=>elip([q*.13*s,.255,.155],[.09,.11,.1],{k:.08}));                                 // isi pipi, supaya muda
+ dua(q=>elip([q*.13*s,.262,.158],[.09*(.6+.4*J),.125,.104],{k:.1}));                                 // isi pipi, supaya muda
  if(p.pipi!=1)dua(q=>elip([q*.15*s,.26,.2],[.07,.09,.06],{k:.08,op:p.pipi<1?'-':'+'}));
  o.push(kap([-.15*s,ey+.115,.262],[.15*s,ey+.115,.262],.034*p.alis,.034*p.alis,{k:.09})); // tulang alis
  dua(q=>elip([q*.128*s,ey+.005,.382],[.082,.05,.062*p.cekung],{k:.07,op:'-'}));          // cekungan mata

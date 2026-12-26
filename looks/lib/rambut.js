@@ -16,7 +16,7 @@ export const GAYA={
 export function rambut(nama='acak',seed=3,o={}){const g={...GAYA[nama],...o},r=rng(seed),L=o.lebarKepala||1,out={p:[],n:[],i:[],u:[]};const q=(a,b)=>lerp(a,b,r());
  const T=(az,po,rad)=>titik(az,po,rad,L);
  // tudung kulit kepala, dipotong garis rambut
- const tud=jala([elip([0,.625,-.075],[.338*L,.39,.415],{}),elip([0,.4,.36],[.262*L,.36,.33],{op:'-',k:.03}),elip([0,.1,.1],[.5,.31,.42],{op:'-',k:.03}),elip([.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02}),elip([-.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02})],.0125);
+ const tud=jala([elip([0,.625,-.075],[.338*L,.39,.415],{}),elip([0,g.sisir?.36:.4,.36],[.262*L,g.sisir?.31:.36,.33],{op:'-',k:.03}),elip([0,.1,.1],[.5,.31,.42],{op:'-',k:.03}),elip([.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02}),elip([-.33*L,.36,.0],[.12,.13,.1],{op:'-',k:.02})],.0125);
  if(!g.cepak){
   if(g.sisir){for(let k=0;k<2;k++)for(let i=0;i<g.n;i++){const x=((i+k*.5)/(g.n-1)*2-1)*(k?.86:1),ax=Math.abs(x),w=x*.335*L*(1-.08*ax),h=1-.42*Math.pow(ax,2.2),up=g.naik*(1-ax*ax)+q(-.01,.03)+k*.02;const p0=V(w*.88,.6+.225*h-.1*ax,.2+.075*(1-ax)-.12*ax*ax),p1=V(w*.98,.66+.36*h+up,.13-.1*ax),p2=V(w,.66+.36*h+up*.7,-.2),p3=V(w*.96,.42+.3*h,-.47),p4=V(w*.8+q(-.03,.03),.2+.2*h-q(0,.1),-.5-q(0,.08));helai([p0,p1,p2,p3,p4],.082*q(.9,1.2)*L,.075,out,16)}
    for(let i=0;i<16;i++){const a=lerp(95,265,i/15);helai([T(a,62,1.02),T(a,88,1.1),T(a+q(-6,6),g.blk+q(-8,6),1.1+q(0,.12))],g.lebar*1.1,g.tebal,out)}}
