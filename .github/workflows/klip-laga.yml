@@ -1,0 +1,14 @@
+name: klip-laga
+on: { push: { branches: [looks-geng-sekolah], paths: ['looks/PICU-LAGA'] } }
+permissions: { contents: read }
+concurrency: { group: klip-laga, cancel-in-progress: true }
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: { fail-fast: false, max-parallel: 40, matrix: { k: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39] } }
+    steps:
+      - uses: actions/checkout@v7
+      - run: cd looks && mkdir -p out && Q=$(node shard-laga.mjs ${{ matrix.k }}) && echo $Q > out/q-${{ matrix.k }}.txt && if [ "$Q" != KOSONG ]; then time DIAM=1500000 node jalan.mjs "m=padu&g=g&klip=1&out=zz&$Q"; fi; rm -f out/zz.jpg; ls out
+      - uses: actions/upload-artifact@v7
+        with: { name: 'laga-${{ matrix.k }}', path: looks/out, if-no-files-found: error, retention-days: 5 }

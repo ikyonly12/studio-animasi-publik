@@ -4,7 +4,7 @@ import {V,lerp,clamp,sm,ns,elip,kap,fungsi,jala} from './pahat.js';import {rangk
 const A=v=>[v.x,v.y,v.z],PI=Math.PI;
 // punggung lipatan bulat, lembah tajam
 const lip=t=>Math.abs(Math.sin(t))-.62;
-function lipatan(j,am,cl){const L=[];
+export function lipatan(j,am,cl){const L=[];
  const sendi=(a,b,c,lebar,kuat,f)=>{const u=b.clone().sub(a).normalize(),v=c.clone().sub(b).normalize(),lek=clamp(1-u.dot(v),0,1.4),dalam=v.clone().sub(u);if(dalam.length()<.05)dalam.set(0,0,1);dalam.normalize();const s=u.clone().add(v).normalize(),n=s.clone().cross(dalam).normalize();L.push({p:b,s,i:dalam,n,W:lebar,a:kuat*(.35+.75*lek),f,t:0})};
  const gelang=(a,b,W,k,f)=>{const s=b.clone().sub(a).normalize(),i=V(0,0,1).addScaledVector(s,-s.z).normalize();L.push({p:b,s,i,n:s.clone().cross(i),W,a:k,f,t:1})};
  const kipas=(p,q,x,W,k,f,arah)=>L.push({p,s:V(0,1,0).applyQuaternion(q),i:V(0,0,1).applyQuaternion(q),n:V(1,0,0).applyQuaternion(q),W,a:k,f,t:2,arah});
@@ -12,6 +12,7 @@ function lipatan(j,am,cl){const L=[];
  if(!cl)L.push({p:j.pin.clone().add(V(0,.05,0).applyQuaternion(j.qd)),s:V(0,1,0).applyQuaternion(j.qd),i:V(0,0,1).applyQuaternion(j.qd),n:V(1,0,0).applyQuaternion(j.qd),W:.62,a:.030,f:6,t:3});
  if(cl)for(const c of['L','R']){const s=c=='L'?1:-1;sendi(j['hp'+c],j['kn'+c],j['an'+c],.46,.050,7.5);gelang(j['kn'+c],j['an'+c],.62,.060,8.5)}
  if(cl)L.push({p:j.pel.clone().add(V(0,-.36,.1).applyQuaternion(j.qp)),s:V(0,1,0).applyQuaternion(j.qp),i:V(0,0,1).applyQuaternion(j.qp),n:V(1,0,0).applyQuaternion(j.qp),W:.62,a:.040,f:2.7,t:4});
+ if(!cl&&j.cubit)for(const q of j.cubit)for(const s of[-1,1])L.push({p:q,s:V(0,1,0).applyQuaternion(j.qd),i:V(0,0,1).applyQuaternion(j.qd),n:V(1,0,0).applyQuaternion(j.qd),W:.62,a:.060,f:3.4,t:2,arah:s});
  return(x,y,z)=>{let o=0;const g=ns(x*1.9,y*1.5,z*1.9),g2=ns(x*4.1+7,y*3.3,z*4.1);for(const l of L){const X=x-l.p.x,Y=y-l.p.y,Z=z-l.p.z,r=X*X+Y*Y+Z*Z;if(r>l.W*l.W*5)continue;const h=X*l.s.x+Y*l.s.y+Z*l.s.z,d=X*l.i.x+Y*l.i.y+Z*l.i.z,n=X*l.n.x+Y*l.n.y+Z*l.n.z;let e=Math.exp(-r/(l.W*l.W)*1.2),t;
   if(l.t==0){t=h*l.f*(1+.4*sm(.2,-.3,d))+n*2.2+g*1.5;e*=.4+.6*sm(-.18,.14,d)}
   else if(l.t==1){t=h*l.f+Math.sin(Math.atan2(n,d)*1+g*2)*1.1+g*1.3;e=Math.exp(-h*h/(l.W*l.W)*1.6)*(h>0?1:sm(-l.W*1.9,0,h))}

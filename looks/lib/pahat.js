@@ -16,11 +16,18 @@ export const kotak=(c,s,r=.02,o={})=>{const i=Q(o.rot).invert(),m=new THREE.Matr
  return{...o,lo:c.map(v=>v-R),hi:c.map(v=>v+R),d(x,y,z){x-=c[0];y-=c[1];z-=c[2];const X=Math.abs(m[0]*x+m[3]*y+m[6]*z)-s[0]+r,Y=Math.abs(m[1]*x+m[4]*y+m[7]*z)-s[1]+r,Z=Math.abs(m[2]*x+m[5]*y+m[8]*z)-s[2]+r;return Math.hypot(Math.max(X,0),Math.max(Y,0),Math.max(Z,0))+Math.min(0,Math.max(X,Y,Z))-r}}};
 export const fungsi=(d,lo,hi,o={})=>({...o,d,lo,hi});
 // ---- jala: surface nets. ops diproses berurutan (+ gabung, - potong, & iris)
-export function jala(ops,vox,{disp,mat}={}){
+export function jala(ops,vox,{disp,mat,blok}={}){
  const lo=[9,9,9],hi=[-9,-9,-9];for(const o of ops)if((o.op||'+')=='+')for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],o.lo[i]);hi[i]=Math.max(hi[i],o.hi[i])}
  for(let i=0;i<3;i++){lo[i]-=vox*4;hi[i]+=vox*4}
  const n=[0,1,2].map(i=>Math.ceil((hi[i]-lo[i])/vox)+1),[nx,ny,nz]=n,F=new Float32Array(nx*ny*nz).fill(1),pad=vox*4;
- for(const o of ops){const k=o.k??.03,op=o.op||'+',m=op=='&'?1e9:k+pad;const A=[0,1,2].map(i=>Math.max(0,Math.floor((o.lo[i]-m-lo[i])/vox))),B=[0,1,2].map(i=>Math.min(n[i]-1,Math.ceil((o.hi[i]+m-lo[i])/vox)));
+ if(blok){ // hanya blok yang dekat permukaan yang dihitung halus
+  const T=blok,O=ops.map(o=>{const k=o.k??.03,op=o.op||'+',m=op=='&'?1e9:k+pad;return{o,k,op,A:[0,1,2].map(i=>Math.max(0,Math.floor((o.lo[i]-m-lo[i])/vox))),B:[0,1,2].map(i=>Math.min(n[i]-1,Math.ceil((o.hi[i]+m-lo[i])/vox)))}}),R=vox*T*.87*1.45+(disp?.10:.02);
+  const satu=(x,y,z)=>{let F=9;for(const{o,k,op}of O){if(op!='+'&&F>k+R*2)continue;let e=o.d(x,y,z);if(op=='+'){const h=Math.max(k-Math.abs(F-e),0)/k;F=Math.min(F,e)-h*h*k*.25}else{if(op=='-')e=-e;const h=Math.max(k-Math.abs(F-e),0)/k;F=Math.max(F,e)+h*h*k*.25}}return F};
+  for(let c0=0;c0<nz;c0+=T)for(let b0=0;b0<ny;b0+=T)for(let a0=0;a0<nx;a0+=T){const a1=Math.min(nx-1,a0+T-1),b1=Math.min(ny-1,b0+T-1),c1=Math.min(nz-1,c0+T-1),q=satu(lo[0]+(a0+T/2-.5)*vox,lo[1]+(b0+T/2-.5)*vox,lo[2]+(c0+T/2-.5)*vox);
+   if(Math.abs(q)>R){if(q<0)for(let c=c0;c<=c1;c++)for(let b=b0;b<=b1;b++){const i=nx*(b+ny*c);F.fill(q,i+a0,i+a1+1)}continue}
+   for(const{o,k,op,A,B}of O){const x0=Math.max(a0,A[0]),x1=Math.min(a1,B[0]),y0=Math.max(b0,A[1]),y1=Math.min(b1,B[1]),z0=Math.max(c0,A[2]),z1=Math.min(c1,B[2]);
+    for(let c=z0;c<=z1;c++)for(let b=y0;b<=y1;b++){let i=x0+nx*(b+ny*c);for(let a=x0;a<=x1;a++,i++){let d=F[i];if(op!='+'&&d>k+pad)continue;let e=o.d(lo[0]+a*vox,lo[1]+b*vox,lo[2]+c*vox);if(op=='+'){const h=Math.max(k-Math.abs(d-e),0)/k;F[i]=Math.min(d,e)-h*h*k*.25}else{if(op=='-')e=-e;const h=Math.max(k-Math.abs(d-e),0)/k;F[i]=Math.max(d,e)+h*h*k*.25}}}}}
+ }else for(const o of ops){const k=o.k??.03,op=o.op||'+',m=op=='&'?1e9:k+pad;const A=[0,1,2].map(i=>Math.max(0,Math.floor((o.lo[i]-m-lo[i])/vox))),B=[0,1,2].map(i=>Math.min(n[i]-1,Math.ceil((o.hi[i]+m-lo[i])/vox)));
   for(let c=A[2];c<=B[2];c++)for(let b=A[1];b<=B[1];b++){let i=A[0]+nx*(b+ny*c);for(let a=A[0];a<=B[0];a++,i++){let d=F[i];if(op!='+'&&d>k+pad)continue;let e=o.d(lo[0]+a*vox,lo[1]+b*vox,lo[2]+c*vox);if(op=='+'){const h=Math.max(k-Math.abs(d-e),0)/k;F[i]=Math.min(d,e)-h*h*k*.25}else{if(op=='-')e=-e;const h=Math.max(k-Math.abs(d-e),0)/k;F[i]=Math.max(d,e)+h*h*k*.25}}}}
  if(disp)for(let c=0,i=0;c<nz;c++)for(let b=0;b<ny;b++)for(let a=0;a<nx;a++,i++)if(Math.abs(F[i])<vox*5)F[i]-=disp(lo[0]+a*vox,lo[1]+b*vox,lo[2]+c*vox);
  const id=new Int32Array(nx*ny*nz).fill(-1),pos=[],idx=[],v=new Float32Array(8),ox=[0,1,0,1,0,1,0,1],E=[[0,1,0],[2,3,0],[4,5,0],[6,7,0],[0,2,1],[1,3,1],[4,6,1],[5,7,1],[0,4,2],[1,5,2],[2,6,2],[3,7,2]];
