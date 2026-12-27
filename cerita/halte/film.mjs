@@ -1,13 +1,13 @@
 // Dirancang dari naskah.md: adik menahan kakak. Kekuatan adik ada di dekatnya, bukan di tenaganya.
 const TEGAR={rambut:'sisir',seed:44,warnaRambut:'#33241f',alis:'#241815',warna:'#e6dcc4',celana:'#3a4256',sepatu:'#2b2734',kulit:'#c08158',seragam:{jaket:'blazer',buka:.4},wajah:{rahang:1.15,dagu:1.1},raut:{lid:[.46,.76],ay:[.04,.08],mulut:'datar'}};
 const NILA={rambut:'panjang',seed:52,warnaRambut:'#2a1c30',alis:'#1e1424',warna:'#f0e4cc',celana:'#5a4a72',sepatu:'#e8d8c0',kulit:'#d39a6e',seragam:{jaket:'hoodie',buka:.3},wajah:{rahang:.85,dagu:.85,lebar:.95},raut:{lid:[.5,.9],ay:[.09,.04],mulut:'datar'}};
-function dunia(D){const{M,kt,tb,tanah,pohon,kabel,teks,rumah,kota,r}=D;
+function dunia(D){const{M,kt,tb,tanah,pohon,kabel,papan,rumah,kota,r}=D;
  tanah(70,60,M({c:'#5c6a78',c2:'#2a2e48',tp:11,sk:.4}),-8);
  kt(16,.5,6,M({c:'#8a8f94',c2:'#4c4a62',tp:2}),-5,-.05,-6.5);                     // lantai halte
  kt(17,.5,7,M({c:'#c8553a',c2:'#5e2438',tp:3}),-5,11,-6.5,0,0,.02);              // atap: tempat pulang
  for(const x of[-12.4,2.4])tb(.22,.26,11,'#3d4a58',x,5.5,-4);
  kt(14.5,7,.25,M({c:'#7fa39c',c2:'#3d5662',tp:2,sk:.6}),-5,5.4,-9.3);kt(8,.4,1.8,'#a8683c',-6,2.1,-8);
- kt(6,.35,.7,M({c:'#ffe2a0',em:1.5}),-5,10.5,-5.4);teks('HALTE MAWAR','#f3e2bd',5,-5,12.1,-2.9,0);
+ kt(6,.35,.7,M({c:'#ffe2a0',em:1.5}),-5,10.5,-5.4);papan('HALTE MAWAR','#f0dfb2','#7a2a3a',6.4,1.5,-5,12.2,-2.8);
  pohon(12,-10,1.2);kabel([-20,17,-12],[18,15,-13],3);
  for(let i=0;i<7;i++)rumah(-24+i*8,4+r()*4,-24-r()*10,7,8,['#6c7f8e','#7a6c8c'][i%2],['#5e2f48','#7a3a3e'][i%2],1)}
 const baru={

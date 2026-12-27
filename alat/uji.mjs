@@ -8,6 +8,8 @@ try{
  pasang(F,ar(B=>B.ketukan[2].kutipan='kalimat yang tidak ada'));c('kutipan karangan ditolak',/KUTIPAN/.test(jalan('arahan').o));
  pasang(F,ar(B=>B.kritik=[]));c('tanpa kritik lima peran ditolak',/KRITIK/.test(jalan('arahan').o));
  pasang(F.replace(/pel:\[2\.(\d+),/g,(m,x)=>`pel:[3.${x},`).replace(/jl\(2\./g,'jl(3.'));c('tangan tidak sampai ditemukan',/kurang|KONTAK/.test(jalan('periksa').o));
+ const dn=x=>F.replace(/dunia\(D\)\s*\{|dunia:\s*D\s*=>\s*\{/,m=>m+x);if(!/dunia\(D\)\s*\{/.test(F))throw Error('uji usang: dunia');pasang(dn("D.kt(3,2,'#aa0000',1,0,0);"));c('isian alat tempat yang salah ditemukan',/SALAH \[DUNIA\] kt: isian ke-3/.test(jalan('periksa').o));
+ pasang(dn("D.kt(30,20,4,'#aa0000',0,0,3.4);"));c('benda yang menutup muka ditemukan',/MUKA_TERTUTUP_BENDA|KAMERA_DALAM_BENDA/.test(jalan('periksa').o));pasang(dn("D.kt(6,9,6,'#aa0000',0,0,0);"));c('badan masuk benda ditemukan',/MASUK_BENDA/.test(jalan('periksa').o));
  pasang(ganti("[1.70,'s',{kL:jl(3.4,-.40,.3),kR:jl(2.58,.38)}],",''));c('kaki geser ditemukan',/SALAH \[KAKI_GESER/.test(jalan('periksa').o));
  pasang(ganti("p:[[-3.6,5.3,6.9],[-2.9,5.5,6.6]]","p:[[1.2,5.3,-9],[1.2,5.5,-9]]"));c('garis aksi terseberangi ditemukan',/GARIS_AKSI/.test(jalan('periksa').o));
  pasang(ganti("ikut:'WIRA',p:[[1.7,.35,3.7],[1.4,.25,2.9]]","ikut:'WIRA',p:[[-3.7,.35,-.6],[-3,.25,-.6]]"));c('muka membelakangi ditemukan',/MEMBELAKANGI/.test(jalan('periksa').o));
