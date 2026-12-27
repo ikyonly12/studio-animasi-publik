@@ -7,8 +7,8 @@ export const BENTUK={bahu:1,dada:1,pinggang:1,lengan:1,tebal:1,kaki:1,tangan:1,k
 // pose: pinggul{x,y,yaw}, dada[pitch,yaw,roll], kepala[pitch,yaw,roll], tangan kiri/kanan: {p:[x,y,z] relatif bahu, siku:[..], jenis, putar}, kaki kiri/kanan [x,z,yaw]
 export function rangka(P={},B={}){B={...BENTUK,...B};const g=B.kaki,j={},hy=(P.pinggul?.y??0)+3.72*g;j.pel=V(P.pinggul?.x||0,hy,P.pinggul?.z||0);j.qp=qe(P.pinggul?.miring||0,P.pinggul?.yaw||0,P.pinggul?.roll||0);j.qd=j.qp.clone().multiply(qe(...(P.dada||[0,0,0])));
  const up=(q,x,y,z)=>V(x,y,z).applyQuaternion(q);j.pin=j.pel.clone().add(up(j.qp,0,.72,.02));j.dad=j.pin.clone().add(up(j.qd,0,.85*(B.batang||1),.03));j.leh=j.dad.clone().add(up(j.qd,0,.82*(B.batang||1),-.12));
- j.qk=j.qd.clone().multiply(qe(...(P.kepala||[0,0,0])));j.dagu=j.leh.clone().add(up(j.qd,0,.2,.06)).add(up(j.qk,0,.0,.1));
- for(const[c,s]of[['L',1],['R',-1]]){const T=P['tangan'+c]||{p:[s*.25,-2.35,.1]};const sh=j.leh.clone().add(up(j.qd,s*.74*B.bahu,-.35+(T.angkat||0),0));const t=T.dunia?V(...T.dunia):sh.clone().add(up(j.qd,...T.p));const k=ik(sh,t,1.36*B.lengan,1.2*B.lengan,up(j.qd,...(T.siku||[s*.5,-.2,-1])));j['sh'+c]=sh;j['el'+c]=k.m;j['wr'+c]=k.e;j['h'+c]=T;
+ j.qk=j.qd.clone().multiply(qe(...(P.kepala||[0,0,0])));j.dagu=j.leh.clone().add(up(j.qd,0,B.jenjang??.2,.06)).add(up(j.qk,0,.0,.1));
+ for(const[c,s]of[['L',1],['R',-1]]){const T=P['tangan'+c]||{p:[s*.25,-2.35,.1]};const sh=j.leh.clone().add(up(j.qd,s*.74*B.bahu,-.35+(B.naik||0)+(T.angkat||0),0));const t=T.dunia?V(...T.dunia):sh.clone().add(up(j.qd,...T.p));const k=ik(sh,t,1.36*B.lengan,1.2*B.lengan,up(j.qd,...(T.siku||[s*.5,-.2,-1])));j['sh'+c]=sh;j['el'+c]=k.m;j['wr'+c]=k.e;j['h'+c]=T;
   const F=P['kaki'+c]||[s*.42,0,s*12],hp=j.pel.clone().add(up(j.qp,s*.33,-.06,0)),ft=V(F[0]+j.pel.x,.3+(F[3]||0),F[1]),yw=qe(0,F[2],0),n=ik(hp,ft,1.8*g,1.72*g,V(0,0,1).applyQuaternion(yw));j['hp'+c]=hp;j['kn'+c]=n.m;j['an'+c]=n.e;j['qf'+c]=qe(F[4]||0,F[2],0)}
  j.B=B;j.T=(q,o,x,y,z)=>A(o.clone().add(up(q,x,y,z)));return j}
 export function tangan(o,w,el,T,s,k=1){ // kepalan, santai, atau genggam
