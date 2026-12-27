@@ -61,7 +61,7 @@ export function laga(t){const napas=(p,f,k)=>{const w=Math.sin(t*Math.PI*2/p+f);
  // tangan menapak di titik dunia yang tetap (lantai, meja, dinding)
  for(const q of FILM.tumpu||[]){const w=sm(q.t[0],q.t[1],t)*(1-sm(q.t[2],q.t[3],t));if(w>0){const j=J[q.a];j['tg'+q.c].lerp(V(...q.p).divideScalar(j.s),w);lengan(j,[q.c]);if(w>.5)j['h'+q.c]={jenis:q.tangan||'santai'}}}
  // telapak kaki menendang titik di lawan
- for(const k of KONTAK)if(k.kaki){const w=t<k.t[1]?Math.pow(clamp((t-k.t[0])/(k.t[1]-k.t[0])),2):1-sm(k.t[2],k.t[3],t);if(w>0){const A=J[k.a],b=J[k.b],c=k.c,p=titik(b,k.ke),d=V(0,-1,0).applyQuaternion(A['qf'+c]),an=p.clone().addScaledVector(d,k.tekan-.30*A.s).divideScalar(A.s);const T=A['an'+c].clone().lerp(an,w),g=A.B.kaki,po=up(A.qp,0,.6,1),rl=A.rgk?.[c]||1,n=ik(A['hp'+c],T,1.8*g*rl,1.72*g*rl,po);A['kn'+c]=n.m;A['an'+c]=n.e;A['krg'+c]=n.kurang}}
+ for(const k of KONTAK)if(k.kaki){const w=t<k.t[1]?Math.pow(clamp((t-k.t[0])/(k.t[1]-k.t[0])),2):1-sm(k.t[2],k.t[3],t);if(w>0){const A=J[k.a],b=J[k.b],c=k.c,p=titik(b,k.ke),d=V(0,-1,0).applyQuaternion(A['qf'+c]),an=p.clone().addScaledVector(d,k.tekan*.3-.30*A.s).divideScalar(A.s);const T=A['an'+c].clone().lerp(an,w),g=A.B.kaki,po=up(A.qp,0,.6,1),rl=A.rgk?.[c]||1,n=ik(A['hp'+c],T,1.8*g*rl,1.72*g*rl,po);A['kn'+c]=n.m;A['an'+c]=n.e;A['krg'+c]=n.kurang}}
  // jangan ada tangan atau siku masuk tubuh sendiri dan lawan
  const K=Object.fromEntries(NAMA.map(n=>[n,kapsul(J[n])])),aktif=[];
  const bobot=k=>sm(k.t[0],k.t[1],t)*(1-sm(k.t[2],k.t[3],t));

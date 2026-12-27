@@ -9,7 +9,7 @@ export const KELAS={
  kekar:{tubuh:{tebal:1.06,bahu:1.09,dada:1.08,pinggang:1.0,isiLengan:1.15,isiKaki:.97,otot:.85,naik:.10},wajah:{leher:1.18,rahang:1.08}},
  berotot:{tubuh:{tebal:1.15,bahu:1.15,dada:1.13,pinggang:1.0,isiLengan:1.24,isiKaki:.95,otot:1.2,naik:.12,tangan:1.24,longgar:.95},wajah:{leher:1.36,rahang:1.2,dagu:1.2}},
  gempal:{tubuh:{tebal:1.14,bahu:1.0,dada:1.04,pinggang:1.2,isiLengan:1.12,isiKaki:1.12,otot:-.1,perut:1,panggul:1.06},wajah:{leher:1.2,rahang:1.25,pipi:1.2}},
- gadis:{tubuh:{tebal:.82,bahu:.80,dada:.86,pinggang:.78,panggul:1.10,isiLengan:.84,isiKaki:.96,otot:-.5,naik:.0,tangan:.88,longgar:1.05},wajah:{leher:.68,rahang:.72,dagu:.62,hidung:.50,alis:.35,lebar:.97,moncong:.55,pipi:.8}}};
+ gadis:{tubuh:{tebal:.82,bahu:.80,dada:.86,pinggang:.78,panggul:1.10,isiLengan:.84,isiKaki:.96,otot:-.5,naik:.0,tangan:.88,longgar:1.05},wajah:{leher:.68,rahang:.72,dagu:.62,hidung:.50,alis:.35,lebar:.97,moncong:.55,pipi:1}}};
 export const isiKelas=T=>{if(T.kelas&&!KELAS[T.kelas])throw Error('kelas badan tidak dikenal: '+T.kelas+'. Yang ada: '+Object.keys(KELAS).join(' '));return KELAS[T.kelas]||{}};
 export const tubuhTokoh=T=>({...isiKelas(T).tubuh,...T.tubuh});
 export const wajahTokoh=T=>({...isiKelas(T).wajah,...T.rupa?.wajah});

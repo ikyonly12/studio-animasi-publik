@@ -1,6 +1,6 @@
 // Tokoh utama: tiap gambar badan dipahat ulang, kepala dan rambut mengikuti, semua ditempel ke pose acuan supaya kuas tidak berenang.
 import * as THREE from './three/three.module.js';
-import {V,clamp,lerp,sm,rng,elip,kap,jala,ns} from './pahat.js';import {laga,FILM,NAMA,TUBUH,KONTAK,waktuHantam,GUNCANG} from './laga.js';import {badan3,cetakan,tulang,rangkaAcuan,kembalikan} from './badan3.js';import {kepala} from './kepala.js';import {bahan} from './gbuf.js';import {rambut} from './rambut.js';
+import {V,clamp,lerp,sm,rng,elip,kap,jala,ns} from './pahat.js';import {laga,FILM,NAMA,TUBUH,KONTAK,waktuHantam,GUNCANG} from './laga.js';import {badan3,cetakan,cetakanKaki,tulang,rangkaAcuan,kembalikan} from './badan3.js';import {kepala} from './kepala.js';import {bahan} from './gbuf.js';import {rambut} from './rambut.js';
 const A=v=>[v.x,v.y,v.z],lain=n=>NAMA.filter(x=>x!=n);
 const skala=(o,k)=>({...o,lo:o.lo.map(v=>v*k),hi:o.hi.map(v=>v*k),d:(x,y,z)=>o.d(x/k,y/k,z/k)*k});
 const jarak=(O,x,y,z)=>{let m=9;for(const o of O){if(x<o.lo[0]-.2||y<o.lo[1]-.2||z<o.lo[2]-.2||x>o.hi[0]+.2||y>o.hi[1]+.2||z>o.hi[2]+.2)continue;const e=o.d(x,y,z);if(e<m)m=e}return m};
@@ -13,6 +13,7 @@ export function garderob(L,t){const R={},P0=laga(Math.max(0,t-.09)).J;let u=0;fo
   const v=P0[n].dad.clone().sub(j.dad).multiplyScalar(.55);if(v.length()>.5)v.setLength(.5);v.applyQuaternion(j.qd.clone().invert());const g=t*5+2*u++;S.angin=[v.x+aw[0]+.05*Math.sin(g),clamp(v.y,-.05,.3)+.02+aw[1],v.z+aw[2]+.05*Math.sin(g*1.3+1)];
   for(const c of['L','R'])j['h'+c].telapak??=A(V(c=='L'?-1:1,-.25,0).applyQuaternion(j.qd));S.tekan=[];S.jepit={};j.cubit=[];
   for(const x of lain(n)){const l=L.J[x],k=l.s/j.s;for(const c of['L','R'])l['h'+c].telapak??=A(V(c=='L'?-1:1,-.25,0).applyQuaternion(l.qd));
+   for(const c of['L','R']){const h=l['an'+c].clone().multiplyScalar(k);if(l['an'+c].y>1&&h.distanceTo(j.leh.clone().lerp(j.pel,.5))<2.2)S.tekan.push(...cetakanKaki(l,c).map(o=>skala(o,k)))}
    const hd=c=>l['wr'+c].clone().addScaledVector(l['wr'+c].clone().sub(l['el'+c]).normalize(),.26*l.B.tangan).multiplyScalar(k);
    for(const c of['L','R']){const h=hd(c),dada=j.leh.clone().lerp(j.pel,.5);if(h.distanceTo(dada)<2.4)S.tekan.push(...cetakan(l,c,.0).map(o=>skala(o,k)));
     for(const d of['L','R']){const m=j['wr'+d].clone().lerp(j['el'+d],.25);if(h.distanceTo(m)<.7)(S.jepit[d]??=[]).push(...cetakan(l,c,.004).map(o=>({...skala(o,k),op:'-',k:.03})))}}
