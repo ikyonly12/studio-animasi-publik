@@ -11,4 +11,4 @@ export default{id:'uji-motion',detik:9,cahaya:'senja',dunia,
   {t:5.4,a:'RAKIT',aksi:'pindah',jarak:3.3,lama:.6,lari:1,niat:'menutup jarak',unggul:'RAKIT'},
   {t:6.6,a:'RAKIT',aksi:'serang',anggota:'tanganR',lintasan:'naik',ke:'dagu',tenaga:1.5,hasil:'kena',akibat:'jatuh',lambat:1,niat:'menyudahi',unggul:'RAKIT'}]},
  raut:{RAKIT:[[0,'geram'],[3.8,'teriak'],[4.6,'geram'],[6.4,'teriak'],[7.2,'geram']],LAWAN:[[0,'seringai'],[1.0,'sakit'],[2.0,'geram'],[3.9,'sakit'],[5,'kaget'],[6.6,'sakit']]},
- shot:[{t:[0,3.2],subjek:'RAKIT',muka:0,p:[[.8,4.6,13],[.9,4.6,12.6]],l:[[.1,4.3,0],[.4,4.3,0]],f:[42,42]},{t:[3.2,5.6],subjek:'LAWAN',p:[[-4.4,4.2,13.5],[-3.0,4.0,14]],l:[[1.0,3.9,0],[2.6,3.8,0]],f:[42,42]},{t:[5.6,9],subjek:'LAWAN',p:[[2.0,2.8,15.5],[7.0,2.8,17]],l:[[3.6,4.4,0],[8.0,3.2,0]],f:[46,46]}]};
+ shot:[{t:[0,3.2],subjek:'RAKIT',muka:0,p:[[.8,4.6,13],[.9,4.6,12.6]],l:[[.1,4.3,0],[.4,4.3,0]],f:[42,42]},{t:[3.2,5.6],subjek:'LAWAN',p:[[-4.4,4.2,13.5],[-3.0,4.0,14]],l:[[1.0,3.9,0],[2.6,3.8,0]],f:[42,42]},{t:[5.6,9],subjek:'LAWAN',p:[[2.0,2.8,15.5],[8.6,2.8,17]],l:[[3.6,4.4,0],[9.6,3.2,0]],f:[46,49]}]};
