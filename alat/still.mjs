@@ -1,0 +1,4 @@
+// node alat/still.mjs <id> --frame 10,40,90 [--lebar 540] : gambar jadi, lalu lembar.jpg
+import fs from 'node:fs';import path from 'node:path';import{argumen,buka,chrome,keluaran,daftarFrame,lembar,mati}from'./_umum.mjs';const a=argumen(),id=a._[0],{N,m,film}=await buka(id);
+const F=a.frame?daftarFrame(a.frame,N):m.BABAK.map(b=>Math.min(N-1,Math.round(m.klip((b.t[0]+b.t[1])/2)*24)));if(!F.length)mati('tidak ada frame yang sah');const d=path.join(keluaran(id),'still');fs.rmSync(d,{recursive:true,force:true});
+await chrome(`m=render&film=${id}&klip=1&w=${a.lebar||540}&ss=${a.ss||2}&bingkai=${F}&out=zz`,d,+(process.env.DIAM||900000));fs.rmSync(path.join(d,'zz.jpg'),{force:true});const L=fs.readdirSync(d).filter(f=>/^f\d+\.jpg$/.test(f)).sort().map(f=>path.join(d,f));lembar(L,path.join(keluaran(id),'lembar.jpg'),a.kecil||300,Math.min(8,L.length));console.log(`cerita/${id}/hasil/still/ dan hasil/lembar.jpg  frame ${F}`);
