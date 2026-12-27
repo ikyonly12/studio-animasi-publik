@@ -83,7 +83,7 @@ export default async(q,T)=>{const X=ADEGAN[q.get('g')],Kd=KADAR[X.k],C0=X.L,W=+(
  const warna=G.sh(dasar+`void main(){float id=ID(v);vec4 A_=texture(A,v),nn=texture(N_,v),pp=texture(P_,v),L=texture(L_,v);vec3 o3=vec3(0.),R=arah(v);if(id<.5){${LANGIT}o=vec4(o3,1.);return;}
  vec3 N=normalize(nn.xyz),P=pp.xyz,Vw=normalize(cp-P),c=A_.rgb;float E=pp.w,D=distance(P,cp),kulit=${set(SK)}?1.:0.,rmb=${set(RB)}?1.:0.,wjh=${set(WJ)}?1.:0.,ch=step(id,120.5);
  vec3 Pb=KU>.5?texture(Q_,v).xyz:P,Nb=KU>.5?normalize(texture(M_,v).xyz):N;vec3 tt=normalize(cross(Nb,vec3(.13,1.,.21)));float br=n3(vec3(dot(Pb,tt)*1.1,dot(Pb,cross(Nb,tt))*8.5,dot(Pb,Nb)*2.+id))*.6+n3(vec3(dot(Pb,tt)*2.6,dot(Pb,cross(Nb,tt))*21.,id))*.4;
- if(id>251.5&&id<253.5){float f=smoothstep(.15,.95,dot(N,Vw));c=mix(vec3(.198,.188,.305),c,f*.8);N=normalize(mix(vec3(0.,1.,0.),N,f*.5));}
+ if(id>251.5&&id<253.5){float f=smoothstep(.15,.95,dot(N,Vw));c=mix(vec3(.198,.188,.305),c,f*.6);N=normalize(mix(vec3(0.,1.,0.),N,f*.35));}
  vec3 LT=vec3(0.);${TT}
  float l=smoothstep(.30,.35,L.x*1.06+(br-.5)*mix(.30,.10,max(kulit,rmb)));float ao=smoothstep(.12,.75,L.y);
  vec3 sh=c*mix(${v3(C0.gelapT)},${v3(C0.gelapK)},kulit)*mix(.46,1.,mix(ao,1.,wjh*.6)),li=c*mix(${v3(C0.terang)},${v3(C0.terangK)},kulit)*mix(.72,1.,ao);if(ch<.5)li=c*${v3(C0.latarT)}*mix(.45,.86,ao);

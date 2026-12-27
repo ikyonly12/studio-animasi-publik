@@ -67,7 +67,7 @@ export const BIMA=[
  [3.80,'s',{pel:[2.1,.93,0],put:[3,-2,0],dada:[8,2,0],kep:[12,10,0],tL:[.55,-1.9,.5],tR:[-.6,-1.9,.4]}],
  [4.15,'s',{kL:[.95,0,.6,12,0],kR:[3.2,0,-.72,-34,0],pel:[2.05,.92,0]}],
  [4.28,'l',{kL:[.8,.35,.6,10,10]}],
- [4.42,'s',{pel:[1.95,.90,0],put:[4,14.0,-0.0],dada:[8,42.0,-4.0],kep:[8,-44.0,-0.0],kL:[.75,0,.62,12,0],kR:[3.1,0,-.72,-30,24],tL:[1.3,-1.5,-.3],sL:[1,-.1,-.8],tR:[0.1,-.5,1.2],sR:[-0.8,-1,0]}],
+ [4.42,'s',{pel:[1.95,.90,0],put:[4,14.0,-0.0],dada:[8,42.0,-4.0],kep:[8,-44.0,-0.0],kL:[.75,0,.62,12,0],kR:[3.1,0,-.72,-30,24],tL:[1.3,-1.5,-.3],sL:[1,-.1,-.8],tR:[-.15,-.75,.75],sR:[-0.8,-1,0]}],
  [4.61,'a',{pel:[1.62,.88,0],put:[6,-16.0,-0.0],dada:[12,-34.0,4.0],kep:[2,34.0,-0.0],kL:[.75,0,.62,12,0],kR:[2.8,.02,-.7,-14,40],tL:[-0.3,-1.5,1.8],sL:[.35,-1,-.3]}],
  [4.92,'d',{pel:[1.3,.90,0],put:[8,-22.0,-0.0],dada:[12,-46.0,4.0],kep:[4,46.0,-0.0],kR:[2.6,.02,-.7,-14,42],tL:[-0.4,-1.2,1.9]}],
  [5.5,'s',{pel:[1.45,.955,0],put:[3,0,0],dada:[5,0,0],kep:[8,0,0],kL:[.75,0,.62,12,0],kR:[2.35,0,-.72,-30,0],tR:[-.55,-2.0,.4],tL:[.55,-2.0,.4],sR:[-.8,0,-1],sL:[.8,0,-1]}],
@@ -107,7 +107,7 @@ export function laga(t){const napas=(p,f,k)=>{const w=Math.sin(t*Math.PI*2/p+f);
   for(let i=0;i<5;i++){const d=A['wr'+c].clone().sub(A['el'+c]).normalize();const g=p.clone().addScaledVector(d,-pj+k.tekan);A['tg'+c].copy(A['as'+c]).lerp(g.divideScalar(A.s),w);lengan(A,[c])}
   if(u==1)aktif.push({...k,b:Bn,w,p,d:A['wr'+c].clone().sub(A['el'+c]).normalize(),kena:t>=k.t[1]-1e-6&&t<k.t[2]+.02,umur:t-k.t[1]})}
  for(const n of['RAKA','BIMA']){const A=J[n],L=n=='RAKA'?'BIMA':'RAKA';for(const c of['L','R']){const kt=aktif.find(k=>k.a==n&&k.c==c&&k.w>.35);for(let i=0;i<4;i++){let geser=0;const wr=A['wr'+c].clone().multiplyScalar(A.s),el=A['el'+c].clone().multiplyScalar(A.s),ha=wr.clone().addScaledVector(wr.clone().sub(el).normalize(),.3*A.s);
-   for(const[kk,ln]of[[K[n],0],[K[L],1]])for(const q of kk){if(kt&&ln)continue;for(const[p,r]of[[wr,.16],[ha,.20],[wr.clone().lerp(el,.5),.2]]){const e=dekat(p,q),z=q.r+r*A.s-e.l;if(z>0){A['tg'+c].addScaledVector(e.v,z/A.s*1.05);geser=1}}}
+   for(const[kk,ln]of[[K[n],0],[K[L],1]])for(const q of kk){if(kt&&ln)continue;for(const[p,r]of[[wr,.16],[ha,.20],[wr.clone().lerp(el,.5),.2]]){const e=dekat(p,q),z=q.r+(ln?.16:0)+r*A.s-e.l;if(z>0){A['tg'+c].addScaledVector(e.v,z/A.s*1.05);geser=1}}}
    if(!geser)break;lengan(A,[c])}}}
  // siku diputar mengelilingi garis bahu-pergelangan sampai lengan tidak menembus siapa pun
  for(let u=0;u<2;u++)for(const n of['RAKA','BIMA'])for(const c of['L','R']){const A=J[n],b=tabrak(J,K,n,c);if(b<.02)continue;const S0=A['po'+c].clone(),ax=A['wr'+c].clone().sub(A['sh'+c]).normalize();let mb=b*3,mp=S0;for(const g of[12,-12,25,-25,40,-40,58,-58,78,-78,100,-100,125,-125]){A['po'+c]=S0.clone().applyAxisAngle(ax,g*D);lengan(A,[c]);const e=tabrak(J,K,n,c)*3+Math.abs(g)*.0035+(A['el'+c].y<.25?2:0);if(e<mb){mb=e;mp=A['po'+c]}}A['po'+c]=mp;lengan(A,[c])}
