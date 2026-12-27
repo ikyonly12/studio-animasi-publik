@@ -45,7 +45,7 @@ export function tokohUtama(PG,n,o,bus,vox,uk){const T=TUBUH[n],G=new THREE.Group
     if(jn=='r'){const e=Math.max(0,Math.sqrt((x/.325)**2+((y-.62)/.375)**2+((z+.07)/.4)**2)-1.1),a=Math.min(.9,e*1.1);x+=lam.x*a;y+=lam.y*a;z+=lam.z*a;const w=.05*e*Math.sin(t*9-x*4-y*3);x+=w;z+=w*.6}
     if(jn=='p'){const a=Math.max(0,-z-.36)*2.6;x+=lam.x*a+a*.12*Math.sin(t*11-z*9);y+=lam.y*a+a*.14*Math.sin(t*9-z*8);z+=lam.z*a}
     v.set(x,y,z).applyMatrix4(X);if(jn=='r'&&y<.16){const b=sm(.16,-.45,y)*.92;v.lerp(vb.set(x,y,z).applyMatrix4(X2),b)}
-    if(jn=='r'&&y<.30&&info.badan){for(let r=0;r<4;r++){const e=jarak(info.badan,v.x,v.y,v.z);if(e>.035)break;const h=.02,gx=jarak(info.badan,v.x+h,v.y,v.z)-e,gy=jarak(info.badan,v.x,v.y+h,v.z)-e,gz=jarak(info.badan,v.x,v.y,v.z+h)-e,l=Math.hypot(gx,gy,gz)||1,s=(.036-e)/l;v.x+=gx*s;v.y+=gy*s;v.z+=gz*s}}
+    if(jn=='r'&&y<.30&&info.badan){for(let r=0;r<6;r++){const e=jarak(info.badan,v.x,v.y,v.z);if(e>.05)break;const h=.02,gx=jarak(info.badan,v.x+h,v.y,v.z)-e,gy=jarak(info.badan,v.x,v.y+h,v.z)-e,gz=jarak(info.badan,v.x,v.y,v.z+h)-e,l=Math.hypot(gx,gy,gz)||1,s=(.052-e)/l;v.x+=gx*s;v.y+=gy*s;v.z+=gz*s}}
     if(jn=='w'&&y<.24){const b=sm(.24,-.26,y)*sm(.24,.06,z);if(b>0)v.lerp(vb.set(x,y,z).applyMatrix4(X2),b)}
     // tekan: titik di dalam kepalan digeser searah pukulan sampai keluar, sekelilingnya ikut mencembung
     for(const h of pukul){let u=0;for(let r=0;r<10;r++){let m=9;for(const c of h.ops){const e=c.d(v.x,v.y,v.z);if(e<m)m=e}if(r==0&&m>0){if(m<.16){const b=.035*(1-m/.16);q.set(n0[i],n0[i+1],n0[i+2]).applyQuaternion(j.qk);v.addScaledVector(q,b)}break}if(m>-.002)break;const s=Math.max(.006,-m);v.addScaledVector(h.d,s);u+=s;if(u>.45)break}}
