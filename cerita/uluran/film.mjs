@@ -11,7 +11,7 @@ const G_WIRA=[
  [6.1,'s',{pel:[-1.35,.19,0],put:[14,0,0],dada:[24,16,0],kep:[-20,0,0],tL:[.6,-1.7,.9]}],
  [6.7,'s',{pel:[-.45,.55,0],put:[24,0,0],dada:[22,14,0],kep:[-24,0,0],tR:[-.1,-.5,2.0]}],
  [7.3,'d',{pel:[.12,.955,.02],put:[4,0,0],dada:[6,6,0],kep:[-2,0,0],tL:[.4,-2.05,.3],tR:[-.2,-1.3,1.4],sL:[.7,0,-1]}],
- [10,'s',{pel:[.14,.96,.02],put:[2,0,0],dada:[2,2,0],kep:[2,0,0],tR:[-.25,-1.5,1.2]}]];
+ [10,'s',{pel:[.14,.96,.02],put:[2,0,0],dada:[2,2,0],kep:[2,0,0],tR:[-.42,-2.03,.3],sR:[-.7,0,-1]}]];
 const jl=(x,z,y=0)=>[x,y,z,0,y?14:0];
 const G_LARAS=[
  [0,'s',{pel:[5.78,.965,0],put:[3,0,0],dada:[4,0,0],kep:[-2,0,0],kL:jl(6.08,-.38),kR:jl(5.28,.38),tL:[.4,-2.0,-.2],tR:[-.4,-1.95,.5],sL:[.7,0,-1],sR:[-.7,0,-1],jL:'santai',jR:'santai'}],
@@ -25,10 +25,10 @@ const G_LARAS=[
  [2.75,'d',{pel:[2.58,.93,0],put:[16,0,0],dada:[16,-12,0],kep:[2,8,0],tR:[-.2,-1.35,2.0],sR:[-1,-.4,-.3],jR:'buka'}],
  [4.8,'s',{pel:[2.58,.93,0],put:[16,0,0],dada:[17,-12,0],kep:[4,8,0],tR:[-.2,-1.38,1.98]}],
  [5.5,'s',{pel:[2.53,.90,0],put:[20,0,0],dada:[18,-14,0],kep:[2,8,0],tR:[-.2,-1.40,2.05],kL:jl(2.93,-.42),kR:jl(2.58,.38),jR:'genggam'}],
- [6.1,'s',{pel:[2.83,.85,0],put:[2,0,0],dada:[6,-10,0],kep:[10,6,0],kL:jl(2.93,-.42),tR:[-.2,-1.0,2.1],tL:[.7,-1.5,-.5]}],
- [6.7,'s',{pel:[3.00,.88,0],put:[-6,0,0],dada:[0,-8,0],kep:[10,4,0],tR:[-.2,-.95,2.0]}],
- [7.3,'d',{pel:[2.76,.96,0],put:[1,0,0],dada:[2,-4,0],kep:[0,0,0],tR:[-.25,-1.25,1.75],tL:[.4,-2.05,.2]}],
- [10,'s',{pel:[2.74,.965,0],put:[1,0,0],dada:[1,-2,0],kep:[2,0,0],tR:[-.25,-1.35,1.6]}]];
+ [6.1,'s',{pel:[2.83,.85,0],put:[2,0,0],dada:[6,-10,0],kep:[10,6,0],kL:jl(2.93,-.42),tR:[-.2,-1.75,1.65],tL:[.7,-1.5,-.5]}],
+ [6.7,'s',{pel:[3.00,.88,0],put:[-6,0,0],dada:[0,-8,0],kep:[10,4,0],tR:[-.2,-1.7,1.6]}],
+ [7.3,'d',{pel:[2.76,.96,0],put:[1,0,0],dada:[2,-4,0],kep:[0,0,0],tR:[-.25,-1.6,1.5],tL:[.4,-2.05,.2]}],
+ [10,'s',{pel:[2.74,.965,0],put:[1,0,0],dada:[1,-2,0],kep:[2,0,0],tR:[-.4,-2.0,.4]}]];
 function dunia(D){const{M,kt,tb,tanah,pagarKawat,kabel,rumah,pohon,add,THREE,r}=D;
  tanah(70,60,M({c:'#c9b79a',c2:'#8f7a86',tp:11,sk:.4}),-10);
  // kotak semen tempat bersandar, pintu tangga, tandon, pagar rendah
@@ -43,7 +43,7 @@ function dunia(D){const{M,kt,tb,tanah,pagarKawat,kabel,rumah,pohon,add,THREE,r}=
 export default{id:'uluran',detik:10,cahaya:'siang',dunia,
  tokoh:{WIRA:{rupa:WIRA,arah:72,tubuh:{s:.96}},LARAS:{rupa:LARAS,arah:-72,tubuh:{s:.95,bahu:.88,tebal:.88}}},
  gerak:{WIRA:G_WIRA,LARAS:G_LARAS},
- kontak:[{a:'WIRA',c:'R',b:'LARAS',ke:'wrR',t:[5.05,5.5,8.9,9.5],cengkeram:1,tekan:.02}],
+ kontak:[{a:'WIRA',c:'R',b:'LARAS',ke:'wrR',t:[5.05,5.5,8.3,9.0],cengkeram:1,tekan:.02}],
  raut:{WIRA:[[0,{dari:'sedih'}],[2.9,'tenang'],[4.0,{dari:'geram',lid:[.3,.75]}],[5.15,{mulut:'datar',lid:[1.0,1.05],ay:[.09,.07]}],[7.4,{mulut:'datar',lid:[.9,1],ay:[.08,.07]}],[8.6,'senyum']],LARAS:[[0,'tenang'],[6.0,'geram'],[7.2,'tenang'],[8.2,'senyum']]},
  dialog:[{n:'LARAS',t:[2.75,3.25],teks:'Naik.',berkas:'naik.wav',...mulut[0]}],
  napas:{WIRA:[[0,2.6,1.4],[7.3,1.4,1.6]]},

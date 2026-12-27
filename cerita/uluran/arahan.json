@@ -183,5 +183,70 @@
    "tindakan": "telapak terbuka ke atas supaya artinya terbaca"
   }
  ],
- "menyimpang": []
+ "menyimpang": [],
+ "bedah": [
+  {
+   "kalimat": "Siang di atap sekolah.",
+   "lihat": "beton menyilaukan, bayangan pendek, langit lebih luas dari lantainya",
+   "dengar": "angin tinggi tanpa suara kelas",
+   "cara": "ruang",
+   "shot": 0
+  },
+  {
+   "kalimat": "Wira duduk bersandar di kotak semen, kertas ujiannya tergeletak di lantai, nilainya merah.",
+   "lihat": "lutut ditekuk rapat, kepala menunduk, coretan merah menghadap kamera di luar jangkauan tangannya",
+   "dengar": "kertas bergetar pelan ditiup angin",
+   "cara": "benda",
+   "shot": 0
+  },
+  {
+   "kalimat": "Laras datang dan berhenti di depannya.",
+   "lihat": "tubuh berdiri memotong ruang kosong sampai jaraknya tinggal satu lengan",
+   "dengar": "tiga langkah sepatu lalu berhenti",
+   "cara": "gerak",
+   "shot": 0
+  },
+  {
+   "kalimat": "Laras mengulurkan tangan.",
+   "lihat": "telapak terbuka menghadap ke atas, badan condong, siku belum lurus",
+   "dengar": "kain lengan bergeser",
+   "cara": "gerak",
+   "shot": 1
+  },
+  {
+   "kalimat": "Naik.",
+   "lihat": "bibir bergerak satu kali, dagu terangkat sedikit, mata tidak berkedip",
+   "dengar": "satu kata datar tanpa musik",
+   "cara": "kata",
+   "shot": 1
+  },
+  {
+   "kalimat": "Wira membuang muka.",
+   "lihat": "kepala berputar ke arah pagar, lalu bola mata mencuri lirikan balik",
+   "dengar": "embusan napas panjang lewat hidung",
+   "cara": "wajah",
+   "shot": 2
+  },
+  {
+   "kalimat": "Tangan itu tidak ditarik.",
+   "lihat": "jemari Laras tetap menggantung di tepi bingkai, tidak turun sedikit pun",
+   "dengar": "angin saja, dua detik tanpa kejadian",
+   "cara": "diam",
+   "shot": 2
+  },
+  {
+   "kalimat": "Wira menyambut tangan itu, dan Laras menariknya sampai berdiri.",
+   "lihat": "dua lengan menjadi satu garis miring, pinggul terangkat dari lantai, sepatu mencari pijakan",
+   "dengar": "genggaman, kain tegang, nada musik pertama",
+   "cara": "gerak",
+   "shot": 3
+  },
+  {
+   "kalimat": "Mata mereka sejajar.",
+   "lihat": "kamera setinggi alis keduanya, garis pandang mendatar untuk pertama kali",
+   "dengar": "angin kembali, nada turun pelan",
+   "cara": "kamera",
+   "shot": 4
+  }
+ ]
 }
