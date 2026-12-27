@@ -26,7 +26,7 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
  const bawah=(c,r,u0,u1)=>{const e=j['el'+c],w=j['wr'+c],R=u=>u<.4?lerp(.155*b+r,.165*b+r,u/.4):lerp(.165*b+r,.115*b+r*1.15,(u-.4)/.6),o=[];if(u0<.4)o.push(kap(at(e,w,u0),at(e,w,Math.min(.4,u1)),R(u0),R(Math.min(.4,u1)),{k:.05}));if(u1>.4)o.push(kap(at(e,w,Math.max(.4,u0)),at(e,w,u1),R(Math.max(.4,u0)),R(u1),{k:.06}));return o};
  const r=.075*lg,u=S.lengan=='gulung'?.40:.96,pj=S.panjang??-.42,uj=S.kaosUjung??.20,buka=S.buka??.6,wd=S.angin||[0,0,0];
  // kulit
- M.push(['kulit',jala([...tubuh(-.035),...tekan(.05)],vx*1.2),['dad','pel']]);
+ M.push(['kulit',jala([...tubuh(-.035),...tekan(S.jaket?.11:.05)],vx*1.2),['dad','pel']]);
  for(const c of['L','R']){const o=bawah(c,-.004,S.lengan=='gulung'?.25:.72,1);tangan(o,j['wr'+c],j['el'+c],j['h'+c],c=='L'?1:-1,B.tangan);M.push(['tangan'+c,jala(o,vx*.72),['f'+c]])}
  // jaket: sampul luar dipakai untuk menahan kaos
  const ang=o=>({...o,lo:o.lo.map(v=>v-.9),hi:o.hi.map(v=>v+.9),d(x,y,z){const p=lok(x,y,z),t=clamp((-p.y-.9)/1.7),f=t*t,s=Math.sign(p.x)*sm(0,.35,Math.abs(p.x)),k=s*.10*f;const X=wd[0]*f+k,Y=wd[1]*f,Z=wd[2]*f;const e=WX(X,Y,Z);return o.d(x-e.x,y-e.y,z-e.z)}});
@@ -39,12 +39,13 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
  for(const q of cb)km.push(kap(T(.02,-.52,.26*b),A(q),.20,.10,{k:.12}));
  if(luar)km.push(fungsi((x,y,z)=>min(luar,x,y,z)+.045,...SM,{op:'&',k:.02}));
  for(const q of cb)km.push(kap(T(.02,-.52,.30*b),A(q),.15,.09,{k:.10}));
- km.push(elip(T(0,-.06,.13),[.265,.36,.40],{op:'-',k:.03,rot:rot(j.qd)}),...tekan(.028));
+ km.push(elip(T(0,-.06,.13),[.265,.36,.40],{op:'-',k:.03,rot:rot(j.qd)}),...tekan(S.jaket?.085:.028));
  M.push(['kaos',jala(km,vx,{disp:(x,y,z)=>D(x,y,z)*.6}),['dad','pel']]);
  const info={luar,kaos:null,buka};
  if(S.jaket){const J=[...luar,...atas('L',r),...atas('R',r)],n0=J.length;
   J.push(ang(fungsi((x,y,z)=>pj+.04*ns(x*2,3,z*2)-lp(x,y,z).y,...SM,{op:'&',k:.02})));// rongga ikut bergeser bersama lipatan, jadi tebal kain tetap dan lekuk yang dalam tidak bisa jadi lubang
-  const rg=[...tubuh(r*.35),bk(r*.2),...paha(.062,.34)],bt=(q,f)=>[0,1,2].map(i=>f(...rg.map(o=>o[q][i])));J.push(fungsi((x,y,z)=>min(rg,x,y,z)-2*D(x,y,z),bt('lo',Math.min).map(v=>v-.15),bt('hi',Math.max).map(v=>v+.15),{op:'-',k:.015}));
+  const rg=[...tubuh(r*.35),bk(r*.2),...paha(.062,.34)],bt=(q,f)=>[0,1,2].map(i=>f(...rg.map(o=>o[q][i])));const tk0=S.tekan||[];// di bekas tekanan jaket melapisi tubuh lawan setebal kain, bukan terpotong
+  J.push(fungsi((x,y,z)=>{const e=min(rg,x,y,z);return(tk0.length&&e<.1?Math.max(e,.062-min(tk0,x,y,z)):e)-2*D(x,y,z)},bt('lo',Math.min).map(v=>v-.15),bt('hi',Math.max).map(v=>v+.15),{op:'-',k:.015}));
   const cel=y=>lerp(.05,.17,buka)+Math.max(0,-y-.2)*.19*buka;
   if(buka>0)J.push(ang(fungsi((x,y,z)=>{const p=lok(x,y,z);return Math.max(Math.abs(p.x)-cel(p.y),-p.z)},...SM,{op:'-',k:.025})));
   J.push(fungsi((x,y,z)=>{const p=lok(x,y,z);return Math.max(Math.hypot(p.x*1.02,p.z)-.265,-(p.y+.36))},T(0,0,0).map(v=>v-.8),T(0,0,0).map(v=>v+.8),{op:'-',k:.02}));

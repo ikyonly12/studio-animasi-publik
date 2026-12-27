@@ -13,6 +13,6 @@ jobs:
       - run: |
           cd looks; grep -q penuh tugas.json || exit 0
           mkdir -p lib/node_modules/three; cp three/* lib/node_modules/three/; echo '{"type":"module"}' > lib/package.json; echo '{"name":"three","type":"module","main":"three.module.js"}' > lib/node_modules/three/package.json
-          cp uji-tembus.mjs lib/; K=${{ matrix.k }}; cd lib; node uji-tembus.mjs $((K*2)),$((K*2+80)),$((K*2+160)); mv out/tembus-*.json ../out/
+          cp uji-tembus.mjs lib/; K=${{ matrix.k }}; cd lib; node uji-tembus.mjs $(cd ..; node shard-laga.mjs $K uji); mv out/tembus-*.json ../out/
       - uses: actions/upload-artifact@v7
         with: { name: 'laga-${{ matrix.k }}', path: looks/out, if-no-files-found: error, retention-days: 5 }
