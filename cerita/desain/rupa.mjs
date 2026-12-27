@@ -13,7 +13,7 @@ export const TAHAP=[
   pose:s=>({pel:[0,1.0,0],put:[4,-16,0],dada:[6,-8,0],kep:[-4,20,0],tL:[-.18,-.62,1.12],tR:[.12,-.95,.86],sL:[.6,-1,-.1],sR:[-.6,-1,-.1],kL:[.48*s,0,.42*s,14,0],kR:[-.44*s,0,-.38*s,-30,0],jL:'kepal',jR:'kepal'})},
  {nama:'PETARUNG',kelas:'kekar',arah:10,tubuh:{s:.95},raut:{mulut:'seringai',lid:[.48,.80],ay:[.032,.086]},
   rupa:{...TETAP,rambut:'liar',gayaRambut:ant,kaos:'#f4efe2',warna:'#35406e',kerah:'#d8433a',celana:'#2e3040',sepatu:'#b8392f',perban:1,seragam:{jaket:'gakuran',buka:.95,lengan:'gulung',celana:[.38,.33,.31,.21]},raut:{...MATA,ta:.030,ir:.030,bekas:1,luka:0,lid:[.48,.80]}},
-  pose:s=>jatuh(s,{kL:[.50*s,0,.06,18,0],kR:[-.50*s,0,0,-18,0],put:[1,-6,2],dada:[0,-6,-2],kep:[-2,10,-4],tL:[.30,-2.38,.12],tR:[-.26,-2.34,.26],jL:'kepal',jR:'kepal'})},
+  pose:s=>jatuh(s,{kL:[.50*s,0,.06,18,0],kR:[-.50*s,0,0,-18,0],put:[1,-6,2],dada:[0,-6,-2],kep:[-2,10,-4],tL:[.36,-2.36,.14],tR:[-.38,-2.32,.26],jL:'kepal',jR:'kepal'})},
  {nama:'JAGOAN',kelas:'berotot',arah:8,tubuh:{s:.975},raut:{mulut:'datar',lid:[.50,.72],ay:[.036,.074]},
   rupa:{...TETAP,rambut:'jabrik',gayaRambut:{...ant,poni:[70,88],samping:106,blk:122,lebar:.088,tebal:.06,liar:.42,naik:.46},kaos:'#2a2733',warna:'#1f2238',kerah:'#c8372f',celana:'#1f2238',sepatu:'#201c28',seragam:{jaket:'gakuran',buka:1,panjang:-1.05,celana:[.38,.32,.30,.21]},raut:{...MATA,ta:.032,ir:.029,bekas:1,lid:[.50,.72]}},
   pose:s=>jatuh(s,{pel:[0,1.045,0],kL:[.52*s,0,.05,20,0],kR:[-.52*s,0,0,-20,0],put:[0,0,1],dada:[-4,0,-1],kep:[3,4,0],tL:[.32,-2.42,.10],tR:[-.32,-2.42,.10],jL:'santai',jR:'kepal'})}];

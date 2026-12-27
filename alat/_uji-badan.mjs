@@ -20,6 +20,7 @@ export default function(c){
  for(const k of Object.keys(KELAS)){const s=.95,P={pel:[0,1.04,0],put:[0,0,0],dada:[0,0,0],kep:[0,0,0],tL:[.34,-2.3,.10],tR:[-.34,-2.3,.10],sL:[.4,0,-1],sR:[-.4,0,-1],kL:[.4,0,0,12,0],kR:[-.4,0,0,-12,0]},j=rk(P,siapkanTubuh({kelas:k}),s,0);for(const c of['L','R'])j['h'+c]={jenis:'kepal',telapak:[c=='L'?-1:1,-.25,0]};
   const G=pahat(j,{jaket:null,lenganKaos:'pendek',polos:1,vox:.05}).bagian,tebal=(nm,a,b,u)=>{const p=G.find(q=>q[0]==nm)[1].attributes.position.array,A=j[a],D=j[b].clone().sub(A),l=D.length();D.divideScalar(l);let t=0,n=0;for(let i=0;i<p.length;i+=3){const x=p[i]-A.x,y=p[i+1]-A.y,z=p[i+2]-A.z,h=x*D.x+y*D.y+z*D.z;if(Math.abs(h-u*l)>.045)continue;const e=Math.hypot(x-h*D.x,y-h*D.y,z-h*D.z);if(e>.45)continue;t+=e;n++}return 2*t/n};
   const lb=tebal('tanganL','elL','wrL',.25),pg=tebal('tanganL','elL','wrL',.88),ph=tebal('kulitKaki','hpL','knL',.55),bt=tebal('kulitKaki','knL','anL',.32),mk=tebal('kulitKaki','knL','anL',.86),lt=tebal('kulitKaki','knL','anL',.04);
+  if(process.argv.includes('--rinci'))console.log(k,'lengan bawah',lb.toFixed(3),'pergelangan',pg.toFixed(3),'paha',ph.toFixed(3),'lutut',lt.toFixed(3),'betis',bt.toFixed(3),'mata kaki',mk.toFixed(3));
   if(!(lb>pg*1.3))cacat.push(k+' lengan bawah pipa');if(!(bt>mk*1.45))cacat.push(k+' betis pipa');if(!(ph>lt*1.15))cacat.push(k+' lutut setebal paha');if(!(bt>lt*1.02))cacat.push(k+' betis tidak menonjol')}
  c('anggota badan berlekuk seperti otot, bukan pipa'+(cacat.length?' ('+cacat.join(', ')+')':''),!cacat.length)}
 }
