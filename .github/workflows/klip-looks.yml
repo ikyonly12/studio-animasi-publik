@@ -9,6 +9,6 @@ jobs:
     strategy: { fail-fast: false, max-parallel: 40, matrix: { k: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39] } }
     steps:
       - uses: actions/checkout@v7
-      - run: cd looks && Q=$(node shard.mjs ${{ matrix.k }}) && time DIAM=1200000 node jalan.mjs "m=padu&g=c&klip=1&n=96&w=1080&ss=1.5&out=zz&$Q" && rm -f out/zz.jpg && ls out
+      - run: cd looks && Q=$(node shard.mjs ${{ matrix.k }}) && time DIAM=1200000 node jalan.mjs "m=padu&g=c&klip=1&n=96&w=1080&ss=2&out=zz&$Q" && rm -f out/zz.jpg && ls out
       - uses: actions/upload-artifact@v7
         with: { name: 'klip-${{ matrix.k }}', path: looks/out, if-no-files-found: error, retention-days: 5 }

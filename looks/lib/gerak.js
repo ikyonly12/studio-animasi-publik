@@ -18,7 +18,7 @@ export function hidup(F,h){const{j,K}=F.userData;F.updateMatrixWorld(true);const
  const S={};
  const u=(a,s,atas,jk,x,y,z,o)=>{ // semua geseran badan
   const qy=(x-j.leh.x)*fwU.x+(y-j.leh.y)*fwU.y+(z-j.leh.z)*fwU.z,dz=(x-j.leh.x)*fw.x+(y-j.leh.y)*fw.y+(z-j.leh.z)*fw.z;
-  const c=Math.exp(-((qy+.75)**2)/.42)*(1-a)*sm(-.25,.3,dz)*S.b*.045;let X=fw.x*c,Y=fw.y*c+S.b*.030*atas*Math.max(a,sm(-1.7,-.3,qy)),Z=fw.z*c;
+  const c=Math.exp(-((qy+.75)**2)/.42)*(1-a)*sm(-.25,.3,dz)*S.b*.058;let X=fw.x*c,Y=fw.y*c+S.b*.042*atas*Math.max(a,sm(-1.7,-.3,qy)),Z=fw.z*c;
   // berat badan bergeser, kaki tetap menapak
   const kk=sm(.35,py,y);X+=S.sx*kk;Z+=S.sz*kk;
   // condong dari pinggul
