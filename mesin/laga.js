@@ -1,12 +1,15 @@
 // Rangka, kontak, waktu, dan kamera. Ruang panggung: x = sumbu aksi, y atas, z ke arah kamera. Murni hitungan, tanpa gambar.
 import * as THREE from './three/three.module.js';
-import {V,clamp,lerp,sm} from './pahat.js';import {susun} from './koreo.js';
+import {V,clamp,lerp,sm} from './pahat.js';import {susun} from './koreo.js';import {tubuhTokoh} from './kelas.js';
 const D=Math.PI/180,qe=(x=0,y=0,z=0)=>new THREE.Quaternion().setFromEuler(new THREE.Euler(x*D,y*D,z*D,'YXZ')),up=(q,x,y,z)=>V(x,y,z).applyQuaternion(q);
 export function ik(a,t,l1,l2,pole){const d=t.clone().sub(a);const L0=d.length(),L=clamp(L0,Math.abs(l1-l2)+.05,(l1+l2)*.997);d.normalize();const c=(l1*l1+L*L-l2*l2)/(2*L),h=Math.sqrt(Math.max(0,l1*l1-c*c)),p=pole.clone().addScaledVector(d,-pole.dot(d));if(p.length()<.02)p.set(0,1,0).addScaledVector(d,-d.y);p.normalize();return{m:a.clone().addScaledVector(d,c).addScaledVector(p,h),e:a.clone().addScaledVector(d,L),kurang:L0-L}}
 // rangka dari pose P dalam satuan tokoh (dunia dibagi s)
-export function rk(P,B,s,arah){const g=B.kaki,j={B,s};j.pel=V(P.pel[0]/s,P.pel[1]*3.72*g,P.pel[2]/s);j.qp=qe(0,arah,0).multiply(qe(P.put[0],P.put[1],P.put[2]));j.qd=j.qp.clone().multiply(qe(...P.dada));
+export function rk(P,B,s,arah){const g=B.kaki,j={B,s};j.pel=V(P.pel[0]/s,P.pel[1]*3.72*g,P.pel[2]/s);j.qp=qe(0,arah,0).multiply(qe(P.put[0],P.put[1],P.put[2]));
+ // pinggul turun secukupnya bila tungkai lurus tidak sampai ke telapak yang sedang menapak
+ {let lebih=0;for(const[c,x]of[['L',1],['R',-1]]){const F=P['k'+c],w=1-sm(.03,.25,F[1]/s);if(w<=0||j.pel.y<2)continue;const yw=qe(0,arah+(F[3]||0),0),a=V(F[0]/s,.30+F[1]/s,F[2]/s);if(F[4]>0){const b=V(0,-.27,.45);a.add(b.clone().applyQuaternion(yw)).sub(b.applyQuaternion(yw.clone().multiply(qe(F[4],0,0))))}const h=j.pel.clone().add(up(j.qp,x*.33,-.06,0)),L=3.505*g,d2=(h.x-a.x)**2+(h.z-a.z)**2;if(d2<L*L)lebih=Math.max(lebih,w*(h.y-a.y-Math.sqrt(L*L-d2)))}j.pel.y-=Math.max(0,lebih)}
+ j.qd=j.qp.clone().multiply(qe(...P.dada));
  j.pin=j.pel.clone().add(up(j.qp.clone().slerp(j.qd,.35),0,.72,.02));j.dad=j.pin.clone().add(up(j.qd,0,.85,.03));j.leh=j.dad.clone().add(up(j.qd,0,.82,-.12));j.qk=j.qd.clone().multiply(qe(...P.kep));const ql=j.qd.clone().slerp(j.qk,.4);j.dagu=j.leh.clone().add(up(ql,0,B.jenjang??.07,.06)).add(up(j.qk,0,0,.1));
- for(const[c,x]of[['L',1],['R',-1]]){j['sh'+c]=j.leh.clone().add(up(j.qd,x*.74*B.bahu,-.35+(B.naik??.09),0));j['tg'+c]=j['sh'+c].clone().add(up(j.qd,...P['t'+c]));j['po'+c]=up(j.qd,...(P['s'+c]||[x*.7,-.7,-.5]));
+ for(const[c,x]of[['L',1],['R',-1]]){j['sh'+c]=j.leh.clone().add(up(j.qd,x*.74*B.bahu,-.35+(B.naik??.09),B.maju||0));j['tg'+c]=j['sh'+c].clone().add(up(j.qd,...P['t'+c]));j['po'+c]=up(j.qd,...(P['s'+c]||[x*.7,-.7,-.5]));
   const F=P['k'+c],yw=qe(0,arah+(F[3]||0),0);j['qf'+c]=yw.clone().multiply(qe(F[4]||0,0,0));
   // kaki berputar di bola kaki saat tumit naik
   const an=V(F[0]/s,.30+F[1]/s,F[2]/s);if(F[4]>0){const b=V(0,-.27,.45);an.add(b.clone().applyQuaternion(yw)).sub(b.clone().applyQuaternion(j['qf'+c]))}
@@ -14,7 +17,7 @@ export function rk(P,B,s,arah){const g=B.kaki,j={B,s};j.pel=V(P.pel[0]/s,P.pel[1
  lengan(j);j.T=(q,o,x,y,z)=>{const v=o.clone().add(up(q,x,y,z));return[v.x,v.y,v.z]};return j}
 export function lengan(j,c0){for(const c of c0||['L','R']){const k=ik(j['sh'+c],j['tg'+c],1.36,1.2,j['po'+c]);j['el'+c]=k.m;j['wr'+c]=k.e;j['krgT'+c]=k.kurang}}
 // kapsul tubuh untuk tabrakan, satuan dunia
-export const kapsul=j=>{const s=j.s,b=j.B.tebal,W=v=>v.clone().multiplyScalar(s),k=j.B.kepala;return[{n:'dada',a:W(j.pin),b:W(j.leh.clone().add(up(j.qd,0,-.55,.02))),r:.56*b*s},{n:'panggul',a:W(j.pel),b:W(j.pin),r:.48*b*s},{n:'kepala',a:W(j.dagu.clone().add(up(j.qk,0,.28*k,-.02))),b:W(j.dagu.clone().add(up(j.qk,0,.62*k,-.06))),r:.37*k*s},{n:'pahaL',a:W(j.hpL),b:W(j.knL),r:.30*b*s},{n:'pahaR',a:W(j.hpR),b:W(j.knR),r:.30*b*s}]};
+export const kapsul=j=>{const s=j.s,b=j.B.tebal,W=v=>v.clone().multiplyScalar(s),k=j.B.kepala;return[{n:'dada',a:W(j.pin),b:W(j.leh.clone().add(up(j.qd,0,-.55,.02))),r:.56*b*s*Math.max(1,.94+.1*(j.B.perut||0))},{n:'panggul',a:W(j.pel),b:W(j.pin),r:.48*b*s*(j.B.panggul||1)},{n:'kepala',a:W(j.dagu.clone().add(up(j.qk,0,.28*k,-.02))),b:W(j.dagu.clone().add(up(j.qk,0,.62*k,-.06))),r:.37*k*s},{n:'pahaL',a:W(j.hpL),b:W(j.knL),r:.30*b*s*(j.B.isiKaki||1)},{n:'pahaR',a:W(j.hpR),b:W(j.knR),r:.30*b*s*(j.B.isiKaki||1)}]};
 const dekat=(p,k)=>{const d=k.b.clone().sub(k.a),u=clamp(p.clone().sub(k.a).dot(d)/d.lengthSq()),q=k.a.clone().addScaledVector(d,u),v=p.clone().sub(q),l=v.length();return{l,v:l>1e-4?v.divideScalar(l):V(0,0,1)}};
 // titik tempel di tubuh, dalam satuan dunia: {p, n keluar}
 export const titik=(j,n)=>{const s=j.s,b=j.B.tebal,k=j.B.kepala,W=(q,o,x,y,z)=>o.clone().add(up(q,x,y,z)).multiplyScalar(s);
@@ -33,10 +36,10 @@ const jalur=K=>{for(let i=1;i<K.length;i++)if(!(K[i][0]>K[i-1][0]))throw Error('
 const TJ={tL:[-.15,-.40,1.25],tR:[.15,-.50,1.1],sL:[.6,-1,-.1],sR:[-.6,-1,-.1]};
 // ---- isi film: dipasang dari cerita/<id>/film.mjs lewat pasang(film). Semua nama di bawah ikut berubah sesudahnya
 export let FILM={},NAMA=[],KONTAK=[],BABAK=[],TUBUH={},waktuHantam=[],FRAME=0,GUNCANG=[];let POT=[],JL={},LEWAT=[];
-const BAKU={kepala:1.12,kaki:1,bahu:1.2,tangan:1.16,longgar:1.05,lipat:1,tebal:1,dada:1,pinggang:1};
+const BAKU={kepala:1.12,kaki:1,bahu:1.2,tangan:1.16,longgar:1.05,lipat:1,tebal:1,dada:1,pinggang:1,panggul:1,isiLengan:1,isiKaki:1,otot:0,perut:0,maju:0};
 export let KOREO=null;
-export function pasang(F){NAMA=Object.keys(F.tokoh);if(!NAMA.length)throw Error('film.tokoh kosong');KOREO=null;if(F.koreo){const T=F.tokoh,h=KOREO=susun({arah:Object.fromEntries(NAMA.map(n=>[n,T[n].arah??90])),ukuran:Object.fromEntries(NAMA.map(n=>[n,T[n].tubuh?.s||.95])),...F.koreo,sifat:Object.fromEntries(NAMA.map(n=>[n,{berat:Math.pow((T[n].tubuh?.s||.95)/.95,3)*(T[n].tubuh?.tebal||1),...F.koreo.sifat?.[n]}]))});const g=k=>[...h[k],...(F[k]||[])];F={...F,gerak:{...h.gerak,...F.gerak}};for(const k of['kontak','sabet','debu','seret','udara','guncang','tumpu'])F[k]=g(k)}FILM=F;KONTAK=(F.kontak||[]).map(k=>({tekan:0,...k}));BABAK=F.shot;FRAME=Math.round(F.detik*24);TUBUH={};JL={};
- for(const n of NAMA){const t=F.tokoh[n].tubuh||{};TUBUH[n]={B:{...BAKU,...t,bahu:BAKU.bahu*(t.bahu||1)},s:t.s||.95,arah:F.tokoh[n].arah??90};if(!F.gerak[n])throw Error('film.gerak tidak punya '+n);JL[n]=jalur(F.gerak[n])}
+export function pasang(F){NAMA=Object.keys(F.tokoh);if(!NAMA.length)throw Error('film.tokoh kosong');KOREO=null;if(F.koreo){const T=F.tokoh,h=KOREO=susun({arah:Object.fromEntries(NAMA.map(n=>[n,T[n].arah??90])),ukuran:Object.fromEntries(NAMA.map(n=>[n,T[n].tubuh?.s||.95])),...F.koreo,sifat:Object.fromEntries(NAMA.map(n=>[n,{berat:Math.pow((T[n].tubuh?.s||.95)/.95,3)*(tubuhTokoh(T[n]).tebal||1),...F.koreo.sifat?.[n]}]))});const g=k=>[...h[k],...(F[k]||[])];F={...F,gerak:{...h.gerak,...F.gerak}};for(const k of['kontak','sabet','debu','seret','udara','guncang','tumpu'])F[k]=g(k)}FILM=F;KONTAK=(F.kontak||[]).map(k=>({tekan:0,...k}));BABAK=F.shot;FRAME=Math.round(F.detik*24);TUBUH={};JL={};
+ for(const n of NAMA){const t=tubuhTokoh(F.tokoh[n]);TUBUH[n]={B:{...BAKU,...t,bahu:BAKU.bahu*(t.bahu||1)},s:t.s||.95,arah:F.tokoh[n].arah??90};if(!F.gerak[n])throw Error('film.gerak tidak punya '+n);JL[n]=jalur(F.gerak[n])}
  for(const k of KONTAK){for(const x of[k.a,k.b])if(!NAMA.includes(x))throw Error('kontak menunjuk tokoh yang tidak ada: '+x);if(!(k.t[0]<k.t[1]&&k.t[1]<=k.t[2]&&k.t[2]<k.t[3]))throw Error('waktu kontak harus naik: '+k.t)}
  for(let i=1;i<BABAK.length;i++)if(Math.abs(BABAK[i].t[0]-BABAK[i-1].t[1])>1e-6)throw Error(`shot ${i} tidak menyambung ke shot ${i-1}: ${BABAK[i-1].t[1]} lalu ${BABAK[i].t[0]}`);
  POT=[...KONTAK.filter(k=>k.stop).map(k=>[k.t[1],k.t[1]+.010,.010/k.stop]),...(F.lambat||[])].sort((a,b)=>a[0]-b[0]);for(let i=1;i<POT.length;i++)if(POT[i][0]<POT[i-1][1]-1e-9)throw Error('gerak lambat menabrak jeda hantaman di t='+POT[i][0]);

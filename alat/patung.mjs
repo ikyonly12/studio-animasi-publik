@@ -1,0 +1,3 @@
+// node alat/patung.mjs <id> --frame 10,40 [--lebar 900] : bentuk asli tubuh dan baju tanpa cat, jauh lebih cepat dari still
+import fs from 'node:fs';import path from 'node:path';import{argumen,buka,chrome,keluaran,daftarFrame}from'./_umum.mjs';const a=argumen(),id=a._[0],{N}=await buka(id),F=daftarFrame(a.frame||'0',N),d=path.join(keluaran(id),'patung');fs.rmSync(d,{recursive:true,force:true});
+await chrome(`m=patung&film=${id}&w=${a.lebar||540}&vox=${a.vox||.024}&f=${F}&out=zz`,d,+(process.env.DIAM||300000));fs.rmSync(path.join(d,'zz.jpg'),{force:true});console.log(`cerita/${id}/hasil/patung/ frame ${F}`);

@@ -3,6 +3,11 @@ import * as THREE from './three/three.module.js';
 import {V,clamp,lerp,sm,rng,elip,kap,jala,ns} from './pahat.js';import {laga,FILM,NAMA,TUBUH,KONTAK,waktuHantam,GUNCANG} from './laga.js';import {badan3,cetakan,tulang,rangkaAcuan,kembalikan} from './badan3.js';import {kepala} from './kepala.js';import {bahan} from './gbuf.js';import {rambut} from './rambut.js';
 const A=v=>[v.x,v.y,v.z],lain=n=>NAMA.filter(x=>x!=n);
 const skala=(o,k)=>({...o,lo:o.lo.map(v=>v*k),hi:o.hi.map(v=>v*k),d:(x,y,z)=>o.d(x/k,y/k,z/k)*k});
+const jarak=(O,x,y,z)=>{let m=9;for(const o of O){if(x<o.lo[0]-.2||y<o.lo[1]-.2||z<o.lo[2]-.2||x>o.hi[0]+.2||y>o.hi[1]+.2||z>o.hi[2]+.2)continue;const e=o.d(x,y,z);if(e<m)m=e}return m};
+// kacamata pahat: dua bingkai, jembatan, gagang. plester = bekas patah yang direkat
+export function kacamata(k,lb=1){const R=k.r||.108,w=k.tebal||.0135,kotak=k.kotak||0,ey=.45,bk=q=>({lo:[q*.135*lb-R-.05,ey-R-.05,.20],hi:[q*.135*lb+R+.05,ey+R+.05,.46],k:.006,d(x,y,z){const X=x-q*.135*lb,Y=(y-ey)*(kotak?1.18:1),Z=z-.352+Math.abs(X*q>0?X:X*.4)*.34+X*X*.6,p=kotak?6:2,h=Math.pow(Math.pow(Math.abs(X),p)+Math.pow(Math.abs(Y),p),1/p);return Math.hypot(h-R,Z*.8)-w}}),o=[bk(-1),bk(1),kap([-.135*lb+R*.98,ey+.022,.352],[.135*lb-R*.98,ey+.022,.352],w*.95,w*.95,{k:.012})];
+ for(const s of[-1,1])o.push(kap([s*(.135*lb+R*.96),ey+.02,.318],[s*.335*lb,ey+.03,.20],w,w,{k:.012}),kap([s*.335*lb,ey+.03,.20],[s*.350*lb,ey+.01,-.04],w,w*.9,{k:.01}));
+ const H=[['kaca',jala(o,.0062)]];if(k.plester)H.push(['plesterKaca',jala([kap([-.030,ey+.022,.354],[.030,ey+.024,.354],.026,.026,{k:.004})],.0062)]);return H}
 // apa yang dialami baju pada saat t: angin dari gerak badan, tekanan tangan tokoh lain, kain yang ditarik
 export function garderob(L,t){const R={},P0=laga(Math.max(0,t-.09)).J;let u=0;for(const n of NAMA){const j=L.J[n],S={jaket:'gakuran',buka:.6,celana:[.38,.33,.32,.21],...(FILM.tokoh[n].seragam||{})},aw=FILM.angin||[0,0,-.08];
   const v=P0[n].dad.clone().sub(j.dad).multiplyScalar(.55);if(v.length()>.5)v.setLength(.5);v.applyQuaternion(j.qd.clone().invert());const g=t*5+2*u++;S.angin=[v.x+aw[0]+.05*Math.sin(g),clamp(v.y,-.05,.3)+.02+aw[1],v.z+aw[2]+.05*Math.sin(g*1.3+1)];
@@ -20,14 +25,15 @@ export function raut(n,t,tc){let r=null;const RN=FILM.raut?.[n]||[[0,'tenang']];
  // kedipan otomatis yang tidak serempak antar tokoh
  const p=3.1+NAMA.indexOf(n)*.7,q=(tc+NAMA.indexOf(n)*1.37)%p;if(q<.12&&r.kedip!==0&&r.lid[0]>0)r={...r,lid:q<.04||q>.08?[r.lid[0]*.35,r.lid[1]*.35]:[-.35,-.35]};return r}
 export function tokohUtama(PG,n,o,bus,vox,uk){const T=TUBUH[n],G=new THREE.Group();G.scale.setScalar(T.s);PG.add(G);const{m,mm,mk,wj,lb}=bus,MR=new THREE.Matrix4().makeScale(T.s,T.s,T.s).setPosition(NAMA.indexOf(n)*20,0,0);
- const nama=k=>k.startsWith('lengan')?'jaket':k.startsWith('tangan')?'kulit':k,B={};
+ const nama=k=>k.startsWith('lengan')?'jaket':k.startsWith('tangan')||k=='kulitKaki'?'kulit':k.startsWith('kaosLengan')||k=='kerahKaos'?'kaos':k=='kancingKaos'?'sol':k.startsWith('kaoskaki')?'kaoskaki':k,B={};
  const mat={perban:o.perban&&mk({c:'#f3e4c4'}),ban:o.ban&&mk({c:o.ban}),ikat:o.ikat&&mk({c:o.ikat})};
  const mesh=(k,mt,par=G)=>{const M=new THREE.Mesh(new THREE.BufferGeometry(),mt);M.name=k;M.frustumCulled=false;par.add(M);mt.uniforms.diam.value=1;mt.uniforms.MR.value.copy(MR);return M};
  // kepala dipahat sekali di ruang kepala
- const kg=kepala({rahang:1,dagu:1,cekung:.3,bibir:.05,alis:.55,pipi:1.25,...wj,vox:.0085*Math.min(1.5,Math.max(1,vox/.014))}),rb=rambut(o.rambut,o.seed,{lebarKepala:lb}),kp=T.B.kepala,J0=rangkaAcuan(T.B,T.s).j;
+ const kg=kepala({rahang:1,dagu:1,cekung:.3,bibir:.05,alis:.55,pipi:1.25,...wj,vox:.0085*Math.min(1.5,Math.max(1,vox/.014))}),rb=rambut(o.rambut,o.seed,{lebarKepala:lb,...o.gayaRambut}),kp=T.B.kepala,J0=rangkaAcuan(T.B,T.s).j;
  const MK=MR.clone().multiply(new THREE.Matrix4().compose(J0.dagu,J0.qk,V(kp,kp,kp))),KP=[];
  const kep=(k,g,mt,jenis)=>{g.setAttribute('p0',new THREE.BufferAttribute(g.attributes.position.array.slice(),3));g.setAttribute('n0',new THREE.BufferAttribute(g.attributes.normal.array.slice(),3));const M=mesh(k,mt);mt.uniforms.MR.value.copy(MK);M.geometry=g;KP.push([M,jenis])};
  kep('wajah',kg,m('wajah'),'w');kep('tudung',rb.tudung,m('tudung'),'t');if(rb.helai)kep('rambut',rb.helai,m('rambut'),'r');
+ if(o.kaca)for(const[nm,g]of kacamata(o.kaca===1?{}:o.kaca,lb))kep(nm,g,m(nm),'t');
  if(o.ikat){const g=new THREE.TorusGeometry(.365,.036,10,40);g.scale(lb,1.16,2.2);g.rotateX(Math.PI/2);g.applyMatrix4(new THREE.Matrix4().compose(V(0,.70,-.06),new THREE.Quaternion().setFromEuler(new THREE.Euler(-.12,0,0)),V(1,1,1)));kep('ikat',g,mat.ikat,'t');for(const s of[0,1])kep('pita',jala([kap([.3*lb,.7,-.34],[.55+.1*s,.55-.2*s,-.6],.05,.08,{n:[.6,0,.8],pipih:.3})],.012),mat.ikat,'p')}
  const cache={};let sidik='';
  return(L,S,t)=>{const j=L.J[n],{bagian,info}=badan3(j,{...S,vox:vox/T.s,perban:o.perban,ban:o.ban});const TL=tulang(j),T0=rangkaAcuan(T.B,T.s).L;
@@ -38,7 +44,9 @@ export function tokohUtama(PG,n,o,bus,vox,uk){const T=TUBUH[n],G=new THREE.Group
   const v=V(),q=V();for(const[M,jn]of KP){const g=M.geometry,p0=g.attributes.p0.array,n0=g.attributes.n0.array,p=g.attributes.position,nn=g.attributes.normal;for(let i=0;i<p0.length;i+=3){let x=p0[i],y=p0[i+1],z=p0[i+2];
     if(jn=='r'){const e=Math.max(0,Math.sqrt((x/.325)**2+((y-.62)/.375)**2+((z+.07)/.4)**2)-1.1),a=Math.min(.9,e*1.1);x+=lam.x*a;y+=lam.y*a;z+=lam.z*a;const w=.05*e*Math.sin(t*9-x*4-y*3);x+=w;z+=w*.6}
     if(jn=='p'){const a=Math.max(0,-z-.36)*2.6;x+=lam.x*a+a*.12*Math.sin(t*11-z*9);y+=lam.y*a+a*.14*Math.sin(t*9-z*8);z+=lam.z*a}
-    v.set(x,y,z).applyMatrix4(X);if(jn=='w'&&y<.24){const b=sm(.24,-.26,y)*sm(.24,.06,z);if(b>0)v.lerp(vb.set(x,y,z).applyMatrix4(X2),b)}
+    v.set(x,y,z).applyMatrix4(X);if(jn=='r'&&y<.16){const b=sm(.16,-.45,y)*.92;v.lerp(vb.set(x,y,z).applyMatrix4(X2),b)}
+    if(jn=='r'&&y<.30&&info.badan){for(let r=0;r<4;r++){const e=jarak(info.badan,v.x,v.y,v.z);if(e>.035)break;const h=.02,gx=jarak(info.badan,v.x+h,v.y,v.z)-e,gy=jarak(info.badan,v.x,v.y+h,v.z)-e,gz=jarak(info.badan,v.x,v.y,v.z+h)-e,l=Math.hypot(gx,gy,gz)||1,s=(.036-e)/l;v.x+=gx*s;v.y+=gy*s;v.z+=gz*s}}
+    if(jn=='w'&&y<.24){const b=sm(.24,-.26,y)*sm(.24,.06,z);if(b>0)v.lerp(vb.set(x,y,z).applyMatrix4(X2),b)}
     // tekan: titik di dalam kepalan digeser searah pukulan sampai keluar, sekelilingnya ikut mencembung
     for(const h of pukul){let u=0;for(let r=0;r<10;r++){let m=9;for(const c of h.ops){const e=c.d(v.x,v.y,v.z);if(e<m)m=e}if(r==0&&m>0){if(m<.16){const b=.035*(1-m/.16);q.set(n0[i],n0[i+1],n0[i+2]).applyQuaternion(j.qk);v.addScaledVector(q,b)}break}if(m>-.002)break;const s=Math.max(.006,-m);v.addScaledVector(h.d,s);u+=s;if(u>.45)break}}
     if(v.y<.02)v.y=.02;p.setXYZ(i/3,v.x,v.y,v.z);q.set(n0[i],n0[i+1],n0[i+2]).applyQuaternion(j.qk);nn.setXYZ(i/3,q.x,q.y,q.z)}

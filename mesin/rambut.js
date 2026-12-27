@@ -13,6 +13,9 @@ export const GAYA={
  belah:{poni:[92,104],samping:118,blk:124,lebar:.09,tebal:.045,liar:.14,n:12,naik:.14,belah:1},
  sisir:{sisir:1,samping:100,blk:122,lebar:.06,tebal:.045,liar:.1,n:9,naik:.09},
  cepak:{cepak:1},jabrik:{poni:[60,70],samping:92,blk:104,lebar:.07,tebal:.055,liar:.3,n:14,naik:.42},
+ mangkuk:{poni:[86,90],samping:110,blk:116,lebar:.085,tebal:.045,liar:.02,n:17,naik:.05,rata:1},
+ lurus:{poni:[84,94],samping:112,blk:112,lebar:.082,tebal:.042,liar:.03,n:15,naik:.07,urai:1.15},
+ kuncir:{poni:[78,92],samping:92,blk:104,lebar:.075,tebal:.04,liar:.03,n:14,naik:.05,ekor:1},
  panjang:{poni:[90,100],samping:135,blk:150,lebar:.085,tebal:.04,liar:.06,n:16,naik:.07,belah:.6}};
 export function rambut(nama='acak',seed=3,o={}){const g={...GAYA[nama],...o},r=rng(seed),L=o.lebarKepala||1,out={p:[],n:[],i:[],u:[]};const q=(a,b)=>lerp(a,b,r());
  const T=(az,po,rad)=>titik(az,po,rad,L);
@@ -37,4 +40,10 @@ export function rambut(nama='acak',seed=3,o={}){const g={...GAYA[nama],...o},r=r
    if(g.belah&&dp<62){const s=aa>=0?1:-1;az2=s*lerp(26,68,dp/62)*g.belah+q(-4,4);end+=dp<25?3:10}
    const rad=1.07+lap*.05,p0=T(a,10+lap*4,1.0),p1=T(lerp(a,az2,.35),lerp(10,end,.4),rad+g.naik+q(0,.05)),p2=T(lerp(a,az2,.75),lerp(10,end,.75),rad+g.naik*.75+q(-.01,.05)),p3=T(az2,end,rad+.02+q(-.02,.1)+g.liar*q(0,.5)*(dp<52?.25:1)*(lap?1:.6)+(g.naik>.3?.25:0));if(g.naik>.3)p3.y+=.12;
    helai([p0,p1,p2,p3],g.lebar*q(.8,1.25)*(dp<52?.85:1.1),g.tebal*q(.8,1.2),out)}}
+ // rambut terurai: tumbuh dari pelipis dan belakang kepala, jatuh di punggung dan depan bahu
+ if(g.urai){for(let lap=0;lap<2;lap++)for(let i=0;i<17;i++){const a=lerp(74,286,(i+.5*lap)/16.5),f=Math.cos(a*D),s=Math.sin(a*D),U=g.urai*(f>.05?.62:1)*q(.92,1.06),w=1+.10*lap;helai([T(a,30,1.03+.03*lap),T(a,66,1.10+.04*lap),T(a,96,1.10+.04*lap),V(s*.40*L*w,.12,f*.34*w-.12),V(s*.43*L*w,.12-U*.55,f*.33*w-.16),V(s*.40*L*w+q(-.03,.03),.12-U,f*.30*w-.17+q(-.03,.03))],.098*q(.9,1.15)*L,.045,out,20,8)}}
+ if(g.ekor){const p0=V(0,.86,-.44);for(let i=0;i<13;i++){const a=i/13*6.283,r1=.05+.05*(i%2),x=Math.cos(a)*r1,y=Math.sin(a)*r1,u=q(.9,1.1)*g.ekor;helai([V(x*.6,p0.y+y*.6,p0.z+.05),V(x*1.3,p0.y+.09+y,p0.z-.17),V(x*1.9,p0.y-.18+y,p0.z-.34),V(x*2.1,p0.y-.62*u+y,p0.z-.34),V(x*1.2+q(-.04,.04),p0.y-1.12*u+y*.5,p0.z-.22)],.075*L,.055,out,18,8)}
+  for(let i=0;i<14;i++){const a=lerp(60,300,i/13);helai([T(a,96,1.02),T(a,74,1.07),T(lerp(a,180,.45),52,1.10),V(Math.sin(a*D)*.05,.86,-.45)],.085*L,.04,out,12,8)}}
+ // antena: seberkas rambut bandel, tanda pengenal yang ikut ke semua babak
+ if(g.antena)for(const[x,k]of[[0,1],[.055,.72]])helai([V(.05+x,.93,-.04),V(.07+x,1.10*1+.02,-.06),V(.16+x,1.22*lerp(1,k,.3),-.05),V(.30*k+x,1.20*lerp(1,k,.3),.02)],.062*g.antena,.035,out,14,8,1);
  const h=new THREE.BufferGeometry();h.setAttribute('position',new THREE.Float32BufferAttribute(out.p,3));h.setAttribute('normal',new THREE.Float32BufferAttribute(out.n,3));h.setAttribute('uv',new THREE.Float32BufferAttribute(out.u,2));h.setIndex(out.i);return{tudung:tud,helai:g.cepak?null:h}}
