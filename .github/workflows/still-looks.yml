@@ -1,5 +1,5 @@
 name: still-looks
-on: { push: { branches: [looks-geng-sekolah] } }
+on: { push: { branches: [looks-geng-sekolah], paths: ['looks/PICU-STILL'] } }
 permissions: { contents: read }
 concurrency: { group: still-looks, cancel-in-progress: true }
 jobs:
