@@ -9,7 +9,7 @@ export function kacamata(k,lb=1){const R=k.r||.108,w=k.tebal||.0135,kotak=k.kota
  for(const s of[-1,1])o.push(kap([s*(.135*lb+R*.96),ey+.02,.318],[s*.335*lb,ey+.03,.20],w,w,{k:.012}),kap([s*.335*lb,ey+.03,.20],[s*.350*lb,ey+.01,-.04],w,w*.9,{k:.01}));
  const H=[['kaca',jala(o,.0062)]];if(k.plester)H.push(['plesterKaca',jala([kap([-.030,ey+.022,.354],[.030,ey+.024,.354],.026,.026,{k:.004})],.0062)]);return H}
 // apa yang dialami baju pada saat t: angin dari gerak badan, tekanan tangan tokoh lain, kain yang ditarik
-export function garderob(L,t){const R={},P0=laga(Math.max(0,t-.09)).J;let u=0;for(const n of NAMA){const j=L.J[n],S={jaket:'gakuran',buka:.6,celana:[.38,.33,.32,.21],...(FILM.tokoh[n].seragam||{})},aw=FILM.angin||[0,0,-.08];
+export function garderob(L,t){const R={},P0=laga(Math.max(0,t-.09)).J;let u=0;for(const n of NAMA){const j=L.J[n],S={jaket:'gakuran',buka:.6,celana:[.38,.33,.32,.21],...(FILM.tokoh[n].rupa?.seragam||{}),...(FILM.tokoh[n].seragam||{})},aw=FILM.angin||[0,0,-.08];
   const v=P0[n].dad.clone().sub(j.dad).multiplyScalar(.55);if(v.length()>.5)v.setLength(.5);v.applyQuaternion(j.qd.clone().invert());const g=t*5+2*u++;S.angin=[v.x+aw[0]+.05*Math.sin(g),clamp(v.y,-.05,.3)+.02+aw[1],v.z+aw[2]+.05*Math.sin(g*1.3+1)];
   for(const c of['L','R'])j['h'+c].telapak??=A(V(c=='L'?-1:1,-.25,0).applyQuaternion(j.qd));S.tekan=[];S.jepit={};j.cubit=[];
   for(const x of lain(n)){const l=L.J[x],k=l.s/j.s;for(const c of['L','R'])l['h'+c].telapak??=A(V(c=='L'?-1:1,-.25,0).applyQuaternion(l.qd));

@@ -1,6 +1,6 @@
 // Uji motion: ancang, terulur, squash, jeda + getar, terseret, melayang, mendarat. Bukan episode.
 import {TAHAP} from '../desain/rupa.mjs';import {KELASAN} from '../desain/rupa.mjs';
-const J=TAHAP[3],L={...KELASAN[3].rupa,rambut:'jambul',seed:8,warnaRambut:'#d9a03a',alis:'#8a5a1c',warna:'#8c2f3c',kaos:'#2a2733',celana:'#33304e',sepatu:'#f1e7d2',seragam:{jaket:'hoodie',buka:.9,celana:[.38,.33,.30,.21]},raut:{iris:'#3f7a68',iris2:'#8fd0a8',lid:[.5,.7]},wajah:{rahang:1.25,dagu:1.3}};
+const J=TAHAP[3],L={...KELASAN[3].rupa,rambut:'jambul',seed:8,warnaRambut:'#d9a03a',alis:'#8a5a1c',warna:'#8c2f3c',kerah:'#a8404c',kaos:'#2a2733',celana:'#33304e',sepatu:'#f1e7d2',seragam:{jaket:'hoodie',buka:.9,celana:[.38,.33,.30,.21]},raut:{iris:'#3f7a68',iris2:'#8fd0a8',lid:[.5,.7]},wajah:{rahang:1.25,dagu:1.3}};
 const dunia=D=>{const{M,kt,tb,tanah,pohon,rumah,kota,kabel,r}=D;tanah(80,70,M({c:'#8f7f74',c2:'#463a58',tp:11,sk:.4}),-6);kt(60,4.2,.6,M({c:'#b9a184',c2:'#6a5470',tp:2,sk:.5}),0,0,-9);kt(60,.5,.9,'#7a4a3e',0,4.2,-9);for(let i=0;i<6;i++)rumah(-26+i*10,5+r()*4,-22-r()*6,7,8,['#8c7f8e','#a08c7c'][i%2],['#7a3a3e','#5e2f48'][i%2],1);pohon(11,-12,1.1);kabel([-24,19,-13],[22,17,-14],3)};
 export default{id:'uji-motion',detik:9,cahaya:'senja',dunia,
  tokoh:{RAKIT:{kelas:'kekar',rupa:J.rupa,seragam:J.rupa.seragam,arah:90,tubuh:{s:.95}},LAWAN:{kelas:'atletis',rupa:L,seragam:L.seragam,arah:-90,tubuh:{s:.97}}},

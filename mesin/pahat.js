@@ -17,6 +17,7 @@ export const kotak=(c,s,r=.02,o={})=>{const i=Q(o.rot).invert(),m=new THREE.Matr
 export const fungsi=(d,lo,hi,o={})=>({...o,d,lo,hi});
 // ---- jala: surface nets. ops diproses berurutan (+ gabung, - potong, & iris)
 export function jala(ops,vox,{disp,mat,blok}={}){
+ if(!ops.some(o=>(o.op||'+')=='+')){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute([],3));g.setAttribute('normal',new THREE.Float32BufferAttribute([],3));return g}
  const lo=[9,9,9],hi=[-9,-9,-9];for(const o of ops)if((o.op||'+')=='+')for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],o.lo[i]);hi[i]=Math.max(hi[i],o.hi[i])}
  for(let i=0;i<3;i++){lo[i]-=vox*4;hi[i]+=vox*4}
  const n=[0,1,2].map(i=>Math.ceil((hi[i]-lo[i])/vox)+1),[nx,ny,nz]=n,F=new Float32Array(nx*ny*nz).fill(1),pad=vox*4;
