@@ -14,6 +14,8 @@ const JENIS={
  tapak:b=>lapis(kali(boom(130,58,.14,30),()=>.8),kali(pita(derau(.1),500,4500),t=>Math.exp(-t*42)*1.3)),
  seret:b=>{const g=kunci(30);return kali(pita(derau(b.lama||.4),200,4800),(t,u)=>Math.min(1,u*18)*(1-u)**1.3*(.6+g(u)))},
  napas:b=>{const f=b.f||950;return kali(pita(derau(b.lama||.45),f*.6,f*2.4),(t,u)=>Math.sin(Math.PI*u)**1.4*.55)},
+ gebuk:()=>jenuh(lapis(kali(boom(120,52,.35,12),()=>1.6),kali(pita(derau(.14),70,420),t=>Math.exp(-t*30)*3)),1.3),
+ dentum:()=>kali(boom(62,27,1.3,3.4,12),(t,u)=>Math.min(1,t*60)*1.1),
  jatuh:()=>jenuh(lapis(kali(boom(105,32,.9,5),()=>2),kali(pita(derau(.4),90,1400),t=>Math.exp(-t*11)*2.4)),1.2),
  kayu:b=>{const f=b.f||260;return lapis(isi(.2,t=>[1,2.31,3.87].reduce((s,k,i)=>s+Math.sin(2*Math.PI*f*k*t+i)*Math.exp(-t*[34,48,70][i])*[1,.6,.4][i],0)),kali(pita(derau(.12),900,6500),t=>Math.exp(-t*90)*1.2))},
  logam:b=>{const f=b.f||880;return isi(b.lama||.9,t=>[1,2.76,5.4,8.93].reduce((s,k,i)=>s+Math.sin(2*Math.PI*f*k*t)*Math.exp(-t*[5,8,13,20][i])*[.5,.35,.2,.1][i],0))},
@@ -25,7 +27,11 @@ const JENIS={
  bel:b=>{const f=b.f||660;return isi(b.lama||1.6,t=>(Math.sin(2*Math.PI*f*t)+.5*Math.sin(2*Math.PI*f*2.01*t))*Math.exp(-t*2.6)*.4)}};
 const K=[buf(N),buf(N)],R=[buf(N),buf(N)],MU=[buf(N),buf(N)],DG=[buf(N),buf(N)],taruh=(B,x,t,kuat=1,pan=0)=>{let i=Math.round(t*SR),s=0;if(i<0){s=-i;i=0}const l=Math.sqrt((1-pan)/2)*1.41*kuat,r=Math.sqrt((1+pan)/2)*1.41*kuat;for(;s<x.length&&i<N;s++,i++){B[0][i]+=x[s]*l;B[1][i]+=x[s]*r}},tc=t=>Math.ceil(m.klip(t)*24-1e-3)/24;
 const letakX=(t,n)=>{try{const k=m.kamera(m.klip(t),t),j=m.laga(t).J[n],x=j.dad.x*j.s,d=Math.hypot(k.p[0]-k.l[0],k.p[2]-k.l[2]);return Math.max(-.6,Math.min(.6,(x-k.l[0])/d*1.6))}catch{return 0}};
-const acara=[...(X.bunyi||[]).map(b=>({...b,tk:tc(b.t)}))];for(const k of film.kontak||[])if(k.hantam&&k.bunyi!==0){const t=tc(k.t[1]),p=letakX(k.t[1],k.b);acara.push({jenis:'desau',tk:t-.215,kuat:.5*k.hantam**.5,pan:-p,f:k.kaki?430:680},{jenis:'pukul',tk:t,kuat:.62*k.hantam**.6,pan:p*.5,utama:1})}else if(k.bunyi!==0)acara.push({jenis:'sentuh',tk:tc(k.t[1]),kuat:k.kuat||.35,pan:letakX(k.t[1],k.b)},{jenis:'kain',tk:tc(k.t[1])-.04,kuat:.22,pan:letakX(k.t[1],k.b)});
+// satu hantaman = beberapa lapis dengan tugas sendiri: ancang (kain, napas), kena (retak atau gebuk), berat (dentum rendah), sisa (kain, kerikil)
+const susunHantam=(k,t,p)=>{const P=k.hantam,kp=/pipi|dagu|kepala|pelipis/.test(k.ke),L=[{jenis:'kain',tk:t-.34,lama:.22,f:1900,kuat:.16*P,pan:-p}];if(P>.7)L.push({jenis:'napas',tk:t-.20,lama:.24,f:1250,kuat:.20*P,pan:-p});
+ L.push(kp?{jenis:'tampar',tk:t,kuat:.34*P**.5,pan:p}:{jenis:'gebuk',tk:t,kuat:.46*P**.6,pan:p*.5});if(P>=1)L.push({jenis:'dentum',tk:t+.005,kuat:.40*Math.min(1.5,P)});L.push({jenis:'kain',tk:t+.07,lama:.28,f:2600,kuat:.18*P,pan:p});if(P>.9)L.push({jenis:'napas',tk:t+.09,lama:.30,f:720,kuat:.24,pan:p});return L};
+const acara=[...(X.bunyi||[]).map(b=>({...b,tk:tc(b.t)}))];for(const k of film.kontak||[])if(k.hantam&&k.bunyi!==0){const t=tc(k.t[1]),p=letakX(k.t[1],k.b);acara.push({jenis:'desau',tk:t-.215,kuat:.5*k.hantam**.5,pan:-p,f:k.kaki?430:680},{jenis:'pukul',tk:t,kuat:.62*k.hantam**.6,pan:p*.5,utama:1},...susunHantam(k,t,p))}else if(k.bunyi!==0)acara.push({jenis:'sentuh',tk:tc(k.t[1]),kuat:k.kuat||.35,pan:letakX(k.t[1],k.b)},{jenis:'kain',tk:tc(k.t[1])-.04,kuat:.22,pan:letakX(k.t[1],k.b)});
+for(const g of film.guncang||[])if(X.jatuhOtomatis!==0)acara.push({jenis:'jatuh',tk:tc(g[0]),kuat:.45*Math.min(1.4,g[1]*1.6)},{jenis:'kain',tk:tc(g[0])+.02,lama:.3,kuat:.2});for(const q of film.seret||[])if(q.t[1]-q.t[0]>.4&&q.t[1]-q.t[0]<1.6&&q.terseret)acara.push({jenis:'seret',tk:tc(q.t[0]+.04),lama:q.t[1]-q.t[0],kuat:.4,pan:letakX(q.t[0],q.a)});
 for(const b of acara){if(!JENIS[b.jenis])mati('jenis bunyi tidak ada: '+b.jenis+'. Pilihan: '+Object.keys(JENIS).join(' '));const x=JENIS[b.jenis](b);taruh(K,x,b.tk,b.kuat??.6,b.pan||0);taruh(R,x,b.tk,(b.kuat??.6)*(b.jauh?1.4:.7),b.pan||0)}
 // ruang
 {const w=X.ruang||'luar',g=kunci(Math.max(4,Math.round(D*2))),par={gang:[90,420,.05],dalam:[70,300,.035],luar:[250,1800,.035],hening:[60,200,.012]}[w]||mati('ruang tidak dikenal: '+w),x=pita(derau(D),par[0],par[1]);for(let i=0;i<N;i++){const v=x[i]*par[2]*(.6+g(i/N));K[0][i]+=v;K[1][Math.min(N-1,i+240)]+=v}}
