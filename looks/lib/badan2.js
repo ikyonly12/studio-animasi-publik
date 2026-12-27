@@ -8,7 +8,7 @@ function lipatan(j,am,cl){const L=[];
  const sendi=(a,b,c,lebar,kuat,f)=>{const u=b.clone().sub(a).normalize(),v=c.clone().sub(b).normalize(),lek=clamp(1-u.dot(v),0,1.4),dalam=v.clone().sub(u);if(dalam.length()<.05)dalam.set(0,0,1);dalam.normalize();const s=u.clone().add(v).normalize(),n=s.clone().cross(dalam).normalize();L.push({p:b,s,i:dalam,n,W:lebar,a:kuat*(.35+.75*lek),f,t:0})};
  const gelang=(a,b,W,k,f)=>{const s=b.clone().sub(a).normalize(),i=V(0,0,1).addScaledVector(s,-s.z).normalize();L.push({p:b,s,i,n:s.clone().cross(i),W,a:k,f,t:1})};
  const kipas=(p,q,x,W,k,f,arah)=>L.push({p,s:V(0,1,0).applyQuaternion(q),i:V(0,0,1).applyQuaternion(q),n:V(1,0,0).applyQuaternion(q),W,a:k,f,t:2,arah});
- if(!cl)for(const c of['L','R']){const s=c=='L'?1:-1;sendi(j['sh'+c],j['el'+c],j['wr'+c],.40,.050,9);gelang(j['el'+c],j['wr'+c],.26,.026,13);kipas(j.leh.clone().add(V(s*.62*j.B.bahu,-.72,0).applyQuaternion(j.qd)),j.qd,s,.50,.040,4.2,s);gelang(j['sh'+c],j['sh'+c].clone().lerp(j['el'+c],.45),.24,.020,8)}
+ if(!cl)for(const c of['L','R']){const s=c=='L'?1:-1;sendi(j['sh'+c],j['el'+c],j['wr'+c],.42,.068,9);gelang(j['el'+c],j['wr'+c],.26,.026,13);kipas(j.leh.clone().add(V(s*.62*j.B.bahu,-.72,0).applyQuaternion(j.qd)),j.qd,s,.50,.040,4.2,s);gelang(j['sh'+c],j['sh'+c].clone().lerp(j['el'+c],.45),.24,.020,8)}
  if(!cl)L.push({p:j.pin.clone().add(V(0,.05,0).applyQuaternion(j.qd)),s:V(0,1,0).applyQuaternion(j.qd),i:V(0,0,1).applyQuaternion(j.qd),n:V(1,0,0).applyQuaternion(j.qd),W:.62,a:.030,f:6,t:3});
  if(cl)for(const c of['L','R']){const s=c=='L'?1:-1;sendi(j['hp'+c],j['kn'+c],j['an'+c],.46,.050,7.5);gelang(j['kn'+c],j['an'+c],.62,.060,8.5)}
  if(cl)L.push({p:j.pel.clone().add(V(0,-.36,.1).applyQuaternion(j.qp)),s:V(0,1,0).applyQuaternion(j.qp),i:V(0,0,1).applyQuaternion(j.qp),n:V(1,0,0).applyQuaternion(j.qp),W:.62,a:.045,f:5,t:4});
@@ -28,8 +28,8 @@ export function badan2(P,Bb={},S={}){const j=rangka(P,{jenjang:.07,naik:.09,...B
  const kul=[];for(const c of['L','R']){const s=c=='L'?1:-1;kul.push(...lengan(c,0,1));const e=j['el'+c],h=j['sh'+c];kul.push(kap(A(h.clone().lerp(e,.42).addScaledVector(fw,.05)),A(h.clone().lerp(e,.74).addScaledVector(fw,.045)),.13*b,.11*b,{k:.07}));tangan(kul,j['wr'+c],e,j['h'+c],s,B.tangan)}
  M.push(['kulit',jala(kul,vx*.8)]);
  // kaos menggantung lurus dari dada, ujung di luar celana
- const uj=S.kaosUjung??-.14;const kotakK=(r,y0)=>kap(T(0,-1.0,.0),Tp(0,y0-.35,.0),(.55+r)*b,(.60+r)*b,{n:A(fp),pipih:.72,k:.14});
- const km=[...tubuh(.02),kotakK(.0,uj),fungsi((x,y,z)=>uj+.05*ns(x*3,1,z*3)-lp(x,y,z).y,...SM,{op:'&',k:.02}),fungsi((x,y,z)=>{const p=lok(x,y,z);return Math.max(Math.hypot(p.x,p.z*1.0-.0)-.245,-(p.y+.27+Math.max(0,p.z)*.55))},T(0,0,0).map(v=>v-.7),T(0,0,0).map(v=>v+.7),{op:'-',k:.03})];
+ const uj=S.kaosUjung??.20;const kotakK=(r,y0)=>kap(T(0,-1.0,.0),Tp(0,y0-.55,.0),(.55+r)*b,(.60+r)*b,{n:A(fp),pipih:.72,k:.14});
+ const km=[...tubuh(.02),kotakK(.0,uj),fungsi((x,y,z)=>uj+.05*ns(x*3,1,z*3)-lp(x,y,z).y,...SM,{op:'&',k:.02}),elip(T(0,-.06,.13),[.265,.36,.40],{op:'-',k:.03})];
  if(!S.jaket)for(const c of['L','R'])km.splice(8,0,kap(A(j['sh'+c]),A(j['sh'+c].clone().lerp(j['el'+c],.6)),.29*b,.29*b,{k:.1}));
  M.push(['kaos',jala(km,vx,{disp:(x,y,z)=>D(x,y,z)*.75})]);
  if(S.jaket){const buka=S.buka??.6,pj=S.panjang??-.42,r=.075*B.longgar,u=S.lengan=='gulung'?.40:.96,wd=S.angin||[0,0,0];
@@ -55,6 +55,6 @@ export function badan2(P,Bb={},S={}){const j=rangka(P,{jenjang:.07,naik:.09,...B
  for(const c of['L','R']){const s=c=='L'?1:-1,h=j['hp'+c],k=j['kn'+c],a=j['an'+c],at=(p,q,t)=>A(p.clone().lerp(q,t)),bl=V(0,0,-1).applyQuaternion(j['qf'+c]),F=(x,y,z)=>j.T(j['qf'+c],a,x*1.18,y*1.12-.0,z*1.2);
   cl.push(kap(A(h),at(h,k,.45),c0*b,lerp(c0,c1,.35)*b,{k:.09}),kap(at(h,k,.45),A(k),lerp(c0,c1,.35)*b,c1*b,{k:.1}),kap(A(k),A(k.clone().lerp(a,.38).addScaledVector(bl,.05)),c1*b,c2*b,{k:.06}),kap(A(k.clone().lerp(a,.38).addScaledVector(bl,.05)),at(k,a,.95),c2*b,c3*b,{k:.08}));
   sp.push(kap(F(0,-.02,-.10),F(0,.10,-.06),.135,.13,{k:.05}),kap(F(0,-.13,-.08),F(s*.02,-.155,.36),.135,.125,{k:.08,n:[0,1,0],pipih:.95}),elip(F(s*.02,-.165,.45),[.155,.115,.20],{k:.06}),kap(F(0,.0,.13),F(0,-.05,.27),.085,.075,{k:.05}));
-  sl.push(kap(F(0,-.232,-.13),F(s*.025,-.232,.46),.165,.175,{k:.02,n:[0,1,0],pipih:.36}));for(let i=0;i<3;i++)tl.push(kap(F(-.07,.035-i*.03,.20+i*.085),F(.07,.035-i*.03,.20+i*.085),.018,.018,{k:.004}))}
+  sl.push(kap(F(0,-.232,-.13),F(s*.025,-.232,.46),.148,.156,{k:.02,n:[0,1,0],pipih:.36}));for(let i=0;i<3;i++)tl.push(kap(F(-.07,.035-i*.03,.20+i*.085),F(.07,.035-i*.03,.20+i*.085),.018,.018,{k:.004}))}
  M.push(['celana',jala(cl,vx,{disp:Dc})],['sepatu',jala(sp,vx*.75)],['sol',jala([...sl,...tl],vx*.75)]);
  return{bagian:M,j}}
