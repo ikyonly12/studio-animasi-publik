@@ -43,12 +43,13 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
  M.push(['kaos',jala(km,vx,{disp:(x,y,z)=>D(x,y,z)*.6}),['dad','pel']]);
  const info={luar,kaos:null,buka};
  if(S.jaket){const J=[...luar,...atas('L',r),...atas('R',r)],n0=J.length;
-  J.push(ang(fungsi((x,y,z)=>pj+.04*ns(x*2,3,z*2)-lp(x,y,z).y,...SM,{op:'&',k:.02})));for(const d of[...tubuh(r*.35),bk(r*.2),...paha(.062,.34)])J.push({...d,op:'-',k:.015});
+  J.push(ang(fungsi((x,y,z)=>pj+.04*ns(x*2,3,z*2)-lp(x,y,z).y,...SM,{op:'&',k:.02})));// rongga ikut bergeser bersama lipatan, jadi tebal kain tetap dan lekuk yang dalam tidak bisa jadi lubang
+  const rg=[...tubuh(r*.35),bk(r*.2),...paha(.062,.34)],bt=(q,f)=>[0,1,2].map(i=>f(...rg.map(o=>o[q][i])));J.push(fungsi((x,y,z)=>min(rg,x,y,z)-2*D(x,y,z),bt('lo',Math.min).map(v=>v-.15),bt('hi',Math.max).map(v=>v+.15),{op:'-',k:.015}));
   const cel=y=>lerp(.05,.17,buka)+Math.max(0,-y-.2)*.19*buka;
   if(buka>0)J.push(ang(fungsi((x,y,z)=>{const p=lok(x,y,z);return Math.max(Math.abs(p.x)-cel(p.y),-p.z)},...SM,{op:'-',k:.025})));
   J.push(fungsi((x,y,z)=>{const p=lok(x,y,z);return Math.max(Math.hypot(p.x*1.02,p.z)-.265,-(p.y+.36))},T(0,0,0).map(v=>v-.8),T(0,0,0).map(v=>v+.8),{op:'-',k:.02}));
   for(const q of cb)J.push(kap(T(.36,-.50,.30*b),A(q),.13,.075,{k:.10}));J.push(...tekan(.012));
-  M.push(['jaket',jala(J,vx,{disp:D}),['dad','pel','aL','aR','tL','tR']]);
+  info.jaketOps=J;info.D=D;M.push(['jaket',jala(J,vx,{disp:D}),['dad','pel','aL','aR','tL','tR']]);
   for(const c of['L','R']){const e=j['el'+c],w=j['wr'+c],d=w.clone().sub(e).normalize(),m=e.clone().lerp(w,u),o=[kap(at(e,j['sh'+c],.10),A(e),.158*b+r,.155*b+r,{k:.05}),...bawah(c,r,0,u)];
    if(S.lengan=='gulung')o.push(kap(A(m.clone().addScaledVector(d,-.10)),A(m.clone().addScaledVector(d,-.02)),.20*b+r,.20*b+r,{k:.02}));o.push(kap(A(m.clone().addScaledVector(d,.10)),A(m.clone().addScaledVector(d,.4)),.125*b+r*.55,.125*b+r*.55,{op:'-',k:.012}));
    const jp=S.jepit?.[c];if(jp)o.push(...jp);M.push(['lengan'+c,jala(o,vx,{disp:D}),['a'+c,'f'+c]]);
