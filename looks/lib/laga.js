@@ -27,16 +27,16 @@ export const RAKA=[
  [0,'s',{pel:[-1.75,.965,0],put:[4,0,0],dada:[6,0,0],kep:[-12,0,0],tL:[.4,-2.05,.35],tR:[-.4,-2.05,.35],sL:[.7,0,-1],sR:[-.7,0,-1],kL:[-1.1,0,-.45,8,0],kR:[-2.5,0,.5,-32,0],jL:'kepal',jR:'kepal'}],
  [.52,'s',{pel:[-1.76,.965,0],dada:[2,0,0],kep:[-10,0,0],kL:[-1.1,0,-.45,8,0],kR:[-2.5,0,.5,-32,0],tL:[.4,-2.05,.35],tR:[-.4,-2.05,.35]}],
  [.64,'d',{pel:[-1.62,.98,0],dada:[14,0,-3],kep:[-34,0,4],tL:[.7,-1.7,.3],tR:[-.7,-1.7,.2]}],
- [.98,'s',{pel:[-1.4,1.02,0],put:[8,0,0],dada:[10,0,-3],kep:[-24,0,3],kL:[-1.05,.02,-.42,4,32],kR:[-2.2,.02,.45,-22,40],tL:[-.3,-.6,1.3],tR:[-.45,-1.75,.55],jL:'genggam'}],
+ [.98,'s',{pel:[-1.4,1.02,0],put:[8,0,0],dada:[10,0,-3],kep:[-24,0,3],kL:[-1.05,.02,-.42,4,32],kR:[-2.2,.02,.45,-22,40],tL:[-.3,-.6,1.3],sL:[1.2,-.35,.1],tR:[-.45,-1.75,.55],jL:'genggam'}],
  [2.02,'s',{pel:[-1.4,1.015,0],put:[8,0,0],dada:[11,-4,-3],kep:[-24,2,3],kL:[-1.05,.02,-.42,4,32],kR:[-2.2,.02,.45,-22,40],tL:[-.3,-.6,1.3],tR:[-.45,-1.75,.55],sR:[-.7,0,-1]}],
  [2.34,'s',{pel:[-1.5,.955,.08],put:[5,-16,0],dada:[4,-40,-6],kep:[-18,34,0],kL:[-1.0,0,-.45,10,0],kR:[-2.3,0,.6,-34,0],tR:[-1.0,-.18,-.55],sR:[-1,-.1,-.7],tL:[-.3,-.6,1.3]}],
- [2.47,'a',{pel:[-1.0,.96,-.02],put:[9,22,0],dada:[9,42,8],kep:[-14,-44,0],kL:[-1.0,0,-.45,10,0],kR:[-2.3,0,.6,-10,38],tR:[.35,.45,2.0],sR:[-1,.15,.1],jL:'kepal'}],
- [2.72,'d',{pel:[-.75,.92,-.05],put:[13,34,0],dada:[16,52,10],kep:[-10,-50,0],tR:[1.0,-.05,1.35],tL:[.2,-.9,.8],sL:[.8,-.6,-.6],sR:[-.8,.1,.6]}],
+ [2.47,'a',{pel:[-1.15,1.0,-.02],put:[9,22,0],dada:[9,42,8],kep:[-14,-44,0],kL:[-1.0,0,-.45,10,0],kR:[-2.3,0,.6,-10,38],tR:[.35,.45,2.0],sR:[-.8,.7,-.2],jL:'kepal'}],
+ [2.72,'d',{pel:[-.75,.92,-.05],put:[13,34,0],dada:[16,52,10],kep:[-10,-50,0],tR:[.55,.25,1.45],tL:[.2,-.9,.8],sL:[.8,-.6,-.6],sR:[-.8,.1,.6]}],
  [3.25,'s',{pel:[-.95,.92,0],put:[5,-4,0],dada:[12,-10,0],kep:[-14,12,0],kL:[-.5,0,-.5,8,0],kR:[-2.0,0,.6,-30,10],...TJ}],
  [4.42,'s',{pel:[-1.0,.92,0],put:[4,-4,0],dada:[8,-12,0],kep:[-14,14,0],kL:[-.5,0,-.5,8,0],kR:[-2.0,0,.6,-30,10],...TJ}],
  [4.60,'s',{pel:[-1.02,.92,0],put:[4,0,0],dada:[2,-6,0],kep:[-10,8,0],kL:[-.5,0,-.5,8,0],kR:[-2.0,0,.6,-30,10],tL:[.1,-.2,1.2],tR:[-.1,-.3,1.1]}],
- [4.70,'d',{pel:[-1.85,.99,0],put:[14,0,0],dada:[30,0,0],kep:[24,0,0],kL:[-1.1,.12,-.45,0,40],kR:[-2.3,.22,.5,-10,48],tL:[.25,-.9,1.7],tR:[-.25,-.9,1.7],sL:[.9,.2,-.4],sR:[-.9,.2,-.4],jL:'santai',jR:'santai'}],
- [4.94,'d',{pel:[-2.75,1.10,0],put:[20,0,3],dada:[42,0,4],kep:[14,0,0],kL:[-2.0,.65,-.45,0,46],kR:[-2.95,.85,.5,0,50],tL:[.35,-.7,1.8],tR:[-.35,-.7,1.8]}],
+ [4.70,'d',{pel:[-1.85,.99,0],put:[14,0,-14],dada:[30,0,-14],kep:[24,0,0],kL:[-1.1,.12,-.45,0,40],kR:[-2.3,.22,.5,-10,48],tL:[.25,-.9,1.7],tR:[-.25,-.9,1.7],sL:[.9,.2,-.4],sR:[-.9,.2,-.4],jL:'santai',jR:'santai'}],
+ [4.94,'d',{pel:[-2.75,1.10,0],put:[20,0,-14],dada:[42,0,-14],kep:[14,0,0],kL:[-2.0,.65,-.45,0,46],kR:[-2.95,.85,.5,0,50],tL:[.35,-.7,1.8],tR:[-.35,-.7,1.8]}],
  [5.38,'l',{pel:[-4.0,.80,0],put:[16,6,0],dada:[34,0,0],kep:[-6,0,0],kL:[-3.1,0,-.55,6,0],kR:[-4.6,.02,.6,-14,30],tL:[1.1,-.5,.9],tR:[-1.1,-.6,.6]}],
  [5.95,'d',{pel:[-5.35,.56,0],put:[24,8,0],dada:[26,-8,0],kep:[-30,0,0],kL:[-4.45,0,-.6,14,0],kR:[-6.15,.02,.6,-16,46],tL:[.35,-1.35,1.0],tR:[-.35,-1.9,1.1],sL:[1,0,0],sR:[-1,-.1,-.4]}],
  [6.55,'s',{pel:[-5.36,.545,0],dada:[30,-8,0],kep:[-34,0,0],jL:'kepal'}],
@@ -58,17 +58,17 @@ export const BIMA=[
  [.53,'a',{dada:[9,20,0],kep:[12,-14,0],pel:[1.32,.95,0],tL:[-.2,-.6,2.0],jL:'genggam',sL:[1,-.5,-.1]}],
  [.98,'s',{dada:[4,-2,0],kep:[22,0,-4],pel:[1.42,.955,0],tR:[-.65,-1.75,-.1]}],
  [2.02,'s',{dada:[6,-6,0],kep:[24,2,-5],pel:[1.38,.95,0],tR:[-.75,-1.35,-.5],kL:[.75,0,.6,12,0],kR:[2.3,0,-.65,-30,0]}],
- [2.47,'s',{dada:[4,-12,0],kep:[20,4,-3],pel:[1.42,.95,0],tL:[-.2,-.6,2.0],tR:[-.8,-1.1,-.6]}],
- [2.58,'d',{dada:[-2,-34,-8],kep:[2,-46,16],pel:[1.6,.965,-.06],tL:[.3,-.6,1.5],jL:'santai',kR:[2.35,.05,-.65,-30,20]}],
+ [2.47,'s',{dada:[4,-12,0],kep:[20,4,-3],pel:[1.42,.95,0],tL:[.75,-1.2,.9],tR:[-.8,-1.1,-.6]}],
+ [2.58,'d',{dada:[-2,-34,-8],kep:[2,-46,16],pel:[1.82,.965,-.06],tL:[.9,-1.0,.8],jL:'santai',kR:[2.35,.05,-.65,-30,20]}],
  [2.76,'l',{kR:[2.8,.38,-.68,-30,16]}],
  [2.98,'d',{pel:[2.15,.90,-.08],put:[2,-14,0],dada:[18,-34,-8],kep:[20,-32,10],kL:[.95,0,.6,12,14],kR:[3.2,0,-.72,-34,0],tL:[.55,-1.6,.6],tR:[-.6,-1.6,.4]}],
  [3.45,'s',{pel:[2.18,.915,-.06],dada:[14,-30,-6],kep:[18,-34,8],jL:'kepal'}],
- [3.98,'s',{pel:[2.1,.93,0],put:[3,-4,0],dada:[8,-6,0],kep:[12,6,0],tL:[.55,-1.9,.5],tR:[-.6,-1.9,.4]}],
+ [3.80,'s',{pel:[2.1,.93,0],put:[3,-2,0],dada:[8,2,0],kep:[12,10,0],tL:[.55,-1.9,.5],tR:[-.6,-1.9,.4]}],
  [4.15,'s',{kL:[.95,0,.6,12,0],kR:[3.2,0,-.72,-34,0],pel:[2.05,.92,0]}],
  [4.28,'l',{kL:[.8,.35,.6,10,10]}],
- [4.42,'s',{pel:[1.95,.90,0],put:[4,14.0,-0.0],dada:[8,42.0,-4.0],kep:[8,-44.0,-0.0],kL:[.75,0,.62,12,0],kR:[3.1,0,-.72,-30,24],tL:[0.75,-1.5,-.7],sL:[1.0,0,-.8],tR:[0.1,-.5,1.2],sR:[-0.8,-1,0]}],
- [4.61,'a',{pel:[1.62,.88,0],put:[6,-16.0,-0.0],dada:[12,-34.0,4.0],kep:[2,34.0,-0.0],kL:[.75,0,.62,12,0],kR:[2.8,.02,-.7,-14,40],tL:[-0.3,-.9,2.0],sL:[1.0,-.3,-.2]}],
- [4.92,'d',{pel:[1.3,.90,0],put:[8,-22.0,-0.0],dada:[12,-46.0,4.0],kep:[4,46.0,-0.0],kR:[2.6,.02,-.7,-14,42],tL:[-0.4,-.35,2.1]}],
+ [4.42,'s',{pel:[1.95,.90,0],put:[4,14.0,-0.0],dada:[8,42.0,-4.0],kep:[8,-44.0,-0.0],kL:[.75,0,.62,12,0],kR:[3.1,0,-.72,-30,24],tL:[0.6,-1.9,-.5],sL:[.6,-.3,-1],tR:[0.1,-.5,1.2],sR:[-0.8,-1,0]}],
+ [4.61,'a',{pel:[1.62,.88,0],put:[6,-16.0,-0.0],dada:[12,-34.0,4.0],kep:[2,34.0,-0.0],kL:[.75,0,.62,12,0],kR:[2.8,.02,-.7,-14,40],tL:[-0.3,-1.5,1.8],sL:[.35,-1,-.3]}],
+ [4.92,'d',{pel:[1.3,.90,0],put:[8,-22.0,-0.0],dada:[12,-46.0,4.0],kep:[4,46.0,-0.0],kR:[2.6,.02,-.7,-14,42],tL:[-0.4,-1.2,1.9]}],
  [5.5,'s',{pel:[1.45,.955,0],put:[3,0,0],dada:[5,0,0],kep:[8,0,0],kL:[.75,0,.62,12,0],kR:[2.35,0,-.72,-30,0],tR:[-.55,-2.0,.4],tL:[.55,-2.0,.4],sR:[-.8,0,-1],sL:[.8,0,-1]}],
  [6.95,'s',{pel:[1.46,.955,0],put:[3,0,0],dada:[5,0,0],kep:[10,0,0],kL:[.75,0,.62,12,0],kR:[2.35,0,-.72,-30,0],tR:[-.55,-2.0,.4],tL:[.55,-2.0,.4],sL:[.8,-.8,-.4]}],
  [7.42,'s',{pel:[1.6,.965,0],put:[0,-14,0],dada:[-6,-42,6],kep:[10,46,0],tR:[-1.1,.35,-.75],sR:[-1,.3,-.5],tL:[-.05,-.35,1.4]}],
@@ -84,8 +84,8 @@ export const BIMA=[
  [9.7,'s',{pel:[3.5,.215,0],kep:[3,18,0]}]];
 // kontak: tangan dari -> titik di lawan. t: [mulai mendekat, kena, lepas, selesai], tekan = dalamnya bekas (dunia)
 export const KONTAK=[
- {a:'BIMA',c:'L',ke:'kerah',t:[.30,.53,2.50,2.62],tekan:.02,cengkeram:1},
- {a:'RAKA',c:'L',ke:'wrL',t:[.72,.96,2.36,2.48],tekan:.0,cengkeram:1},
+ {a:'BIMA',c:'L',ke:'kerah',t:[.30,.53,2.30,2.42],tekan:.02,cengkeram:1},
+ {a:'RAKA',c:'L',ke:'wrL',t:[.72,.96,2.24,2.36],tekan:.0,cengkeram:1},
  {a:'RAKA',c:'R',ke:'pipiL',t:[2.34,2.47,2.53,2.66],tekan:.16,hantam:1,stop:.10},
  {a:'BIMA',c:'L',ke:'perut',t:[4.42,4.61,4.93,5.08],tekan:.24,hantam:1.3,stop:.12},
  {a:'RAKA',c:'R',ke:'dagu',t:[7.93,8.06,8.14,8.28],tekan:.12,hantam:1.5,stop:.14}];
@@ -108,19 +108,24 @@ export function laga(t){const napas=(p,f,k)=>{const w=Math.sin(t*Math.PI*2/p+f);
  for(const n of['RAKA','BIMA']){const A=J[n],L=n=='RAKA'?'BIMA':'RAKA';for(const c of['L','R']){const kt=aktif.find(k=>k.a==n&&k.c==c&&k.w>.35);for(let i=0;i<4;i++){let geser=0;const wr=A['wr'+c].clone().multiplyScalar(A.s),el=A['el'+c].clone().multiplyScalar(A.s),ha=wr.clone().addScaledVector(wr.clone().sub(el).normalize(),.3*A.s);
    for(const[kk,ln]of[[K[n],0],[K[L],1]])for(const q of kk){if(kt&&ln)continue;for(const[p,r]of[[wr,.16],[ha,.20],[wr.clone().lerp(el,.5),.2]]){const e=dekat(p,q),z=q.r+r*A.s-e.l;if(z>0){A['tg'+c].addScaledVector(e.v,z/A.s*1.05);geser=1}}}
    if(!geser)break;lengan(A,[c])}}}
+ // siku diputar mengelilingi garis bahu-pergelangan sampai lengan tidak menembus siapa pun
+ for(let u=0;u<2;u++)for(const n of['RAKA','BIMA'])for(const c of['L','R']){const A=J[n],b=tabrak(J,K,n,c);if(b<.02)continue;const S0=A['po'+c].clone(),ax=A['wr'+c].clone().sub(A['sh'+c]).normalize();let mb=b*3,mp=S0;for(const g of[12,-12,25,-25,40,-40,58,-58,78,-78,100,-100,125,-125]){A['po'+c]=S0.clone().applyAxisAngle(ax,g*D);lengan(A,[c]);const e=tabrak(J,K,n,c)*3+Math.abs(g)*.0035+(A['el'+c].y<.25?2:0);if(e<mb){mb=e;mp=A['po'+c]}}A['po'+c]=mp;lengan(A,[c])}
  return{J,K,aktif,t}}
+function tabrak(J,K,n,c,rinci){const L=n=='RAKA'?'BIMA':'RAKA',j=J[n],l=J[L],W=v=>v.clone().multiplyScalar(j.s);let t=0;const bahu={n:'bahu',a:l.shL.clone().multiplyScalar(l.s),b:l.shR.clone().multiplyScalar(l.s),r:.26*Math.sqrt(l.B.tebal)*l.s};
+ for(const[nm,a,b,r]of[['atas',W(j['sh'+c].clone().lerp(j['el'+c],.45)),W(j['el'+c]),.21],['bawah',W(j['el'+c]),W(j['wr'+c].clone().lerp(j['el'+c],.12)),.17]]){for(const[q,lw]of[...K[L].slice(0,3).map(q=>[q,1]),[bahu,1],...K[n].slice(0,2).map(q=>[q,0])]){let m=9;for(let i=0;i<=6;i++)m=Math.min(m,dekat(a.clone().lerp(b,i/6),q).l-q.r-(lw?r:r*.35)*j.s);if(m<-.05){t+=-m-.05;rinci?.push(`${n} lengan-${nm}${c} masuk ${lw?'':'badan sendiri '}${q.n} ${m.toFixed(2)}`)}}}return t}
 // laporan: jarak tembus antar tubuh, kaki tidak sampai, tangan tidak sampai
 export function periksa(t){const{J,K,aktif}=laga(t),R=[];for(const a of K.RAKA)for(const b of K.BIMA){let m=9;for(let i=0;i<=8;i++){const p=a.a.clone().lerp(a.b,i/8);m=Math.min(m,dekat(p,b).l-a.r-b.r)}if(m<-.05)R.push(`${a.n}x${b.n} ${m.toFixed(2)}`)}
+ for(const n of['RAKA','BIMA'])for(const c of['L','R'])tabrak(J,K,n,c,R);
  for(const n of['RAKA','BIMA'])for(const c of['L','R']){const j=J[n];if(j['krg'+c]>.05)R.push(`${n} kaki${c} kurang ${j['krg'+c].toFixed(2)}`);if(j['an'+c].y<.2)R.push(`${n} kaki${c} masuk tanah ${j['an'+c].y.toFixed(2)}`);if(j['kn'+c].y<.2)R.push(`${n} lutut${c} masuk tanah`);if(j['el'+c].y<.12||j['wr'+c].y<.1)R.push(`${n} lengan${c} masuk tanah`);const k=aktif.find(k=>k.a==n&&k.c==c&&k.w>.95);if(k&&j['krgT'+c]>.04)R.push(`${n} tangan${c} ke ${k.ke} kurang ${j['krgT'+c].toFixed(2)}`)}return R}
 // ---- kamera per babak. ps: panggung {yaw,x,z}; p,l: [awal,akhir]
 export const BABAK=[
  {t:[0,2.02],ps:[0,0,1.2],p:[[-.9,5.6,13.2],[-1.6,6.3,10.2]],l:[[-.15,5.0,0],[-.15,5.75,0]],f:[42,40]},
  {t:[2.02,3.25],ps:[14,0,1.2],p:[[-4.6,6.6,8.8],[-3.6,6.4,8.4]],l:[[-.1,5.6,0],[.55,5.4,0]],f:[46,46]},
- {t:[3.25,4.15],ps:[-12,0,1.2],ikut:'BIMA',p:[[-3.3,-.15,2.6],[-2.9,-.1,2.3]],l:[[0,-.25,0],[0,-.2,0]],f:[36,34]},
+ {t:[3.25,4.15],ps:[-4,0,1.2],ikut:'BIMA',p:[[-1.5,-.2,3.5],[-1.75,-.12,3.0]],l:[[0,-.3,0],[0,-.22,0]],f:[38,36]},
  {t:[4.15,4.99],ps:[6,-.2,1.2],p:[[-1.0,3.3,10.6],[-1.3,3.1,9.0]],l:[[.35,4.7,0],[-.75,4.75,0]],f:[46,46]},
  {t:[4.99,6.2],ps:[58,.3,1.2],p:[[-9.6,1.7,5.2],[-11.4,1.4,4.4]],l:[[-1.2,4.2,0],[-3.9,3.0,0]],f:[46,46]},
  {t:[6.2,6.95],ps:[40,.3,1.6],ikut:'RAKA',p:[[3.1,-.7,2.0],[2.7,-.7,1.8]],l:[[-.1,-.25,0],[-.05,-.2,0]],f:[40,38]},
- {t:[6.95,9.7],ps:[34,-.9,3.6],p:[[-3.8,2.6,11.4],[-1.6,2.4,11.6],[-3.6,3.2,12.0],[-7.8,5.6,6.6]],l:[[-4.0,3.6,0],[-.35,4.5,0],[1.5,3.3,0],[2.3,2.9,0]],w:[.36,.64,1],f:[48,46,46,46]}];
+ {t:[6.95,9.7],ps:[34,.35,3.0],p:[[-3.8,2.6,11.4],[-1.6,2.4,11.6],[-3.6,3.2,12.0],[-7.8,5.6,6.6]],l:[[-4.0,3.6,0],[-.35,4.5,0],[1.5,3.3,0],[3.0,2.8,0]],w:[.36,.64,1],f:[48,46,46,46]}];
 const muka=(n,t)=>{const b=TUBUH[n],j=rk((n=='RAKA'?JR:JB)(t),b.B,b.s,b.arah),v=j.dagu.clone().add(up(j.qk,0,.45,.1)).multiplyScalar(j.s);return[v.x,v.y,v.z]};
 export function kamera(tc,t){const i=Math.max(0,BABAK.findIndex(b=>t<b.t[1])),b=BABAK[i<0?BABAK.length-1:i],u0=clamp((t-b.t[0])/(b.t[1]-b.t[0])),n=b.p.length;const at=(L,u)=>{const W=L.length==2?[1]:b.w;let k=0;while(k<W.length-1&&u>W[k])k++;const a=k?W[k-1]:0;let e=clamp((u-a)/(W[k]-a));e=L.length==2?e*e*(3-2*e):e<.5&&k?e*(1.0):e;const A=[].concat(L[k]),Z=[].concat(L[k+1]);if(L.length==2)return A.map((v,m)=>lerp(v,Z[m],e));const P0=[].concat(L[Math.max(0,k-1)]),P3=[].concat(L[Math.min(L.length-1,k+2)]);return A.map((v,m)=>{const m0=(Z[m]-P0[m])*.5*(k?1:.4),m1=(P3[m]-v)*.5*(k<L.length-2?1:.4);return(2*e**3-3*e*e+1)*v+(e**3-2*e*e+e)*m0+(3*e*e-2*e**3)*Z[m]+(e**3-e*e)*m1})};
  const o={i,ps:b.ps,p:at(b.p,u0),l:at(b.l,u0),f:at(b.f,u0)[0],b};if(b.ikut){const m=muka(b.ikut,(b.t[0]+b.t[1])/2),n=muka(b.ikut,t);for(let a=0;a<3;a++){const v=lerp(m[a],n[a],.55);o.p[a]+=v;o.l[a]+=v}}for(const k of KONTAK)if(k.stop){let t0=k.t[1];for(const m of KONTAK)if(m.stop&&m.t[1]<k.t[1])t0+=m.stop*.88;const a=tc-t0;if(a>=0&&a<.42){const g=k.hantam*.11*Math.pow(1-a/.42,2),f=Math.round(a*24);o.p[0]+=g*Math.sin(f*2.6+1);o.p[1]+=g*Math.cos(f*3.3);o.l[1]+=g*.8*Math.cos(f*3.3)}}

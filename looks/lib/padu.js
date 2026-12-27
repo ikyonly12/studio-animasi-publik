@@ -90,7 +90,7 @@ export default async(q,T)=>{const X=ADEGAN[q.get('g')],Kd=KADAR[X.k],C0=X.L,W=+(
  o3+=c*LT*mix(.95,1.0,ch)*mix(.55,1.,ao);o3*=mix(.80,.93,kulit)+mix(.40,.14,kulit)*br;
  if(rmb>.5){float s=smoothstep(.93,.95,dot(N,normalize(vec3(-.25,.70,.62)))+(br-.5)*.10);o3=mix(o3,o3*2.2+vec3(.12,.14,.34),s*.8);}
  if(wjh>.5||kulit>.5){float s=smoothstep(.972,.982,dot(N,normalize(KD+Vw*1.2)));o3+=s*vec3(.26,.19,.14)*(1.-wjh);}
- if(ch>.5)o3+=smoothstep(.10,.14,L.z)*smoothstep(.42,.47,1.-dot(N,Vw)+(br-.5)*.10)*${v3(C0.rim)}*(.5+c)*.95;
+ if(ch>.5)o3+=smoothstep(.10,.14,L.z)*smoothstep(${X.laga?'.60,.65':'.42,.47'},1.-dot(N,Vw)+(br-.5)*.10)*${v3(C0.rim)}*(.5+c)*.95;
  if(ch<.5)o3=mix(o3,${v3(C0.kabut)}*(.8+.5*br),1.-exp(-max(0.,D-19.)*${(C0.tebalKabut*1.6).toFixed(4)}));
  o3+=c*E*(ch>.5&&E>2.?.8:.62);o=vec4(max(o3,0.),1.);}`,u);
  let C=G.tg(),D2=G.tg();G.pas(warna,C);const lanjut=(f,e={})=>{G.pas(G.sh(dasar+f,{...u,C:C.texture,...e}),D2);[C,D2]=[D2,C]};
