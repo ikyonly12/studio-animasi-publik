@@ -25,6 +25,7 @@ export default{id:'halte',titik:{tapakKanan:{di:'dada',p:[-.24,.72,.44]},tapakKi
   {t:3.75,a:'NILA',aksi:'dorong',niat:'mengembalikan kakaknya ke tempat pulang',unggul:'NILA',ruang:'lampu halte di belakang Tegar'},
   {t:5.5,a:'TEGAR',aksi:'sikap',sikap:'santai',lama:.7,o:{jL:'buka',jR:'buka',kep:[14,0,0]},niat:'menyerah kepada orang yang benar',unggul:'seimbang'}]},
  raut:{TEGAR:[[0,'geram'],[.8,'kaget'],[1.3,'geram'],[2.0,'teriak'],[2.6,'geram'],[3.72,'kaget'],[4.8,'sedih']],NILA:[[0,'takut'],[.7,'geram'],[2.15,'kaget'],[2.9,'sedih'],[3.5,'teriak'],[4.3,'sedih']]},
+ narasi:[{t:[.3,1.9],teks:'Kakak mau ke mana?'},{t:[4.9,6.9],teks:'Pulang, Kak.'}],
  shot:[
   {t:[0,1.6],subjek:'TEGAR',p:[[1.6,4.6,12.6],[2.2,4.7,9.6]],l:[[-1.2,4.2,0],[0,4.5,0]],f:[43,41]},
   {t:[1.6,2.95],subjek:'NILA',mata:'NILA',p:[[-3.6,5.2,7.2],[-3.2,5.2,6.6]],l:[[.3,4.6,0],[.3,4.7,0]],f:[42,41],r:[0,3]},
