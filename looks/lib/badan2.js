@@ -41,7 +41,7 @@ export function badan2(P,Bb={},S={}){const j=rangka(P,{jenjang:.07,naik:.09,...B
   for(const d of[...tubuh(r*.35),bk(r*.2)])J.push({...d,op:'-',k:.015});
   const cel=y=>lerp(.05,.17,buka)+Math.max(0,-y-.2)*.19*buka+(S.jaket=='blazer'?.14*sm(-1.4,-.2,y):0);
   if(buka>0)J.push(ang(fungsi((x,y,z)=>{const p=lok(x,y,z);return Math.max(Math.abs(p.x)-cel(p.y),-p.z)},...SM,{op:'-',k:.025})));
-  for(const c of['L','R']){const e=j['el'+c],w=j['wr'+c],d=w.clone().sub(e).normalize(),m=e.clone().lerp(w,u);J.push(kap(A(m.clone().addScaledVector(d,-.10)),A(m.clone().addScaledVector(d,.3)),.125*b+r*.7,.125*b+r*.7,{op:'-',k:.012}));if(S.lengan=='gulung')J.push(kap(A(m.clone().addScaledVector(d,-.10)),A(m.clone().addScaledVector(d,-.02)),.20*b+r,.20*b+r,{k:.02}),kap(A(m.clone().addScaledVector(d,-.06)),A(m.clone().addScaledVector(d,.3)),.15*b+r*.8,.15*b+r*.8,{op:'-',k:.012}))}
+  for(const c of['L','R']){const e=j['el'+c],w=j['wr'+c],d=w.clone().sub(e).normalize(),m=e.clone().lerp(w,u);J.push(kap(A(m.clone().addScaledVector(d,.10)),A(m.clone().addScaledVector(d,.4)),.125*b+r*.55,.125*b+r*.55,{op:'-',k:.012}));if(S.lengan=='gulung')J.push(kap(A(m.clone().addScaledVector(d,-.10)),A(m.clone().addScaledVector(d,-.02)),.20*b+r,.20*b+r,{k:.02}),kap(A(m.clone().addScaledVector(d,-.06)),A(m.clone().addScaledVector(d,.3)),.15*b+r*.8,.15*b+r*.8,{op:'-',k:.012}))}
   J.push(fungsi((x,y,z)=>{const p=lok(x,y,z);return Math.max(Math.hypot(p.x*1.02,p.z)-.265,-(p.y+.36))},T(0,0,0).map(v=>v-.8),T(0,0,0).map(v=>v+.8),{op:'-',k:.02}));
   M.push(['jaket',jala(J,vx,{disp:D})]);
   const K=[],lo=T(0,0,0).map(v=>v-.8),hi=T(0,0,0).map(v=>v+.8);

@@ -21,7 +21,7 @@ export function kepala(p={}){p={...KEPALA,...p};const s=p.lebar,J=p.rahang,ey=p.
  const L=p.leher;o.push(kap([0,.24,-.13],[0,-.42,-.17],.138*L,.15*L,{k:.07}));
  dua(q=>kap([q*.17*s,.24,-.13],[q*.04,-.37,-.03],.03*L,.026*L,{k:.09}));o.push(elip([0,-.05,.0],[.022,.04,.02],{k:.07})); // otot leher, jakun
  dua(q=>kap([q*.05,.0,-.2],[q*.24,-.42,-.17],.07*L,.07*L,{k:.18}));                      // trapezius
- dua(q=>kap([q*.05,-.45,.0],[q*.26,-.47,-.04],.026,.02,{k:.05}));                        // tulang selangka
+ if(p.selangka!==0)dua(q=>kap([q*.05,-.45,.0],[q*.26,-.47,-.04],.026,.02,{k:.05}));                        // tulang selangka
 
  const T=p.telinga;dua(q=>elip([q*.318*s,.425,-.045],[.03,.092*T,.06*T],{k:.025,rot:[-8,q*24,q*-6]}));
  dua(q=>elip([q*.345*s,.435,-.025],[.02,.058*T,.032*T],{k:.02,op:'-',rot:[-8,q*24,q*-6]}));

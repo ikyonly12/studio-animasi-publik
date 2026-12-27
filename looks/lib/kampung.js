@@ -19,7 +19,7 @@ export function kampung(M){const D=dunia(M),{G,kt,tb,papan,motor}=D,r=rng(23);
   kt(.2,6.6,3,M({c:'#8a4a34',c2:'#3a1a26',tp:3,sk:1.2}),6.5,0,-12.4);
   const at=add(new THREE.BoxGeometry(5.4,.35,31,8,1,40),M({c:'#d2553a',c2:'#4a1628',tp:18,sk:1.35}),6.0,13.5,-5,0,0,-.42);for(let i=0;i<17;i++)kt(4.8,.32,.3,'#8a5238',5.7,12.65,9-i*1.8,0,0,-.42);for(let i=0;i<34;i++){const g=new THREE.CylinderGeometry(.44,.44,.7,14,1,false,0,Math.PI);g.rotateZ(Math.PI/2);g.rotateY(0);const m=add(g,M({c:i%3?'#d2553a':'#b8432f'}),3.55,14.55,9.6-i*.9,0,0,-.42);m.rotation.set(-Math.PI/2*0,0,-.42)}kt(.3,.7,31,'#2f7d78',3.4,14.0,-5);
   // meteran, pipa, poster, ban, galon
-  tb(.13,.13,12,'#6b6f86',6.35,6,-3.4);kt(.4,1.5,1.1,'#d9d2bd',6.3,6.6,-4.4);papan('AWAS|ANJING','#f0dfb2','#b0202e',1.9,1.4,6.38,8.6,-3.2-.9,-Math.PI/2,0);papan('KOST|PUTRA','#255f9e','#fff1cf',2.0,2.1,6.0,10.4,-10,-.35,e*.35);
+  tb(.13,.13,12,'#6b6f86',6.35,6,-3.4);kt(.4,1.5,1.1,'#d9d2bd',6.3,6.6,-4.4);papan('AWAS|ANJING','#f0dfb2','#b0202e',1.9,1.4,6.38,8.6,-3.2-.9,-Math.PI/2,0);papan('KOST|PUTRA','#255f9e','#fff1cf',1.6,2.0,5.75,10.4,-10,-.35,e*.35);
   for(let i=0;i<3;i++){const g=new THREE.TorusGeometry(.72,.3,12,26);g.rotateX(Math.PI/2);add(g,'#2a2436',5.1+.1*i,.32+i*.56,-8.4)}
   pot(5.3,3.4,'#c2492f',1.15,8);pot(5.2,-.4,'#e0a83a',.9,7);pot(5.5,-4.4,'#3a7fa0',1.0,8);pot(-4.9,-7.4,'#c2492f',1.2,9);
   // warung kiri
