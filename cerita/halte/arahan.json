@@ -1,0 +1,221 @@
+{
+ "judul": "Halte",
+ "genre": "drama",
+ "tulang": {
+  "siapa": "Nila",
+  "mau": "kakaknya tidak ikut tawuran malam ini",
+  "penghalang": "Tegar lebih kuat dan sudah melangkah pergi",
+  "harga": "Tegar bisa pulang babak belur atau tidak pulang",
+  "berubah": "dari kepalan yang siap berkelahi menjadi tangan terbuka di bawah lampu halte"
+ },
+ "rasa_akhir": "sesak yang berubah menjadi lega kecil",
+ "gambar_diingat": {
+  "shot": 3,
+  "kenapa": "muka Tegar menunduk di bawah cahaya halte yang tadi ia tinggalkan"
+ },
+ "tahu": [
+  {
+   "t": 2.9,
+   "penonton": "Nila sudah mengambil ancang ancang dengan dua tangan terbuka",
+   "tokoh": "Tegar mengira adiknya sudah kalah"
+  }
+ ],
+ "motif": [
+  {
+   "benda_atau_warna": "cahaya hangat halte",
+   "awal": "tempat yang ditinggalkan Tegar",
+   "akhir": "tempat Tegar dikembalikan oleh dorongan Nila"
+  }
+ ],
+ "ketukan": [
+  {
+   "t": [
+    0,
+    1.6
+   ],
+   "kutipan": "mencengkeram pergelangan tangan kakaknya",
+   "tokoh": "NILA",
+   "ingin": "kakaknya berhenti berjalan sekarang",
+   "kata_kerja": "menahan",
+   "balik": "Tegar melihat siapa yang memegangnya",
+   "nilai": [
+    "pergi",
+    "tertahan"
+   ]
+  },
+  {
+   "t": [
+    1.6,
+    2.95
+   ],
+   "kutipan": "Tegar menyentak lepas",
+   "tokoh": "TEGAR",
+   "ingin": "lepas tanpa menyakiti adiknya",
+   "kata_kerja": "menyentak",
+   "balik": "Nila tidak minggir walau tangannya kosong",
+   "nilai": [
+    "tertahan",
+    "bebas"
+   ]
+  },
+  {
+   "t": [
+    2.95,
+    4.6
+   ],
+   "kutipan": "Nila mendorong dada kakaknya",
+   "tokoh": "NILA",
+   "ingin": "memindahkan kakaknya kembali ke halte",
+   "kata_kerja": "mendorong",
+   "balik": "Tegar benar benar mundur oleh badan yang lebih kecil",
+   "nilai": [
+    "kuat",
+    "goyah"
+   ]
+  },
+  {
+   "t": [
+    4.6,
+    7.4
+   ],
+   "kutipan": "lalu kepalannya terbuka",
+   "tokoh": "TEGAR",
+   "ingin": "berhenti tanpa harus meminta maaf",
+   "kata_kerja": "menyerah",
+   "balik": "suara tawuran masih ada tetapi ia diam",
+   "nilai": [
+    "melawan",
+    "luluh"
+   ]
+  }
+ ],
+ "shot": [
+  {
+   "i": 0,
+   "ketukan": 0,
+   "tugas": "memperlihatkan jalan Tegar tertutup adik yang jauh lebih kecil",
+   "lihat": "pergelangan Tegar yang dipegang",
+   "kenapa_kamera": "dua badan utuh dari samping agar beda tinggi langsung terbaca",
+   "kenapa_cahaya": "lampu halte di belakang Tegar menandai tempat pulang",
+   "bunyi": "hujan, langkah, benturan kayu jauh dari tawuran",
+   "kenapa_potong": "Tegar mulai menarik lengannya"
+  },
+  {
+   "i": 1,
+   "ketukan": 1,
+   "tugas": "menunjukkan harga sentakan itu di muka Nila",
+   "lihat": "muka Nila yang terkejut",
+   "kenapa_kamera": "melewati bahu Tegar karena luka sentakan ada di muka adiknya",
+   "kenapa_cahaya": "sisi muka Nila terkena biru hujan yang dingin",
+   "bunyi": "kain tertarik lalu napas pendek",
+   "kenapa_potong": "Nila mengangkat dua tangannya"
+  },
+  {
+   "i": 2,
+   "ketukan": 2,
+   "tugas": "membuat dorongan kecil terasa memindahkan orang besar",
+   "lihat": "dua telapak di dada Tegar",
+   "kenapa_kamera": "rendah dan lebar supaya jarak mundurnya kelihatan",
+   "kenapa_cahaya": "Tegar masuk ke cahaya hangat saat terdorong",
+   "bunyi": "hening sekejap lalu hantaman telapak yang lunak",
+   "kenapa_potong": "Tegar berhenti mundur dan tidak membalas"
+  },
+  {
+   "i": 3,
+   "ketukan": 3,
+   "tugas": "memberi waktu Tegar memutuskan",
+   "lihat": "mata Tegar yang turun",
+   "kenapa_kamera": "dekat dan makin dekat karena keputusannya hanya ada di muka",
+   "kenapa_cahaya": "cahaya halte hangat di satu sisi muka",
+   "bunyi": "nada pelan masuk karena ia berhenti melawan",
+   "kenapa_potong": "film selesai saat kepalanya sudah menunduk"
+  }
+ ],
+ "bedah": [
+  {
+   "kalimat": "Hujan di halte.",
+   "lihat": "genangan memantulkan lampu hangat di aspal biru",
+   "dengar": "butir air di atap seng",
+   "cara": "cahaya",
+   "shot": 0
+  },
+  {
+   "kalimat": "Dari ujung jalan terdengar tawuran, dan Tegar melangkah ke sana.",
+   "lihat": "dua langkah panjang meninggalkan halte dengan tangan mengepal",
+   "dengar": "kayu beradu jauh di sisi kanan",
+   "cara": "bunyi",
+   "shot": 0
+  },
+  {
+   "kalimat": "Nila menghadang dan mencengkeram pergelangan tangan kakaknya.",
+   "lihat": "badan kecil berdiri di tengah jalan, jemari melingkar di lengan blazer",
+   "dengar": "kain basah diremas",
+   "cara": "ruang",
+   "shot": 0
+  },
+  {
+   "kalimat": "Tegar menyentak lepas.",
+   "lihat": "lengan ditarik ke rusuk sampai bahunya berbalik, jemari Nila tertinggal kosong",
+   "dengar": "desir lengan lalu napas Nila",
+   "cara": "gerak",
+   "shot": 1
+  },
+  {
+   "kalimat": "Nila mendorong dada kakaknya dengan dua tangan.",
+   "lihat": "dua telapak rata di blazer bawah dan sepatu besar terdorong ke belakang",
+   "dengar": "bunyi hilang sekejap lalu telapak menghantam",
+   "cara": "gerak",
+   "shot": 2
+  },
+  {
+   "kalimat": "Tegar terdorong ke bawah lampu halte, lalu kepalannya terbuka.",
+   "lihat": "separuh muka berubah hangat dan dagunya turun",
+   "dengar": "nada rendah masuk pelan",
+   "cara": "wajah",
+   "shot": 3
+  }
+ ],
+ "ditolak": [
+  {
+   "keputusan": "cara Nila menghentikan kakaknya",
+   "pilihan_lain": [
+    "Nila menangis dan memohon",
+    "Nila menampar pipi Tegar"
+   ],
+   "kenapa_kalah": "memohon membuat Nila lemah, tamparan membuatnya sama kasar dengan tawuran itu"
+  }
+ ],
+ "kritik": [
+  {
+   "peran": "penulis",
+   "temuan": "tujuan Tegar tidak terlihat pada detik pertama",
+   "shot": 0,
+   "tindakan": "bunyi kayu jauh dipasang di kanan dan badan Tegar condong ke sana"
+  },
+  {
+   "peran": "kamera",
+   "temuan": "dorongan bisa terlihat kecil bila terlalu dekat",
+   "shot": 2,
+   "tindakan": "kamera mundur selama dorongan supaya jarak mundur terlihat"
+  },
+  {
+   "peran": "akting",
+   "temuan": "Nila bisa terlihat hanya marah",
+   "shot": 1,
+   "tindakan": "raut berubah kaget lalu sedih sebelum mendorong"
+  },
+  {
+   "peran": "suara",
+   "temuan": "musik sejak awal akan memaksa rasa",
+   "shot": 3,
+   "tindakan": "nada baru masuk saat Tegar berhenti melawan"
+  },
+  {
+   "peran": "penonton",
+   "temuan": "kepalan terbuka tidak kelihatan di shot dekat muka",
+   "shot": 3,
+   "tindakan": "yang dibaca adalah dagu turun; tangan hanya pendukung"
+  }
+ ],
+ "menyimpang": []
+}
