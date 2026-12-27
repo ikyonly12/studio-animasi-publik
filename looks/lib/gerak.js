@@ -24,7 +24,7 @@ export function hidup(F,h){const{j,K}=F.userData;F.updateMatrixWorld(true);const
   // condong dari pinggul
   const dy=y-py,df=(x-j.pel.x)*fpU.x+(z-j.pel.z)*fpU.z,k=S.con*atas;X+=fpU.x*dy*k;Z+=fpU.z*dy*k;Y-=df*k;
   if(a>0){const h=ta[s][0],l=(s?S.lR:S.lL)*a,ly=y-h.y,lf=(x-h.x)*fpU.x+(z-h.z)*fpU.z;X+=-fpU.x*ly*l;Z+=-fpU.z*ly*l;Y+=lf*l}
-  if(jk>0){const g=S.t*5.2-x*1.5-y*1.1,am=jk*h.angin*(.55+.45*Math.sin(g)+.25*Math.sin(g*1.9+1.3));const r=Math.hypot(x-j.pel.x,z-j.pel.z)||1;X+=(x-j.pel.x)/r*am*.55;Z+=(z-j.pel.z)/r*am*.55;X+=WD.x*am*.5;Z+=WD.z*am*.5;Y+=am*.16}
+  if(jk>0){const g=S.t*5.2-x*1.5-y*1.1,am=jk*h.angin*(.78+.34*Math.sin(g)+.16*Math.sin(g*1.9+1.3));const r=Math.hypot(x-j.pel.x,z-j.pel.z)||1;X+=(x-j.pel.x)/r*am*.85;Z+=(z-j.pel.z)/r*am*.85;X+=WD.x*am*.5;Z+=WD.z*am*.5;Y+=am*.05}
   o[0]=X;o[1]=Y;o[2]=Z},
  fwU=V(0,1,0).applyQuaternion(j.qd),fpU=V(0,0,1).applyQuaternion(j.qp).setY(0).normalize();
  const WD=V(...(h.arah||[1,0,-.3])).applyQuaternion(F.quaternion.clone().invert()).normalize(),WK=WD.clone().applyQuaternion(qk0.clone().invert());
