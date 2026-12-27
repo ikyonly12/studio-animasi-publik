@@ -94,7 +94,7 @@ export const BIMA=[
  [6.54,'a',{pel:[1.3,.93,0],put:[4,18,0],dada:[8,44,-8],kep:[8,-40,0],tR:[.5,.42,2.1],sR:[-1,.5,.2],tL:[.6,-1.2,-.2],kR:[2.3,.02,-.72,-16,36]}],
  [6.7,'d',{pel:[1.25,.92,0],put:[4,26,0],dada:[8,56,-10],kep:[10,-46,0],tR:[1.3,-.5,1.3]}],
  [6.8,'s',{pel:[1.24,.92,0],dada:[8,52,-10],kep:[8,-42,0],tR:[1.1,-.4,1.3]}],
- [6.9,'d',{pel:[1.42,.90,-.06],put:[8,14,-4],dada:[26,34,-20],kep:[26,-16,-10],tR:[-.1,-1.25,.8],sR:[-1,-.4,0],tL:[.7,-1.3,.8]}],
+ [6.9,'d',{pel:[1.42,.90,-.06],put:[8,14,-4],dada:[26,34,-20],kep:[26,-16,-10],tR:[-.25,-1.15,1.25],sR:[-1,-.3,-.1],tL:[.7,-1.3,.8]}],
  [7.08,'s',{pel:[1.30,.92,0],put:[4,14,0],dada:[18,22,-8],kep:[6,-20,-4],tR:[-.3,-1.2,.9]}],
  [7.2,'d',{pel:[1.38,.985,0],put:[-2,10,0],dada:[-14,18,0],kep:[-50,-8,5],tR:[-.3,-.9,1.4],tL:[.6,-1.2,.9],jL:'santai',jR:'santai',kL:[.75,.04,.62,12,24],kR:[2.3,.06,-.72,-16,44]}],
  [7.42,'s',{pel:[1.66,.975,0],put:[-6,4,0],dada:[-12,6,0],kep:[-24,-4,4],tR:[-1.0,-.9,.9],tL:[1.0,-.9,.9],sL:[1,-.2,-.6],sR:[-1,-.2,-.6],kL:[.95,0,.62,12,0],kR:[2.75,0,-.72,-30,10]}],
@@ -114,7 +114,7 @@ export const KONTAK=[
  {a:'BIMA',c:'L',ke:'perut',t:[3.62,3.81,4.13,4.28],tekan:.24,hantam:1.3,stop:.13},
  {a:'RAKA',c:'R',ke:'perut',t:[6.69,6.80,6.86,6.94],tekan:.20,hantam:1.05,stop:.08},
  {a:'RAKA',c:'R',ke:'dagu',t:[6.97,7.10,7.18,7.30],tekan:.12,hantam:1.5,stop:.14},
- {a:'RAKA',c:'R',kaki:1,ke:'ulu',t:[7.46,7.62,7.70,7.86],tekan:.13,hantam:1.9,stop:.18}];
+ {a:'RAKA',c:'R',kaki:1,ke:'ulu',t:[7.46,7.62,7.70,7.86],tekan:-.03,hantam:1.9,stop:.18}];
 export const JATUH=8.34,TABRAK=8.12,AKHIR=12;
 // gerak lambat: [dari, sampai, laju]
 const LAMBAT=[[2.50,2.90,.62],[3.13,3.27,.55],[7.66,8.02,.42]];
@@ -144,6 +144,8 @@ export function laga(t){const napas=(p,f,k)=>{const w=Math.sin(t*Math.PI*2/p+f);
    if(!geser)break;lengan(A,[c])}}}
  // siku diputar mengelilingi garis bahu-pergelangan sampai lengan tidak menembus siapa pun
  for(let u=0;u<2;u++)for(const n of['RAKA','BIMA'])for(const c of['L','R']){const A=J[n],b=tabrak(J,K,n,c);if(b<.02)continue;const S0=A['po'+c].clone(),ax=A['wr'+c].clone().sub(A['sh'+c]).normalize();let mb=b*3,mp=S0;for(const g of[12,-12,25,-25,40,-40,58,-58,78,-78,100,-100,125,-125]){A['po'+c]=S0.clone().applyAxisAngle(ax,g*D);lengan(A,[c]);const e=tabrak(J,K,n,c)*3+Math.abs(g)*.0035+(A['el'+c].y<.25?2:0);if(e<mb){mb=e;mp=A['po'+c]}}A['po'+c]=mp;lengan(A,[c])}
+ // lekatkan lagi genggaman yang sasarannya ikut bergeser saat lengan lawan dirapikan
+ for(const k of KONTAK){if(k.kaki||!/^wr/.test(k.ke))continue;const w=bobot(k);if(w<=0)continue;const A=J[k.a],b=J[k.a=='RAKA'?'BIMA':'RAKA'],c=k.c,p=titik(b,k.ke),pj=.30*A.B.tangan*A.s;const as=A['wr'+c].clone();for(let i=0;i<6;i++){const d=A['wr'+c].clone().sub(A['el'+c]).normalize();A['tg'+c].copy(as).lerp(p.clone().addScaledVector(d,-pj+k.tekan).divideScalar(A.s),w);lengan(A,[c])}if(w>.3){const S0=A['po'+c].clone(),ax=A['wr'+c].clone().sub(A['sh'+c]).normalize(),nilai=()=>{let z=0;const W=v=>v.clone().multiplyScalar(A.s),E=W(A['el'+c]),S=W(A['sh'+c]),H=W(A['wr'+c]);for(const[n,L]of Object.entries(K))for(const q of L)for(const p of[S.clone().lerp(E,.6),E,E.clone().lerp(H,.4),E.clone().lerp(H,.75)])z+=Math.max(0,q.r+.24*A.s-dekat(p,q).l);return z};let mb=nilai(),mp=S0;for(let g=-150;g<=150;g+=10){A['po'+c]=S0.clone().applyAxisAngle(ax,g*D);lengan(A,[c]);const e=nilai()+Math.abs(g)*.0012;if(e<mb){mb=e;mp=A['po'+c]}}A['po'+c]=S0.lerp(mp,Math.min(1,(w-.3)/.5));lengan(A,[c]);for(let i=0;i<8;i++){const d=A['wr'+c].clone().sub(A['el'+c]).normalize();A['tg'+c].copy(as).lerp(p.clone().addScaledVector(d,-pj+k.tekan).divideScalar(A.s),w);lengan(A,[c])}}const e=aktif.find(x=>x.a==k.a&&x.c==c&&x.ke==k.ke);if(e){e.p=p;e.d=A['wr'+c].clone().sub(A['el'+c]).normalize()}}
  return{J,K,aktif,t}}
 function tabrak(J,K,n,c,rinci){const L=n=='RAKA'?'BIMA':'RAKA',j=J[n],l=J[L],W=v=>v.clone().multiplyScalar(j.s);let t=0;const bahu={n:'bahu',a:l.shL.clone().multiplyScalar(l.s),b:l.shR.clone().multiplyScalar(l.s),r:.26*Math.sqrt(l.B.tebal)*l.s};
  for(const[nm,a,b,r]of[['atas',W(j['sh'+c].clone().lerp(j['el'+c],.45)),W(j['el'+c]),.21],['bawah',W(j['el'+c]),W(j['wr'+c].clone().lerp(j['el'+c],.12)),.17]]){for(const[q,lw]of[...K[L].slice(0,3).map(q=>[q,1]),[bahu,1],...K[n].slice(0,2).map(q=>[q,0])]){let m=9;for(let i=0;i<=6;i++)m=Math.min(m,dekat(a.clone().lerp(b,i/6),q).l-q.r-(lw?r:r*.35)*j.s);if(m<-.05){t+=-m-.05;rinci?.push(`${n} lengan-${nm}${c} masuk ${lw?'':'badan sendiri '}${q.n} ${m.toFixed(2)}`)}}}return t}
