@@ -1,7 +1,7 @@
 // Badan untuk gerakan besar. Tiap gambar dipahat ulang berlapis: kulit < celana < kaos < jaket, jadi lapisan dalam tidak bisa keluar.
 // Bekas tekanan dari tubuh lawan dipahat ke semua lapisan. p0 = titik yang sama di pose acuan, tempat kuas dan tinta menempel.
 import * as THREE from './three/three.module.js';
-import {V,lerp,clamp,sm,ns,elip,kap,fungsi,jala as jala0} from './pahat.js';import {tangan} from './badan.js';import {lipatan} from './badan2.js';import {rk} from './laga.js';
+import {V,lerp,clamp,sm,ns,elip,kap,fungsi,jala as jala0} from './pahat.js';import {tangan} from './badan.js';import {lipatan} from './badan2.js';import {rk} from './laga.js';import {batang,PROFIL} from './otot.js';
 const A=v=>[v.x,v.y,v.z],SM=[[-30,-12,-30],[30,30,30]],dua=f=>[f(-1),f(1)];
 const jala=(o,v,e)=>jala0(o.some(q=>(q.op||'+')=='+'&&q.lo[1]<.05)?[...o,fungsi((x,y,z)=>.015-y,[-30,-9,-30],[30,30,30],{op:'&',k:.03})]:o,v,{...e,blok:8});
 const ruang=(o,q)=>{const m=new THREE.Matrix4().makeRotationFromQuaternion(q.clone().invert()).elements,r={x:0,y:0,z:0};return(x,y,z)=>{x-=o.x;y-=o.y;z-=o.z;r.x=m[0]*x+m[4]*y+m[8]*z;r.y=m[1]*x+m[5]*y+m[9]*z;r.z=m[2]*x+m[6]*y+m[10]*z;return r}};
@@ -21,20 +21,38 @@ const halus=(O,x,y,z)=>{let F=9;for(const o of O){const k=o.k??.03,e=o.d(x,y,z),
 export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg=B.longgar,fw=V(0,0,1).applyQuaternion(j.qd),fp=V(0,0,1).applyQuaternion(j.qp),M=[],D=lipatan(j,B.lipat,0),Dc=lipatan(j,B.lipat,1),lok=ruang(j.leh,j.qd),lp=ruang(j.pel,j.qp),T=(x,y,z)=>j.T(j.qd,j.leh,x,y,z),Tp=(x,y,z)=>j.T(j.qp,j.pel,x,y,z),at=(p,q,t)=>A(p.clone().lerp(q,t));
  const tekan=(d,k=.05)=>(S.tekan||[]).map(o=>({...o,lo:o.lo.map(v=>v-d),hi:o.hi.map(v=>v+d),d:(x,y,z)=>o.d(x,y,z)-d,op:'-',k}));
  const ot=B.otot||0,op=Math.max(0,ot),pt=B.perut||0,la=b*(B.isiLengan||1),ls=la<.95?la:.95+(la-.95)*.42,pg=B.panggul||1;const[c0,c1,c2,c3]=(S.celana||[.36,.27,.25,.22]).map((v,i)=>v*(i<3?B.isiKaki||1:Math.sqrt(B.isiKaki||1)));
- const tubuh=r=>[elip(T(0,-.88,-.03),[(.56*B.dada+r)*b,.74+r,(.37+r)*b],{k:.1,rot:rot(j.qd)}),...dua(s=>elip(T(s*.25*bh,-.60,.135+.02*ot),[(.33+r)*b,.27+.015*ot+r,(.185+.035*ot+r)*b],{k:.13-.035*op,rot:rot(j.qd)})),...dua(s=>kap(T(s*.55*bh,-.55,-.08),T(s*.33,-1.42,-.02),(.18+.05*ot+r)*b,(.13+r)*b,{k:.14})),kap(T(0,-.95,.035),Tp(0,.42,.05),(.385*B.dada+r)*b,(.40*B.pinggang+r)*b,{n:A(fw),pipih:.76,k:.15}),...dua(s=>kap(T(s*.30*bh,-.62,-.03),T(s*.66*bh,-.42,-.02),(.17+r)*b,(.15+r)*Math.min(b,la*1.1),{k:.12})),
-  ...(pt?[elip(Tp(0,.62,.13),[(.44+.06*pt+r)*b,.50+r,(.30+.17*pt+r)*b],{k:.16,rot:rot(j.qp)})]:[]),
-  kap(T(-.64*bh,-.27,-.03),T(.64*bh,-.27,-.03),(.18+r)*b,(.18+r)*b,{k:.10}),...dua(s=>kap(T(0,.06+.05*ot,-.09),T(s*.60*bh,-.14+.045*op,-.06),((.15+.05*ot)*b+r),((.13+.03*ot)*b+r),{k:.12})),kap(A(j.pin),Tp(0,.2,0),(.43*B.pinggang+r)*b,(.45*B.pinggang+r)*b,{n:A(fp),pipih:.7,k:.16})];
- // pinggul dan pangkal paha: kain di atasnya selalu ikut naik saat lutut diangkat
- const paha=(r,u)=>[kap(Tp(-.15*pg,.0,0),Tp(.15*pg,.0,0),.38*b*pg+r,.38*b*pg+r,{k:.1,n:A(fp),pipih:.86}),kap(Tp(0,.05,0),Tp(0,.42,0),.45*b*pg+r,.44*b*lerp(1,B.pinggang,.6)+r,{k:.1,n:A(fp),pipih:.76}),...dua(s=>elip(Tp(s*.19,-.12,-.17),[.25*b+r,.27+r,.23*b+r],{k:.1,rot:rot(j.qp)})),...['L','R'].map(c=>kap(A(j['hp'+c]),at(j['hp'+c],j['kn'+c],u),c0*b+r,lerp(c0,c1,u*.8)*b+r,{k:.09}))];
- // lengan atas: delta menutup bahu, bisep di sisi tekukan, trisep di belakang
- const depan=c=>{const s=j['sh'+c],e=j['el'+c],w=j['wr'+c],d=e.clone().sub(s).normalize(),f=w.clone().sub(e).normalize().addScaledVector(fw,.35);f.addScaledVector(d,-f.dot(d));return f.normalize()};
- const atas=(c,r)=>{const s=j['sh'+c],e=j['el'+c],o=[kap(A(s),at(s,e,.34),.255*ls+r*.75,.232*la+r*.8,{k:.10}),kap(at(s,e,.3),A(e),.20*la+r,.155*la+r,{k:.08})];
-  if(op>0){const f=depan(c),q=(t,m)=>A(s.clone().lerp(e,t).addScaledVector(f,m*la)),l=V(c=='L'?1:-1,0,0).applyQuaternion(j.qd).multiplyScalar(.012*op),z=s.clone().add(l);
-   o.push(kap(A(z),A(z.clone().lerp(e,.36)),(.262+.020*op)*ls+r*.75,.175*la+r*.8,{k:.08}),kap(q(.40,.03+.025*op),q(.72,.03+.02*op),(.165+.03*op)*la+r,(.135+.02*op)*la+r,{k:.10}),kap(q(.30,-.04-.02*op),q(.68,-.03-.015*op),(.17+.025*op)*la+r,(.13+.015*op)*la+r,{k:.09}))}return o};
- const bawah=(c,r,u0,u1)=>{const e=j['el'+c],w=j['wr'+c],g=(.165+.028*ot)*la,R=u=>u<.3?lerp(.155*la+r,g+r,u/.3):lerp(g+r,.115*Math.sqrt(la)+r*1.15,(u-.3)/.7),o=[];if(u0<.3)o.push(kap(at(e,w,u0),at(e,w,Math.min(.3,u1)),R(u0),R(Math.min(.3,u1)),{k:.05}));if(u1>.3)o.push(kap(at(e,w,Math.max(.3,u0)),at(e,w,u1),R(Math.max(.3,u0)),R(u1),{k:.06}));return o};
+ const sD=V(1,0,0).applyQuaternion(j.qd),sP=V(1,0,0).applyQuaternion(j.qp),mt=clamp(.42+ot*.55,0,1.15),wd0=lerp(1,bh,.45),yD=y=>V(...T(0,y,0)),yP=y=>V(...Tp(0,y,0));
+ const PR=PROFIL.rusuk.map(([y,f,k,l,d,m])=>{const u=sm(-.75,-1.5,y),w=lerp(B.dada*wd0,B.pinggang,u),e=lerp(B.dada,lerp(1,B.pinggang,.7),u);return[y,f*e,k*e,l*w,d*w,m]}),PP=PROFIL.pinggul.map(([y,f,k,l,d,m])=>{const u=sm(.55,.05,y),w=lerp(B.pinggang,pg,u),e=lerp(lerp(1,B.pinggang,.7),lerp(1,pg,.6),u);return[y,f*e,k*e,l*w,d*w,m]});
+ const panggul=(r,o)=>batang(yP(.78),yP(-.20),fp,sP,PP,{r,skala:b,otot:ot,gembung:.05,k:.14,tutup:.5,...o});
+ // batang tubuh: rangka rusuk + pinggul, lalu otot besar yang menyambung ke bahu (trapesius, dada, sayap)
+ const tubuh=r=>{const hu=(s,t,x,y,z)=>{const c=s>0?'L':'R';return A(j['sh'+c].clone().lerp(j['el'+c],t).add(V(x*s,y,z).applyQuaternion(j.qd)))},w=wd0*B.dada,ra=Math.min(b,la*1.08),kh=r>.01?.20:.075;// kain menjembatani lekuk otot kecil
+  return[batang(yD(-.06),yD(-1.70),fw,sD,PR,{r,skala:b,otot:ot,gembung:.08,k:.14,tutup:.35}),panggul(r,{k:.13}),
+  // trapesius landai dari leher ke ujung bahu, lalu tulang selangka
+  ...dua(s=>kap(T(0,.12,-.11),hu(s,0,-.09,.0+.02*op,-.05),(.125+.035*op)*b+r,(.10+.03*op)*b+r,{k:.18})),
+  ...dua(s=>kap(T(s*.14,-.17,.07),hu(s,.0,-.06,-.01,.05),(.105+.02*mt)*b+r,(.10+.02*mt)*b+r,{k:.12})),...dua(s=>kap(T(s*.30*bh,-.40,-.01),hu(s,.03,-.05,-.03,-.01),(.21+.02*mt)*b+r,(.13+.03*mt)*b+r,{k:.16})),
+  // dada: lempeng lebar yang mengerucut dan masuk ke lengan atas, bukan bola
+  ...dua(s=>kap(T(s*.18*w,-.64,.285*b*B.dada),T(s*.42*w,-.58,.225*b*B.dada),(.18+.035*mt)*b+r,(.17+.035*mt)*b+r,{k:.11-.03*op,n:A(fw),pipih:.80})),
+  ...dua(s=>kap(T(s*.40*w,-.52,.17*b),hu(s,.17,-.02,0,.06),(.15+.04*mt)*b+r,(.105+.02*mt)*ra+r,{k:.14})),
+  // sayap punggung ke ketiak, belikat, dan sepasang otot tulang belakang yang meninggalkan alur di tengah
+  ...dua(s=>kap(T(s*.50*w,-.80,-.10),hu(s,.16,-.04,0,-.07),(.15+.05*mt)*b+r,(.11+.02*mt)*ra+r,{k:.16})),
+  ...dua(s=>kap(T(s*.52*w,-.80,-.10),T(s*.38*wd0,-1.40,-.06),(.14+.055*mt)*b+r,(.09+.02*mt)*b+r,{k:.16})),
+  ...dua(s=>elip(T(s*.30*w,-.56,-.27*b),[.20*b+r,.28*b+r,(.12+.03*mt)*b+r],{k:.08,rot:rot(j.qd)})),
+  ...dua(s=>kap(T(s*.115,-.75,-.30*b),Tp(s*.125,.42,-.235*b),(.092+.022*mt)*b+r-(kh>.1?.03:0),(.097+.02*mt)*b+r-(kh>.1?.03:0),{k:kh})),
+  ...(pt?[elip(Tp(0,.60,.13),[(.50+.06*pt)*b+r,.50+r,(.33+.17*pt)*b+r],{k:.18,rot:rot(j.qp)})]:dua(s=>kap(T(s*.125,-1.02,.295*b),Tp(s*.105,.34,.262*b),(.088+.026*mt)*b+r-(kh>.1?.03:0),(.085+.018*mt)*b+r-(kh>.1?.03:0),{k:kh})))]};
+ // arah depan anggota mengikuti sisi tekukan sendi, jadi bisep, kuadrisep, dan betis selalu di sisi yang benar
+ const lt=b*(B.isiKaki||1),tekuk=(p,q,w,f,m)=>{const d=q.clone().sub(p).normalize(),e=w.clone().sub(q).normalize().multiplyScalar(m).add(f);return e.addScaledVector(d,-e.dot(d)).normalize()};
+ const dK=c=>tekuk(j['hp'+c],j['kn'+c],j['an'+c],fp.clone().multiplyScalar(.5),-1),dB=c=>{const k=j['kn'+c],a=j['an'+c],d=a.clone().sub(k).normalize(),f=dK(c).addScaledVector(V(0,0,1).applyQuaternion(j['qf'+c]),.6);return f.addScaledVector(d,-f.dot(d)).normalize()},sisi=(c,p,q,f)=>f.clone().cross(q.clone().sub(p).normalize()).multiplyScalar(c=='L'?1:-1);
+ const kakiAtas=(c,r,u1=1)=>{const p=j['hp'+c],q=j['kn'+c],f=dK(c);return batang(p,q,f,sisi(c,p,q,f),PROFIL.paha,{r,skala:lt,otot:ot,gembung:.12,u1,k:.09,tutup:.5})},kakiBawah=(c,r,u0=0,u1=1)=>{const p=j['kn'+c],q=j['an'+c],f=dB(c);return batang(p,q,f,sisi(c,p,q,f),PROFIL.betis,{r,skala:lt,otot:ot,gembung:.10,u0,u1,k:.09,tutup:.6})};
+ const lutut=(c,r)=>{const k=j['kn'+c],f=dK(c);return elip(A(k.clone().addScaledVector(f,.165*lt)),[.115*lt+r,.14*lt+r,.10*lt+r],{k:.07})};
+ const paha=(r,u)=>[panggul(r+.012,{k:.10}),panggul(r+.012,{k:.008}),...dua(s=>elip(Tp(s*.20*pg,-.10,-.20),[.27*b*pg+r,.28+r,.23*b*pg+r],{k:.12,rot:rot(j.qp)})),...['L','R'].map(c=>kakiAtas(c,r+.012,Math.max(.12,u)))];
+ // lengan: delta menutup bahu seperti tetes air yang masuk di tengah lengan, bisep dan trisep dari profil
+ const depan=c=>tekuk(j['sh'+c],j['el'+c],j['wr'+c],fw.clone().multiplyScalar(.35),1);
+ const atas=(c,r)=>{const s=j['sh'+c],e=j['el'+c],f=depan(c),x=sisi(c,s,e,f),q=(t,a,m)=>A(s.clone().lerp(e,t).addScaledVector(x,a*la).addScaledVector(f,m*la));
+  return[batang(s,e,f,x,PROFIL.atas,{r,skala:la,otot:ot,k:.08}),kap(q(.05,.025,.0),q(.42,.050,.01),(.200+.03*mt)*la+r,(.115+.02*mt)*la+r,{k:.12}),kap(q(.09,-.02,.075),q(.33,.045,.045),(.150+.025*mt)*la+r,(.11+.015*mt)*la+r,{k:.10}),kap(q(.09,-.01,-.075),q(.33,.045,-.03),(.145+.025*mt)*la+r,(.11+.015*mt)*la+r,{k:.10})]};
+ const bawah=(c,r,u0,u1)=>{const e=j['el'+c],w=j['wr'+c],d=w.clone().sub(e).normalize(),f=depan(c).addScaledVector(j['sh'+c].clone().sub(e).normalize(),.6);f.addScaledVector(d,-f.dot(d)).normalize();return[batang(e,w,f,sisi(c,e,w,f),PROFIL.bawah,{r,skala:Math.min(la,1+(la-1)*.75),otot:ot,gembung:.11,u0,u1,k:.07})]};
  const r=.075*lg,u=S.lengan=='gulung'?.40:.96,pj=S.panjang??-.42,uj=S.kaosUjung??(S.masuk?.36:.20),kt=S.ketat||0,kl=S.jaket?1:lerp(1,.80,kt)*(B.dada+.0)*lerp(1,lg/1.05,.5),buka=S.buka??.6,wd=S.angin||[0,0,0],lk=S.jaket?null:S.lenganKaos||'pendek',ul=lk=='panjang'?.94:lk=='pendek'?S.ujungLengan??-.36:null;
  // kulit
- if(lk=='buntung'){const q=[...tubuh(-.012),fungsi((x,y,z)=>uj+.07-lp(x,y,z).y,...SM,{op:'&',k:.02}),...atas('L',-.004),...atas('R',-.004),...bawah('L',-.004,0,.8),...bawah('R',-.004,0,.8)];M.push(['kulit',jala([...q,...tekan(.04)],vx),['dad','pel','aL','aR','fL','fR']])}
+ if(lk=='buntung'){const q=[...tubuh(-.012),fungsi((x,y,z)=>(S.polos?.30:uj+.07)-lp(x,y,z).y,...SM,{op:'&',k:.02}),...atas('L',-.004),...atas('R',-.004),...bawah('L',-.004,0,.8),...bawah('R',-.004,0,.8)];M.push(['kulit',jala([...q,...tekan(.04)],vx),['dad','pel','aL','aR','fL','fR']])}
  else M.push(['kulit',jala([...tubuh(-.035),fungsi((x,y,z)=>uj+.06-lp(x,y,z).y,...SM,{op:'&',k:.02}),...tekan(S.jaket?.11:.05)],vx*1.2),['dad','pel']]);
  for(const c of['L','R']){const o=lk=='pendek'?[...atas(c,-.004),...bawah(c,-.004,0,1)]:bawah(c,-.004,lk=='panjang'?.72:S.lengan=='gulung'?.25:.72,1);tangan(o,j['wr'+c],j['el'+c],j['h'+c],c=='L'?1:-1,B.tangan);M.push(['tangan'+c,jala(o,vx*.72),lk=='pendek'?['a'+c,'f'+c]:['f'+c]])}
  // jaket: sampul luar dipakai untuk menahan kaos
@@ -44,20 +62,23 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
  const luar=S.jaket?[...tubuh(r),bk(r*.8),...paha(.105,.30)]:null,min=(L,x,y,z)=>{let m=9;for(const o of L){const e=o.d(x,y,z);if(e<m)m=e}return m};
  const cb=(j.cubit||[]);
  // kaos
- const km=[...tubuh(.02),kap(T(0,-1.0,.0),Tp(0,uj-.55,.0),.55*b*kl,(S.masuk?.49:.60)*b*kl*lerp(1,pg,.5),{n:A(fp),pipih:lerp(.72,.66,kt),k:.14}),...paha(.045,.22),fungsi((x,y,z)=>uj+.05*ns(x*3,1,z*3)-lp(x,y,z).y,...SM,{op:'&',k:.02})];
+ // lengan kaos dipahat menyatu dengan badan kaos supaya bahunya tidak jadi bola; ujung lengan pendek dipotong dan dilubangi lebih dulu
+ const rk0=Math.max(.060,(.03+.045*lg)*(1-.5*kt)),lk0=[];if(ul!==null){for(const c of['L','R']){const s=j['sh'+c],e=j['el'+c];lk0.push(...atas(c,rk0));if(ul<0)lk0.push(kap(at(s,e,.10),at(s,e,Math.min(1,-ul+.34)),.200*la+rk0,.225*la+rk0*1.15,{k:.08}))}
+  if(ul<0)for(const c of['L','R']){const s=j['sh'+c],e=j['el'+c],d=e.clone().sub(s),l=d.length(),t=(-ul+.18)*l;d.divideScalar(l);const X=(x,y,z)=>(x-s.x)*d.x+(y-s.y)*d.y+(z-s.z)*d.z,R=.62*la,lo=[0,1,2].map(i=>Math.min(s.getComponent(i),e.getComponent(i))-.9),hi=[0,1,2].map(i=>Math.max(s.getComponent(i),e.getComponent(i))+.9);
+   lk0.push(fungsi((x,y,z)=>{const h=X(x,y,z),u=Math.hypot(x-s.x-d.x*h,y-s.y-d.y*h,z-s.z-d.z*h);return Math.max(t-h,u-R)},lo,hi,{op:'-',k:.012}),...atas(c,.012).map(q=>({...q,op:'-',k:.012,d:(x,y,z)=>Math.max(q.d(x,y,z),t-.15-X(x,y,z))})))}}
+ const km=[...lk0,...tubuh(.02),kap(T(0,-1.0,.0),Tp(0,uj-.55,.0),.55*b*kl,(S.masuk?.49:.60)*b*kl*lerp(1,pg,.5),{n:A(fp),pipih:lerp(.72,.66,kt),k:.14}),...paha(.045,.22),fungsi((x,y,z)=>uj+.05*ns(x*3,1,z*3)-lp(x,y,z).y,...SM,{op:'&',k:.02})];
 
  if(lk=='buntung')for(const c of['L','R']){const s=c=='L'?1:-1;km.push(elip(T(s*.80*bh,-.36,-.02),[.36*bh/1.2,.50,.8],{op:'-',k:.03,rot:rot(j.qd)}))}
  for(const q of cb)km.push(kap(T(.02,-.52,.26*b),A(q),.20,.10,{k:.12}));
  if(luar)km.push(fungsi((x,y,z)=>min(luar,x,y,z)+.045,...SM,{op:'&',k:.02}));
  for(const q of cb)km.push(kap(T(.02,-.52,.30*b),A(q),.15,.09,{k:.10}));
  km.push(elip(T(0,lk=='buntung'?-.14:-.06,.13),S.kerahKemeja?[.225,.27,.33]:[.265,lk=='buntung'?.46:.36,.40],{op:'-',k:.03,rot:rot(j.qd)}),...tekan(S.jaket?.085:.028));
- M.push(['kaos',jala(km,vx,{disp:(x,y,z)=>D(x,y,z)*lerp(.6,.35,kt)}),['dad','pel']]);
+ if(!S.polos)M.push(['kaos',jala(km,vx,{disp:(x,y,z)=>D(x,y,z)*lerp(.6,.35,kt)}),ul!==null?['dad','pel','aL','aR']:['dad','pel']]);
  // lengan kaos: ujung terbuka, jadi lengan kelihatan keluar dari kain dan bukan menempel
- if(ul!==null)for(const c of['L','R']){const s=j['sh'+c],e=j['el'+c],w=j['wr'+c],rk0=(.03+.045*lg)*(1-.5*kt),pj0=ul<0,o=pj0?[kap(A(s),at(s,e,-ul+.32),Math.max(.262*ls,.215*b)+rk0*.45,Math.max(.235*la,.19*b)+rk0*1.1,{k:.08}),...(op?atas(c,rk0*.6):[]).slice(2)]:[...atas(c,rk0),...bawah(c,rk0,0,ul)],a=pj0?s:e,z=pj0?e:w,d=z.clone().sub(a).normalize(),m=a.clone().lerp(z,pj0?-ul+.18:ul);
-  if(pj0)o.push(fungsi((x,y,z)=>(x-m.x)*d.x+(y-m.y)*d.y+(z-m.z)*d.z,...SM,{op:'&',k:.015}));const u0=pj0?atas(c,.012):bawah(c,.012,.5,1);o.push(...u0.map(q=>({...q,op:'-',k:.012,d:(x,y,z)=>Math.max(q.d(x,y,z),-.16-((x-m.x)*d.x+(y-m.y)*d.y+(z-m.z)*d.z))})));if(S.jepit?.[c])o.push(...S.jepit[c]);
+ if(ul!==null&&ul>0&&!S.polos)for(const c of['L','R']){const e=j['el'+c],w=j['wr'+c],d=w.clone().sub(e).normalize(),m=e.clone().lerp(w,ul),o=[kap(at(e,j['sh'+c],.12),A(e),.165*la+rk0,.165*la+rk0,{k:.05}),...bawah(c,rk0,0,ul),...bawah(c,.012,.5,1).map(q=>({...q,op:'-',k:.012,d:(x,y,z)=>Math.max(q.d(x,y,z),-.16-((x-m.x)*d.x+(y-m.y)*d.y+(z-m.z)*d.z))}))];if(S.jepit?.[c])o.push(...S.jepit[c]);
   M.push(['kaosLengan'+c,jala(o,vx,{disp:(x,y,z)=>D(x,y,z)*.7}),['a'+c,'f'+c]])}
  if(!S.jaket&&S.ban){const c='L',h=j.shL,e=j.elL,dd=e.clone().sub(h).normalize(),p0=h.clone().lerp(e,.34);M.push(['ban',jala([kap(A(h),at(h,e,.7),.31*la+.11,.27*la+.11,{}),fungsi((x,y,z)=>Math.abs((x-p0.x)*dd.x+(y-p0.y)*dd.y+(z-p0.z)*dd.z)-.13,...SM,{op:'&',k:.015})],vx),['aL']])}
- if((!S.jaket||S.lengan=='gulung')&&S.perban)for(const c of['L','R']){const e=j['el'+c],w=j['wr'+c],q=[];for(let i=0;i<4;i++)q.push(kap(at(e,w,.62+i*.095),at(e,w,.68+i*.095),lerp(.15,.128,i/3)*Math.sqrt(la)+.012+.008*(i%2),lerp(.147,.125,i/3)*Math.sqrt(la)+.012+.008*(i%2),{k:.02}));M.push(['perban'+c,jala(q,vx*.8),['f'+c]])}
+ if((!S.jaket||S.lengan=='gulung')&&S.perban)for(const c of['L','R']){const q=[];for(let i=0;i<4;i++)q.push(...bawah(c,.014+.008*(i%2),.60+i*.09,.66+i*.09).map(o=>({...o,k:.02})));M.push(['perban'+c,jala(q,vx*.8),['f'+c]])}
  // kerah kemeja rebah, dasi, dan kancing: duduk di permukaan kain, bukan melayang
  if(S.kerahKemeja){const lo=T(0,0,0).map(v=>v-.8),hi=T(0,0,0).map(v=>v+.8),R0=S.jaket?.255:.27;M.push(['kerahKaos',jala([fungsi((x,y,z)=>{const p=lok(x,y,z),q=Math.hypot(p.x,p.z+.02),h=p.y+.02+p.z*.22;return Math.max(Math.abs(q-R0+h*.34)-.022,h-.10,-.17-h-(p.z>0?.30*Math.max(0,.22-Math.abs(p.x)):0),p.z>0?.02+Math.max(0,.10-h)*.30-Math.abs(p.x):-1)},lo,hi,{k:.01})],vx*.7),['dad']])}
  const km0=km.filter(o=>!o.op),permukaan=(x,y)=>{const f=z=>{const p=T(x,y,z);return halus(km0,...p)-D(...p)*.6};let z=1.2;while(z>.1&&f(z)>0)z-=.012;return z};
@@ -89,11 +110,13 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
   const kc=[],tk=S.tekan||[];for(let i=0;i<5;i++){const y=-.42-i*.36,w=cel(y)+.10,f=z=>{const p=T(-w,y,z);return halus(J.slice(0,n0),...p)-D(...p)};let z=1.2;while(z>.1&&f(z)>0)z-=.012;const p=T(-w,y,z+.006);if(lp(...p).y<pj+.1||tk.some(o=>o.d(...p)<.06))continue;kc.push(elip(p,[.05,.05,.03],{k:.001,rot:rot(j.qd)}))}if(kc.length)M.push(['kancing',jala(kc,.0115),['dad','pel']])}
  // celana, sepatu
  const cl=[...paha(0,.45)],kk=[],sk=[];const sp=[],sl=[],tl=[];for(const c of['L','R']){const s=c=='L'?1:-1,h=j['hp'+c],k=j['kn'+c],a=j['an'+c],bl=V(0,0,-1).applyQuaternion(j['qf'+c]),ks=lerp(1,(B.tangan||1.16)/1.16,.8),F=(x,y,z)=>j.T(j['qf'+c],a,x*1.18*ks,y*1.12,z*1.2*ks),be=k.clone().lerp(a,.38).addScaledVector(bl,.05);
-  const lt=b*(B.isiKaki||1),bk2=V(0,0,-1).applyQuaternion(j['qf'+c]),bt=k.clone().lerp(a,.30).addScaledVector(bk2,.055);
-  if(S.rok){const L=(q,r)=>q.push(kap(A(k),A(bt),.170*lt+r,.178*lt+r,{k:.07}),kap(A(bt),at(k,a,.97),.178*lt+r,.098*lt+.018+r,{k:.08}));kk.push(kap(at(h,k,.1),at(h,k,.9),.31*lt,.19*lt,{k:.06}),kap(at(h,k,.85),A(k),.19*lt,.172*lt,{k:.06}));L(kk,0);const u=S.kaoskaki??.34,dd=a.clone().sub(k).normalize(),m=k.clone().lerp(a,u),q=[];L(q,.022);q.push(fungsi((x,y,z)=>-((x-m.x)*dd.x+(y-m.y)*dd.y+(z-m.z)*dd.z),...SM,{op:'&',k:.012}));sk.push(jala(q,vx*.85));}
-  cl.push(kap(at(h,k,.40),A(k),lerp(c0,c1,.35)*b,c1*b,{k:.1}),kap(A(k),A(be),c1*b,c2*b,{k:.06}),kap(A(be),at(k,a,.95),c2*b,c3*b,{k:.08}));const nf=A(V(0,1,0).applyQuaternion(j['qf'+c]));
+  const bk2=V(0,0,-1).applyQuaternion(j['qf'+c]),bt=k.clone().lerp(a,.30).addScaledVector(bk2,.055);
+  if(S.rok){const L=(q,r)=>q.push(kakiBawah(c,r));kk.push(kakiAtas(c,0));L(kk,0);kk.push(lutut(c,0));const u=S.kaoskaki??.34,dd=a.clone().sub(k).normalize(),m=k.clone().lerp(a,u),q=[];L(q,.022);q.push(fungsi((x,y,z)=>-((x-m.x)*dd.x+(y-m.y)*dd.y+(z-m.z)*dd.z),...SM,{op:'&',k:.012}));sk.push(jala(q,vx*.85));}
+  if(S.polos)kk.push(kakiAtas(c,0),kakiBawah(c,0),lutut(c,0));
+  cl.push(kakiAtas(c,.035),kakiBawah(c,.032,0,.96),kap(at(h,k,.40),A(k),lerp(c0,c1,.35)*b*.94,c1*b*.94,{k:.1}),kap(A(k),A(be),c1*b*.94,c2*b*.94,{k:.06}),kap(A(be),at(k,a,.95),c2*b*.94,c3*b,{k:.08}));const nf=A(V(0,1,0).applyQuaternion(j['qf'+c]));
   sp.push(kap(F(0,-.02,-.10),F(0,.10,-.06),.135,.13,{k:.05}),kap(F(0,-.13,-.08),F(s*.02,-.155,.36),.135,.125,{k:.08,n:nf,pipih:.95}),elip(F(s*.02,-.165,.45),[.155,.115,.20],{k:.06,rot:rot(j['qf'+c])}),kap(F(0,.0,.13),F(0,-.05,.27),.085,.075,{k:.05}));
   sl.push(kap(F(0,-.232,-.13),F(s*.025,-.232,.46),.148,.156,{k:.02,n:nf,pipih:.36}));for(let i=0;i<3;i++)tl.push(kap(F(-.07,.035-i*.03,.20+i*.085),F(.07,.035-i*.03,.20+i*.085),.018,.018,{k:.004}))}
+ if(S.polos){const kakiPolos=[...sp,...sl];M.push(['sepatu',jala(kakiPolos,vx*.85),['kL','kR']],['celana',jala([...paha(.03,.45),fungsi((x,y,z)=>Math.max(-.62-lp(x,y,z).y,lp(x,y,z).y-.36),...SM,{op:'&',k:.015})],vx),['pel','tL','tR']],['kulitKaki',jala(kk,vx*.85),['tL','tR','sL','sR']]);return{bagian:M,j,info:{...info,kaosOps:km,badan:tubuh(.05)}}}
  cl.push(...tekan(.02));
  if(S.rok){// rok dipahat mengelilingi paha di tiap gambar, jadi paha tidak bisa keluar lewat sisi kain; bagian dalamnya tertutup
   const u=+S.rok===1?.90:S.rok,q=['L','R'].map(c=>at(j['hp'+c],j['kn'+c],u).slice()),d=['L','R'].map(c=>j['kn'+c].clone().sub(j['hp'+c]).normalize()),dm=d[0].clone().add(d[1]).normalize(),m=V(...q[0]).lerp(V(...q[1]),.5),o=[...paha(.045,.2).slice(0,4)];

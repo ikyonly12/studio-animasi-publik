@@ -15,7 +15,7 @@ export function rk(P,B,s,arah){const g=B.kaki,j={B,s};j.pel=V(P.pel[0]/s,P.pel[1
   const an=V(F[0]/s,.30+F[1]/s,F[2]/s);if(F[4]>0){const b=V(0,-.27,.45);an.add(b.clone().applyQuaternion(yw)).sub(b.clone().applyQuaternion(j['qf'+c]))}
   const hp=j.pel.clone().add(up(j.qp,x*.33,-.06,0)),pole=up(j.qp,x*.15,0,1).add(up(yw,0,0,.5)),n=ik(hp,an,1.8*g,1.72*g,pole);j['hp'+c]=hp;j['kn'+c]=n.m;j['an'+c]=n.e;j['krg'+c]=n.kurang}
  lengan(j);j.T=(q,o,x,y,z)=>{const v=o.clone().add(up(q,x,y,z));return[v.x,v.y,v.z]};return j}
-export function lengan(j,c0){for(const c of c0||['L','R']){const rg=j.rg?.[c]||1,k=ik(j['sh'+c],j['tg'+c],1.36*rg,1.2*rg,j['po'+c]);j['el'+c]=k.m;j['wr'+c]=k.e;j['krgT'+c]=k.kurang}}
+export function lengan(j,c0){for(const c of c0||['L','R']){const rg=j.rg?.[c]||1,k=ik(j['sh'+c],j['tg'+c],1.38*rg,1.10*rg,j['po'+c]);j['el'+c]=k.m;j['wr'+c]=k.e;j['krgT'+c]=k.kurang}}
 // kapsul tubuh untuk tabrakan, satuan dunia
 export const kapsul=j=>{const s=j.s,b=j.B.tebal,W=v=>v.clone().multiplyScalar(s),k=j.B.kepala;return[{n:'dada',a:W(j.pin),b:W(j.leh.clone().add(up(j.qd,0,-.55,.02))),r:.56*b*s*Math.max(1,.94+.1*(j.B.perut||0))},{n:'panggul',a:W(j.pel),b:W(j.pin),r:.48*b*s*(j.B.panggul||1)},{n:'kepala',a:W(j.dagu.clone().add(up(j.qk,0,.28*k,-.02))),b:W(j.dagu.clone().add(up(j.qk,0,.62*k,-.06))),r:.37*k*s},{n:'pahaL',a:W(j.hpL),b:W(j.knL),r:.30*b*s*(j.B.isiKaki||1)},{n:'pahaR',a:W(j.hpR),b:W(j.knR),r:.30*b*s*(j.B.isiKaki||1)}]};
 const dekat=(p,k)=>{const d=k.b.clone().sub(k.a),u=clamp(p.clone().sub(k.a).dot(d)/d.lengthSq()),q=k.a.clone().addScaledVector(d,u),v=p.clone().sub(q),l=v.length();return{l,v:l>1e-4?v.divideScalar(l):V(0,0,1)}};
@@ -37,6 +37,7 @@ const TJ={tL:[-.15,-.40,1.25],tR:[.15,-.50,1.1],sL:[.6,-1,-.1],sR:[-.6,-1,-.1]};
 // ---- isi film: dipasang dari cerita/<id>/film.mjs lewat pasang(film). Semua nama di bawah ikut berubah sesudahnya
 export let FILM={},NAMA=[],KONTAK=[],BABAK=[],TUBUH={},waktuHantam=[],FRAME=0,GUNCANG=[];let POT=[],JL={},LEWAT=[];
 const BAKU={kepala:1.12,kaki:1,bahu:1.2,tangan:1.16,longgar:1.05,lipat:1,tebal:1,dada:1,pinggang:1,panggul:1,isiLengan:1,isiKaki:1,otot:0,perut:0,maju:0};
+export const siapkanTubuh=T=>{const t=tubuhTokoh(T);return{...BAKU,...t,bahu:BAKU.bahu*(t.bahu||1)}};
 export let KOREO=null;
 export function pasang(F){NAMA=Object.keys(F.tokoh);if(!NAMA.length)throw Error('film.tokoh kosong');KOREO=null;if(F.koreo){const T=F.tokoh,h=KOREO=susun({arah:Object.fromEntries(NAMA.map(n=>[n,T[n].arah??90])),ukuran:Object.fromEntries(NAMA.map(n=>[n,T[n].tubuh?.s||.95])),...F.koreo,sifat:Object.fromEntries(NAMA.map(n=>[n,{berat:Math.pow((T[n].tubuh?.s||.95)/.95,3)*(tubuhTokoh(T[n]).tebal||1),...F.koreo.sifat?.[n]}]))});const g=k=>[...h[k],...(F[k]||[])];F={...F,gerak:{...h.gerak,...F.gerak}};for(const k of['kontak','sabet','debu','seret','udara','guncang','tumpu','lenting','lambat'])F[k]=g(k)}FILM=F;KONTAK=(F.kontak||[]).map(k=>({tekan:0,...k}));BABAK=F.shot;FRAME=Math.round(F.detik*24);TUBUH={};JL={};
  for(const n of NAMA){const t=tubuhTokoh(F.tokoh[n]);TUBUH[n]={B:{...BAKU,...t,bahu:BAKU.bahu*(t.bahu||1)},s:t.s||.95,arah:F.tokoh[n].arah??90};if(!F.gerak[n])throw Error('film.gerak tidak punya '+n);JL[n]=jalur(F.gerak[n])}

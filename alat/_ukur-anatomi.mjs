@@ -1,0 +1,6 @@
+import{buka}from'./_umum.mjs';import{badan3}from'../mesin/badan3.js';import{garderob}from'../mesin/tokoh.js';
+for(const id of['desain-kelas','desain-kelas2']){const{m}=await buka(id),t=m.cerita(10/24),L=m.laga(t),g=garderob(L,t);
+for(const n of m.NAMA){const r=badan3(L.J[n],{...g[n],vox:.035}),j=r.j,d=(a,b)=>+j[a].distanceTo(j[b]).toFixed(2);
+ // lebar potongan kulit lengan dan celana sepanjang tulang
+ const pot=(nm,a,b,us)=>{const p=r.bagian.find(q=>q[0]==nm)?.[1].attributes.position.array;if(!p)return'-';const A=j[a],D=j[b].clone().sub(A),l=D.length();D.divideScalar(l);return us.map(u=>{let s=0,c=0;for(let i=0;i<p.length;i+=3){const x=p[i]-A.x,y=p[i+1]-A.y,z=p[i+2]-A.z,k=x*D.x+y*D.y+z*D.z;if(Math.abs(k-u*l)>.03)continue;const e=Math.hypot(x-k*D.x,y-k*D.y,z-k*D.z);if(e>.6)continue;s+=e;c++}return c?(2*s/c).toFixed(2):'-'}).join(' ')};
+ console.log(n.padEnd(8),'bahu-bahu',d('shL','shR'),'pinggul',d('hpL','hpR'),'lengan',d('shL','elL'),d('elL','wrL'),'kaki',d('hpL','knL'),d('knL','anL'),'leher-pel',d('leh','pel'),'| l.atas',pot('kulit','shL','elL',[.3,.5,.7,.95]),'| l.bawah',pot('kulit','elL','wrL',[.1,.3,.6,.75]),'| paha',pot('celana','hpL','knL',[.3,.6,.95]),'| betis',pot('celana','knL','anL',[.25,.5,.85]))}}
