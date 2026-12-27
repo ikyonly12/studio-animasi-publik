@@ -28,7 +28,7 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
  const tubuh=r=>{const hu=(s,t,x,y,z)=>{const c=s>0?'L':'R';return A(j['sh'+c].clone().lerp(j['el'+c],t).add(V(x*s,y,z).applyQuaternion(j.qd)))},w=wd0*B.dada,ra=Math.min(b,la*1.08),kh=r>.01?.20:.075;// kain menjembatani lekuk otot kecil
   return[batang(yD(-.06),yD(-1.70),fw,sD,PR,{r,skala:b,otot:ot,gembung:.08,k:.14,tutup:.35}),panggul(r,{k:.13}),
   // trapesius landai dari leher ke ujung bahu, lalu tulang selangka
-  ...dua(s=>kap(T(0,.12,-.11),hu(s,0,-.09,.0+.02*op,-.05),(.125+.035*op)*b+r,(.10+.03*op)*b+r,{k:.18})),
+  ...dua(s=>kap(T(0,.02+.03*op,-.12),hu(s,0,-.12,-.02,-.05),(.125+.03*op)*b+r*.7,(.10+.02*op)*b+r*.7,{k:.20})),
   ...dua(s=>kap(T(s*.14,-.17,.07),hu(s,.0,-.06,-.01,.05),(.105+.02*mt)*b+r,(.10+.02*mt)*b+r,{k:.12})),...dua(s=>kap(T(s*.30*bh,-.40,-.01),hu(s,.03,-.05,-.03,-.01),(.21+.02*mt)*b+r,(.13+.03*mt)*b+r,{k:.16})),
   // dada: lempeng lebar yang mengerucut dan masuk ke lengan atas, bukan bola
   ...dua(s=>kap(T(s*.18*w,-.64,.285*b*B.dada),T(s*.42*w,-.58,.225*b*B.dada),(.18+.035*mt)*b+r,(.17+.035*mt)*b+r,{k:.11-.03*op,n:A(fw),pipih:.80})),
@@ -48,7 +48,7 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
  // lengan: delta menutup bahu seperti tetes air yang masuk di tengah lengan, bisep dan trisep dari profil
  const depan=c=>tekuk(j['sh'+c],j['el'+c],j['wr'+c],fw.clone().multiplyScalar(.35),1);
  const atas=(c,r)=>{const s=j['sh'+c],e=j['el'+c],f=depan(c),x=sisi(c,s,e,f),q=(t,a,m)=>A(s.clone().lerp(e,t).addScaledVector(x,a*la).addScaledVector(f,m*la));
-  return[batang(s,e,f,x,PROFIL.atas,{r,skala:la,otot:ot,k:.08}),kap(q(.05,.025,.0),q(.42,.050,.01),(.200+.03*mt)*la+r,(.115+.02*mt)*la+r,{k:.12}),kap(q(.09,-.02,.075),q(.33,.045,.045),(.150+.025*mt)*la+r,(.11+.015*mt)*la+r,{k:.10}),kap(q(.09,-.01,-.075),q(.33,.045,-.03),(.145+.025*mt)*la+r,(.11+.015*mt)*la+r,{k:.10})]};
+  return[batang(s,e,f,x,PROFIL.atas,{r,skala:la,otot:ot,k:.08}),kap(q(.10,.030,.0),q(.42,.050,.01),(.192+.03*mt)*la+r,(.115+.02*mt)*la+r,{k:.12}),kap(q(.09,-.02,.075),q(.33,.045,.045),(.150+.025*mt)*la+r,(.11+.015*mt)*la+r,{k:.10}),kap(q(.09,-.01,-.075),q(.33,.045,-.03),(.145+.025*mt)*la+r,(.11+.015*mt)*la+r,{k:.10})]};
  const bawah=(c,r,u0,u1)=>{const e=j['el'+c],w=j['wr'+c],d=w.clone().sub(e).normalize(),f=depan(c).addScaledVector(j['sh'+c].clone().sub(e).normalize(),.6);f.addScaledVector(d,-f.dot(d)).normalize();return[batang(e,w,f,sisi(c,e,w,f),PROFIL.bawah,{r,skala:Math.min(la,1+(la-1)*.75),otot:ot,gembung:.11,u0,u1,k:.07})]};
  const r=.075*lg,u=S.lengan=='gulung'?.40:.96,pj=S.panjang??-.42,uj=S.kaosUjung??(S.masuk?.36:.20),kt=S.ketat||0,kl=S.jaket?1:lerp(1,.80,kt)*(B.dada+.0)*lerp(1,lg/1.05,.5),buka=S.buka??.6,wd=S.angin||[0,0,0],lk=S.jaket?null:S.lenganKaos||'pendek',ul=lk=='panjang'?.94:lk=='pendek'?S.ujungLengan??-.36:null;
  // kulit
@@ -66,7 +66,7 @@ export function badan3(j,S={}){const B=j.B,vx=S.vox||.014,b=B.tebal,bh=B.bahu,lg
  const rk0=Math.max(.060,(.03+.045*lg)*(1-.5*kt)),lk0=[];if(ul!==null){for(const c of['L','R']){const s=j['sh'+c],e=j['el'+c];lk0.push(...atas(c,rk0));if(ul<0)lk0.push(kap(at(s,e,.10),at(s,e,Math.min(1,-ul+.34)),.200*la+rk0,.225*la+rk0*1.15,{k:.08}))}
   if(ul<0)for(const c of['L','R']){const s=j['sh'+c],e=j['el'+c],d=e.clone().sub(s),l=d.length(),t=(-ul+.18)*l;d.divideScalar(l);const X=(x,y,z)=>(x-s.x)*d.x+(y-s.y)*d.y+(z-s.z)*d.z,R=.62*la,lo=[0,1,2].map(i=>Math.min(s.getComponent(i),e.getComponent(i))-.9),hi=[0,1,2].map(i=>Math.max(s.getComponent(i),e.getComponent(i))+.9);
    lk0.push(fungsi((x,y,z)=>{const h=X(x,y,z),u=Math.hypot(x-s.x-d.x*h,y-s.y-d.y*h,z-s.z-d.z*h);return Math.max(t-h,u-R)},lo,hi,{op:'-',k:.012}),...atas(c,.012).map(q=>({...q,op:'-',k:.012,d:(x,y,z)=>Math.max(q.d(x,y,z),t-.15-X(x,y,z))})))}}
- const km=[...lk0,...tubuh(.02),kap(T(0,-1.0,.0),Tp(0,uj-.55,.0),.55*b*kl,(S.masuk?.49:.60)*b*kl*lerp(1,pg,.5),{n:A(fp),pipih:lerp(.72,.66,kt),k:.14}),...paha(.045,.22),fungsi((x,y,z)=>uj+.05*ns(x*3,1,z*3)-lp(x,y,z).y,...SM,{op:'&',k:.02})];
+ const km=[...lk0.map(o=>({...o,lenganBaju:1})),...tubuh(.02),kap(T(0,-1.0,.0),Tp(0,uj-.55,.0),.55*b*kl,(S.masuk?.49:.60)*b*kl*lerp(1,pg,.5),{n:A(fp),pipih:lerp(.72,.66,kt),k:.14}),...paha(.045,.22),fungsi((x,y,z)=>uj+.05*ns(x*3,1,z*3)-lp(x,y,z).y,...SM,{op:'&',k:.02})];
 
  if(lk=='buntung')for(const c of['L','R']){const s=c=='L'?1:-1;km.push(elip(T(s*.80*bh,-.36,-.02),[.36*bh/1.2,.50,.8],{op:'-',k:.03,rot:rot(j.qd)}))}
  for(const q of cb)km.push(kap(T(.02,-.52,.26*b),A(q),.20,.10,{k:.12}));
