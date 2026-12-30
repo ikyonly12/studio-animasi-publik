@@ -11,9 +11,13 @@ on:
         required: true
         default: gaya-lukis/uji/5-komedi-pasar
       sisi:
-        description: Sisi panjang render (1920 master, 640 pratinjau)
+        description: Sisi panjang keluaran (1920 master, 640 pratinjau)
         required: false
         default: '640'
+      kerja:
+        description: Sisi render kerja lalu upscale lanczos ke sisi (0 = render langsung di sisi, mis. kerja=1280 sisi=1920)
+        required: false
+        default: '0'
 permissions: { contents: read }
 concurrency: { group: 'lukis-${{ inputs.cerita }}', cancel-in-progress: false }
 jobs:
@@ -30,8 +34,10 @@ jobs:
         env: { CERITA: '${{ inputs.cerita }}', SUARA: '${{ inputs.suara }}' }
         run: |
           test -f "$SUARA/dialog.srt" && test -f "$SUARA/timing.json" && ls "$SUARA/suara"/*.wav
-          cd gaya-lukis/mesin && node shard.mjs plan "../../$CERITA" "../../$SUARA/suara" | tee /tmp/plan.json
+          cd gaya-lukis/mesin && PLAN_DIR=/tmp/plan-lukis node shard.mjs plan "../../$CERITA" "../../$SUARA/suara" | tee /tmp/plan.json
           echo "frame=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("/tmp/plan.json","utf8")).frame)')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: lukis-plan, path: /tmp/plan-lukis, if-no-files-found: error, retention-days: 2, overwrite: true }
   frame:
     needs: plan
     runs-on: ubuntu-latest
@@ -43,15 +49,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        with: { node-version: 22, cache: npm, cache-dependency-path: gaya-lukis/mesin/package-lock.json }
+      - uses: actions/download-artifact@v4
+        with: { name: lukis-plan, path: /tmp/plan-lukis }
       - run: cd gaya-lukis/mesin && npm ci --no-audit --no-fund
-      - name: Render shard (timing VO, tanpa teks dialog bawaan)
+      - name: Render shard berbobot (timing VO dari plan, tanpa teks dialog bawaan)
         env:
           ID: ${{ matrix.id }}
           CERITA: ${{ inputs.cerita }}
           SUARA: ${{ inputs.suara }}
-          SISI: ${{ inputs.sisi }}
+          SISI: ${{ inputs.kerja != '0' && inputs.kerja || inputs.sisi }}
+          SUARAJS: /tmp/plan-lukis/suara.json
+          RENTANG: /tmp/plan-lukis/rentang.json
+          TOTAL_FRAME: ${{ needs.plan.outputs.frame }}
           CHROME: /usr/bin/google-chrome
         run: cd gaya-lukis/mesin && node shard.mjs frame "../../$CERITA" "../../$SUARA/suara" "$ID" 40 ../../out/frame
       - uses: actions/upload-artifact@v4
@@ -68,7 +78,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with: { node-version: 22, cache: npm, cache-dependency-path: gaya-lukis/mesin/package-lock.json }
       - uses: actions/download-artifact@v4
         with:
           pattern: lukis-shard-*
@@ -85,7 +95,7 @@ jobs:
         run: |
           cd gaya-lukis/mesin
           node shard.mjs audio "../../$CERITA" "../../$SUARA/suara" ../../out/campur.wav
-          node shard.mjs join ../../out/frame ../../out/hasil.mp4 ../../out/campur.wav "../../$SUARA/dialog.srt" "$FRAME"
+          node shard.mjs join ../../out/frame ../../out/hasil.mp4 ../../out/campur.wav "../../$SUARA/dialog.srt" "$FRAME" "${{ inputs.kerja != '0' && inputs.sisi || '0' }}"
           ffprobe -v error -show_entries stream=codec_type,codec_name,width,height -show_entries format=duration -of default=noprint_wrappers=1 ../../out/hasil.mp4
       - uses: actions/upload-artifact@v4
         with:

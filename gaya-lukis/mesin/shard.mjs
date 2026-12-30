@@ -29,15 +29,25 @@ function susunSuara(cerita,suaraDir){
   if(R.salah.length){console.error(R.salah.join('\n'));process.exit(2)}
   return {R,S,W,sd};
 }
-if(cmd==='plan'){const {R}=susunSuara(berkas,a1);console.log(JSON.stringify({durasi:R.durasi,frame:Math.round(R.durasi*24),kalimat:R.ucap.length}))}
+function rentangBerbobot(R,n=40){const m=Math.round(R.durasi*24),w=new Float64Array(m).fill(1);
+  for(const mo of R.momen||[]){const a=Math.max(0,Math.floor((mo.t0??mo.t??0)*24)),z=Math.min(m,Math.ceil((mo.t1??(mo.t??0)+1)*24));for(let f=a;f<z;f++)w[f]+=.35}
+  const total=w.reduce((x,y)=>x+y,0),out=[];let f=0,acc=0;
+  for(let i=0;i<n;i++){const target=total*(i+1)/n;let z=f;while(z<m-(n-i-1)&&acc+w[z]<=target){acc+=w[z];z++}if(z===f&&f<m){acc+=w[f];z=f+1}out.push([f,z]);f=z}
+  out[n-1][1]=m;return out}
+if(cmd==='plan'){const {R,S}=susunSuara(berkas,a1);const dir=process.env.PLAN_DIR;const rentang=rentangBerbobot(R,40);
+  if(dir){fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+'/suara.json',JSON.stringify(S));fs.writeFileSync(dir+'/rentang.json',JSON.stringify(rentang))}
+  console.log(JSON.stringify({durasi:R.durasi,frame:Math.round(R.durasi*24),kalimat:R.ucap.length,rentang}))}
 else if(cmd==='frame'){
-  const suaraDir=a1,i=+a2,n=+a3,dir=a4,{R,S}=susunSuara(berkas,suaraDir),m=Math.round(R.durasi*24);
-  const sj=path.join(os.tmpdir(),'lukis-suara.json');fs.writeFileSync(sj,JSON.stringify(S));
+  const suaraDir=a1,i=+a2,n=+a3,dir=a4;
+  let m,sj=process.env.SUARAJS;
+  if(sj&&fs.existsSync(sj)&&process.env.TOTAL_FRAME){m=+process.env.TOTAL_FRAME}
+  else{const {R,S}=susunSuara(berkas,suaraDir);m=Math.round(R.durasi*24);sj=path.join(os.tmpdir(),'lukis-suara.json');fs.writeFileSync(sj,JSON.stringify(S))}
   fs.mkdirSync(dir,{recursive:true});
+  let a=Math.floor(i*m/n),z=Math.floor((i+1)*m/n),rentang='';
+  if(process.env.RENTANG&&fs.existsSync(process.env.RENTANG)){const rr=JSON.parse(fs.readFileSync(process.env.RENTANG,'utf8'));if(rr[i]){[a,z]=rr[i];rentang=a+':'+z}}
   const r=spawnSync(process.execPath,[A+'/mesin.mjs','render',berkas,'/tmp/tidak-dipakai.mp4'],
-    {stdio:'inherit',env:{...process.env,SUARAJS:sj,BISU:'1',TANPA_DIALOG:'1',BAGIAN:[i,n,path.resolve(dir),m].join(',')}});
+    {stdio:'inherit',env:{...process.env,SUARAJS:sj,BISU:'1',TANPA_DIALOG:'1',BAGIAN:rentang?[0,1,path.resolve(dir),m,rentang].join(','):[i,n,path.resolve(dir),m].join(',')}});
   if(r.status)process.exit(r.status);
-  const a=Math.floor(i*m/n),z=Math.floor((i+1)*m/n);
   for(let f=a;f<z;f++)if(!fs.existsSync(`${dir}/${String(f).padStart(5,'0')}.jpg`)){console.error('frame hilang',f);process.exit(3)}
   console.log('shard',i,'dari',n,'frame',a,'-',z-1,'total',m);
 }
@@ -50,7 +60,7 @@ else if(cmd==='audio'){
   console.log('audio campur jadi',out,R.durasi.toFixed(2),'detik');
 }
 else if(cmd==='join'){
-  const dir=berkas,out=a1,wav=a2,srt=a3,total=+a4;
+  const dir=berkas,out=a1,wav=a2,srt=a3,total=+a4,targetSisi=+process.argv[8]||0;
   if(!total){console.error('totalFrame wajib');process.exit(1)}
   const ada=new Set(fs.readdirSync(dir).filter(f=>/^\d+\.jpg$/.test(f)).map(f=>+f.slice(0,5)));
   const hilang=[];for(let f=0;f<total;f++)if(!ada.has(f))hilang.push(f);
@@ -58,7 +68,8 @@ else if(cmd==='join'){
   for(const f of [wav,srt])if(!fs.existsSync(f)){console.error('tidak ada',f);process.exit(1)}
   fs.mkdirSync(path.dirname(path.resolve(out)),{recursive:true});
   const srtAbs=path.resolve(srt).replace(/\\/g,'/').replace(/:/g,'\\:').replace(/'/g,"\\'");
-  const vf=`subtitles='${srtAbs}':force_style='FontName=DejaVu Sans,FontSize=10,Outline=1,Shadow=0,MarginV=54,MarginL=12,MarginR=12'`;
+  const sub=`subtitles='${srtAbs}':force_style='FontName=DejaVu Sans,FontSize=10,Outline=1,Shadow=0,MarginV=54,MarginL=12,MarginR=12'`;
+  const vf=targetSisi?`scale=-2:${targetSisi}:flags=lanczos,`+sub:sub;
   const args=['-y','-loglevel','error','-framerate','24','-i',dir+'/%05d.jpg','-i',wav,
     '-vf',vf,'-map','0:v','-map','1:a','-c:v','libx264','-preset','medium','-crf','17',
     '-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-t',String(total/24),'-movflags','+faststart',out];
