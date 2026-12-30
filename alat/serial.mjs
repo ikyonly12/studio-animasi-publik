@@ -16,7 +16,7 @@ const srt=(spec.subs||[]).map(([a,b,line],i)=>{
  if(!Number.isInteger(a)||!Number.isInteger(b)||a<last||b<=a||b>n||!line.trim()||line.split('\n').length>2||line.split('\n').some(x=>x.length>32)||/[{}<>\\]/.test(line))throw Error('Invalid caption '+i+' total frames '+n)
  last=b;return (i+1)+'\n'+clock(a)+' --> '+clock(b)+'\n'+line+'\n'
 }).join('\n')
-const hits=p.segments.map(s=>({f:s.hit,key:s.event.name,ok:s.ok,held:s.result.held,outcome:s.event.outcome}))
+const hits=p.segments.map(s=>({f:s.hit,key:s.event.name,ok:s.ok,held:s.result.held,outcome:s.outcome,intended:s.intended,gap:+s.gap.toFixed(3)}))
 const stamp=createHash('sha256').update(JSON.stringify([spec,width])).update(fs.readdirSync('mesin').filter(x=>x.endsWith('.js')).sort().map(x=>fs.readFileSync('mesin/'+x,'utf8')).join('')).digest('hex')
 const meta={stamp,n,width,hits}
 if(fs.existsSync(path('plan.json'))&&JSON.parse(fs.readFileSync(path('plan.json'))).stamp!==stamp)throw Error('Cache mismatch. New output name required')
@@ -37,6 +37,6 @@ if(pending().length)throw Error('Missing frames')
 execFileSync('python3',['alat/finish.py',base],{stdio:'inherit'})
 console.log('seconds',(Date.now()-start)/1000)
 const review={stage:'review',stamp:createHash('sha256').update(fs.readFileSync(path('episode.mp4'))).digest('hex'),publish:false}
-const flags=hits.filter(h=>!h.ok&&h.outcome!=='miss').map(e=>['inspect contact',e.f])
+const flags=hits.filter(h=>!h.ok&&h.intended!=='miss').map(e=>['inspect contact: intended '+e.intended+' downgraded to miss',e.f])
 fs.writeFileSync(path('STATE.json'),JSON.stringify(review))
 fs.writeFileSync(path('QC.json'),JSON.stringify({pending:[],errors:[],notes:flags,manualReview:true}))

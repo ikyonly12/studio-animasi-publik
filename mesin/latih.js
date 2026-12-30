@@ -61,14 +61,18 @@ export function pair(id,target,name,weapon=null,response='block',hand='R',varian
    const arm=ik(sh,v,K.lengan,K.hasta,V(0,-1,0))
    j.wrL=arm.e;j.elL=arm.m;j.errors.armL=arm.error
   }
-  const guard=socket(B.w,B.j,'L')
+  const targetJoint={uppercut:'leh',elbow:'O',knee:'pel',frontkick:'pin',sweep:'anL',roundhouse:'O',spin:'anL',aerial:'O',slam:'pin',wall:'pin'}[name]
+  const guard=targetJoint?point(B.w,B.j[targetJoint]):socket(B.w,B.j,'L')
   return {A,B,grip,dir,tip,guard}
  }
  const peak=pose(a.impact)
- const radius=weapon==='hammer'?.81:.49
- const len=(weapons[weapon]?.reach||0)+radius
  const start=weapon?peak.grip:peak.tip
- const dx=Math.max(2.28,start.x-peak.guard.x+Math.sqrt(Math.max(0,len*len-(peak.guard.y-start.y)**2)))
+ const dy=peak.guard.y-start.y
+ // Contact surface: horizontal standoff .34 from target centre, so a taller/shorter
+ // opponent does not make contact geometrically impossible. Radius grows with |dy|.
+ const radius=weapon==='hammer'?.81:weapon?.49:Math.hypot(dy,.34)
+ const len=(weapons[weapon]?.reach||0)+radius
+ const dx=Math.max(weapon?2.28:0.2,start.x-peak.guard.x+Math.sqrt(Math.max(0,len*len-dy*dy)))
  const dz=start.z-peak.guard.z
  return {a,b,at(t){
   const p=pose(t),u=sm(a.impact+a.freeze,a.finish,t),push=moves[response].avoid||['perfect','parry','catch'].includes(response)?0:clamp((weapons[weapon]?.weight||1)/actors[target].mass)*(moves[response].guard?.11:.55)*u

@@ -22,8 +22,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Fetch three.js r188
-        run: mkdir -p mesin/three && curl -sL -o mesin/three/three.core.js https://unpkg.com/three@0.188.0/build/three.core.js && curl -sL -o mesin/three/three.module.js https://unpkg.com/three@0.188.0/build/three.module.js
       - name: Render assigned frames
         env:
           ID: ${{ matrix.id }}

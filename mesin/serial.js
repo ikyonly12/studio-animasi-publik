@@ -19,7 +19,7 @@ export default async function serial(q){
   }
   if(s.tool){const tool=prop(s.tool);tool.set(s);g.add(tool)}
   U.kab0.value=15;U.amb.value.set('#adbaff')
-  C.position.set(3*Math.cos(t*3.14),spec.high?5.4:1.6,15.2-2*Math.sin(t*3.14));C.lookAt(0,2.1,0)
+  C.position.set(2.6*Math.cos(t*3.14),spec.high?5.0:1.6,13.2-1.7*Math.sin(t*3.14));C.lookAt(0,2.0,0)
   const cv=gambar(R,S,C,w,w*16/9,{langit:sky,ss:1,garis:0,tinta:'#242442',pusat:[0,2,0],luas:10,mekar:.22,vinyet:.29,shadow:w>=540?1536:640})
   await fetch('/save/'+String(f).padStart(5,'0')+'.jpg',{method:'POST',body:await new Promise(r=>cv.toBlob(r,'image/jpeg',.97))})
   g.remove(...dolls.values());S.traverse(m=>{m.geometry?.dispose();m.material?.dispose()})

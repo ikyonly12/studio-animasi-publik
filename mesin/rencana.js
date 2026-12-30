@@ -25,18 +25,16 @@ export function plan({hero='hero',rival='rival',weapon='hammer',script,history=[
    const t=f<=hit?d.a.impact*clamp((f-frame)/Math.max(1,hit-frame)):d.a.impact+(d.a.finish-d.a.impact)*clamp((f-hit)/Math.max(1,event.end-hit))
    const p=d.at(t)
    for(const s of [p.A,p.B])s.w.z=s.side
-   if(kick){
-    p.B.w.z=lateral;p.tip=toe(p.A.w);p.guard=point(p.B.w,p.B.j.pin)
-    p.gap=p.tip.distanceTo(p.guard)-.49
-   }
+   if(kick){p.tip=toe(p.A.w)}
    return p
   }
-  const m=sample(hit),prev=sample(hit-2)
+  const m=sample(hit),prev=sample(Math.max(frame,hit-4))
   const distance=p=>p.tip.distanceTo(p.guard)
   const close=distance(prev)-distance(m)
   const ok=event.outcome!=='miss'&&Math.abs(m.gap)<.08&&close>.012
-  const result=impactPolicy({outcome:ok?event.outcome:'miss',impulse:event.impulse||0,normal:V(1,moves[name].lift?.6:0,0)})
-  segments.push({event,hit,tool,ok,close,result,at(f){
+  const outcome=ok?event.outcome:'miss'
+  const result=impactPolicy({outcome,impulse:event.impulse||0,normal:V(1,moves[name].lift?.6:0,0)})
+  segments.push({event,hit,tool,ok,close,gap:m.gap,outcome,intended:event.outcome,result,at(f){
    const p=sample(f),t=f-hit
    if(t>=0){
     const u=clamp(t/Math.max(1,event.end-hit))
