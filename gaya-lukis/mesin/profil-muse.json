@@ -1,1 +1,66 @@
-{"argv":["python3","adapter_muse.py","--model","{model}","--id","{voice}","--text","{text}","--style","{style}","--output","{out}"],"cast":{"ibu":{"model":"Muse-TTS","voice":"avocado_v2:myrtle"},"sari":{"model":"Muse-TTS","voice":"avocado_v2:paloma"}}}
+{
+ "argv": [
+  "python3",
+  "adapter_muse.py",
+  "--model",
+  "{model}",
+  "--id",
+  "{voice}",
+  "--text",
+  "{text}",
+  "--style",
+  "{style}",
+  "--output",
+  "{out}"
+ ],
+ "cast": {
+  "ibu": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:myrtle"
+  },
+  "sari": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:paloma"
+  },
+  "aku": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:MAI_03"
+  },
+  "bocah": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:chip"
+  },
+  "pak": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:vincent"
+  },
+  "kakak": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:ronan"
+  },
+  "rina": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:melody"
+  },
+  "satpam": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:hubert"
+  },
+  "dodo": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:lumi"
+  },
+  "joko": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:briggs"
+  },
+  "surti": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:Karen"
+  },
+  "utama": {
+   "model": "Muse-TTS",
+   "voice": "avocado_v2:MAI_03"
+  }
+ }
+}

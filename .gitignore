@@ -10,3 +10,8 @@ episodes/*/audio/
 .venv/
 __pycache__/
 *.pyc
+
+# gaya-lukis artefak lokal
+gaya-lukis/mesin/hasil*/
+gaya-lukis/mesin/.cache-tts/
+out/

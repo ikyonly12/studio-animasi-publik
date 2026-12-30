@@ -1,0 +1,29 @@
+{
+  "durasi": 9.208333333333334,
+  "lines": [
+    {
+      "no": 9,
+      "siapa": "joko",
+      "teks": "Woy! Ayam gue!",
+      "cara": "teriak",
+      "t": 0,
+      "d": 1.563
+    },
+    {
+      "no": 16,
+      "siapa": "surti",
+      "teks": "Berhenti kamu!",
+      "cara": "teriak",
+      "t": 2.2866666666666666,
+      "d": 1.087
+    },
+    {
+      "no": 21,
+      "siapa": "dodo",
+      "teks": "Aku nggak nyolong. Ayamnya yang ngikutin aku.",
+      "cara": null,
+      "t": 4.291666666666667,
+      "d": 3.579
+    }
+  ]
+}

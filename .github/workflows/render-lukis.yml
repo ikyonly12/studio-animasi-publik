@@ -6,14 +6,36 @@ on:
         description: Path cerita.txt di repo
         required: true
         default: gaya-lukis/contoh/5-komedi-pasar.txt
+      suara:
+        description: Folder uji berisi suara/ dialog.srt timing.json (dibuat lokal via seri.py+adapter)
+        required: true
+        default: gaya-lukis/uji/5-komedi-pasar
       sisi:
         description: Sisi panjang render (1920 master, 640 pratinjau)
         required: false
-        default: '1920'
+        default: '640'
 permissions: { contents: read }
+concurrency: { group: 'lukis-${{ inputs.cerita }}', cancel-in-progress: false }
 jobs:
-  frame:
+  plan:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs: { frame: '${{ steps.p.outputs.frame }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - id: p
+        env: { CERITA: '${{ inputs.cerita }}', SUARA: '${{ inputs.suara }}' }
+        run: |
+          test -f "$SUARA/dialog.srt" && test -f "$SUARA/timing.json" && ls "$SUARA/suara"/*.wav
+          cd gaya-lukis/mesin && node shard.mjs plan "../../$CERITA" "../../$SUARA/suara" | tee /tmp/plan.json
+          echo "frame=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("/tmp/plan.json","utf8")).frame)')" >> "$GITHUB_OUTPUT"
+  frame:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -22,24 +44,27 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: cd gaya-lukis/mesin && npm ci --no-audit --no-fund
-      - name: Render shard
+      - name: Render shard (timing VO, tanpa teks dialog bawaan)
         env:
           ID: ${{ matrix.id }}
           CERITA: ${{ inputs.cerita }}
+          SUARA: ${{ inputs.suara }}
           SISI: ${{ inputs.sisi }}
           CHROME: /usr/bin/google-chrome
-        run: cd gaya-lukis/mesin && node shard.mjs frame "../../$CERITA" "$ID" 40 ../../out/frame
+        run: cd gaya-lukis/mesin && node shard.mjs frame "../../$CERITA" "../../$SUARA/suara" "$ID" 40 ../../out/frame
       - uses: actions/upload-artifact@v4
         with:
           name: lukis-shard-${{ matrix.id }}
           path: out/frame/*.jpg
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 2
           overwrite: true
   join:
+    needs: [plan, frame]
     runs-on: ubuntu-latest
-    needs: frame
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -49,10 +74,22 @@ jobs:
           pattern: lukis-shard-*
           path: out/frame
           merge-multiple: true
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: cd gaya-lukis/mesin && node shard.mjs join ../../out/frame ../../out/hasil.mp4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: cd gaya-lukis/mesin && npm ci --no-audit --no-fund
+      - name: Audio campur (dialog+suasana+ducking) lalu join+subtitle, validasi kontinuitas
+        env:
+          CERITA: ${{ inputs.cerita }}
+          SUARA: ${{ inputs.suara }}
+          FRAME: ${{ needs.plan.outputs.frame }}
+          CHROME: /usr/bin/google-chrome
+        run: |
+          cd gaya-lukis/mesin
+          node shard.mjs audio "../../$CERITA" "../../$SUARA/suara" ../../out/campur.wav
+          node shard.mjs join ../../out/frame ../../out/hasil.mp4 ../../out/campur.wav "../../$SUARA/dialog.srt" "$FRAME"
+          ffprobe -v error -show_entries stream=codec_type,codec_name,width,height -show_entries format=duration -of default=noprint_wrappers=1 ../../out/hasil.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: Lukis
           path: out/hasil.mp4
+          if-no-files-found: error
           overwrite: true
