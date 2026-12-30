@@ -1,0 +1,72 @@
+name: Render Diorama Baru
+on:
+  workflow_dispatch:
+    inputs:
+      scene:
+        description: Nama scene di diorama-studio/scenes/
+        required: true
+        default: kerangka
+      size:
+        description: Ukuran WxH (270x480 pratinjau, 1080x1920 master portrait)
+        required: true
+        default: '270x480'
+permissions: { contents: read }
+jobs:
+  piece:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        id: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: diorama-studio/package-lock.json }
+      - name: Pasang dependensi sistem
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri python3-numpy python3-pil > /dev/null
+      - run: cd diorama-studio && npm ci --no-audit --no-fund
+      - name: Doctor
+        if: matrix.id == 0
+        run: cd diorama-studio && xvfb-run -a npm run doctor || true
+      - name: Render potongan shard
+        env:
+          ID: ${{ matrix.id }}
+          SCENE: ${{ inputs.scene }}
+          SIZE: ${{ inputs.size }}
+        run: cd diorama-studio && xvfb-run -a node tools/shard.mjs piece --scene "$SCENE" --size "$SIZE" --id "$ID" --total 40 --out out/shard
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diorama-shard-${{ matrix.id }}
+          path: diorama-studio/out/shard/p*.mp4
+          if-no-files-found: warn
+          retention-days: 2
+          overwrite: true
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs: piece
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: diorama-studio/package-lock.json }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg xvfb python3-numpy python3-pil > /dev/null
+      - run: cd diorama-studio && npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: diorama-shard-*
+          path: diorama-studio/out/shard
+          merge-multiple: true
+      - name: Gabung potongan (cicil memakai ulang yang sah)
+        env:
+          SCENE: ${{ inputs.scene }}
+          SIZE: ${{ inputs.size }}
+        run: cd diorama-studio && xvfb-run -a node tools/shard.mjs join --scene "$SCENE" --size "$SIZE" --out out/shard
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Diorama-${{ inputs.scene }}
+          path: |
+            diorama-studio/out/shard/${{ inputs.scene }}.mp4
+            diorama-studio/out/shard/potongan.json
+          if-no-files-found: error
+          overwrite: true
