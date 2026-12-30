@@ -1,0 +1,82 @@
+name: render-tinta
+# Tinta Hidup 1.6.0 (seri Arsy) di subfolder tinta-hidup/. Optimasi vs workflow bawaan paket:
+# 40 shard (bawaan paket 20), sampel bawaan 12 = mutu final menurut docs/RENDER.md (bukan 20),
+# tanpa apt-get (ffmpeg bawaan runner), cache node_modules + bundle Remotion antar-run.
+run-name: tinta · ${{ inputs.episode || inputs.varian }} · ${{ inputs.total }} frame · ${{ inputs.sampel }} sampel · ${{ inputs.shard }} shard
+on:
+  workflow_dispatch:
+    inputs:
+      varian: { description: Varian adegan, default: angkat-dekat, type: string }
+      total: { description: Jumlah frame mulai dari 0, default: '96', type: string }
+      sampel: { description: Sampel cahaya per frame (final 12), default: '12', type: string }
+      shard: { description: Jumlah shard, default: '40', type: string }
+      adegan: { description: Folder di tinta-hidup/scenes/, default: uji-mesin, type: string }
+      episode: { description: 'Folder di tinta-hidup/episodes/. Bila diisi: diambil dari timeline.json', default: '', type: string }
+      shot: { description: 'Hanya shot ini, misalnya s030,s060. Kosong = semua shot', default: '', type: string }
+      mutu: { description: 'Batas sampel episode: draf 6, benchmark 10, final apa adanya', default: final, type: choice, options: [draf, benchmark, final] }
+      concurrency: { description: 'Halaman render bersamaan per shard', default: '1', type: string }
+permissions: { contents: read }
+concurrency: { group: 'render-tinta-${{ inputs.episode || inputs.adegan }}', cancel-in-progress: false }
+defaults: { run: { working-directory: tinta-hidup } }
+env: { GL: swangle, VARIAN: '${{ inputs.varian }}', TOTAL: '${{ inputs.total }}', SAMPEL: '${{ inputs.sampel }}', SHARD: '${{ inputs.shard }}', ADEGAN: '${{ inputs.adegan }}', EPISODE: '${{ inputs.episode }}', SHOT: '${{ inputs.shot }}', MUTU: '${{ inputs.mutu }}', CLIP_CONCURRENCY: '${{ inputs.concurrency }}' }
+jobs:
+  siap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs: { daftar: '${{ steps.m.outputs.daftar }}', total: '${{ steps.m.outputs.total }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm, cache-dependency-path: tinta-hidup/package-lock.json }
+      - id: m
+        run: node tools/biaya.mjs --ci 1 >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: nm
+        with: { path: tinta-hidup/node_modules, key: "tinta-nm-${{ hashFiles('tinta-hidup/package-lock.json') }}" }
+      - if: steps.nm.outputs.cache-hit != 'true'
+        run: npm ci --no-audit --no-fund
+      - name: Gerbang, hanya shot yang sudah lolos pratinjau
+        if: inputs.episode != ''
+        run: node tools/siap.mjs --episode "$EPISODE" --shot "$SHOT"
+      - uses: actions/cache@v4
+        with: { path: tinta-hidup/cache, key: "tinta-bundle-${{ hashFiles('tinta-hidup/engine/**', 'tinta-hidup/scenes/**', 'tinta-hidup/styles/**', 'tinta-hidup/package-lock.json') }}" }
+      - run: node tools/still.mjs --bundle-saja 1 && rm -rf cache/bundle && mv cache/bundle-* cache/bundle
+      - uses: actions/upload-artifact@v7
+        with: { name: tinta-bundle, path: tinta-hidup/cache/bundle, retention-days: 3 }
+  render:
+    needs: siap
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, max-parallel: 40, matrix: { i: '${{ fromJson(needs.siap.outputs.daftar) }}' } }
+    env: { I: '${{ matrix.i }}', N: '${{ strategy.job-total }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm, cache-dependency-path: tinta-hidup/package-lock.json }
+      - uses: actions/cache@v4
+        id: nm
+        with: { path: tinta-hidup/node_modules, key: "tinta-nm-${{ hashFiles('tinta-hidup/package-lock.json') }}" }
+      - if: steps.nm.outputs.cache-hit != 'true'
+        run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v8
+        with: { name: tinta-bundle, path: tinta-hidup/cache/bundle }
+      - run: |
+          if [ -n "$EPISODE" ]; then node tools/clip.mjs --bundle cache/bundle --timeline "episodes/$EPISODE/timeline.json" --shot "$SHOT" --mutu "$MUTU" --shard "$I/$N" --out out/frames
+          else node tools/clip.mjs --bundle cache/bundle --adegan "$ADEGAN" --v "$VARIAN" --s "$SAMPEL" --total "$TOTAL" --shard "$I/$N" --out out/frames; fi
+      - uses: actions/upload-artifact@v7
+        with: { name: 'tinta-frames-${{ matrix.i }}', path: tinta-hidup/out/frames, if-no-files-found: error, retention-days: 3, compression-level: 0 }
+  gabung:
+    needs: [siap, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { JUMLAH: '${{ needs.siap.outputs.total }}', NAMA: '${{ inputs.episode || inputs.varian }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { pattern: tinta-frames-*, path: tinta-hidup/out/frames, merge-multiple: true }
+      - run: ffmpeg -version | head -1
+      - run: |
+          if [ -n "$EPISODE" ]; then node tools/gabung.mjs --in out/frames --total "$JUMLAH" --episode "$EPISODE" --shot "$SHOT" --mutu "$MUTU" --out out
+          else node tools/gabung.mjs --in out/frames --total "$JUMLAH" --out "out/$NAMA.mp4"; fi
+      - uses: actions/upload-artifact@v7
+        with: { name: 'tinta-video-${{ inputs.episode || inputs.varian }}', path: 'tinta-hidup/out/*.mp4', if-no-files-found: error }
