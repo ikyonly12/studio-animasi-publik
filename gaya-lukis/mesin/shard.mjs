@@ -9,7 +9,12 @@ import {spawnSync} from 'node:child_process';import fs from 'node:fs';import os 
 import {susun} from './w/rantai.js';
 const A=path.dirname(new URL(import.meta.url).pathname),[,,cmd,berkas,a1,a2,a3,a4]=process.argv,ff=process.env.FFMPEG||'ffmpeg';
 const DF=JSON.parse(fs.readFileSync(A+'/daftar.json','utf8'));
-const pcm=f=>{const b=spawnSync(ff,['-v','error','-i',f,'-ac','1','-ar','48000','-f','f32le','-'],{maxBuffer:2e9}).stdout;return new Float32Array(b.buffer,b.byteOffset,Math.floor(b.length/4)).slice()};
+// WAV PCM murni JS (tanpa ffmpeg di job plan): dukung PCM16/24/32 + float32, resample linear ke 48k mono
+const pcm=f=>{if(!/\.wav$/i.test(f)){const b=spawnSync(ff,['-v','error','-i',f,'-ac','1','-ar','48000','-f','f32le','-'],{maxBuffer:2e9}).stdout;return new Float32Array(b.buffer,b.byteOffset,Math.floor(b.length/4)).slice()}
+ const b=fs.readFileSync(f);let fmt=null,data=null;for(let o=12;o+8<=b.length;){const id=b.toString('ascii',o,o+4),sz=b.readUInt32LE(o+4);if(id==='fmt ')fmt={audio:b.readUInt16LE(o+8),ch:b.readUInt16LE(o+10),rate:b.readUInt32LE(o+12),bits:b.readUInt16LE(o+22)};if(id==='data')data=b.subarray(o+8,o+8+sz);o+=8+sz+(sz%2)}
+ if(!fmt||!data)throw new Error('WAV tidak terbaca: '+f);const bps=fmt.bits/8,n=Math.floor(data.length/(bps*fmt.ch)),x=new Float32Array(n);
+ for(let i=0;i<n;i++){let v=0;for(let c=0;c<fmt.ch;c++){const p=(i*fmt.ch+c)*bps;v+=fmt.audio===3?data.readFloatLE(p):fmt.bits===16?data.readInt16LE(p)/32768:fmt.bits===24?data.readIntLE(p,3)/8388608:data.readInt32LE(p)/2147483648}x[i]=v/fmt.ch}
+ if(fmt.rate===48000)return x;const m=Math.round(n*48000/fmt.rate),y=new Float32Array(m);for(let i=0;i<m;i++){const q=i*fmt.rate/48000,j=Math.floor(q);y[i]=x[j]+(x[Math.min(n-1,j+1)]-x[j])*(q-j)}return y};
 // Sama persis logika S/W di cerita.mjs: durasi+envelope dari WAV, timing VO menggerakkan film.
 function susunSuara(cerita,suaraDir){
   const teks=fs.readFileSync(cerita,'utf8'),sd=path.resolve(suaraDir);
