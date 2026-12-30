@@ -1,6 +1,6 @@
 # Siap pasang di repo publik ikyonly12/studio-animasi-publik sebagai .github/workflows/render-lampion.yml
 # Paket film-lampion diasumsikan di subfolder film-lampion/ di repo tersebut (satu repo render untuk semua gaya).
-# BELUM diuji di GitHub Actions untuk gaya ini.
+# Teruji 2026-12-31: payung/uji-malam 40 shard sukses 8m33s, MP4 720x1280 10dtk.
 name: render-lampion
 run-name: ${{ inputs.seri }}/${{ inputs.episode }} · ${{ inputs.shard }} shard
 on:
