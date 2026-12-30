@@ -1,0 +1,588 @@
+{
+ "schema": "lampion.series/1",
+ "series_id": "kincir",
+ "title": "Windmill Village (test fixture)",
+ "audience_hypothesis": "penonton yang suka mesin sederhana dan sebab-akibat",
+ "return_promise": "satu bagian mesin kampung macet, satu tindakan kecil menghidupkan semuanya",
+ "brand_mode": "tokoh-tetap",
+ "genre": "petualangan kecil",
+ "speech_mode": "none",
+ "recurring_cast": [
+  "lumi",
+  "togu"
+ ],
+ "world_rule": "angin yang ditangkap kampung selalu keluar di tempat lain",
+ "signature": "derit kincir sebelum berputar",
+ "forbid": [
+  "narator"
+ ],
+ "baseline_status": "provisional",
+ "state_rev": 0,
+ "locale": "en",
+ "characters": {
+  "lumi": {
+   "name": "Lumi",
+   "shape": "bawang",
+   "colors": {
+    "kulit": "#ffd49a",
+    "rambut": "#2f3a5c",
+    "baju": "#e0803c",
+    "iris": "#3f6a5c",
+    "pita": "#ffe6b0",
+    "celana": "#4a5a6c",
+    "sepatu": "#8a5a3a"
+   },
+   "acting": {
+    "energy": 1.15,
+    "tempo": 1.15
+   },
+   "voice": {
+    "pitch": 300
+   }
+  },
+  "togu": {
+   "name": "Togu",
+   "shape": "tabung",
+   "colors": {
+    "kulit": "#f5c08a",
+    "rambut": "#3a2a24",
+    "baju": "#4f7a4c",
+    "iris": "#6a4a2a",
+    "pita": "#e8d7a0",
+    "celana": "#5a4636",
+    "sepatu": "#2f2a34"
+   },
+   "acting": {
+    "energy": 0.8,
+    "tempo": 0.9
+   },
+   "voice": {
+    "pitch": 170
+   }
+  }
+ },
+ "places": {
+  "bukit-kincir": {
+   "mode": "luar",
+   "ground": {
+    "type": "rumput"
+   },
+   "paths": [
+    {
+     "w": 1.5,
+     "points": [
+      [
+       0.4,
+       6
+      ],
+      [
+       0.1,
+       2.2
+      ],
+      [
+       0,
+       -0.6
+      ],
+      [
+       -0.7,
+       -3.4
+      ]
+     ]
+    },
+    {
+     "w": 1.1,
+     "points": [
+      [
+       0,
+       -0.4
+      ],
+      [
+       6.5,
+       -1.2
+      ]
+     ]
+    }
+   ],
+   "plaza": [
+    -1.4,
+    -1.6,
+    1.5,
+    1.3
+   ],
+   "palette": {
+    "atap": "#b8543a",
+    "aksen": "#2f7f86",
+    "dinding": "#f0dcb0",
+    "kain": [
+     "#d8553c",
+     "#ffefcf"
+    ]
+   },
+   "build": [
+    {
+     "id": "mill",
+     "type": "menara",
+     "at": [
+      -1.0,
+      -4.6
+     ],
+     "ry": 14
+    },
+    {
+     "id": "gudang",
+     "type": "gudang",
+     "at": [
+      2.7,
+      -3.6
+     ],
+     "ry": -18,
+     "palette": {
+      "atap": "#3f7f88"
+     }
+    },
+    {
+     "id": "rumah",
+     "type": "bulat",
+     "at": [
+      -4.4,
+      -2.6
+     ],
+     "ry": 24
+    }
+   ],
+   "items": [
+    {
+     "id": "tuas-meja",
+     "type": "tong",
+     "at": [
+      0.42,
+      -0.35
+     ]
+    },
+    {
+     "type": "peti",
+     "at": [
+      1.35,
+      -1.25
+     ],
+     "ry": 20
+    },
+    {
+     "type": "pagar",
+     "at": [
+      -2.3,
+      0.3
+     ],
+     "ry": 82,
+     "w": 2.2
+    },
+    {
+     "id": "tali",
+     "type": "taliLampion",
+     "from": [
+      -0.4,
+      3.1,
+      -3.6
+     ],
+     "to": [
+      2.4,
+      2.3,
+      -2.6
+     ],
+     "n": 6
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      1.55,
+      -1.95
+     ],
+     "goods": [
+      "karung"
+     ],
+     "n": 6,
+     "spread": 0.42
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      -1.75,
+      -2.6
+     ],
+     "goods": [
+      "karung",
+      "gandum"
+     ],
+     "n": 6,
+     "spread": 0.4
+    },
+    {
+     "type": "gerobak",
+     "at": [
+      -2.15,
+      -1.25
+     ],
+     "ry": 62,
+     "goods": [
+      "karung",
+      "gandum"
+     ],
+     "text": "WHEAT",
+     "icon": "gandum"
+    },
+    {
+     "type": "gerai",
+     "at": [
+      3.4,
+      0.35
+     ],
+     "ry": -58,
+     "w": 1.6,
+     "goods": [
+      "layang",
+      "baling"
+     ],
+     "text": "KITES",
+     "icon": "layang"
+    },
+    {
+     "type": "gerai",
+     "at": [
+      -2.95,
+      1.9
+     ],
+     "ry": 76,
+     "w": 1.4,
+     "goods": [
+      "roti",
+      "buah"
+     ],
+     "text": "BREAD",
+     "icon": "roti",
+     "color": "#2f7f86"
+    },
+    {
+     "type": "papanNama",
+     "at": [
+      1.1,
+      -2.2
+     ],
+     "y": 1.3,
+     "w": 0.95,
+     "h": 0.3,
+     "post": true,
+     "text": "WINDMILL",
+     "icon": "kincir",
+     "ry": -12
+    },
+    {
+     "type": "umbul",
+     "from": [
+      -1.4,
+      3.9,
+      -3.6
+     ],
+     "to": [
+      3.6,
+      2.7,
+      -1.6
+     ],
+     "n": 18
+    },
+    {
+     "type": "umbul",
+     "from": [
+      -3.4,
+      2.6,
+      0.2
+     ],
+     "to": [
+      -1.2,
+      3.6,
+      -3.6
+     ],
+     "n": 14
+    },
+    {
+     "type": "gantung",
+     "from": [
+      1.7,
+      2.05,
+      -2.55
+     ],
+     "to": [
+      3.5,
+      2.05,
+      -2.1
+     ],
+     "n": 5,
+     "goods": [
+      "layang",
+      "gandum"
+     ]
+    },
+    {
+     "type": "panji",
+     "at": [
+      0.35,
+      -3.0
+     ],
+     "y": 1.6,
+     "h": 1.2,
+     "post": true,
+     "icon": "kincir"
+    },
+    {
+     "type": "panji",
+     "at": [
+      -2.5,
+      -3.0
+     ],
+     "y": 1.6,
+     "h": 1.2,
+     "post": true,
+     "icon": "angin",
+     "color": "#2f7f86"
+    },
+    {
+     "type": "gambarLantai",
+     "at": [
+      0.1,
+      1.6
+     ],
+     "w": 1.5,
+     "icon": "kincir"
+    },
+    {
+     "type": "serpih",
+     "at": [
+      0.3,
+      -0.3
+     ],
+     "n": 40,
+     "r": 1.5,
+     "kind": "jerami"
+    },
+    {
+     "type": "serpih",
+     "at": [
+      1.0,
+      1.0
+     ],
+     "n": 20,
+     "r": 1.3,
+     "kind": "kertas"
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      -0.95,
+      -1.95
+     ],
+     "goods": [
+      "baling"
+     ],
+     "n": 2,
+     "spread": 0.12
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      1.05,
+      -2.15
+     ],
+     "goods": [
+      "baling"
+     ],
+     "n": 2,
+     "spread": 0.12
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      -1.15,
+      2.3
+     ],
+     "goods": [
+      "baling"
+     ],
+     "n": 2,
+     "spread": 0.12
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      1.35,
+      2.5
+     ],
+     "goods": [
+      "baling"
+     ],
+     "n": 2,
+     "spread": 0.12
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      -0.9,
+      3.2
+     ],
+     "goods": [
+      "baling"
+     ],
+     "n": 2,
+     "spread": 0.12
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      1.25,
+      3.5
+     ],
+     "goods": [
+      "baling"
+     ],
+     "n": 2,
+     "spread": 0.12
+    }
+   ],
+   "trees": [
+    {
+     "type": "rindang",
+     "at": [
+      -2.9,
+      -1.3
+     ],
+     "h": 3.0
+    },
+    {
+     "type": "buah",
+     "at": [
+      4.2,
+      -1.4
+     ],
+     "h": 2.3
+    }
+   ],
+   "grass": {
+    "n": 5200,
+    "area": 8
+   },
+   "far": {
+    "type": [
+     "bukit",
+     "desa"
+    ],
+    "n": 6,
+    "z": -13
+   },
+   "folk": [
+    {
+     "id": "petani",
+     "at": [
+      5.4,
+      -0.6
+     ],
+     "to": [
+      3.9,
+      -1.2
+     ],
+     "carry": [
+      "gandum"
+     ],
+     "phase": 0.3
+    },
+    {
+     "id": "tukangGiling",
+     "at": [
+      -0.75,
+      -2.75
+     ],
+     "ry": 15,
+     "h": 1.12,
+     "hat": "kain"
+    },
+    {
+     "id": "antre1",
+     "at": [
+      2.35,
+      -1.45
+     ],
+     "ry": -130,
+     "h": 1.0,
+     "hat": "caping"
+    },
+    {
+     "id": "antre2",
+     "at": [
+      2.95,
+      -1.75
+     ],
+     "ry": -115,
+     "h": 0.92
+    },
+    {
+     "id": "bocah",
+     "at": [
+      -1.7,
+      -0.35
+     ],
+     "ry": 120,
+     "h": 0.7,
+     "hat": ""
+    },
+    {
+     "id": "penjualLayang",
+     "at": [
+      2.75,
+      0.85
+     ],
+     "ry": 110,
+     "h": 1.05
+    },
+    {
+     "id": "ibuRoti",
+     "at": [
+      -2.3,
+      2.3
+     ],
+     "ry": -80,
+     "h": 1.08
+    }
+   ],
+   "points": {
+    "pengait": [
+     0.42,
+     0.56,
+     -0.35
+    ]
+   },
+   "theme": {
+    "motif": [
+     "kincir",
+     "layang",
+     "gandum",
+     "angin"
+    ],
+    "words": [
+     "WINDMILL",
+     "KITES",
+     "WHEAT",
+     "WIND"
+    ],
+    "colors": [
+     "#d8553c",
+     "#2f7f86",
+     "#e8b04a",
+     "#ffefcf",
+     "#7a5a9a",
+     "#6f9a4a"
+    ]
+   }
+  }
+ },
+ "subtitle": {
+  "style": "lantern",
+  "max": 3
+ }
+}

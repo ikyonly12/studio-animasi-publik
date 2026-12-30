@@ -1,0 +1,8 @@
+{
+ "ambil": "tangan menyentuh benda", "taruh": "benda diletakkan", "tapak": "langkah (otomatis dari jalan)", "mendarat": "kaki mendarat",
+ "benang": "benang ditarik", "ketuk_kayu": "palu kena kayu", "sapuan": "sapu di lantai", "aduk": "sendok di wadah", "gores": "pena di kertas", "daun": "daun tersibak", "tepuk": "tepuk tangan", "derak_gigi": "roda gigi",
+ "kain_kibas": "kain dikibas", "payung_buka": "payung mengembang", "payung_tutup": "payung menguncup", "kertas_kibar": "kertas tertiup", "kertas_sobek": "kertas robek", "kotak_buka": "tutup kotak", "kayu_derit": "kayu berderit", "geser_pintu": "pintu geser", "pintu_tutup": "pintu menutup", "lonceng": "lonceng kecil di pintu", "denting": "denting logam atau keramik", "kunci": "anak kunci", "kait": "pengait lepas", "gedebuk": "benda berat jatuh", "kayu_pecah": "kayu patah",
+ "tetes": "satu tetes air", "percik": "percikan air", "hantam_air": "benda jatuh ke air", "tuang": "air dituang", "angin_hembus": "hembusan angin", "guntur": "guntur jauh", "api_nyala": "api menyala", "lentera_klik": "lentera menyala", "sinar_hangat": "cahaya menghangat",
+ "suara_sigh": "helaan napas tokoh", "suara_laugh": "tawa kecil", "suara_gasp": "napas kaget", "suara_hmm": "gumam berpikir",
+ "kucing_meong": "kucing", "burung": "kicau pendek", "layang": "layang-layang bergetar"
+}

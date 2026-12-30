@@ -1,0 +1,58 @@
+# Salin ke .github/workflows/ di repositori yang akarnya folder film-lampion. Memakai menit GitHub Actions milik repositori.
+name: render-lampion
+run-name: ${{ inputs.seri }}/${{ inputs.episode }} · ${{ inputs.shard }} shard
+on:
+  workflow_dispatch:
+    inputs:
+      seri: { description: Folder di seri/, required: true, type: string }
+      episode: { description: Folder di episodes/, required: true, type: string }
+      akar: { description: Folder induk seri, default: seri, type: string }
+      shard: { description: Jumlah shard (1 sampai 40), default: '40', type: string }
+      s: { description: Sampel per frame, default: '12', type: string }
+      k: { description: 'Skala dari 720x1280', default: '1', type: string }
+permissions: { contents: read }
+concurrency: { group: 'lampion-${{ inputs.seri }}-${{ inputs.episode }}', cancel-in-progress: false }
+env: { SERI: '${{ inputs.seri }}', EP: '${{ inputs.episode }}', AKAR: '${{ inputs.akar }}', N: '${{ inputs.shard }}', S: '${{ inputs.s }}', K: '${{ inputs.k }}', GL: swangle }
+jobs:
+  siap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs: { daftar: '${{ steps.m.outputs.daftar }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: node tools/film.mjs cek --seri "$SERI" --episode "$EP" --akar "$AKAR"
+      - id: m
+        run: node -e 'const n=+process.env.N;if(!(n>=1&&n<=40))throw Error("shard harus 1 sampai 40");console.log("daftar="+JSON.stringify(Array.from({length:n},(_,i)=>i+1)))' >> "$GITHUB_OUTPUT"
+  render:
+    needs: siap
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, max-parallel: 40, matrix: { i: '${{ fromJson(needs.siap.outputs.daftar) }}' } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: node tools/film.mjs render --seri "$SERI" --episode "$EP" --akar "$AKAR" --s "$S" --k "$K" --shard "$I/$N"
+        env: { I: '${{ matrix.i }}' }
+      - uses: actions/upload-artifact@v7
+        with: { name: 'bagian-${{ matrix.i }}', path: out, include-hidden-files: false, retention-days: 3, compression-level: 0 }
+  rakit:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: npm ci --no-audit --no-fund && pip install -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v8
+        with: { pattern: bagian-*, path: out, merge-multiple: true }
+      - run: node tools/film.mjs rakit --seri "$SERI" --episode "$EP" --akar "$AKAR" --s "$S" --k "$K"
+      - uses: actions/upload-artifact@v7
+        with: { name: 'film-${{ inputs.seri }}-${{ inputs.episode }}', path: 'out/**/*.mp4', if-no-files-found: error }

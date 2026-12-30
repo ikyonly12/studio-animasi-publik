@@ -1,0 +1,58 @@
+name: Render Lukis
+on:
+  workflow_dispatch:
+    inputs:
+      cerita:
+        description: Path cerita.txt di repo
+        required: true
+        default: gaya-lukis/contoh/5-komedi-pasar.txt
+      sisi:
+        description: Sisi panjang render (1920 master, 640 pratinjau)
+        required: false
+        default: '1920'
+permissions: { contents: read }
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        id: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd gaya-lukis/mesin && npm ci --no-audit --no-fund
+      - name: Render shard
+        env:
+          ID: ${{ matrix.id }}
+          CERITA: ${{ inputs.cerita }}
+          SISI: ${{ inputs.sisi }}
+          CHROME: /usr/bin/google-chrome
+        run: cd gaya-lukis/mesin && node shard.mjs frame "../../$CERITA" "$ID" 40 ../../out/frame
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lukis-shard-${{ matrix.id }}
+          path: out/frame/*.jpg
+          if-no-files-found: warn
+          retention-days: 2
+          overwrite: true
+  join:
+    runs-on: ubuntu-latest
+    needs: frame
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: lukis-shard-*
+          path: out/frame
+          merge-multiple: true
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: cd gaya-lukis/mesin && node shard.mjs join ../../out/frame ../../out/hasil.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lukis
+          path: out/hasil.mp4
+          overwrite: true

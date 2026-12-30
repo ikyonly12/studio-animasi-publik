@@ -1,0 +1,1 @@
+{"argv":["python3","adapter_muse.py","--model","{model}","--id","{voice}","--text","{text}","--style","{style}","--output","{out}"],"cast":{"ibu":{"model":"Muse-TTS","voice":"avocado_v2:myrtle"},"sari":{"model":"Muse-TTS","voice":"avocado_v2:paloma"}}}

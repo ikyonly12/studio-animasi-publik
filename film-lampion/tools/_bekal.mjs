@@ -1,0 +1,4 @@
+// Menyusun masukan panggung dari folder seri. Letak seri: seri/<id> (produksi) atau folder lain lewat --akar (tes).
+import fs from 'node:fs'; import path from 'node:path';
+export const baca = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '')); } catch (e) { if (e.code === 'ENOENT') return null; throw new Error(`${p}: ${e.message}`); } };
+export function bekal(seri, ep, akar = 'seri') { const S = path.join(akar, seri), E = path.join(S, 'episodes', ep), selaras = {}; const d = path.join(E, 'audio/selected'); if (fs.existsSync(d)) for (const n of fs.readdirSync(d)) if (n.endsWith('.json')) selaras[n.slice(0, -5)] = baca(path.join(d, n)); return { folder: E, seriFolder: S, seri: baca(path.join(S, 'profile.json')), episode: baca(path.join(E, 'episode.json')), selaras }; }

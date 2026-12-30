@@ -1,0 +1,18 @@
+{
+  "name": "film-lampion",
+  "version": "2.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "film": "node tools/film.mjs",
+    "test": "node --test tests/inti.test.mjs",
+    "test:bunyi": "python tests/uji_bunyi.py",
+    "kemas": "node tools/kemas.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

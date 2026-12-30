@@ -1,0 +1,23 @@
+JUDUL Ayam Terakhir
+TEMPAT pasar waktu=pagi ramai=.8 benih=2
+
+ORANG dodo = Dodo
+ORANG joko = Joko
+ORANG surti = Surti
+
+MULAI Joko teriak ada yang nyolong ayamnya, Dodo lari
+  joko bilang "Woy! Ayam gue!" teriak
+  joko kejar dodo
+  sambil dodo lari
+
+TAPI Bu Surti nyegat di depan
+  surti datang dodo
+  surti tahan
+  surti bilang "Berhenti kamu!" teriak
+  dodo berhenti
+  dodo rasa takut
+
+MAKA Dodo ngaku
+  dodo bilang "Aku nggak nyolong. Ayamnya yang ngikutin aku." ke kamera
+  dodo geleng
+  joko rasa heran

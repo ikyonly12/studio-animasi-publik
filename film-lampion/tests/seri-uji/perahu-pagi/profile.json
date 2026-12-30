@@ -1,0 +1,572 @@
+{
+ "schema": "lampion.series/1",
+ "series_id": "perahu-pagi",
+ "title": "Morning Boats",
+ "audience_hypothesis": "penonton yang suka tempat kerja sepi dan janji kecil yang ditepati",
+ "return_promise": "satu kiriman hampir tidak sampai, lalu sampai karena seseorang mau menunggu",
+ "brand_mode": "tokoh-tetap",
+ "genre": "keseharian hangat",
+ "speech_mode": "none",
+ "recurring_cast": [
+  "wira"
+ ],
+ "world_rule": "perahu hanya merapat ke cahaya yang dijaga orang",
+ "signature": "lonceng dermaga dibalas lonceng dari kabut",
+ "forbid": [
+  "narator",
+  "keajaiban tanpa usaha"
+ ],
+ "baseline_status": "provisional",
+ "state_rev": 0,
+ "locale": "en",
+ "characters": {
+  "wira": {
+   "name": "Wira",
+   "shape": "juara",
+   "role": "penjaga dermaga",
+   "colors": {
+    "kulit": "#e8b07c",
+    "rambut": "#23303a",
+    "baju": "#c9543f",
+    "iris": "#3a4a6a",
+    "pita": "#f4e6c8",
+    "celana": "#2f4a5a",
+    "sepatu": "#5a4030"
+   },
+   "acting": {
+    "energy": 0.9,
+    "tempo": 0.95
+   },
+   "voice": {
+    "pitch": 150
+   }
+  },
+  "ina": {
+   "name": "Ina",
+   "shape": "bawang",
+   "role": "pengirim roti",
+   "colors": {
+    "kulit": "#ffd8b0",
+    "rambut": "#a8542c",
+    "baju": "#5f86b8",
+    "iris": "#4a3a2a",
+    "pita": "#fff0d0",
+    "celana": "#7a5a6a",
+    "sepatu": "#d8a24a"
+   },
+   "acting": {
+    "energy": 1.2,
+    "tempo": 1.2
+   },
+   "voice": {
+    "pitch": 320
+   }
+  }
+ },
+ "places": {
+  "dermaga": {
+   "mode": "luar",
+   "ground": {
+    "type": "kayu",
+    "color": "#8a7a62"
+   },
+   "plaza": [
+    -2.6,
+    -1.5,
+    2.6,
+    2.6
+   ],
+   "water": {
+    "rect": [
+     -40,
+     -60,
+     40,
+     -1.6
+    ],
+    "y": -0.28,
+    "color": "#5f8f96"
+   },
+   "palette": {
+    "atap": "#3f6f86",
+    "aksen": "#c9543f",
+    "dinding": "#d8d4c0",
+    "kayu": "#9a7a54",
+    "kain": [
+     "#3f6f86",
+     "#f3ecd8"
+    ]
+   },
+   "build": [
+    {
+     "id": "pondok",
+     "type": "rumah",
+     "at": [
+      -3.9,
+      0.2
+     ],
+     "ry": 52,
+     "w": 2.2
+    }
+   ],
+   "items": [
+    {
+     "id": "tiang",
+     "type": "tiangLampu",
+     "at": [
+      2.35,
+      -1.2
+     ],
+     "ry": 160
+    },
+    {
+     "id": "meja",
+     "type": "peti",
+     "at": [
+      0.75,
+      -0.75
+     ],
+     "s": 1.15
+    },
+    {
+     "type": "tong",
+     "at": [
+      -1.7,
+      -1.0
+     ]
+    },
+    {
+     "type": "tong",
+     "at": [
+      -2.1,
+      -0.7
+     ]
+    },
+    {
+     "type": "pagar",
+     "at": [
+      -1.0,
+      -1.42
+     ],
+     "w": 2.2
+    },
+    {
+     "id": "papan",
+     "type": "papan",
+     "at": [
+      2.2,
+      1.0
+     ],
+     "ry": -60
+    },
+    {
+     "type": "perahu",
+     "at": [
+      -2.6,
+      -2.75
+     ],
+     "y": -0.3,
+     "ry": 8,
+     "w": 2.5,
+     "i": 0,
+     "goods": [
+      "jala",
+      "ikan"
+     ]
+    },
+    {
+     "type": "perahu",
+     "at": [
+      3.0,
+      -3.0
+     ],
+     "y": -0.3,
+     "ry": -14,
+     "w": 2.3,
+     "i": 1,
+     "icon": "ikan"
+    },
+    {
+     "type": "perahu",
+     "at": [
+      -0.4,
+      -5.6
+     ],
+     "y": -0.3,
+     "ry": 20,
+     "w": 2.4,
+     "i": 2,
+     "icon": "jangkar"
+    },
+    {
+     "type": "perahu",
+     "at": [
+      1.35,
+      -2.35
+     ],
+     "y": -0.3,
+     "ry": 4,
+     "w": 1.5,
+     "i": 4,
+     "sail": false,
+     "goods": [
+      "pelampung"
+     ]
+    },
+    {
+     "type": "perahu",
+     "at": [
+      -4.4,
+      -6.6
+     ],
+     "y": -0.3,
+     "ry": 12,
+     "w": 3.0,
+     "i": 5,
+     "icon": "lentera"
+    },
+    {
+     "type": "perahu",
+     "at": [
+      -7.4,
+      -9.2
+     ],
+     "y": -0.3,
+     "ry": -10,
+     "w": 3.2,
+     "i": 0
+    },
+    {
+     "type": "perahu",
+     "at": [
+      -2.0,
+      -10.0
+     ],
+     "y": -0.3,
+     "ry": 16,
+     "w": 3.2,
+     "i": 4,
+     "icon": "ikan"
+    },
+    {
+     "type": "perahu",
+     "at": [
+      -5.6,
+      -14.5
+     ],
+     "y": -0.3,
+     "ry": -6,
+     "w": 3.6,
+     "i": 1
+    },
+    {
+     "type": "gerai",
+     "at": [
+      -2.7,
+      1.6
+     ],
+     "ry": 72,
+     "w": 1.5,
+     "goods": [
+      "ikan"
+     ],
+     "text": "FISH",
+     "icon": "ikan"
+    },
+    {
+     "type": "gerai",
+     "at": [
+      -2.75,
+      3.7
+     ],
+     "ry": 135,
+     "w": 1.6,
+     "goods": [
+      "roti",
+      "lampion"
+     ],
+     "text": "BREAD",
+     "icon": "roti",
+     "color": "#e8a04a"
+    },
+    {
+     "type": "gerai",
+     "at": [
+      3.15,
+      1.35
+     ],
+     "ry": -80,
+     "w": 1.4,
+     "goods": [
+      "lampion",
+      "roti"
+     ],
+     "text": "LANTERNS",
+     "icon": "lentera",
+     "color": "#3f6f86"
+    },
+    {
+     "type": "gerobak",
+     "at": [
+      0.2,
+      4.1
+     ],
+     "ry": 175,
+     "goods": [
+      "ikan",
+      "buah"
+     ],
+     "text": "FISH",
+     "icon": "ikan"
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      -1.05,
+      -1.05
+     ],
+     "goods": [
+      "tali"
+     ],
+     "n": 1
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      1.35,
+      -0.35
+     ],
+     "goods": [
+      "jala"
+     ],
+     "n": 1
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      -1.95,
+      -0.15
+     ],
+     "goods": [
+      "pelampung",
+      "tali"
+     ],
+     "n": 3,
+     "spread": 0.3
+    },
+    {
+     "type": "keranjang",
+     "at": [
+      1.2,
+      -1.1
+     ],
+     "goods": [
+      "ikan"
+     ],
+     "n": 6,
+     "r": 0.19
+    },
+    {
+     "type": "umbul",
+     "from": [
+      -4.2,
+      3.0,
+      2.6
+     ],
+     "to": [
+      -0.6,
+      2.8,
+      5.2
+     ],
+     "n": 16
+    },
+    {
+     "type": "papanNama",
+     "at": [
+      -1.5,
+      -1.3
+     ],
+     "y": 1.3,
+     "w": 1.1,
+     "h": 0.32,
+     "post": true,
+     "text": "HARBOR",
+     "icon": "jangkar",
+     "ry": 12
+    },
+    {
+     "type": "panji",
+     "at": [
+      -2.45,
+      -1.3
+     ],
+     "y": 1.5,
+     "h": 1.1,
+     "post": true,
+     "icon": "perahu"
+    },
+    {
+     "type": "gambarLantai",
+     "at": [
+      -0.1,
+      1.35
+     ],
+     "w": 1.5,
+     "icon": "jangkar"
+    },
+    {
+     "type": "serpih",
+     "at": [
+      -0.2,
+      0.4
+     ],
+     "n": 22,
+     "r": 1.5,
+     "kind": "jerami"
+    }
+   ],
+   "trees": [
+    {
+     "type": "cemara",
+     "at": [
+      4.3,
+      1.6
+     ],
+     "h": 3.4
+    }
+   ],
+   "grass": {
+    "n": 2200,
+    "area": 9,
+    "height": 0.2
+   },
+   "far": {
+    "type": [
+     "laut",
+     "bukit"
+    ],
+    "z": -22
+   },
+   "points": {
+    "atasPeti": [
+     0.75,
+     0.5,
+     -0.72
+    ]
+   },
+   "theme": {
+    "motif": [
+     "perahu",
+     "ikan",
+     "lentera",
+     "jangkar",
+     "lonceng"
+    ],
+    "words": [
+     "HOME",
+     "FISH",
+     "LANTERNS",
+     "HARBOR",
+     "BELL"
+    ],
+    "colors": [
+     "#c9543f",
+     "#3f6f86",
+     "#e8b04a",
+     "#f3ecd8",
+     "#5f9a86",
+     "#a8708f"
+    ]
+   },
+   "folk": [
+    {
+     "id": "nelayan",
+     "at": [
+      -1.75,
+      0.55
+     ],
+     "ry": -70,
+     "h": 1.12,
+     "hat": "caping"
+    },
+    {
+     "id": "ibu",
+     "at": [
+      1.75,
+      0.3
+     ],
+     "ry": -160,
+     "h": 1.08,
+     "hat": "kain"
+    },
+    {
+     "id": "adik",
+     "at": [
+      2.1,
+      0.05
+     ],
+     "ry": 170,
+     "h": 0.68,
+     "hat": ""
+    },
+    {
+     "id": "penjualIkan",
+     "at": [
+      -2.0,
+      2.15
+     ],
+     "ry": -90,
+     "h": 1.05
+    },
+    {
+     "id": "ibuRoti",
+     "at": [
+      -1.55,
+      2.95
+     ],
+     "ry": 130,
+     "h": 1.1,
+     "hat": "kain"
+    },
+    {
+     "id": "bocah",
+     "at": [
+      -1.15,
+      2.55
+     ],
+     "ry": 140,
+     "h": 0.72,
+     "hat": ""
+    },
+    {
+     "id": "kuli",
+     "at": [
+      -0.6,
+      3.9
+     ],
+     "to": [
+      1.9,
+      3.5
+     ],
+     "carry": [
+      "ikan"
+     ],
+     "h": 1.05
+    },
+    {
+     "id": "kakek",
+     "at": [
+      2.35,
+      1.45
+     ],
+     "ry": 100,
+     "h": 1.0,
+     "hair": "#e4ddcf"
+    }
+   ]
+  }
+ },
+ "subtitle": {
+  "style": "lantern",
+  "max": 3
+ }
+}

@@ -1,0 +1,6 @@
+// Rangka kosong. Medan kosong sengaja tidak diisi contoh: mesin menolaknya sampai diisi, jadi tidak ada seri yang diam-diam mewarisi seri lain.
+import fs from 'node:fs'; import path from 'node:path';
+export const tulisJson = (p, o) => { const t = `${p}.${process.pid}.tmp`; fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(t, JSON.stringify(o, null, 1) + '\n'); fs.renameSync(t, p); };
+export const rangka = {
+  seri: (id) => ({ schema: 'lampion.series/1', series_id: id, title: '', audience_hypothesis: '', return_promise: '', brand_mode: 'tokoh-tetap', genre: '', speech_mode: 'none', recurring_cast: [], world_rule: '', signature: '', forbid: [], baseline_status: 'provisional', state_rev: 0, locale: 'en', subtitle: { style: 'lantern', max: 3 }, characters: {}, places: {} }),
+  episode: (P, id, st) => ({ schema: 'lampion.episode/1', series_id: P.series_id, episode_id: id, title: '', status: 'internal', speech_mode: P.speech_mode, lead: '', rule: '', setup: '', change: '', proof: '', question: '', fps: 24, frames: 0, seed: 1, place: '', light: '', weather: {}, beats: [], cast: [], props: [], actions: [], shots: [], lines: [], sounds: [], music: [], continuity: { rev: st?.state_rev ?? 0, in: Object.keys(st?.kanon ?? {}), delta: {} } }) };

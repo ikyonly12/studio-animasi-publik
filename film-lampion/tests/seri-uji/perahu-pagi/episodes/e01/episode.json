@@ -1,0 +1,354 @@
+{
+ "schema": "lampion.episode/1",
+ "series_id": "perahu-pagi",
+ "episode_id": "e01",
+ "title": "The Lamp She Kept",
+ "status": "internal",
+ "speech_mode": "none",
+ "lead": "wira",
+ "rule": "perahu hanya merapat ke cahaya yang dijaga orang",
+ "setup": "kabut tebal, lentera dermaga padam, Ina memeluk roti untuk ayahnya",
+ "change": "Wira menyalakan lentera dan mengangkatnya sendiri ke arah laut",
+ "proof": "lonceng terdengar dari kabut dan Ina tersenyum",
+ "question": "Apakah perahunya akan datang?",
+ "fps": 24,
+ "frames": 264,
+ "seed": 21,
+ "place": "dermaga",
+ "light": "pagi",
+ "weather": {
+  "wind": 0.3,
+  "fog": 2.2
+ },
+ "beats": [
+  {
+   "id": "tunggu",
+   "at": 0,
+   "why": "dermaga berkabut tanpa cahaya",
+   "show": "tempat"
+  },
+  {
+   "id": "padam",
+   "at": 54,
+   "why": "lentera penuntun padam",
+   "show": "benda",
+   "on": "lentera"
+  },
+  {
+   "id": "ragu",
+   "at": 92,
+   "why": "Ina hampir menyerah",
+   "show": "reaksi",
+   "on": "ina"
+  },
+  {
+   "id": "angkat",
+   "at": 136,
+   "why": "Wira memilih menjaga cahaya",
+   "show": "pelaku",
+   "on": "wira"
+  },
+  {
+   "id": "jawab",
+   "at": 206,
+   "why": "lonceng menjawab dari kabut",
+   "show": "hubungan"
+  }
+ ],
+ "cast": [
+  {
+   "id": "wira",
+   "at": [
+    0.35,
+    0.15
+   ],
+   "yaw": 160,
+   "feel": "tenang",
+   "look": [
+    0,
+    0.6,
+    -9
+   ]
+  },
+  {
+   "id": "ina",
+   "at": [
+    -0.75,
+    0.35
+   ],
+   "yaw": 150,
+   "feel": "khawatir",
+   "look": [
+    0,
+    0.6,
+    -9
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "lentera",
+   "type": "lentera",
+   "at": "atasPeti",
+   "state": {
+    "nyala": 0
+   }
+  },
+  {
+   "id": "roti",
+   "type": "roti",
+   "in": "ina",
+   "hand": "both",
+   "carry": "dada"
+  }
+ ],
+ "actions": [
+  {
+   "who": "ina",
+   "do": "look",
+   "at": 20,
+   "to": "wira"
+  },
+  {
+   "who": "wira",
+   "do": "look",
+   "at": 44,
+   "to": "lentera"
+  },
+  {
+   "who": "ina",
+   "do": "look",
+   "at": "ragu",
+   "to": "roti"
+  },
+  {
+   "who": "ina",
+   "do": "feel",
+   "at": "ragu",
+   "as": "kecewa"
+  },
+  {
+   "who": "ina",
+   "do": "sigh",
+   "at": "ragu+6"
+  },
+  {
+   "who": "wira",
+   "do": "look",
+   "at": "ragu+8",
+   "to": "ina"
+  },
+  {
+   "who": "wira",
+   "do": "feel",
+   "at": "angkat-6",
+   "as": "tekad"
+  },
+  {
+   "who": "wira",
+   "do": "take",
+   "at": "angkat+12",
+   "prop": "lentera",
+   "hand": "right",
+   "carry": "sodor"
+  },
+  {
+   "do": "state",
+   "at": "angkat+24",
+   "for": 8,
+   "prop": "lentera",
+   "set": {
+    "nyala": 1
+   }
+  },
+  {
+   "who": "ina",
+   "do": "look",
+   "at": "angkat+28",
+   "to": "lentera"
+  },
+  {
+   "who": "ina",
+   "do": "feel",
+   "at": "angkat+34",
+   "as": "kagum"
+  },
+  {
+   "who": "wira",
+   "do": "turn",
+   "at": "angkat+40",
+   "to": [
+    0.3,
+    0.6,
+    -9
+   ]
+  },
+  {
+   "who": "wira",
+   "do": "look",
+   "at": "angkat+42",
+   "to": [
+    0,
+    0.6,
+    -9
+   ]
+  },
+  {
+   "who": "ina",
+   "do": "feel",
+   "at": "jawab+12",
+   "as": "gembira"
+  },
+  {
+   "who": "ina",
+   "do": "jump",
+   "at": "jawab+22"
+  },
+  {
+   "who": "wira",
+   "do": "feel",
+   "at": "jawab+16",
+   "as": "lega"
+  },
+  {
+   "who": "wira",
+   "do": "look",
+   "at": "jawab+24",
+   "to": "ina"
+  }
+ ],
+ "shots": [
+  {
+   "id": "tunggu",
+   "at": 0,
+   "size": "sangat-lebar",
+   "on": [
+    "wira",
+    "ina"
+   ],
+   "az": 34,
+   "el": 17,
+   "move": "kunci",
+   "why": "dermaga berkabut tanpa cahaya; kamera diam supaya keputusan terbaca tanpa gangguan"
+  },
+  {
+   "id": "padam",
+   "at": "padam",
+   "size": "sisip",
+   "on": "lentera",
+   "az": -77,
+   "el": 8,
+   "move": "truk",
+   "why": "lentera penuntun padam; kamera bergeser membuka laut kosong di belakangnya"
+  },
+  {
+   "id": "ragu",
+   "at": "ragu",
+   "size": "sangat-dekat",
+   "on": "ina",
+   "az": -4,
+   "el": 2,
+   "move": "dorong",
+   "why": "Ina hampir menyerah; kamera mendekat karena perhatian menyempit"
+  },
+  {
+   "id": "angkat",
+   "at": "angkat",
+   "size": "penuh",
+   "on": "wira",
+   "az": -50,
+   "el": 10,
+   "move": "orbit",
+   "why": "Wira memilih menjaga cahaya; kamera memutar sedikit saat hubungan berubah"
+  },
+  {
+   "id": "angkat-b",
+   "at": "angkat+36",
+   "size": "dekat",
+   "on": "ina",
+   "az": 24,
+   "el": -8,
+   "move": "kunci",
+   "why": "akibat angkat terbaca di wajah; kamera diam supaya keputusan terbaca tanpa gangguan"
+  },
+  {
+   "id": "jawab",
+   "at": "jawab",
+   "size": "penuh",
+   "on": [
+    "wira",
+    "ina"
+   ],
+   "az": 152,
+   "el": 5,
+   "move": "tarik",
+   "why": "lonceng menjawab; kamera dari arah laut supaya harapan terbaca di dua wajah"
+  }
+ ],
+ "lines": [],
+ "sounds": [
+  {
+   "at": "angkat+24",
+   "play": "lentera_klik",
+   "from": "lentera"
+  },
+  {
+   "at": "jawab",
+   "play": "lonceng",
+   "from": [
+    2,
+    1,
+    -9
+   ]
+  },
+  {
+   "at": "jawab+14",
+   "play": "lonceng",
+   "from": [
+    2,
+    1,
+    -8
+   ],
+   "gain": 0.8
+  }
+ ],
+ "music": [
+  {
+   "at": 0,
+   "until": "padam",
+   "mood": "sunyi"
+  },
+  {
+   "at": "angkat+24",
+   "mood": "ajaib"
+  }
+ ],
+ "continuity": {
+  "rev": 0,
+  "in": [],
+  "delta": {
+   "dermaga.lentera": "dijaga Wira"
+  }
+ },
+ "crowd": [
+  {
+   "at": 0,
+   "do": "lihat",
+   "to": "lentera",
+   "who": [
+    "ibu",
+    "adik"
+   ]
+  },
+  {
+   "at": "angkat",
+   "do": "lihat",
+   "to": "wira"
+  },
+  {
+   "at": "jawab",
+   "do": "sorak",
+   "to": "wira"
+  }
+ ]
+}

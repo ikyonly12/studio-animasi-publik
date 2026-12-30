@@ -1,0 +1,22 @@
+JUDUL Kunci
+TEMPAT kota waktu=tengahmalam ramai=.2 benih=6
+TEMPAT ruang isi=kantor waktu=malam benih=2
+
+ORANG rina = Rina
+ORANG satpam = Togar senter
+
+MULAI Rina lari ke kantor, satpam ngejar
+  satpam bilang "Mbak! Jangan masuk!" teriak
+  sambil rina lari
+  sambil satpam kejar rina
+  rina nengok satpam
+
+TAPI @2 Rina keburu masuk dan ngunci pintu
+  rina berhenti
+  rina bilang "Aku cuma mau ambil tasku." takut
+
+MAKA satpamnya sudah di dalam
+  satpam datang rina
+  satpam bilang "Tasnya siapa? Kantor ini kosong dari tahun lalu." pelan
+  rina rasa kaget
+  rina mundur

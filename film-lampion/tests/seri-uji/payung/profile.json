@@ -1,0 +1,816 @@
+{
+ "schema": "lampion.series/1",
+ "series_id": "payung",
+ "title": "The Last Umbrella",
+ "audience_hypothesis": "penonton yang suka melihat orang bekerja dengan tangan",
+ "return_promise": "satu benda rusak dibetulkan, satu orang pulang dengan lega",
+ "brand_mode": "antologi",
+ "genre": "drama kecil",
+ "speech_mode": "none",
+ "recurring_cast": [
+  "naya"
+ ],
+ "world_rule": "Nyala di badan orang lampion meredup saat ada yang belum beres dan menghangat saat pekerjaan tangan selesai.",
+ "signature": "bunyi benang ditarik sebelum cahaya menghangat",
+ "forbid": [
+  "narator",
+  "sihir yang membereskan masalah"
+ ],
+ "baseline_status": "provisional",
+ "state_rev": 0,
+ "locale": "en",
+ "characters": {
+  "naya": {
+   "name": "Naya",
+   "shape": "gadis",
+   "role": "penjahit payung",
+   "colors": {
+    "kulit": "#ffcf92",
+    "rambut": "#5a2f2a",
+    "baju": "#3f7f86",
+    "iris": "#7a4a2a",
+    "pita": "#f4dca4",
+    "ujung": "#f0a03c",
+    "celana": "#6a4632",
+    "sepatu": "#d9b98a"
+   },
+   "acting": {
+    "energy": 0.85,
+    "tempo": 1.0
+   },
+   "voice": {
+    "pitch": 270
+   }
+  },
+  "bimo": {
+   "name": "Bimo",
+   "shape": "kakek",
+   "role": "pelanggan",
+   "colors": {
+    "kulit": "#ffd9a6",
+    "rambut": "#efe9dd",
+    "baju": "#b98a4a",
+    "iris": "#5a6a4a",
+    "pita": "#f0e0b8",
+    "celana": "#4c4a5c",
+    "sepatu": "#7a5238"
+   },
+   "acting": {
+    "energy": 0.6,
+    "tempo": 0.8
+   },
+   "voice": {
+    "pitch": 165
+   }
+  }
+ },
+ "places": {
+  "bengkel-payung": {
+   "mode": "luar",
+   "ground": {
+    "type": "batu",
+    "stone": "#9a948c"
+   },
+   "plaza": [
+    -3.4,
+    -0.9,
+    3.4,
+    3.2
+   ],
+   "paths": [
+    {
+     "w": 1.3,
+     "points": [
+      [
+       -9,
+       1.6
+      ],
+      [
+       9,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "palette": {
+    "atap": "#4f7f86",
+    "aksen": "#c8603c",
+    "dinding": "#ecd6aa",
+    "kain": [
+     "#c8603c",
+     "#f3e3bd"
+    ]
+   },
+   "build": [
+    {
+     "id": "bengkel",
+     "type": "bengkel",
+     "at": [
+      0,
+      -2.15
+     ],
+     "w": 3.3,
+     "d": 2.4,
+     "sign": {
+      "text": "UMBRELLA REPAIR",
+      "icon": "payung"
+     }
+    },
+    {
+     "id": "sebelah",
+     "type": "rumah",
+     "at": [
+      -3.7,
+      -2.5
+     ],
+     "ry": 12,
+     "tingkat": 2,
+     "palette": {
+      "atap": "#a8543a"
+     }
+    },
+    {
+     "id": "teh",
+     "type": "warung",
+     "at": [
+      3.6,
+      -2.2
+     ],
+     "ry": -14,
+     "palette": {
+      "atap": "#7a5a8a",
+      "aksen": "#4f8a5c"
+     }
+    }
+   ],
+   "items": [
+    {
+     "id": "meja",
+     "type": "meja",
+     "at": [
+      0,
+      -0.35
+     ],
+     "w": 1.0,
+     "d": 0.46,
+     "h": 0.47
+    },
+    {
+     "id": "rak",
+     "type": "rak",
+     "at": [
+      1.45,
+      -2.9
+     ],
+     "w": 0.9,
+     "h": 1.4,
+     "isi": "kain"
+    },
+    {
+     "id": "bangku",
+     "type": "bangku",
+     "at": [
+      1.75,
+      0.2
+     ],
+     "ry": -70
+    },
+    {
+     "type": "pot",
+     "at": [
+      -1.75,
+      -0.6
+     ],
+     "s": 1.2
+    },
+    {
+     "type": "tiangLampu",
+     "at": [
+      2.3,
+      1.0
+     ],
+     "ry": 180
+    },
+    {
+     "id": "tali",
+     "type": "taliLampion",
+     "from": [
+      -2.6,
+      2.75,
+      -1.2
+     ],
+     "to": [
+      2.8,
+      2.6,
+      -1.0
+     ],
+     "n": 7
+    },
+    {
+     "id": "payungGantung",
+     "type": "gantung",
+     "from": [
+      -1.55,
+      2.2,
+      -0.8
+     ],
+     "to": [
+      1.55,
+      2.2,
+      -0.8
+     ],
+     "n": 6,
+     "sag": 0.08,
+     "goods": [
+      "payung"
+     ]
+    },
+    {
+     "type": "keranjang",
+     "at": [
+      -1.15,
+      -0.95
+     ],
+     "goods": [
+      "payung"
+     ],
+     "n": 6,
+     "r": 0.2,
+     "tall": 0.3
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      0.3,
+      -0.42
+     ],
+     "y": 0.47,
+     "goods": [
+      "benang"
+     ],
+     "n": 3,
+     "spread": 0.11
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      1.2,
+      -1.05
+     ],
+     "goods": [
+      "kain"
+     ],
+     "n": 4,
+     "spread": 0.2
+    },
+    {
+     "type": "gerai",
+     "at": [
+      3.3,
+      -0.7
+     ],
+     "ry": -48,
+     "w": 1.5,
+     "goods": [
+      "payung",
+      "kain"
+     ],
+     "text": "UMBRELLAS",
+     "icon": "payung"
+    },
+    {
+     "type": "gerai",
+     "at": [
+      0.0,
+      5.7
+     ],
+     "ry": 182,
+     "w": 1.4,
+     "goods": [
+      "benang",
+      "kain"
+     ],
+     "text": "THREAD",
+     "icon": "benang",
+     "color": "#2f7f86"
+    },
+    {
+     "type": "gerai",
+     "at": [
+      -2.1,
+      5.7
+     ],
+     "ry": 165,
+     "w": 1.6,
+     "goods": [
+      "buah",
+      "roti"
+     ],
+     "text": "BREAD",
+     "icon": "roti",
+     "color": "#6f8f4a"
+    },
+    {
+     "type": "gerobak",
+     "at": [
+      3.1,
+      3.1
+     ],
+     "ry": 215,
+     "goods": [
+      "kendi",
+      "topi"
+     ],
+     "text": "POTS"
+    },
+    {
+     "type": "umbul",
+     "from": [
+      -3.2,
+      3.1,
+      2.9
+     ],
+     "to": [
+      3.2,
+      3.0,
+      3.1
+     ],
+     "n": 16
+    },
+    {
+     "type": "umbul",
+     "from": [
+      -3.0,
+      3.3,
+      -0.6
+     ],
+     "to": [
+      3.0,
+      3.2,
+      -0.4
+     ],
+     "n": 16
+    },
+    {
+     "type": "panji",
+     "at": [
+      1.95,
+      -0.75
+     ],
+     "y": 1.45,
+     "h": 1.1,
+     "post": true
+    },
+    {
+     "type": "panji",
+     "at": [
+      -1.95,
+      -0.9
+     ],
+     "y": 1.45,
+     "h": 1.1,
+     "post": true,
+     "color": "#2f7f86",
+     "icon": "jarum"
+    },
+    {
+     "type": "gambarLantai",
+     "at": [
+      0.05,
+      1.25
+     ],
+     "w": 1.7,
+     "icon": "payung"
+    },
+    {
+     "type": "serpih",
+     "at": [
+      0,
+      -0.1
+     ],
+     "n": 34,
+     "r": 1.1,
+     "kind": "kain"
+    },
+    {
+     "type": "serpih",
+     "at": [
+      -2.2,
+      0.3
+     ],
+     "n": 26,
+     "r": 1.2,
+     "kind": "daun"
+    }
+   ],
+   "trees": [
+    {
+     "type": "rindang",
+     "at": [
+      -2.9,
+      -0.7
+     ],
+     "h": 2.9
+    }
+   ],
+   "grass": {
+    "n": 900,
+    "area": 7
+   },
+   "far": {
+    "type": [
+     "desa",
+     "bukit"
+    ],
+    "n": 8,
+    "z": -8
+   },
+   "folk": [
+    {
+     "id": "pengantar",
+     "at": [
+      -4.6,
+      -0.9
+     ],
+     "to": [
+      -2.2,
+      -0.75
+     ],
+     "carry": [
+      "kain"
+     ],
+     "phase": 0.05
+    },
+    {
+     "id": "pembeli",
+     "at": [
+      2.6,
+      -0.2
+     ],
+     "ry": 130,
+     "h": 1.05
+    },
+    {
+     "id": "penjahit",
+     "at": [
+      0.45,
+      4.85
+     ],
+     "ry": 20,
+     "h": 1.0,
+     "hat": "kain"
+    },
+    {
+     "id": "ibuRoti",
+     "at": [
+      -1.45,
+      4.95
+     ],
+     "ry": -15,
+     "h": 1.1
+    },
+    {
+     "id": "anak",
+     "at": [
+      -0.95,
+      5.1
+     ],
+     "ry": -60,
+     "h": 0.72,
+     "hat": ""
+    },
+    {
+     "id": "penjualKendi",
+     "at": [
+      2.45,
+      3.7
+     ],
+     "ry": 140,
+     "h": 1.12,
+     "hat": "caping"
+    }
+   ],
+   "points": {
+    "tepiMeja": [
+     -0.33,
+     0.47,
+     -0.2
+    ],
+    "jarum": [
+     -0.22,
+     0.47,
+     -0.17
+    ]
+   },
+   "theme": {
+    "motif": [
+     "payung",
+     "jarum",
+     "hujan",
+     "benang",
+     "gunting"
+    ],
+    "words": [
+     "UMBRELLAS",
+     "SEWING",
+     "RAIN",
+     "THREAD",
+     "NEAT"
+    ],
+    "colors": [
+     "#c8452f",
+     "#2f7f86",
+     "#e8b04a",
+     "#f3e3bd",
+     "#6f8f4a",
+     "#8a5a86"
+    ]
+   }
+  },
+  "kamar-naya": {
+   "mode": "dalam",
+   "room": {
+    "w": 4.0,
+    "d": 3.4,
+    "h": 2.3,
+    "wall": "#c9b48a",
+    "openings": [
+     {
+      "id": "jendela",
+      "wall": "belakang",
+      "type": "jendela",
+      "x": 0.75,
+      "w": 1.0,
+      "h": 0.95,
+      "y": 0.7
+     },
+     {
+      "id": "pintu",
+      "wall": "kiri",
+      "type": "pintu",
+      "x": 0.3
+     },
+     {
+      "id": "jendelaDepan",
+      "wall": "depan",
+      "type": "jendela",
+      "x": 0.95,
+      "w": 0.9,
+      "h": 0.9,
+      "y": 0.75
+     }
+    ]
+   },
+   "palette": {
+    "aksen": "#3f7f86",
+    "kain": [
+     "#c8603c",
+     "#f3e3bd"
+    ]
+   },
+   "items": [
+    {
+     "id": "meja",
+     "type": "meja",
+     "at": [
+      0.1,
+      -0.55
+     ],
+     "w": 1.15,
+     "d": 0.5,
+     "h": 0.47
+    },
+    {
+     "id": "rak",
+     "type": "rak",
+     "at": [
+      -1.2,
+      -1.45
+     ],
+     "w": 1.0,
+     "h": 1.5,
+     "isi": "kain"
+    },
+    {
+     "id": "dingklik",
+     "type": "dingklik",
+     "at": [
+      1.25,
+      0.15
+     ],
+     "h": 0.27
+    },
+    {
+     "id": "peti",
+     "type": "peti",
+     "at": [
+      1.55,
+      -1.2
+     ],
+     "ry": 12
+    },
+    {
+     "id": "lampu",
+     "type": "lampion",
+     "at": [
+      -0.35,
+      -0.6
+     ],
+     "y": 1.75,
+     "s": 1.1
+    },
+    {
+     "type": "pot",
+     "at": [
+      1.7,
+      -0.55
+     ],
+     "s": 0.8
+    },
+    {
+     "type": "tikar",
+     "at": [
+      0.1,
+      0.55
+     ],
+     "w": 1.9,
+     "d": 1.15,
+     "icon": "payung"
+    },
+    {
+     "type": "taplak",
+     "at": [
+      0.1,
+      -0.55
+     ],
+     "w": 1.15,
+     "d": 0.5,
+     "h": 0.47,
+     "drop": 0.13,
+     "icon": "payung",
+     "color": "#2f7f86"
+    },
+    {
+     "type": "gantung",
+     "from": [
+      -1.7,
+      2.0,
+      0.2
+     ],
+     "to": [
+      1.7,
+      2.0,
+      -0.3
+     ],
+     "n": 5,
+     "sag": 0.06,
+     "goods": [
+      "payung"
+     ]
+    },
+    {
+     "type": "rak",
+     "at": [
+      -1.45,
+      1.5
+     ],
+     "ry": 180,
+     "w": 0.9,
+     "h": 1.45,
+     "isi": "kain"
+    },
+    {
+     "type": "panji",
+     "at": [
+      -0.2,
+      1.62
+     ],
+     "y": 1.45,
+     "ry": 180,
+     "h": 0.95,
+     "icon": "payung"
+    },
+    {
+     "type": "keranjang",
+     "at": [
+      -0.95,
+      -0.95
+     ],
+     "goods": [
+      "benang"
+     ],
+     "n": 7,
+     "r": 0.17,
+     "tall": 0.2
+    },
+    {
+     "type": "keranjang",
+     "at": [
+      1.45,
+      0.95
+     ],
+     "goods": [
+      "payung"
+     ],
+     "n": 5,
+     "r": 0.19,
+     "tall": 0.3
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      1.55,
+      -1.2
+     ],
+     "y": 0.36,
+     "goods": [
+      "kain"
+     ],
+     "n": 3,
+     "spread": 0.12
+    },
+    {
+     "type": "tumpuk",
+     "at": [
+      -0.32,
+      -0.7
+     ],
+     "y": 0.475,
+     "goods": [
+      "benang"
+     ],
+     "n": 3,
+     "spread": 0.09
+    },
+    {
+     "type": "serpih",
+     "at": [
+      0.1,
+      0.2
+     ],
+     "n": 30,
+     "r": 1.1,
+     "kind": "kain"
+    },
+    {
+     "type": "panji",
+     "at": [
+      1.96,
+      0.35
+     ],
+     "y": 1.35,
+     "ry": -90,
+     "h": 0.95,
+     "icon": "hujan"
+    }
+   ],
+   "far": {
+    "type": [
+     "desa"
+    ],
+    "n": 5,
+    "z": -7
+   },
+   "points": {
+    "tepiMeja": [
+     -0.1,
+     0.478,
+     -0.38
+    ],
+    "tengahMeja": [
+     0.56,
+     0.478,
+     -0.42
+    ]
+   },
+   "theme": {
+    "motif": [
+     "payung",
+     "jarum",
+     "hujan",
+     "benang",
+     "gunting"
+    ],
+    "words": [
+     "UMBRELLAS",
+     "SEWING",
+     "RAIN",
+     "THREAD",
+     "NEAT"
+    ],
+    "colors": [
+     "#c8452f",
+     "#2f7f86",
+     "#e8b04a",
+     "#f3e3bd",
+     "#6f8f4a",
+     "#8a5a86"
+    ]
+   }
+  }
+ },
+ "subtitle": {
+  "style": "lantern",
+  "max": 3
+ }
+}

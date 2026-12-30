@@ -1,0 +1,31 @@
+JUDUL Suara Ibu
+TEMPAT hutan waktu=malamlukis ramai=0 benih=4
+
+ORANG aku = utama senter
+ORANG kakak = Reza
+ANCAMAN keranda = keranda
+
+MULAI aku dan kakak jalan di hutan, ada yang manggil
+  aku jalan
+  kakak jalan
+  kakak bilang "Kamu denger suara Ibu?" pelan
+  keranda mengintai kakak
+
+TAPI Ibu mereka sudah meninggal
+  aku berhenti
+  aku bilang "Ibu kan sudah nggak ada, Kak." rasa takut
+  kakak nengok keranda
+
+MAKA kakak malah nyamperin suaranya
+  kakak jalan keranda
+  aku ulur kakak
+  aku bilang "Kak, jangan!" teriak
+
+MAKA keranda itu ngambil dia
+  keranda turun kakak
+  keranda telan kakak
+  aku mundur
+
+TAPI dari dalam masih ada suara
+  kakak bilang "Dek. Ibu ada di sini."
+  keranda ketuk

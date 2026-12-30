@@ -1,0 +1,389 @@
+{
+ "schema": "lampion.episode/1",
+ "series_id": "payung",
+ "episode_id": "uji-10",
+ "title": "Still Dripping",
+ "status": "internal",
+ "speech_mode": "none",
+ "lead": "naya",
+ "rule": "nyala menghangat hanya setelah pekerjaan tangan selesai",
+ "setup": "Naya sudah memegang kunci dan hendak pulang",
+ "change": "kunci diletakkan kembali demi satu payung",
+ "proof": "payung terbuka tanpa menetes, nyala Bimo naik",
+ "question": "Pulang, atau satu payung lagi?",
+ "fps": 24,
+ "frames": 240,
+ "seed": 11,
+ "place": "bengkel-payung",
+ "light": "reda",
+ "weather": {
+  "wind": 0.3,
+  "wet": 0.9
+ },
+ "beats": [
+  {
+   "id": "pulang",
+   "at": 0,
+   "why": "bengkel hampir tutup",
+   "show": "tempat"
+  },
+  {
+   "id": "sadar",
+   "at": 46,
+   "why": "payung masih menetes",
+   "show": "benda"
+  },
+  {
+   "id": "pilih",
+   "at": 118,
+   "why": "kunci diletakkan",
+   "show": "akibat"
+  },
+  {
+   "id": "kerja",
+   "at": 146,
+   "why": "tangan bekerja",
+   "show": "pelaku"
+  },
+  {
+   "id": "beres",
+   "at": 204,
+   "why": "payung kering, orang tua lega",
+   "show": "hubungan"
+  }
+ ],
+ "cast": [
+  {
+   "id": "naya",
+   "at": [
+    -0.72,
+    0.02
+   ],
+   "yaw": 20,
+   "feel": "lelah"
+  },
+  {
+   "id": "bimo",
+   "at": [
+    0.78,
+    0.45
+   ],
+   "yaw": "naya",
+   "feel": "khawatir",
+   "look": "naya"
+  }
+ ],
+ "props": [
+  {
+   "id": "kunci",
+   "type": "kunci",
+   "in": "naya",
+   "hand": "right",
+   "carry": "sodor"
+  },
+  {
+   "id": "payung",
+   "type": "payung",
+   "in": "bimo",
+   "hand": "left",
+   "carry": "tunduk",
+   "state": {
+    "buka": 0,
+    "basah": 1
+   },
+   "options": {
+    "warna": "#c8452f"
+   }
+  },
+  {
+   "id": "jarum",
+   "type": "jarum",
+   "on": "jarum"
+  }
+ ],
+ "actions": [
+  {
+   "who": "naya",
+   "do": "look",
+   "at": 0,
+   "to": "kunci"
+  },
+  {
+   "who": "naya",
+   "do": "sigh",
+   "at": 6
+  },
+  {
+   "who": "naya",
+   "do": "look",
+   "at": 34,
+   "to": "payung"
+  },
+  {
+   "who": "naya",
+   "do": "feel",
+   "at": 40,
+   "as": "bingung",
+   "k": 0.7
+  },
+  {
+   "who": "bimo",
+   "do": "look",
+   "at": 52,
+   "to": "naya"
+  },
+  {
+   "who": "naya",
+   "do": "look",
+   "at": 78,
+   "to": "bimo"
+  },
+  {
+   "who": "naya",
+   "do": "look",
+   "at": 92,
+   "to": "kunci"
+  },
+  {
+   "who": "naya",
+   "do": "feel",
+   "at": 98,
+   "as": "tekad"
+  },
+  {
+   "who": "naya",
+   "do": "put",
+   "at": "pilih",
+   "prop": "kunci",
+   "to": "tepiMeja",
+   "yaw": 70
+  },
+  {
+   "who": "bimo",
+   "do": "give",
+   "at": 140,
+   "prop": "payung",
+   "to": "naya",
+   "hand": "left",
+   "carry": "rebah"
+  },
+  {
+   "who": "naya",
+   "do": "take",
+   "at": 160,
+   "prop": "jarum",
+   "hand": "right",
+   "approach": false
+  },
+  {
+   "who": "naya",
+   "do": "feel",
+   "at": 146,
+   "as": "fokus"
+  },
+  {
+   "who": "naya",
+   "do": "work",
+   "at": 168,
+   "for": 28,
+   "kind": "jahit",
+   "tool": "jarum",
+   "on": "payung",
+   "hand": "right"
+  },
+  {
+   "do": "state",
+   "at": 178,
+   "for": 14,
+   "prop": "payung",
+   "set": {
+    "basah": 0
+   }
+  },
+  {
+   "who": "naya",
+   "do": "give",
+   "at": "beres+10",
+   "prop": "payung",
+   "to": "bimo",
+   "hand": "right",
+   "carry": "payung"
+  },
+  {
+   "do": "state",
+   "at": "beres+18",
+   "for": 9,
+   "prop": "payung",
+   "set": {
+    "buka": 1
+   }
+  },
+  {
+   "who": "bimo",
+   "do": "feel",
+   "at": "beres+16",
+   "as": "haru"
+  },
+  {
+   "who": "naya",
+   "do": "feel",
+   "at": "beres+18",
+   "as": "senang"
+  },
+  {
+   "who": "bimo",
+   "do": "walk",
+   "at": 148,
+   "to": [
+    -0.2,
+    0.95
+   ],
+   "yaw": "naya"
+  },
+  {
+   "who": "bimo",
+   "do": "look",
+   "at": 170,
+   "to": "payung"
+  }
+ ],
+ "shots": [
+  {
+   "id": "a",
+   "at": 0,
+   "size": "lebar",
+   "on": [
+    "naya",
+    "bimo"
+   ],
+   "az": -14,
+   "el": 9,
+   "move": "dorong",
+   "amount": 0.12,
+   "why": "bengkel hampir tutup; satu orang masih menunggu"
+  },
+  {
+   "id": "b",
+   "at": "sadar",
+   "size": "sisip",
+   "on": "payung",
+   "az": -50,
+   "el": 2,
+   "move": "kunci",
+   "why": "air masih menetes dari payung"
+  },
+  {
+   "id": "c",
+   "at": 76,
+   "size": "dekat",
+   "on": "naya",
+   "az": 28,
+   "el": -2,
+   "move": "dorong",
+   "amount": 0.1,
+   "why": "Naya menimbang kunci dan orang yang menunggu"
+  },
+  {
+   "id": "d",
+   "at": 106,
+   "size": "sisip",
+   "on": "kunci",
+   "el": 50,
+   "move": "kunci",
+   "why": "kunci dilepas: keputusan terlihat tanpa kata"
+  },
+  {
+   "id": "e",
+   "at": 135,
+   "size": "penuh",
+   "on": [
+    "naya",
+    "bimo"
+   ],
+   "az": 160,
+   "el": 5,
+   "move": "kunci",
+   "why": "payung berpindah tangan: sekarang ini urusan Naya",
+   "lens": 44,
+   "exact": true,
+   "frame": "tempat"
+  },
+  {
+   "id": "g",
+   "at": 161,
+   "size": "sedang",
+   "on": "naya",
+   "el": 8,
+   "move": "dorong",
+   "amount": 0.1,
+   "why": "tangan membetulkan, nyala belum naik"
+  },
+  {
+   "id": "f",
+   "at": 198,
+   "size": "penuh",
+   "on": [
+    "naya",
+    "bimo"
+   ],
+   "az": 6,
+   "el": 3,
+   "move": "tarik",
+   "amount": 0.14,
+   "why": "payung mengembang kering dan keduanya menghangat"
+  }
+ ],
+ "sounds": [
+  {
+   "at": "beres+18",
+   "play": "payung_buka",
+   "from": "payung"
+  },
+  {
+   "at": "beres+23",
+   "play": "sinar_hangat",
+   "from": "bimo",
+   "gain": 0.6
+  }
+ ],
+ "continuity": {
+  "in": [],
+  "delta": {
+   "naya.pulang": "tertunda",
+   "payung.bimo": "kering"
+  }
+ },
+ "music": [
+  {
+   "at": 0,
+   "until": "sadar",
+   "mood": "sendu",
+   "gain": 0.7
+  },
+  {
+   "at": "pilih",
+   "until": "pilih+20",
+   "mood": "hening"
+  },
+  {
+   "at": "beres",
+   "mood": "lega"
+  }
+ ],
+ "crowd": [
+  {
+   "at": "pilih",
+   "do": "lihat",
+   "to": "naya",
+   "who": [
+    "pembeli",
+    "penjahit"
+   ]
+  },
+  {
+   "at": "beres",
+   "do": "sorak",
+   "to": "payung"
+  }
+ ]
+}

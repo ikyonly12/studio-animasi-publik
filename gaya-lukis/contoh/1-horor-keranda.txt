@@ -1,0 +1,36 @@
+JUDUL Keranda Terbang
+TEMPAT gang waktu=malamlukis ramai=0 benih=3
+
+ORANG bocah = utama
+ORANG pak = Bambang senter
+ANCAMAN keranda = keranda
+
+MULAI Pak Bambang nyenter bocah yang melambai, ada keranda melayang di atasnya
+  keranda melayang di atas bocah
+  bocah jalan ke pak
+  bocah lambai
+  pak lihat keranda
+  pak bilang "Astaghfirullah!" teriak
+
+MAKA Pak Bambang kabur
+  pak bilang "Jangan ke sini!" teriak
+  pak tahan
+  pak bilang "JANGAN KE SINI!"
+  sambil pak pergi
+
+TAPI bocahnya malah ngejar, minta ditungguin
+  bocah kejar pak
+  keranda kejar bocah
+  bocah bilang "Pak! Tungguin!" teriak
+
+MAKA dia nengok sambil lari, baru sadar
+  bocah nengok keranda
+  bocah bilang "Ya pantes dia lari. Kerandanya persis di belakangku." ke kamera
+  bocah nengok keranda
+  bocah jatuh
+  sambil lampu mati
+
+MAKA kerandanya nelan dia
+  keranda telan bocah
+  sisa sandal
+  keranda ketuk

@@ -1,0 +1,233 @@
+{
+ "schema": "lampion.episode/1",
+ "series_id": "payung",
+ "episode_id": "uji-malam",
+ "title": "The Forgotten Key",
+ "status": "internal",
+ "speech_mode": "dialogue",
+ "lead": "naya",
+ "rule": "nyala menghangat hanya setelah pekerjaan tangan selesai",
+ "setup": "Naya menemukan surat Bimo di meja, malam setelah payungnya kering",
+ "change": "Naya membuka surat dan menemukan sobekan yang bisa dijahit",
+ "proof": "lentera dinyalakan dan Naya mulai menjahit lagi",
+ "question": "Apa isi surat yang ditinggal?",
+ "fps": 24,
+ "frames": 240,
+ "seed": 5,
+ "place": "kamar-naya",
+ "light": "malam",
+ "weather": {
+  "wind": 0.15,
+  "rain": 0
+ },
+ "beats": [
+  {
+   "id": "temu",
+   "at": 0,
+   "why": "surat menunggu di meja gelap",
+   "show": "tempat"
+  },
+  {
+   "id": "buka",
+   "at": 60,
+   "why": "surat dibuka",
+   "show": "benda",
+   "on": "surat"
+  },
+  {
+   "id": "baca",
+   "at": 108,
+   "why": "isinya mengubah wajahnya",
+   "show": "reaksi"
+  },
+  {
+   "id": "nyala",
+   "at": 160,
+   "why": "ia memilih bekerja",
+   "show": "pelaku"
+  }
+ ],
+ "cast": [
+  {
+   "id": "naya",
+   "at": [
+    -0.75,
+    0.55
+   ],
+   "yaw": 150,
+   "feel": "lelah",
+   "look": "surat"
+  }
+ ],
+ "props": [
+  {
+   "id": "surat",
+   "type": "surat",
+   "at": "tepiMeja",
+   "state": {
+    "buka": 0
+   }
+  },
+  {
+   "id": "lentera",
+   "type": "lentera",
+   "at": "tengahMeja",
+   "state": {
+    "nyala": 0.05
+   }
+  }
+ ],
+ "actions": [
+  {
+   "who": "naya",
+   "do": "take",
+   "at": 56,
+   "prop": "surat",
+   "hand": "both",
+   "carry": "depan"
+  },
+  {
+   "do": "state",
+   "at": "buka+12",
+   "for": 14,
+   "prop": "surat",
+   "set": {
+    "buka": 1
+   }
+  },
+  {
+   "who": "naya",
+   "do": "look",
+   "at": 70,
+   "to": "surat"
+  },
+  {
+   "who": "naya",
+   "do": "feel",
+   "at": 112,
+   "as": "haru"
+  },
+  {
+   "who": "naya",
+   "do": "look",
+   "at": 176,
+   "to": "lentera"
+  },
+  {
+   "who": "naya",
+   "do": "put",
+   "at": 168,
+   "prop": "surat",
+   "to": "tepiMeja"
+  },
+  {
+   "who": "naya",
+   "do": "touch",
+   "at": 212,
+   "to": "lentera",
+   "hand": "right"
+  },
+  {
+   "do": "state",
+   "at": 214,
+   "for": 8,
+   "prop": "lentera",
+   "set": {
+    "nyala": 1
+   }
+  },
+  {
+   "who": "naya",
+   "do": "feel",
+   "at": 218,
+   "as": "tekad"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": "naya",
+   "at": 120,
+   "text": "It can still be sewn."
+  }
+ ],
+ "shots": [
+  {
+   "id": "a",
+   "at": 0,
+   "size": "lebar",
+   "on": "naya",
+   "az": 52,
+   "el": 16,
+   "move": "dorong",
+   "why": "kamar gelap, hanya satu surat di meja"
+  },
+  {
+   "id": "b",
+   "at": 66,
+   "size": "sisip",
+   "on": "surat",
+   "el": 30,
+   "move": "kunci",
+   "why": "tangan membuka surat yang terlipat",
+   "az": -78
+  },
+  {
+   "id": "c",
+   "at": 104,
+   "size": "dekat",
+   "on": "naya",
+   "az": 2,
+   "el": 2,
+   "move": "dorong",
+   "amount": 0.12,
+   "why": "isi surat terbaca di wajahnya"
+  },
+  {
+   "id": "d",
+   "at": 160,
+   "size": "sedang",
+   "on": [
+    "naya",
+    "lentera"
+   ],
+   "el": 12,
+   "move": "kunci",
+   "why": "lentera menyala oleh tangannya sendiri"
+  }
+ ],
+ "sounds": [
+  {
+   "at": "buka+12",
+   "play": "kertas_kibar",
+   "from": "surat"
+  },
+  {
+   "at": 214,
+   "play": "lentera_klik",
+   "from": "lentera"
+  },
+  {
+   "at": 216,
+   "play": "sinar_hangat",
+   "from": "lentera",
+   "gain": 0.5
+  }
+ ],
+ "music": [
+  {
+   "at": "baca",
+   "mood": "hangat"
+  }
+ ],
+ "continuity": {
+  "rev": 1,
+  "in": [
+   "naya.pulang",
+   "payung.bimo"
+  ],
+  "delta": {
+   "surat.bimo": "dibaca"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+JUDUL Rantang Ibu
+TEMPAT kampung waktu=sore ramai=.3 benih=5
+
+ORANG sari = Nabila
+ORANG ibu = Yati
+BENDA rantang = kotak 0,.09,0 .22,.18,.22 logam #4a9fb5
+
+MULAI Sari mau berangkat, ibunya manggil sambil bawa rantang
+  sari jalan menjauh
+  ibu pegang rantang
+  ibu bilang "Sari! Bekalmu ketinggalan!" teriak
+  sari berhenti
+
+TAPI Sari nggak mau nerima
+  sari nengok ibu
+  sari bilang "Nggak usah, Bu. Aku malu, isinya tempe terus."
+  ibu rasa sedih
+
+MAKA ibunya diam sebentar, lalu tetap ngasih
+  ibu jalan sari
+  ibu bilang "Hari ini ada telurnya."
+  ibu kasih rantang sari
+
+TAPI Sari baru sadar ibunya nggak bawa bekal sendiri
+  sari lihat ibu
+  sari bilang "Bekal Ibu mana?" pelan
+  ibu geleng
+  ibu bilang "Ibu udah kenyang." pelan
+  sari rasa sedih
