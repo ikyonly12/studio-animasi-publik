@@ -1,0 +1,94 @@
+JUDUL She Knew My Name
+TEMPAT pasar waktu=malamlukis ramai=.7 benih=11
+
+ORANG aku = utama
+ORANG rina = Rina
+ORANG satpam = Joko senter
+ORANG ibu = Yati
+
+BENDA payung = payung
+
+MULAI A stranger screams my name in the night market
+  kamera mata aku
+  rina datang aku
+  rina bilang "Arka! Run!" teriak
+  aku rasa kaget
+
+TAPI I have never seen her before
+  aku bilang "How do you know my name?" ke kamera
+  rina lihat aku
+  rina bilang "Because you told me. Tomorrow." pelan
+
+MAKA She shoves an umbrella into my hands
+  rina pegang payung
+  rina kasih payung aku
+  aku pegang payung
+  rina bilang "Do not open it. Not yet." bisik
+
+TAPI The market lights die all at once
+  sambil lampu mati
+  aku rasa takut
+  satpam datang aku
+  satpam bilang "Nobody move!" teriak
+
+MAKA In the dark, someone grabs the umbrella
+  aku bilang "Hey! Let go!" teriak
+  aku mundur
+  rina bilang "That is not a person." bisik
+
+TAPI The guard's flashlight finds only wet footprints
+  satpam lihat aku
+  satpam bilang "Son, who were you talking to?" 
+  aku nengok rina
+  rina pergi
+
+MAKA I run through the crowd with the umbrella
+  aku lari
+  satpam kejar aku
+  aku bilang "Sorry! Coming through!" teriak
+  ibu bilang "Watch the baskets, boy!" teriak
+
+TAPI The crowd parts for everyone except me
+  aku berhenti
+  aku rasa bingung
+  rina bilang "It is herding you." bisik
+  aku nengok rina
+
+MAKA Rain starts, but only over my head
+  aku lihat payung
+  aku bilang "It is raining. Just on me." ke kamera
+  ibu datang aku
+  ibu bilang "Then open it, child." pelan
+
+TAPI Rina warned me not to
+  aku geleng
+  aku bilang "She said not yet." pelan
+  ibu rasa heran
+
+MAKA A voice inside the umbrella counts down
+  aku rasa panik
+  aku bilang "Three... two... it is counting!" teriak
+  satpam tahan
+  satpam bilang "Drop it! Now!" teriak
+
+TAPI If I drop it, whatever is inside gets out
+  aku pegang payung
+  aku bilang "If I drop it, it gets out." 
+  ibu bilang "And if you hold it?" pelan
+
+MAKA The market holds its breath around me
+  jeda 1
+  ibu bilang "Whatever you choose, choose fast." pelan
+  satpam bilang "Kid, I believe you. Do it." pelan
+  aku rasa tegar
+
+MAKA I choose to open it toward the empty alley
+  aku jalan menjauh
+  aku bilang "Then it can have the alley." ke kamera
+  aku lepas payung
+
+TAPI The rain stops, and Rina is standing dry beside me
+  rina datang aku
+  rina bilang "Good. Now you remember me." pelan
+  aku rasa lega
+  aku bilang "Tomorrow, I warn myself." ke kamera

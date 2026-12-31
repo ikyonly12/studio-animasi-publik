@@ -1,0 +1,189 @@
+{
+  "durasi": 62.708333333333336,
+  "lines": [
+    {
+      "no": 14,
+      "siapa": "rina",
+      "teks": "Arka! Run!",
+      "cara": "teriak",
+      "t": 0,
+      "d": 1.147
+    },
+    {
+      "no": 18,
+      "siapa": "aku",
+      "teks": "How do you know my name?",
+      "cara": null,
+      "t": 1.3333333333333333,
+      "d": 1.783
+    },
+    {
+      "no": 20,
+      "siapa": "rina",
+      "teks": "Because you told me. Tomorrow.",
+      "cara": "bisik",
+      "t": 3.276333333333333,
+      "d": 2.789
+    },
+    {
+      "no": 26,
+      "siapa": "rina",
+      "teks": "Do not open it. Not yet.",
+      "cara": "bisik",
+      "t": 7.486666666666666,
+      "d": 3.102
+    },
+    {
+      "no": 32,
+      "siapa": "satpam",
+      "teks": "Nobody move!",
+      "cara": "teriak",
+      "t": 11.728333333333335,
+      "d": 1.915
+    },
+    {
+      "no": 35,
+      "siapa": "aku",
+      "teks": "Hey! Let go!",
+      "cara": "teriak",
+      "t": 13.75,
+      "d": 1.388
+    },
+    {
+      "no": 37,
+      "siapa": "rina",
+      "teks": "That is not a person.",
+      "cara": "bisik",
+      "t": 15.298,
+      "d": 2.351
+    },
+    {
+      "no": 41,
+      "siapa": "satpam",
+      "teks": "Son, who were you talking to?",
+      "cara": null,
+      "t": 17.81,
+      "d": 2.436
+    },
+    {
+      "no": 48,
+      "siapa": "aku",
+      "teks": "Sorry! Coming through!",
+      "cara": "teriak",
+      "t": 21.619999999999997,
+      "d": 1.22
+    },
+    {
+      "no": 49,
+      "siapa": "ibu",
+      "teks": "Watch the baskets, boy!",
+      "cara": "teriak",
+      "t": 22.939999999999998,
+      "d": 1.726
+    },
+    {
+      "no": 54,
+      "siapa": "rina",
+      "teks": "It is herding you.",
+      "cara": "bisik",
+      "t": 25.509999999999998,
+      "d": 2.068
+    },
+    {
+      "no": 59,
+      "siapa": "aku",
+      "teks": "It is raining. Just on me.",
+      "cara": null,
+      "t": 28.26833333333333,
+      "d": 2.554
+    },
+    {
+      "no": 61,
+      "siapa": "ibu",
+      "teks": "Then open it, child.",
+      "cara": "bisik",
+      "t": 30.98233333333333,
+      "d": 2.748
+    },
+    {
+      "no": 65,
+      "siapa": "aku",
+      "teks": "She said not yet.",
+      "cara": "bisik",
+      "t": 33.89333333333334,
+      "d": 2.12
+    },
+    {
+      "no": 70,
+      "siapa": "aku",
+      "teks": "Three... two... it is counting!",
+      "cara": "teriak",
+      "t": 36.26833333333334,
+      "d": 2.861
+    },
+    {
+      "no": 72,
+      "siapa": "satpam",
+      "teks": "Drop it! Now!",
+      "cara": "teriak",
+      "t": 39.28933333333334,
+      "d": 1.467
+    },
+    {
+      "no": 76,
+      "siapa": "aku",
+      "teks": "If I drop it, it gets out.",
+      "cara": null,
+      "t": 40.935,
+      "d": 2.354
+    },
+    {
+      "no": 77,
+      "siapa": "ibu",
+      "teks": "And if you hold it?",
+      "cara": "bisik",
+      "t": 43.389,
+      "d": 2.236
+    },
+    {
+      "no": 81,
+      "siapa": "ibu",
+      "teks": "Whatever you choose, choose fast.",
+      "cara": "bisik",
+      "t": 46.708333333333336,
+      "d": 3.365
+    },
+    {
+      "no": 82,
+      "siapa": "satpam",
+      "teks": "Kid, I believe you. Do it.",
+      "cara": "bisik",
+      "t": 50.17333333333334,
+      "d": 3.297
+    },
+    {
+      "no": 87,
+      "siapa": "aku",
+      "teks": "Then it can have the alley.",
+      "cara": null,
+      "t": 53.72666666666667,
+      "d": 2.233
+    },
+    {
+      "no": 92,
+      "siapa": "rina",
+      "teks": "Good. Now you remember me.",
+      "cara": "bisik",
+      "t": 56.31,
+      "d": 3.026
+    },
+    {
+      "no": 94,
+      "siapa": "aku",
+      "teks": "Tomorrow, I warn myself.",
+      "cara": null,
+      "t": 59.496,
+      "d": 2.57
+    }
+  ]
+}
