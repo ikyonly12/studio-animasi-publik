@@ -64,8 +64,8 @@ function halaman(S) {
 
 const buatRoti = (S) => S.benda((k) => {
   const pal = S.pal;
-  k.tambah(new THREE.CylinderGeometry(0.078, 0.066, 0.016, 22), pal.krem, { p: [0, -0.045, 0], tebal: 2.6 });
-  k.tambah(new THREE.SphereGeometry(0.064, 22, 16), { a: '#e8a34e', b: '#c97e4a' }, { p: [0, 0, 0], s: [1.15, 0.78, 1], tebal: 3.2 });
+  k.tambah(new THREE.CylinderGeometry(0.07, 0.06, 0.016, 22), pal.krem, { p: [0, -0.045, 0], tebal: 2.6 });
+  k.tambah(new THREE.SphereGeometry(0.058, 22, 16), { a: '#e8a34e', b: '#c97e4a' }, { p: [0, 0, 0], s: [1.15, 0.78, 1], tebal: 3.2 });
   k.tambah(new THREE.TorusGeometry(0.034, 0.011, 8, 20).rotateX(Math.PI / 2.4), { a: '#f6c46a', b: '#e0a050' }, { p: [0, 0.052, 0], tebal: 2.2 });
 }, { jari: 0.065, nama: 'roti' });
 
@@ -230,21 +230,21 @@ export default adegan({
       } },
     serah: { lama: 8, set: 'halaman-sore', pelaku: 'arsy',
       aset: ['arsy', 'rosa', 'roti', 'piring'],
-      titik: { terima: 2.4, tepuk: 5.6 },
+      titik: { terima: 2.5, tepuk: 5.6 },
       posisi: { arsy: [1.38, 1.1, 0.1], rosa: [PORCH.x, 1.4, PORCH.z], roti: [1.72, 1.15, -0.15], piring: [1.28, 0.72, -0.35] },
       bangun(S) {
         halaman(S);
         const arsy = S.aktor('arsy', { tempat: V(0.9, 0, 0.36), hadap: 1.05,
           emosi: [[0, 'bangga'], [3.2, 'senang'], [5.8, 'kaget'], [7.4, 'malu']],
-          kunci: [[0.6, 0.6, { condong: 0.12 }], [3.4, 0.6, { condong: 0, yaw: -0.3 }],
-                  [5.7, 0.5, { pitch: 0.25, gy: -0.5 }], [7.2, 0.6, { pitch: 0.05 }]] });
+          kunci: [[5.7, 0.5, { pitch: 0.25, gy: -0.5 }], [7.2, 0.6, { pitch: 0.05 }]] });
         const rosa = S.aktor('rosa', { tempat: V(1.7, 0, 0.0), hadap: -1.05,
           emosi: [[0, 'senang'], [5.4, 'senang']],
           kunci: [[4.6, 0.8, { pitch: 0.15 }], [5.3, 0.6, { yaw: 0.65, pitch: 0.22 }], [6.8, 0.7, { yaw: 0.1, pitch: 0.05 }]] });
+        arsy.tangan = [-1, 1].map((sisi) => (t) => arsy.bebas(t, sisi, { lengan: [0.35, 0.65, 0.4], tangan: 'santai' }));
         const roti = buatRoti(S), piring = buatPiring(S);
         S.gestur.bawa(piring, { letak: [1.28, 0.715, -0.35], langkah: [] });
-        S.gestur.serah(arsy, rosa, { benda: roti, awal: [1.14, 0.96, 0.52], temu: [1.34, 1.04, 0.18],
-          w: { mulai: 0, ambil: 0.6, ulur: 1.9, sambut: 2.4, lepas: 2.9, dekap: 3.7 }, cara: 'tadah', caraTerima: 'apit', simpan: [0.06, -0.14, 0.36] });
+        S.gestur.serah(arsy, rosa, { benda: roti, awal: [1.08, 0.94, 0.5], temu: [1.34, 0.98, 0.18],
+          w: { mulai: -0.7, ambil: -0.1, ulur: 2.1, sambut: 2.5, lepas: 3.0, dekap: 3.8 }, cara: 'tadah', caraTerima: 'apit', simpan: [0.06, -0.14, 0.36] });
         return () => S.T.sorot(V(1.7, 1.0, -0.25));
       },
       kamera: {
