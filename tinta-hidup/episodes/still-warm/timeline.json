@@ -29,16 +29,16 @@
    "camera": {
     "id": "misi-luas",
     "pos": [
-     -0.5,
-     1.85,
-     5.6
+     -0.85,
+     1.8,
+     6.3
     ],
     "target": [
-     0.15,
-     0.95,
-     -0.5
+     -0.3,
+     0.92,
+     -0.45
     ],
-    "fov": 36,
+    "fov": 38,
     "ciri": {
      "gerak": 0,
      "ukuran": "luas"
@@ -2226,16 +2226,16 @@
    "camera": {
     "id": "lompat-dekat",
     "pos": [
-     1.05,
-     1.25,
-     1.85
+     -0.55,
+     1.4,
+     2.7
     ],
     "target": [
-     0.38,
-     0.95,
-     0.1
+     0.08,
+     0.72,
+     0.18
     ],
-    "fov": 32,
+    "fov": 34,
     "ciri": {
      "gerak": 0,
      "ukuran": "dekat"
@@ -2971,16 +2971,16 @@
    "camera": {
     "id": "kucing-dekat",
     "pos": [
-     0.05,
-     1.15,
-     1.8
+     1.6,
+     1.18,
+     2
     ],
     "target": [
-     0.68,
-     0.88,
+     0.66,
+     0.85,
      0.05
     ],
-    "fov": 32,
+    "fov": 33,
     "ciri": {
      "gerak": 0,
      "ukuran": "dekat"
@@ -5030,16 +5030,16 @@
    "camera": {
     "id": "serah-dekat",
     "pos": [
-     0.95,
-     1.35,
-     1.95
+     0.5,
+     1.32,
+     2.75
     ],
     "target": [
-     1.68,
-     1.08,
-     -0.18
+     1.32,
+     1,
+     0.08
     ],
-    "fov": 32,
+    "fov": 34,
     "ciri": {
      "gerak": 0,
      "ukuran": "dekat"
@@ -5083,7 +5083,7 @@
    "ekspresi": [],
    "tatapan": [],
    "titik": {
-    "terima": 1017,
+    "terima": 1019,
     "tepuk": 1093
    },
    "pegang": [],
@@ -5736,7 +5736,7 @@
    "ekspresi": [],
    "tatapan": [],
    "titik": {
-    "terima": 1017,
+    "terima": 1019,
     "tepuk": 1093
    },
    "pegang": [],
@@ -7646,8 +7646,8 @@
    "shot": "s110",
    "sound": "kain-sambar",
    "stem": "foley",
-   "atSampel": 2033200,
-   "frame": 1016,
+   "atSampel": 2038000,
+   "frame": 1019,
    "pan": 0,
    "gainDb": 0,
    "seed": 1011,
