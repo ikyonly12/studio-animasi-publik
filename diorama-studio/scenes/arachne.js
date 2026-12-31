@@ -66,7 +66,7 @@ export const POSE = {
   arachne: { 8: [[2.5, { lenA: { to: [0.6, 0.45] }, lenB: { to: [-0.55, 0.4] } }]], 12: [[2.5, { bob: -0.16, lean: -6, lenA: { to: [0.3, 0.2] } }]], 1: [[0, { lenA: { to: [0.72, 0.62] } }]], 2: [[0, { lenA: { to: [0.7, 0.8] } }]], 9: [[0, { lenA: { to: [0.6, 0.45] }, lenB: { to: [-0.55, 0.4] } }]], 13: [[0, { bob: -0.16, lean: -6, lenA: { to: [0.3, 0.2] } }]] },
   athena: { 13: [[0, { lenA: { to: [0.74, 0.66] }, lenB: { to: [-0.6, 0.5] } }]], 6: [[0, { lenA: { to: [0.66, 0.5] }, tanganA: 'buka' }]], 12: [[0.8, { lenA: { to: [0.74, 0.66] }, lenB: { to: [-0.6, 0.5] } }]], 14: [[0, { lenA: { to: [0.55, 0.9] }, tanganA: 'buka' }]] },
   nenek: { 3: [[0, { lenB: { to: [-0.62, 0.5] }, tanganB: 'buka' }]] } };
-export const MAIN = { taman: (t, K) => ({ lamps: K.shot >= 13 ? [{ p: [0, 1.9, 2.2], c: '#ffcf5a', i: 4.2, r: 4.2, utama: true }] : [] }) };
+export const MAIN = { taman: (t, K) => ({ lamps: K.shot >= 13 ? [{ p: [0, 1.9, 2.2], c: '#ffcf5a', i: 6.0, r: 4.2, utama: true }] : [] }) };
 export const KAM = {};
 export const camera = kameraKartu({ meta, SHOT, ADEGAN, TAKE, TOKOH, LETAK, POSE, KAM });
 export const MUSIC = { gaya: 'skor', from: 0, to: meta.duration, tema: 'raja', bagian: [
