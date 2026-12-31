@@ -39,9 +39,10 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 24, cache: npm, cache-dependency-path: film-lampion/package-lock.json }
       - run: npm ci --no-audit --no-fund
-      - run: node tools/film.mjs render --seri "$SERI" --episode "$EP" --akar "$AKAR" --s "$S" --k "$K" --shard "$I/$N"
+      - run: node tools/film.mjs render --seri "$SERI" --episode "$EP" --akar "$AKAR" --s "$S" --k "$K" --shard "$I/$N" --potongan 4 --max 900
         env: { I: '${{ matrix.i }}' }
       - uses: actions/upload-artifact@v7
+        if: always()
         with: { name: 'bagian-${{ matrix.i }}', path: film-lampion/out, include-hidden-files: false, retention-days: 3, compression-level: 0 }
   rakit:
     needs: render
