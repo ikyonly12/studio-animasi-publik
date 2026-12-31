@@ -156,7 +156,7 @@ export default adegan({
           loncat: (t) => { const u = clamp((t - 1.7) / 0.85); return 0.36 * 4 * u * (1 - u); },
           emosi: [[0, 'bangga'], [2.1, 'kaget'], [3.4, 'sedih'], [5.6, 'cemberut'], [8.2, 'bangga']],
           kunci: [[1.35, 0.3, { jong: 0.1, condong: 0.2 }], [2.6, 0.35, { jong: 0.09 }],
-                  [3.6, 0.7, { yaw: -0.95, pitch: 0.28, gy: -0.4 }], [5.8, 0.7, { yaw: -0.2, pitch: 0.12, condong: 0.08 }]] });
+                  [3.2, 0.7, { yaw: -1.15, pitch: 0.28, gy: -0.4 }], [5.8, 0.7, { yaw: -0.2, pitch: 0.12, condong: 0.08 }]] });
         rosaDiam(S, [[0, 'netral'], [2.6, 'kaget'], [6, 'senang']]);
         const roti = buatRoti(S), kertas = buatKertas(S);
         S.gestur.bawa(roti, { letak: { badan: [0.14, -0.02, 0.3] }, langkah: [
