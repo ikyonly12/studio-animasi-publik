@@ -39,7 +39,7 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 24, cache: npm, cache-dependency-path: film-lampion/package-lock.json }
       - run: npm ci --no-audit --no-fund
-      - run: node tools/film.mjs render --seri "$SERI" --episode "$EP" --akar "$AKAR" --s "$S" --k "$K" --shard "$I/$N" --potongan 4 --max 900
+      - run: node tools/film.mjs render --seri "$SERI" --episode "$EP" --akar "$AKAR" --s "$S" --k "$K" --shard "$I/$N" --potongan 36 --max 7200
         env: { I: '${{ matrix.i }}' }
       - uses: actions/upload-artifact@v7
         if: always()
