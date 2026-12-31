@@ -57,7 +57,6 @@ function halaman(S) {
   S.info.angin = V(0.25, 0, 0.08);
   S.hidupkan({
     burung: { p: V(-3.4, 3.1, -4.2), arah: 1, n: 4, benih: 6 },
-    jemuran: [{ p: V(-0.6, 1.75, -2.15), w: 1.7, h: 0.55, c: [pal.koral, pal.krem, pal.toska] }],
     serpih: { x0: -3.2, x1: 1.2, y1: 2.6, z0: -1.6, z1: 0.8, jumlah: 26, warna: pal.daun },
   });
 }
@@ -124,7 +123,7 @@ export default adegan({
         return () => S.T.sorot(V(-1.2, 0.9, 0));
       },
       kamera: {
-        luas: { ukuran: 'luas', di: () => ({ pos: V(-0.85, 1.8, 6.3), lihat: V(-0.3, 0.92, -0.45), fov: 38 }) },
+        luas: { ukuran: 'luas', di: () => ({ pos: V(-0.35, 1.9, 8.2), lihat: V(-0.1, 0.9, -0.5), fov: 38 }) },
         dekat: { ukuran: 'dekat', di: () => ({ pos: V(-1.05, 1.32, 1.75), lihat: V(-1.72, 1.02, -0.1), fov: 32 }) },
       } },
     berangkat: { lama: 3, set: 'halaman-sore', pelaku: 'arsy',
@@ -170,7 +169,7 @@ export default adegan({
       },
       kamera: {
         sedang: { ukuran: 'sedang', di: () => ({ pos: V(-0.25, 1.45, 3.6), lihat: V(-0.15, 0.85, 0.05), fov: 35 }) },
-        dekat: { ukuran: 'dekat', di: () => ({ pos: V(-0.55, 1.4, 2.7), lihat: V(0.08, 0.72, 0.18), fov: 34 }) },
+        dekat: { ukuran: 'dekat', di: () => ({ pos: V(1.55, 1.3, 2.45), lihat: V(0.12, 0.78, 0.2), fov: 35 }) },
       } },
     kucing: { lama: 10.25, set: 'halaman-sore', pelaku: 'arsy',
       aset: ['arsy', 'roti', 'kucing'],
