@@ -36,7 +36,6 @@ function halaman(S) {
     semak(k, { p: [-1.15, 0, -1.45], s: 0.55, daun: pal.daun, benih: 4, bunga: pal.koral });
     semak(k, { p: [0.55, 0, -1.5], s: 0.45, daun: pal.daun, benih: 9 });
     rumput(k, { dari: [-3.4, -1.62], ke: [1.1, -1.62], daun: pal.daun });
-    kejauhan(k, { jenis: 'kampung', pal, benih: 14, z0: -7.5, y: 1.1 });
     dinding(k, { dari: [1.35, -1.85], ke: [3.6, -1.85], tinggi: 3.4, w: pal.krem, bingkai: pal.toska,
       bukaan: [{ dari: 0.55, sampai: 1.35, bawah: 0.36, atas: 2.41 }, { dari: 1.6, sampai: 2.15, bawah: 1.15, atas: 2.0 }] });
     papan(k, { p: [2.3, 1.38, -1.9], u: [0.78, 2.02, 0.06], w: pal.toska });
@@ -125,7 +124,7 @@ export default adegan({
         return () => S.T.sorot(V(-1.2, 0.9, 0));
       },
       kamera: {
-        luas: { ukuran: 'luas', di: () => ({ pos: V(-0.5, 1.85, 5.6), lihat: V(0.15, 0.95, -0.5), fov: 36 }) },
+        luas: { ukuran: 'luas', di: () => ({ pos: V(-0.85, 1.8, 6.3), lihat: V(-0.3, 0.92, -0.45), fov: 38 }) },
         dekat: { ukuran: 'dekat', di: () => ({ pos: V(-1.05, 1.32, 1.75), lihat: V(-1.72, 1.02, -0.1), fov: 32 }) },
       } },
     berangkat: { lama: 3, set: 'halaman-sore', pelaku: 'arsy',
@@ -171,7 +170,7 @@ export default adegan({
       },
       kamera: {
         sedang: { ukuran: 'sedang', di: () => ({ pos: V(-0.25, 1.45, 3.6), lihat: V(-0.15, 0.85, 0.05), fov: 35 }) },
-        dekat: { ukuran: 'dekat', di: () => ({ pos: V(1.05, 1.25, 1.85), lihat: V(0.38, 0.95, 0.1), fov: 32 }) },
+        dekat: { ukuran: 'dekat', di: () => ({ pos: V(-0.55, 1.4, 2.7), lihat: V(0.08, 0.72, 0.18), fov: 34 }) },
       } },
     kucing: { lama: 10.25, set: 'halaman-sore', pelaku: 'arsy',
       aset: ['arsy', 'roti', 'kucing'],
@@ -201,7 +200,7 @@ export default adegan({
       },
       kamera: {
         sedang: { ukuran: 'sedang', di: () => ({ pos: V(0.35, 1.3, 3.3), lihat: V(0.72, 0.8, 0), fov: 34 }) },
-        dekat: { ukuran: 'dekat', di: () => ({ pos: V(0.05, 1.15, 1.8), lihat: V(0.68, 0.88, 0.05), fov: 32 }) },
+        dekat: { ukuran: 'dekat', di: () => ({ pos: V(1.6, 1.18, 2.0), lihat: V(0.66, 0.85, 0.05), fov: 33 }) },
         atas: { ukuran: 'sedang', di: () => ({ pos: V(0.55, 2.5, 2.9), lihat: V(0.7, 0.55, 0.1), fov: 35 }) },
       } },
     jinjit: { lama: 7.5, set: 'halaman-sore', pelaku: 'arsy',
@@ -249,7 +248,7 @@ export default adegan({
         return () => S.T.sorot(V(1.7, 1.0, -0.25));
       },
       kamera: {
-        dekat: { ukuran: 'dekat', di: () => ({ pos: V(0.95, 1.35, 1.95), lihat: V(1.68, 1.08, -0.18), fov: 32 }) },
+        dekat: { ukuran: 'dekat', di: () => ({ pos: V(0.5, 1.32, 2.75), lihat: V(1.32, 1.0, 0.08), fov: 34 }) },
         sedang: { ukuran: 'sedang', di: () => ({ pos: V(0.55, 1.5, 3.4), lihat: V(1.62, 0.95, -0.3), fov: 34 }) },
       } },
     'duduk-bareng': { lama: 4.25, set: 'halaman-sore', pelaku: 'arsy',
