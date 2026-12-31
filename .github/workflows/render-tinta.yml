@@ -15,12 +15,39 @@ on:
       shot: { description: 'Hanya shot ini, misalnya s030,s060. Kosong = semua shot', default: '', type: string }
       mutu: { description: 'Batas sampel episode: draf 6, benchmark 10, final apa adanya', default: final, type: choice, options: [draf, benchmark, final] }
       concurrency: { description: 'Halaman render bersamaan per shard', default: '1', type: string }
+      mode: { description: 'render = frame 40 shard + rakit master; pratinjau = lembar still + siap.json', default: render, type: choice, options: [render, pratinjau] }
 permissions: { contents: read }
 concurrency: { group: 'render-tinta-${{ inputs.episode || inputs.adegan }}', cancel-in-progress: false }
 defaults: { run: { working-directory: tinta-hidup } }
 env: { GL: swangle, VARIAN: '${{ inputs.varian }}', TOTAL: '${{ inputs.total }}', SAMPEL: '${{ inputs.sampel }}', SHARD: '${{ inputs.shard }}', ADEGAN: '${{ inputs.adegan }}', EPISODE: '${{ inputs.episode }}', SHOT: '${{ inputs.shot }}', MUTU: '${{ inputs.mutu }}', CLIP_CONCURRENCY: '${{ inputs.concurrency }}' }
 jobs:
+  pratinjau:
+    if: inputs.mode == 'pratinjau'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm, cache-dependency-path: tinta-hidup/package-lock.json }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        id: nm
+        with: { path: tinta-hidup/node_modules, key: "tinta-nm-${{ hashFiles('tinta-hidup/package-lock.json') }}" }
+      - if: steps.nm.outputs.cache-hit != 'true'
+        run: npm ci --no-audit --no-fund
+      - run: pip install -q numpy==2.4.2 scipy==1.17.1 soundfile==0.14.0 pillow
+      - run: node tools/pratinjau.mjs --episode "$EPISODE" --semua 1
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: tinta-pratinjau-${{ inputs.episode }}
+          path: |
+            tinta-hidup/out/style-03/${{ inputs.episode }}/pratinjau-*/
+            tinta-hidup/episodes/${{ inputs.episode }}/siap.json
+          if-no-files-found: warn
   siap:
+    if: inputs.mode == 'render'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs: { daftar: '${{ steps.m.outputs.daftar }}', total: '${{ steps.m.outputs.total }}' }
@@ -76,8 +103,22 @@ jobs:
         with: { pattern: tinta-frames-*, path: tinta-hidup/out/frames, merge-multiple: true }
       - uses: FedericoCarboni/setup-ffmpeg@v3
         with: { token: '${{ github.token }}' }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm, cache-dependency-path: tinta-hidup/package-lock.json }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        id: nm
+        with: { path: tinta-hidup/node_modules, key: "tinta-nm-${{ hashFiles('tinta-hidup/package-lock.json') }}" }
+      - if: steps.nm.outputs.cache-hit != 'true'
+        run: npm ci --no-audit --no-fund
+      - run: pip install -q numpy==2.4.2 scipy==1.17.1 soundfile==0.14.0 pillow
       - run: |
           if [ -n "$EPISODE" ]; then node tools/gabung.mjs --in out/frames --total "$JUMLAH" --episode "$EPISODE" --shot "$SHOT" --mutu "$MUTU" --out out
           else node tools/gabung.mjs --in out/frames --total "$JUMLAH" --out "out/$NAMA.mp4"; fi
+          if [ -n "$EPISODE" ] && [ -z "$SHOT" ]; then
+            mkdir -p "out/style-03/$EPISODE/shot" && cp out/$EPISODE-*.mp4 out/s*.mp4 "out/style-03/$EPISODE/shot/" 2>/dev/null || cp out/s*.mp4 "out/style-03/$EPISODE/shot/"
+            node tools/render.mjs --episode "$EPISODE" --rakit 1 --mutu "$MUTU" --out "out/$EPISODE-master-$MUTU.mp4"
+          fi
       - uses: actions/upload-artifact@v7
         with: { name: 'tinta-video-${{ inputs.episode || inputs.varian }}', path: 'tinta-hidup/out/*.mp4', if-no-files-found: error }

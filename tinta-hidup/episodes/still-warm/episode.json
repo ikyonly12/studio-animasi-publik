@@ -1,0 +1,866 @@
+{
+ "episode": "still-warm",
+ "label": "STILL WARM",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 11,
+ "samples": 12,
+ "captions": {
+  "mode": "phrase",
+  "y": 0.76
+ },
+ "cast": [
+  {
+   "id": "narator",
+   "role": "narrator",
+   "engine": "rekaman",
+   "preset": "muse-tts-casper",
+   "language": "en",
+   "voiceGender": "laki-laki"
+  },
+  {
+   "id": "arsy",
+   "rig": "kuas-arsy",
+   "engine": "rekaman",
+   "preset": "muse-tts-youthful",
+   "language": "en",
+   "voiceGender": "perempuan"
+  },
+  {
+   "id": "rosa",
+   "rig": "kuas-rosa",
+   "engine": "rekaman",
+   "preset": "muse-tts-aria",
+   "language": "en",
+   "voiceGender": "perempuan"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narator",
+   "text": "Arsy had one mission, and thirty seconds to finish it."
+  },
+  {
+   "id": "l02",
+   "speaker": "arsy",
+   "text": "One warm bun. Delivered warm. Easy."
+  },
+  {
+   "id": "l03",
+   "speaker": "arsy",
+   "text": "Shortcut. Obviously."
+  },
+  {
+   "id": "l04",
+   "speaker": "arsy",
+   "text": "No. No, no. The paper can wait. The bun cannot."
+  },
+  {
+   "id": "l05",
+   "speaker": "arsy",
+   "text": "Excuse me. This is official business."
+  },
+  {
+   "id": "l06",
+   "speaker": "arsy",
+   "text": "Thank you. You may guard the puddle."
+  },
+  {
+   "id": "l07",
+   "speaker": "rosa",
+   "text": "Arsy? You ran all this way?"
+  },
+  {
+   "id": "l08",
+   "speaker": "arsy",
+   "text": "Still warm. Mostly. Officially warm."
+  },
+  {
+   "id": "l09",
+   "speaker": "rosa",
+   "text": "Then we eat it warm. Together."
+  },
+  {
+   "id": "l10",
+   "speaker": "arsy",
+   "text": "That part was not on the paper."
+  },
+  {
+   "id": "l11",
+   "speaker": "arsy",
+   "text": "Tomorrow's mission? You pick."
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "misi-luas",
+   "motion": [
+    "misi"
+   ],
+   "intent": "Arsy reads her mission paper at the gate while Rosa's porch waits far across the yard",
+   "motivation": {
+    "because": "awal",
+    "action": "She checks the mission one last time before starting the clock in her head",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kuas-arsy",
+     "why": "The whole yard, puddle, and porch must be readable before she crosses it"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: anak terlalu yakin yang memulai misi",
+     "kertas": "tanam: misi tertulis yang akan jatuh",
+     "roti": "tanam: roti hangat yang harus sampai sebelum dingin",
+     "kuas-rosa": "taruhan: penerima yang menunggu di teras"
+    },
+    "set": "Halaman sore di antara gerbang Arsy dan teras Rosa membuat jarak kecil terasa seperti ujian resmi"
+   },
+   "line": "l01",
+   "durationFrames": 108,
+   "leadFrames": 10,
+   "tailFrames": 14
+  },
+  {
+   "id": "s020",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "misi-dekat",
+   "motion": [
+    "misi"
+   ],
+   "intent": "Arsy lifts the bun like a trophy and promises the camera it will be easy",
+   "motivation": {
+    "because": "s010",
+    "action": "She declares the mission out loud so backing down becomes impossible",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Her confident face, the paper, and the bun must all read at once"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: mengucap janji di depan kamera",
+     "kertas": "petunjuk: aturan yang ia buat sendiri",
+     "roti": "taruhan: diangkat seperti piala",
+     "kuas-rosa": "taruhan: penerima jauh yang belum tahu apa-apa"
+    }
+   },
+   "line": "l02",
+   "durationFrames": 84,
+   "leadFrames": 8,
+   "tailFrames": 12,
+   "from": "continue",
+   "link": {
+    "kind": "action",
+    "why": "Gerak membaca kertas yang sama berlanjut, hanya kameranya mendekat"
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "berangkat-sedang",
+   "motion": [
+    "berangkat"
+   ],
+   "intent": "Arsy strides too fast down the path, bun held high, paper flapping",
+   "motivation": {
+    "because": "s020",
+    "action": "She tries to beat her own thirty-second rule before the bun cools",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "A side view shows her speed and the puddle waiting ahead of her",
+     "move": "Kamera mengikuti langkah cepatnya menyusuri jalan batu"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: berangkat terlalu cepat",
+     "roti": "taruhan: dijaga tinggi selama berlari cepat",
+     "kertas": "tanam: berkibar longgar dan akan lepas nanti"
+    }
+   },
+   "durationFrames": 72,
+   "from": 0,
+   "link": {
+    "kind": "cause",
+    "why": "Janji di shot sebelumnya langsung ia buktikan dengan langkah cepat"
+   },
+   "events": [
+    {
+     "at": "berangkat.kontak",
+     "sound": "langkah-batu"
+    }
+   ]
+  },
+  {
+   "id": "s040",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "lompat-sedang",
+   "motion": [
+    "lompat"
+   ],
+   "intent": "Arsy chooses the puddle shortcut and leaps; the mission paper slips from her hand",
+   "motivation": {
+    "because": "s030",
+    "action": "The straight line over the puddle is faster than walking around it",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "The leap and the falling paper must be seen in one wide enough frame"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: melompat dengan yakin",
+     "genangan": "lawan: jalan pintas yang ia pilih",
+     "kertas": "bayar: misi tertulis lepas dari tangan",
+     "roti": "taruhan: tetap dijaga di tangan lain"
+    }
+   },
+   "line": "l03",
+   "durationFrames": 96,
+   "leadFrames": 6,
+   "tailFrames": 18,
+   "from": 0,
+   "link": {
+    "kind": "action",
+    "why": "Langkah cepatnya berlanjut menjadi ancang-ancang lompatan"
+   },
+   "events": [
+    {
+     "at": "lompat.melompat",
+     "sound": "desir-lompat"
+    },
+    {
+     "at": "lompat.mendarat",
+     "sound": "mendarat-batu"
+    },
+    {
+     "at": "lompat.kertas-jatuh",
+     "sound": "kertas-kibar"
+    }
+   ]
+  },
+  {
+   "id": "s050",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "lompat-dekat",
+   "motion": [
+    "lompat"
+   ],
+   "intent": "Arsy lands, stares at the fallen paper, then protects the bun instead of going back",
+   "motivation": {
+    "because": "s040.kertas-jatuh",
+    "action": "She must choose between her written mission and the warm bun itself",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Her face and the paper at the puddle edge carry the choice"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: memilih roti daripada kertas",
+     "kertas": "bayar: tergeletak di tepi genangan",
+     "roti": "taruhan: didekap lebih aman",
+     "genangan": "lawan: genangan yang baru saja ia lompati"
+    }
+   },
+   "line": "l04",
+   "durationFrames": 108,
+   "leadFrames": 10,
+   "tailFrames": 12,
+   "from": "continue",
+   "link": {
+    "kind": "action",
+    "why": "Pendaratan yang sama berlanjut ke reaksi dan keputusannya"
+   }
+  },
+  {
+   "id": "s060",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "kucing-sedang",
+   "motion": [
+    "kucing"
+   ],
+   "intent": "A cat sits down in the middle of the path and Arsy brakes to a stop",
+   "motivation": {
+    "because": "s050",
+    "action": "She cannot run through the cat without risking the bun",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Both Arsy and the cat must be visible so the standoff reads without words"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: berhenti mendadak di depan kucing",
+     "kucing": "tanam: penjaga jalan yang akan membuka jalan",
+     "roti": "taruhan: tetap utuh di tangannya"
+    }
+   },
+   "durationFrames": 72,
+   "from": 0,
+   "link": {
+    "kind": "place",
+    "why": "Ia lanjut ke ruas jalan berikutnya dan menemukan penghalang baru"
+   },
+   "events": [
+    {
+     "at": "kucing.duduk",
+     "sound": "kucing-ngeong"
+    }
+   ]
+  },
+  {
+   "id": "s070",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "kucing-dekat",
+   "motion": [
+    "kucing"
+   ],
+   "intent": "Arsy negotiates with the cat like an official while it stares back",
+   "motivation": {
+    "because": "s060.duduk",
+    "action": "Politeness is her only tool because both hands are full",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Her serious face against the cat's blank stare is the joke"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: bernegosiasi resmi dengan kucing",
+     "kucing": "lawan: tidak terkesan sama sekali",
+     "roti": "petunjuk: bau yang mulai menarik kucing"
+    }
+   },
+   "line": "l05",
+   "durationFrames": 84,
+   "leadFrames": 8,
+   "tailFrames": 12,
+   "from": "continue",
+   "link": {
+    "kind": "action",
+    "why": "Kebuntuan yang sama dilihat lebih dekat saat ia bicara"
+   }
+  },
+  {
+   "id": "s080",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "kucing-atas",
+   "motion": [
+    "kucing"
+   ],
+   "intent": "The cat sniffs the bun, steps aside like a guard, and Arsy thanks it formally",
+   "motivation": {
+    "because": "s070",
+    "action": "She rewards the cat with a title instead of admitting she was stuck",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "A higher angle shows the cat clearing the path and the puddle behind them"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: memberi gelar penjaga",
+     "kucing": "bayar: minggir dan menjaga genangan",
+     "roti": "petunjuk: alasan kucing minggir"
+    }
+   },
+   "line": "l06",
+   "durationFrames": 96,
+   "leadFrames": 10,
+   "tailFrames": 14,
+   "from": "continue",
+   "link": {
+    "kind": "cause",
+    "why": "Negosiasinya berhasil karena kucing mengendus roti lalu minggir"
+   },
+   "events": [
+    {
+     "at": "kucing.minggir",
+     "sound": "kucing-dengkur"
+    }
+   ]
+  },
+  {
+   "id": "s090",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "jinjit-luas",
+   "motion": [
+    "jinjit"
+   ],
+   "intent": "Arsy tiptoes the last stretch to Rosa's porch, slower than she has ever walked",
+   "motivation": {
+    "because": "s080",
+    "action": "After two scares she finally protects the bun with slowness",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "kuas-arsy",
+     "why": "The wide frame shows how small the remaining distance is and how seriously she takes it"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: jinjit sangat hati-hati",
+     "roti": "taruhan: dijaga dengan dua mata",
+     "kuas-rosa": "taruhan: menunggu di anak tangga",
+     "piring": "tanam: piring kosong menunggu di anak tangga"
+    }
+   },
+   "durationFrames": 96,
+   "from": 0,
+   "link": {
+    "kind": "place",
+    "why": "Jalan sudah terbuka, tinggal ruas terakhir menuju teras"
+   },
+   "events": [
+    {
+     "at": "jinjit.kontak",
+     "sound": "langkah-batu"
+    }
+   ]
+  },
+  {
+   "id": "s100",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "jinjit-sedang",
+   "motion": [
+    "jinjit"
+   ],
+   "intent": "Rosa sees Arsy arriving on tiptoe and asks if she ran all this way",
+   "motivation": {
+    "because": "s090",
+    "action": "Rosa notices the effort Arsy is trying to hide",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-rosa",
+     "why": "Rosa's surprised face answers Arsy's careful arrival"
+    },
+    "elements": {
+     "kuas-rosa": "pelaku: menyadari usaha Arsy",
+     "kuas-arsy": "taruhan: ketahuan berlari oleh Rosa",
+     "roti": "petunjuk: bukti perjalanan yang ia bawa",
+     "piring": "tanam: piring kosong yang menunggu roti itu"
+    }
+   },
+   "line": "l07",
+   "durationFrames": 84,
+   "leadFrames": 10,
+   "tailFrames": 12,
+   "from": "continue",
+   "link": {
+    "kind": "action",
+    "why": "Jinjit yang sama berlanjut sampai Rosa menyapanya"
+   }
+  },
+  {
+   "id": "s110",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "serah-dekat",
+   "motion": [
+    "serah"
+   ],
+   "intent": "Arsy presents the bun and Rosa takes it from her hands",
+   "motivation": {
+    "because": "s100",
+    "action": "She delivers the bun before admitting how hard the trip was",
+    "camera": {
+     "reason": "detail",
+     "on": "roti",
+     "why": "The handover itself is the proof the mission is complete"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: menyerahkan dengan bangga",
+     "kuas-rosa": "taruhan: menerima roti hangat",
+     "roti": "bayar: sampai masih hangat",
+     "piring": "tanam: tempat roti akan ditaruh"
+    }
+   },
+   "line": "l08",
+   "durationFrames": 108,
+   "leadFrames": 8,
+   "tailFrames": 16,
+   "from": 0,
+   "link": {
+    "kind": "cause",
+    "why": "Sapaan Rosa dijawab Arsy dengan menyerahkan rotinya"
+   },
+   "events": [
+    {
+     "at": "serah.terima",
+     "sound": "kain-sambar"
+    }
+   ]
+  },
+  {
+   "id": "s120",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "serah-sedang",
+   "motion": [
+    "serah"
+   ],
+   "intent": "Rosa sets the bun on her plate and pats the step beside her, inviting Arsy to stay",
+   "motivation": {
+    "because": "s110.terima",
+    "action": "Rosa turns a delivery into company because she was eating alone",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-rosa",
+     "why": "Both figures and the empty step beside Rosa must read together"
+    },
+    "elements": {
+     "kuas-rosa": "pelaku: mengajak duduk di sampingnya",
+     "kuas-arsy": "taruhan: diajak tinggal dan makan bersama",
+     "roti": "bayar: ditaruh di piring untuk berdua",
+     "piring": "bayar: jadi piring bersama"
+    }
+   },
+   "line": "l09",
+   "durationFrames": 96,
+   "leadFrames": 10,
+   "tailFrames": 14,
+   "from": "continue",
+   "link": {
+    "kind": "action",
+    "why": "Serah terima yang sama berlanjut ke ajakan duduk"
+   }
+  },
+  {
+   "id": "s130",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "duduk-bareng-sedang",
+   "motion": [
+    "duduk-bareng"
+   ],
+   "intent": "Arsy and Rosa sit side by side with the bun between them; Arsy admits this was not on the paper",
+   "motivation": {
+    "because": "s120",
+    "action": "She accepts the unplanned part of the mission instead of running home",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-arsy",
+     "why": "A calm two-shot lets the warmth land without extra movement"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: menerima ajakan yang tidak direncanakan",
+     "kuas-rosa": "taruhan: tidak lagi makan sendiri",
+     "roti": "bayar: dibagi di antara mereka",
+     "piring": "tempat: piring di anak tangga"
+    }
+   },
+   "line": "l10",
+   "durationFrames": 108,
+   "leadFrames": 12,
+   "tailFrames": 20,
+   "from": 0,
+   "link": {
+    "kind": "cause",
+    "why": "Ajakan Rosa langsung dijawab dengan duduk bersama"
+   }
+  },
+  {
+   "id": "s140",
+   "scene": "halaman-rosa",
+   "set": "halaman-sore",
+   "camera": "kartu-sedang",
+   "motion": [
+    "kartu"
+   ],
+   "intent": "Arsy faces the camera and asks the audience to pick tomorrow's mission",
+   "motivation": {
+    "because": "s130",
+    "action": "She turns the finished mission into tomorrow's question",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Arsy stays low in frame so the three mission cards own the top third"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: bertanya ke penonton",
+     "kertas": "bayar: kertas basah kembali di tangannya",
+     "kuas-rosa": "taruhan: teman makan yang melambai dari teras"
+    }
+   },
+   "line": "l11",
+   "durationFrames": 180,
+   "leadFrames": 10,
+   "tailFrames": 72,
+   "from": 0,
+   "link": {
+    "kind": "time",
+    "why": "Misi hari ini selesai, pertanyaan untuk besok dibuka"
+   }
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "angin-atap",
+   "gainDb": -26,
+   "fromShot": "s010",
+   "toShot": "s140"
+  }
+ ],
+ "score": {
+  "key": "D",
+  "sections": [
+   {
+    "from": "s010",
+    "mood": "riang",
+    "energy": [
+     0.3,
+     0.45
+    ],
+    "theme": "buka",
+    "why": "Ia yakin urusan kecil ini selesai dalam tiga puluh detik"
+   },
+   {
+    "from": "s030",
+    "mood": "jahil",
+    "energy": [
+     0.45,
+     0.6
+    ],
+    "theme": "potong",
+    "why": "Langkah terlalu cepatnya menuju jalan pintas genangan"
+   },
+   {
+    "from": {
+     "shot": "s040",
+     "at": "lompat.melompat"
+    },
+    "mood": "cemas",
+    "energy": [
+     0.4,
+     0.55
+    ],
+    "theme": "tidak",
+    "why": "Kertas misi lepas dan pilihannya belum dibuat"
+   },
+   {
+    "from": "s060",
+    "mood": "penasaran",
+    "energy": [
+     0.3,
+     0.4
+    ],
+    "theme": "tanya",
+    "why": "Kucing penjaga jalan membuat misi resmi berhenti total"
+   },
+   {
+    "from": "s090",
+    "mood": "hangat",
+    "energy": [
+     0.25,
+     0.35
+    ],
+    "theme": "tidak",
+    "why": "Jinjit pelannya membiarkan gambar dan napas yang bicara"
+   },
+   {
+    "from": "s120",
+    "mood": "lega",
+    "energy": [
+     0.3,
+     0.45
+    ],
+    "theme": "utuh",
+    "why": "Roti sampai dan ajakan duduk menyelesaikan misi lebih baik dari kertasnya"
+   },
+   {
+    "from": "s140",
+    "mood": "riang",
+    "energy": [
+     0.35,
+     0.5
+    ],
+    "theme": "jawab",
+    "why": "Pertanyaan misi besok dibuka dengan percaya diri lagi"
+   }
+  ],
+  "hits": [
+   {
+    "shot": "s040",
+    "at": "lompat.kertas-jatuh",
+    "do": "henti",
+    "why": "Dunia berhenti sebentar saat kertas misi jatuh"
+   },
+   {
+    "shot": "s120",
+    "at": "serah.tepuk",
+    "do": "mekar",
+    "why": "Tepukan di anak tangga membuka akhir yang hangat"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "mode": "choose",
+   "shot": "s140",
+   "cards": [
+    {
+     "title": "WATER THE\nSPROUT",
+     "level": "wait",
+     "at": 36,
+     "icon": [
+      [
+       "dot",
+       0,
+       -0.45,
+       0.16,
+       0.16,
+       "teal"
+      ],
+      [
+       "line",
+       [
+        [
+         0,
+         0.7
+        ],
+        [
+         0,
+         -0.3
+        ]
+       ],
+       "teal"
+      ],
+      [
+       "dot",
+       -0.3,
+       -0.15,
+       0.28,
+       0.14,
+       "teal"
+      ],
+      [
+       "dot",
+       0.3,
+       -0.15,
+       0.28,
+       0.14,
+       "teal"
+      ]
+     ]
+    },
+    {
+     "title": "FEED THE\nCAT",
+     "level": "soon",
+     "at": 60,
+     "icon": [
+      [
+       "dot",
+       0,
+       0.05,
+       0.55,
+       0.42,
+       "coral"
+      ],
+      [
+       "dot",
+       -0.38,
+       -0.5,
+       0.16,
+       0.22,
+       "coral"
+      ],
+      [
+       "dot",
+       0.38,
+       -0.5,
+       0.16,
+       0.22,
+       "coral"
+      ],
+      [
+       "dot",
+       -0.18,
+       -0.02,
+       0.07,
+       0.1,
+       "ink"
+      ],
+      [
+       "dot",
+       0.18,
+       -0.02,
+       0.07,
+       0.1,
+       "ink"
+      ]
+     ]
+    },
+    {
+     "title": "FIX THE\nGATE NOW",
+     "level": "now",
+     "at": 84,
+     "icon": [
+      [
+       "line",
+       [
+        [
+         -0.55,
+         0.7
+        ],
+        [
+         -0.55,
+         -0.7
+        ]
+       ],
+       "mustard"
+      ],
+      [
+       "line",
+       [
+        [
+         0.55,
+         0.7
+        ],
+        [
+         0.55,
+         -0.7
+        ]
+       ],
+       "mustard"
+      ],
+      [
+       "line",
+       [
+        [
+         -0.55,
+         -0.2
+        ],
+        [
+         0.55,
+         0.35
+        ]
+       ],
+       "mustard"
+      ],
+      [
+       "dot",
+       0.35,
+       0.05,
+       0.1,
+       0.1,
+       "ink"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ }
+}

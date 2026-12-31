@@ -1,0 +1,44 @@
+{
+ "tokoh": "Arsy",
+ "sifat": [
+  "terlalu percaya diri",
+  "menganggap hal kecil sangat serius",
+  "tidak mau mengaku sedih atau butuh bantuan",
+  "membetulkan kuncir sebelum mulai",
+  "menulis misi di sobekan kertas"
+ ],
+ "episode": [
+  {
+   "id": "still-warm",
+   "misi": "Mengantar satu roti hangat ke Rosa sebelum dingin",
+   "premis": "Arsy mengantar satu roti hangat ke teras Rosa dalam tiga puluh detik buatannya sendiri, tetapi genangan dan kucing penjaga jalan memaksanya melambat.",
+   "rasa": "hangat",
+   "unsur": {
+    "masalah": "terlalu berhasil",
+    "lawan": "benda dan kucing penjaga jalan",
+    "ruang": "halaman antara gerbang dan teras",
+    "lucu": "aturan konyol yang dijalankan sungguh-sungguh",
+    "akhir": "digantikan yang lebih baik",
+    "ritme": "cepat lalu melambat sampai diam"
+   },
+   "bayar": [],
+   "kartu": [
+    {
+     "judul": "WATER THE\nSPROUT",
+     "tingkat": "wait",
+     "dipilih": false
+    },
+    {
+     "judul": "FEED THE\nCAT",
+     "tingkat": "soon",
+     "dipilih": true
+    },
+    {
+     "judul": "FIX THE\nGATE NOW",
+     "tingkat": "now",
+     "dipilih": false
+    }
+   ]
+  }
+ ]
+}

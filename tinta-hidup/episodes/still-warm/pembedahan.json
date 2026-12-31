@@ -1,0 +1,543 @@
+{
+ "episode": "still-warm",
+ "versi": 2,
+ "premis": "Arsy mengantar satu roti hangat ke teras Rosa dalam tiga puluh detik buatannya sendiri, tetapi genangan dan kucing penjaga jalan memaksanya melambat.",
+ "sebabAkibat": "Karena Arsy memilih jalan pintas melompati genangan, maka kertas misinya jatuh dan ia harus memilih roti daripada aturannya sendiri.",
+ "imbalanVisual": "Roti yang diangkat seperti piala akhirnya ditaruh di piring Rosa di antara mereka berdua di anak tangga sore.",
+ "durasi": {
+  "detik": 60,
+  "sumber": "episode uji 60 detik"
+ },
+ "pemeran": [
+  {
+   "siapa": "rosa",
+   "mau": "makan sore tanpa merasa sendirian di terasnya",
+   "sebelumDatang": "duduk di anak tangga dengan piring kosong sambil melihat halaman"
+  },
+  {
+   "siapa": "narator",
+   "mau": "menceritakan ironi misi kecil Arsy tanpa menyebut yang sudah tampak",
+   "sebelumDatang": "tidak tampil di gambar, hanya suara"
+  }
+ ],
+ "tebakan": [
+  {
+   "shot": "s040",
+   "sebelum": "jalan pintas membuat Arsy lebih cepat",
+   "sesudah": "jalan pintas memakan kertas misinya",
+   "karena": "kertas lepas saat ia melompati genangan"
+  },
+  {
+   "shot": "s120",
+   "sebelum": "misi selesai saat roti diserahkan",
+   "sesudah": "misi berubah menjadi makan bersama",
+   "karena": "Rosa menepuk anak tangga kosong di sampingnya"
+  }
+ ],
+ "momenKunci": {
+  "shot": "s050",
+  "versiA": "Arsy kembali mengambil kertas basah dan membiarkan roti mendingin",
+  "versiB": "Arsy meninggalkan kertas dan melindungi roti sampai teras",
+  "pilih": "B",
+  "alasan": "Pilihan itu membuktikan ia peduli pada Rosa, bukan hanya pada aturannya"
+ },
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2026-12-31",
+   "kutipan": "test produksi penuh 1 episode tiap gaya, hasil pertama harus sempurna, Muse menilai sendiri pakai standar skill, bukan mata user"
+  },
+  "naskah": {
+   "tanggal": "2026-12-31",
+   "kutipan": "test produksi penuh 1 episode tiap gaya, hasil pertama harus sempurna, Muse menilai sendiri pakai standar skill, bukan mata user"
+  },
+  "still": {
+   "tanggal": "2026-12-31",
+   "kutipan": "test produksi penuh 1 episode tiap gaya, hasil pertama harus sempurna, Muse menilai sendiri pakai standar skill, bukan mata user"
+  },
+  "animatic": {
+   "tanggal": "2026-12-31",
+   "kutipan": "test produksi penuh 1 episode tiap gaya, hasil pertama harus sempurna, Muse menilai sendiri pakai standar skill, bukan mata user"
+  }
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "halaman sore antara gerbang dan teras Rosa dengan genangan di tengah jalan"
+  ],
+  "tokoh": [
+   "Rosa tetangga dewasa berbaju koral dengan sanggul",
+   "kucing penjaga jalan"
+  ],
+  "benda": [
+   "roti hangat",
+   "kertas misi sobekan",
+   "piring kosong Rosa",
+   "genangan"
+  ],
+  "gerak": [
+   "melompati genangan sambil memegang roti",
+   "kertas jatuh dari tangan",
+   "jinjit sangat pelan",
+   "serah terima roti",
+   "duduk berdampingan di anak tangga"
+  ],
+  "kamera": [
+   "luas halaman untuk jarak misi",
+   "dekat wajah saat memilih kertas atau roti",
+   "atas untuk kucing membuka jalan",
+   "sedang rendah untuk kartu misi di sepertiga atas"
+  ],
+  "kemampuanMesin": []
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "narator",
+   "teks": "Arsy had one mission, and thirty seconds to finish it.",
+   "informasiBaru": "Misi Arsy punya batas waktu tiga puluh detik buatannya sendiri",
+   "shot": "s010",
+   "tampak": "Arsy membaca kertas misi di gerbang sementara teras Rosa terlihat jauh di seberang halaman",
+   "motion": "misi.baca",
+   "benda": "kertas",
+   "sketsa": {
+    "ukuran": "luas",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.35,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kertas",
+      "x": 0.5,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "kepala menunduk ke kertas lalu terangkat yakin"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "arsy",
+   "teks": "One warm bun. Delivered warm. Easy.",
+   "informasiBaru": "Arsy yakin mengantar roti hangat itu pekerjaan mudah",
+   "shot": "s020",
+   "tampak": "Arsy mengangkat roti seperti piala dan menatap kamera dengan dagu terangkat",
+   "motion": "misi.angkat",
+   "benda": "roti",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.5,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "roti",
+      "x": 0.65,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "senyum bangga dan bahu tegak"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "arsy",
+   "teks": "Shortcut. Obviously.",
+   "informasiBaru": "Arsy memilih jalan pintas melewati genangan",
+   "shot": "s040",
+   "tampak": "Arsy berlari ke genangan dan melompatinya tanpa memperlambat langkah",
+   "motion": "lompat.melompat",
+   "benda": "genangan",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "genangan",
+      "x": 0.6,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "badan condong ke depan penuh keyakinan"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "arsy",
+   "teks": "No. No, no. The paper can wait. The bun cannot.",
+   "informasiBaru": "Arsy memilih melindungi roti daripada menyelamatkan kertas misinya",
+   "shot": "s050",
+   "tampak": "Kertas misi tergeletak di tepi genangan sementara Arsy mendekap roti dan tidak kembali",
+   "motion": "lompat.menoleh",
+   "benda": "kertas",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.5,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kertas",
+      "x": 0.65,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata melebar lalu rahang mengeras memutuskan"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "arsy",
+   "teks": "Excuse me. This is official business.",
+   "informasiBaru": "Kucing menghalangi jalan dan Arsy tidak bisa memakai tangannya",
+   "shot": "s070",
+   "tampak": "Kucing duduk tepat di tengah jalan dan Arsy berhenti dengan kedua tangan penuh",
+   "motion": "kucing.negosiasi",
+   "benda": "kucing",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.4,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kucing",
+      "x": 0.55,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "badan tegak resmi menahan kesal"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "arsy",
+   "teks": "Thank you. You may guard the puddle.",
+   "informasiBaru": "Kucing minggir dan Arsy memberinya gelar penjaga genangan",
+   "shot": "s080",
+   "tampak": "Kucing mengendus roti lalu minggir ke sisi jalan seperti penjaga yang memberi jalan",
+   "motion": "kucing.minggir",
+   "benda": "kucing",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kucing",
+      "x": 0.6,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "anggukan resmi dan senyum puas"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "rosa",
+   "teks": "Arsy? You ran all this way?",
+   "informasiBaru": "Rosa menyadari Arsy berlari jauh demi roti itu",
+   "shot": "s100",
+   "tampak": "Rosa di anak tangga melihat Arsy tiba dengan jinjit dan memegang piring kosong",
+   "motion": "jinjit.tiba",
+   "benda": "piring",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.6,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "piring",
+      "x": 0.75,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-rosa",
+    "apa": "alis terangkat terkejut dan senang"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "arsy",
+   "teks": "Still warm. Mostly. Officially warm.",
+   "informasiBaru": "Roti sampai masih hangat walau perjalanan tidak mulus",
+   "shot": "s110",
+   "tampak": "Arsy mengulurkan roti dan tangan Rosa menyambutnya dari tangannya",
+   "motion": "serah.terima",
+   "benda": "roti",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "roti",
+      "x": 0.6,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "dagu terangkat bangga menyembunyikan lelah"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "rosa",
+   "teks": "Then we eat it warm. Together.",
+   "informasiBaru": "Rosa mengubah pengantaran menjadi makan bersama",
+   "shot": "s120",
+   "tampak": "Rosa mendekap roti yang baru diterima lalu mengangguk ke bangku kosong di sampingnya",
+   "motion": "serah.tepuk",
+   "benda": "piring",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.55,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "piring",
+      "x": 0.7000000000000001,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-rosa",
+    "apa": "senyum hangat mengajak duduk"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "arsy",
+   "teks": "That part was not on the paper.",
+   "informasiBaru": "Akhir terbaik misi ini tidak tertulis di kertas Arsy",
+   "shot": "s130",
+   "tampak": "Arsy dan Rosa duduk berdampingan dengan piring roti di antara mereka di anak tangga",
+   "motion": "duduk-bareng.duduk",
+   "benda": "roti",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "roti",
+      "x": 0.6,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "bahu turun lega dan senyum kecil"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "arsy",
+   "teks": "Tomorrow's mission? You pick.",
+   "informasiBaru": "Penonton diajak memilih misi besok dari tiga kartu",
+   "shot": "s140",
+   "tampak": "Arsy menatap kamera sambil memegang kertas misi yang basah dan menunjuk ke atas",
+   "motion": "kartu.tunjuk",
+   "benda": "kertas",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.5,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kertas",
+      "x": 0.65,
+      "y": 0.55
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata melirik kamera mengajak memilih"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [
+  {
+   "kejadian": "Arsy strides off too fast, bun held high like a trophy",
+   "sesudah": "l02",
+   "shot": "s030",
+   "tampak": "Arsy melangkah terlalu cepat di jalan halaman dengan roti terangkat tinggi dan kertas berkibar",
+   "motion": "berangkat.langkah",
+   "benda": "roti",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "langkah besar dan dagu terangkat yakin"
+   }
+  },
+  {
+   "kejadian": "She leaps the puddle; the mission paper slips from her hand and lands at the puddle's edge",
+   "sesudah": "l03",
+   "shot": "s040",
+   "tampak": "Kertas misi melayang lepas saat Arsy melompati genangan dengan roti tetap di tangan",
+   "motion": "lompat.kertas-jatuh",
+   "benda": "kertas",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata mengikuti kertas yang jatuh"
+   }
+  },
+  {
+   "kejadian": "A cat sits down in the middle of the path and refuses to move",
+   "sesudah": "l04",
+   "shot": "s060",
+   "tampak": "Kucing duduk tepat di tengah jalan halaman dan Arsy rem mendadak di depannya",
+   "motion": "kucing.duduk",
+   "benda": "kucing",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "badan condong berhenti dan mata membelalak"
+   }
+  },
+  {
+   "kejadian": "The cat sniffs the bun, then steps aside like a guard",
+   "sesudah": "l05",
+   "shot": "s080",
+   "tampak": "Kucing mengendus roti di tangan Arsy lalu berjalan minggir membuka jalan",
+   "motion": "kucing.minggir",
+   "benda": "kucing",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "napas lega dan anggukan terima kasih"
+   }
+  },
+  {
+   "kejadian": "Arsy tiptoes the last steps to Rosa's porch, slower than she has ever walked",
+   "sesudah": "l06",
+   "shot": "s090",
+   "tampak": "Arsy jinjit sangat pelan di ruas terakhir menuju anak tangga teras Rosa",
+   "motion": "jinjit.langkah",
+   "benda": "roti",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata terkunci ke roti dan bahu menahan napas"
+   }
+  },
+  {
+   "kejadian": "Rosa takes the bun, breaks the moment open by setting it on her plate and patting the step beside her",
+   "sesudah": "l08",
+   "shot": "s120",
+   "tampak": "Rosa mendekap roti di dada lalu mengangguk ke bangku kosong mengajak Arsy duduk",
+   "motion": "serah.tepuk",
+   "benda": "piring",
+   "reaksi": {
+    "siapa": "kuas-rosa",
+    "apa": "senyum mengajak tanpa memaksa"
+   }
+  },
+  {
+   "kejadian": "They sit side by side; Arsy looks at the camera",
+   "sesudah": "l10",
+   "shot": "s130",
+   "tampak": "Arsy dan Rosa duduk berdampingan di anak tangga dengan roti di antara mereka",
+   "motion": "duduk-bareng.duduk",
+   "benda": "roti",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "melirik kamera dengan senyum malu"
+   }
+  }
+ ],
+ "pakaiUlang": []
+}
