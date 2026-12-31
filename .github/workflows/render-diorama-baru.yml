@@ -28,7 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm, cache-dependency-path: diorama-studio/package-lock.json }
       - name: Pasang dependensi sistem
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri python3-numpy python3-pil > /dev/null
+        timeout-minutes: 6
+        run: sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=20 update -qq && sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=20 install -y -qq ffmpeg xvfb libgl1-mesa-dri python3-numpy python3-pil > /dev/null
       - run: cd diorama-studio && npm ci --no-audit --no-fund
       - name: Doctor
         if: matrix.id == 0
