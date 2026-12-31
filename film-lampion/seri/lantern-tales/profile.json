@@ -1,0 +1,429 @@
+{
+ "schema": "lampion.series/1",
+ "series_id": "lantern-tales",
+ "title": "Lantern Tales",
+ "audience_hypothesis": "US viewers who stop for one warm, word-light night-market moment",
+ "return_promise": "Every night, one small hand action lights up the whole market",
+ "brand_mode": "tokoh-tetap",
+ "genre": "warm night-market fable",
+ "speech_mode": "dialogue",
+ "recurring_cast": [
+  "mara"
+ ],
+ "world_rule": "The market only stays open while somebody shares its last light",
+ "signature": "A paper-lantern head brightens when its owner gives something away",
+ "forbid": [
+  "narration explaining the moral",
+  "cruelty",
+  "text longer than three subtitle words"
+ ],
+ "baseline_status": "provisional",
+ "state_rev": 0,
+ "locale": "en",
+ "subtitle": {
+  "style": "lantern",
+  "max": 3
+ },
+ "characters": {
+  "mara": {
+   "name": "Mara",
+   "shape": "bawang",
+   "siluet": {
+    "kepala": [
+     0.95,
+     1.08,
+     0.9
+    ],
+    "badan": [
+     1.08,
+     1,
+     0.94
+    ],
+    "rusuk": 14,
+    "lipat": 8
+   },
+   "role": "night-market baker",
+   "colors": {
+    "kulit": "#ffd9a8",
+    "rambut": "#5a3320",
+    "baju": "#b8452f",
+    "iris": "#3a2a1a",
+    "pita": "#f7e3b0",
+    "celana": "#37505c",
+    "sepatu": "#4a3423"
+   },
+   "acting": {
+    "energy": 1.05,
+    "tempo": 1.0
+   },
+   "voice": {
+    "pitch": 280
+   }
+  },
+  "milo": {
+   "name": "Milo",
+   "shape": "tabung",
+   "role": "young street musician",
+   "colors": {
+    "kulit": "#f2c184",
+    "rambut": "#22303a",
+    "baju": "#2f6f7a",
+    "iris": "#26384a",
+    "pita": "#e8b04a",
+    "celana": "#4a3a55",
+    "sepatu": "#33261c"
+   },
+   "acting": {
+    "energy": 0.85,
+    "tempo": 0.95
+   },
+   "voice": {
+    "pitch": 190
+   }
+  }
+ },
+ "places": {
+  "night-market": {
+   "mode": "luar",
+   "ground": {
+    "type": "batu",
+    "color": "#6a5a52"
+   },
+   "plaza": [
+    -3.2,
+    -1.8,
+    3.2,
+    3.4
+   ],
+   "palette": {
+    "atap": "#7a3b2e",
+    "aksen": "#e8b04a",
+    "dinding": "#e6d7b8",
+    "kayu": "#8a6242",
+    "kain": [
+     "#b8452f",
+     "#f3ecd8"
+    ]
+   },
+   "build": [
+    {
+     "id": "bakery",
+     "type": "warung",
+     "at": [
+      -2.9,
+      1.6
+     ],
+     "ry": 55,
+     "w": 2.4,
+     "sign": {
+      "text": "WARM BUNS",
+      "icon": "roti"
+     }
+    },
+    {
+     "id": "fruit-shop",
+     "type": "warung",
+     "at": [
+      3.0,
+      1.8
+     ],
+     "ry": -55,
+     "w": 2.2,
+     "sign": {
+      "text": "SWEET FRUIT",
+      "icon": "hati"
+     }
+    },
+    {
+     "id": "back-house",
+     "type": "rumah",
+     "at": [
+      0,
+      4.6
+     ],
+     "ry": 0,
+     "w": 3.2
+    }
+   ],
+   "items": [
+    {
+     "id": "stall",
+     "type": "gerai",
+     "at": [
+      -1.15,
+      0.55
+     ],
+     "ry": 18,
+     "w": 1.9,
+     "d": 0.9,
+     "goods": [
+      "roti",
+      "roti",
+      "kendi"
+     ],
+     "text": "LAST BUN",
+     "icon": "roti",
+     "color": "#b8452f"
+    },
+    {
+     "id": "crate",
+     "type": "peti",
+     "at": [
+      -0.35,
+      -0.15
+     ],
+     "s": 1.1
+    },
+    {
+     "id": "basket",
+     "type": "keranjang",
+     "at": [
+      0.85,
+      0.75
+     ],
+     "goods": [
+      "buah"
+     ],
+     "n": 7,
+     "r": 0.32
+    },
+    {
+     "id": "stack",
+     "type": "tumpuk",
+     "at": [
+      1.65,
+      0.35
+     ],
+     "goods": [
+      "karung"
+     ],
+     "n": 4,
+     "spread": 0.35
+    },
+    {
+     "id": "lanterns",
+     "type": "taliLampion",
+     "from": [
+      -3.0,
+      3.2,
+      0.4
+     ],
+     "to": [
+      3.0,
+      3.2,
+      0.4
+     ],
+     "n": 9
+    },
+    {
+     "id": "lanterns2",
+     "type": "taliLampion",
+     "from": [
+      -2.6,
+      3.5,
+      2.2
+     ],
+     "to": [
+      2.6,
+      3.5,
+      2.2
+     ],
+     "n": 7
+    },
+    {
+     "id": "bunting",
+     "type": "umbul",
+     "from": [
+      -2.8,
+      2.7,
+      -0.8
+     ],
+     "to": [
+      2.8,
+      2.7,
+      -0.8
+     ],
+     "n": 11,
+     "sag": 0.35
+    },
+    {
+     "id": "sign",
+     "type": "papanNama",
+     "at": [
+      2.15,
+      -0.55
+     ],
+     "ry": -35,
+     "w": 0.9,
+     "h": 0.5,
+     "text": "OPEN LATE",
+     "icon": "lentera",
+     "color": "#37505c",
+     "post": true,
+     "y": 1.05
+    },
+    {
+     "id": "scraps",
+     "type": "serpih",
+     "at": [
+      0.2,
+      1.6
+     ],
+     "n": 26,
+     "r": 1.1,
+     "kind": "kertas"
+    },
+    {
+     "id": "lamp-post",
+     "type": "tiangLampu",
+     "at": [
+      -2.35,
+      -0.9
+     ],
+     "ry": 140
+    },
+    {
+     "id": "bench",
+     "type": "bangku",
+     "at": [
+      1.35,
+      -0.75
+     ],
+     "ry": -20,
+     "w": 1.2
+    }
+   ],
+   "trees": [
+    {
+     "type": "cemara",
+     "at": [
+      -4.2,
+      2.6
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "cemara",
+     "at": [
+      4.3,
+      2.9
+     ],
+     "h": 3.2
+    }
+   ],
+   "grass": {
+    "n": 500,
+    "area": 10,
+    "height": 0.14
+   },
+   "far": {
+    "type": [
+     "kota",
+     "bukit"
+    ],
+    "z": -24
+   },
+   "points": {
+    "onCrate": [
+     -0.35,
+     0.52,
+     -0.12
+    ],
+    "stallTop": [
+     -1.15,
+     0.95,
+     0.45
+    ]
+   },
+   "theme": {
+    "motif": [
+     "roti",
+     "lentera",
+     "hati",
+     "tangan"
+    ],
+    "words": [
+     "WARM",
+     "SHARE",
+     "NIGHT",
+     "HOME"
+    ],
+    "colors": [
+     "#b8452f",
+     "#e8b04a",
+     "#37505c",
+     "#f3ecd8",
+     "#7a9a5b"
+    ]
+   },
+   "folk": [
+    {
+     "id": "fruit-seller",
+     "at": [
+      2.35,
+      1.15
+     ],
+     "ry": -120,
+     "h": 1.08,
+     "hat": "kain"
+    },
+    {
+     "id": "grandma",
+     "at": [
+      1.85,
+      0.15
+     ],
+     "ry": 165,
+     "h": 0.98,
+     "hat": "kain",
+     "hair": "#e4ddcf"
+    },
+    {
+     "id": "kid",
+     "at": [
+      2.2,
+      -0.25
+     ],
+     "ry": 175,
+     "h": 0.66,
+     "hat": ""
+    },
+    {
+     "id": "porter",
+     "at": [
+      -2.3,
+      2.7
+     ],
+     "to": [
+      1.9,
+      2.9
+     ],
+     "carry": [
+      "karung"
+     ],
+     "h": 1.06
+    },
+    {
+     "id": "shopper",
+     "at": [
+      -1.9,
+      -0.55
+     ],
+     "ry": 35,
+     "h": 1.04,
+     "hat": "caping"
+    },
+    {
+     "id": "elder",
+     "at": [
+      -2.55,
+      0.7
+     ],
+     "ry": 80,
+     "h": 1.0,
+     "hair": "#e4ddcf"
+    }
+   ]
+  }
+ }
+}

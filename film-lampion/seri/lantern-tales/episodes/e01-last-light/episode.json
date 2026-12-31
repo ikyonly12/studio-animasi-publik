@@ -1,0 +1,592 @@
+{
+ "schema": "lampion.episode/1",
+ "series_id": "lantern-tales",
+ "episode_id": "e01-last-light",
+ "title": "The Last Warm Bun",
+ "status": "internal",
+ "speech_mode": "dialogue",
+ "lead": "mara",
+ "rule": "The market only stays open while somebody shares its last light",
+ "setup": "Closing time at the night market. One warm bun is left on Mara's stall, and Milo's hands are too cold to play",
+ "change": "Mara gives Milo the last warm bun instead of selling it",
+ "proof": "Milo warms his hands, plays again, and the whole market gathers and lights up",
+ "question": "Will one bun be enough to keep the market alive?",
+ "fps": 24,
+ "frames": 1440,
+ "seed": 7,
+ "place": "night-market",
+ "light": "malam",
+ "weather": {
+  "wind": 0.25,
+  "fog": 0.7,
+  "fireflies": true
+ },
+ "beats": [
+  {
+   "id": "closing",
+   "at": 0,
+   "why": "night market at closing time, one bun left",
+   "show": "tempat"
+  },
+  {
+   "id": "cold",
+   "at": 240,
+   "why": "Milo cannot play, his hands are cold",
+   "show": "reaksi",
+   "on": "milo"
+  },
+  {
+   "id": "choice",
+   "at": 480,
+   "why": "Mara looks from the bun to Milo",
+   "show": "pelaku",
+   "on": "mara"
+  },
+  {
+   "id": "give",
+   "at": 720,
+   "why": "Mara gives away the last warm bun",
+   "show": "benda",
+   "on": "bun"
+  },
+  {
+   "id": "warm",
+   "at": 960,
+   "why": "Milo warms his hands and smiles",
+   "show": "reaksi",
+   "on": "milo"
+  },
+  {
+   "id": "music",
+   "at": 1140,
+   "why": "music returns and the crowd gathers",
+   "show": "akibat"
+  },
+  {
+   "id": "glow",
+   "at": 1320,
+   "why": "the whole market glows, Mara's lantern brightest",
+   "show": "hubungan"
+  }
+ ],
+ "cast": [
+  {
+   "id": "mara",
+   "at": [
+    -0.78,
+    -0.02
+   ],
+   "yaw": 25,
+   "feel": "tenang",
+   "look": [
+    0.6,
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "id": "milo",
+   "at": [
+    0.75,
+    0.05
+   ],
+   "yaw": -30,
+   "feel": "lelah",
+   "look": [
+    -0.9,
+    0.8,
+    0.2
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "bun",
+   "type": "roti",
+   "at": "onCrate"
+  },
+  {
+   "id": "lantern",
+   "type": "lentera",
+   "at": "stallTop",
+   "state": {
+    "nyala": 1
+   }
+  }
+ ],
+ "actions": [
+  {
+   "who": "mara",
+   "do": "nod",
+   "at": 1020,
+   "n": 2
+  },
+  {
+   "who": "mara",
+   "do": "look",
+   "at": 1100,
+   "to": "lantern"
+  },
+  {
+   "who": "milo",
+   "do": "gesture",
+   "at": 120,
+   "kind": "garukKepala"
+  },
+  {
+   "who": "milo",
+   "do": "look",
+   "at": 30,
+   "to": "mara"
+  },
+  {
+   "who": "mara",
+   "do": "gesture",
+   "at": 60,
+   "kind": "tanganDada"
+  },
+  {
+   "who": "mara",
+   "do": "look",
+   "at": 800,
+   "to": "milo"
+  },
+  {
+   "who": "mara",
+   "do": "gesture",
+   "at": 900,
+   "kind": "tanganDada"
+  },
+  {
+   "who": "mara",
+   "do": "look",
+   "at": "choice",
+   "to": "milo"
+  },
+  {
+   "who": "mara",
+   "do": "look",
+   "at": "choice+60",
+   "to": "bun"
+  },
+  {
+   "who": "mara",
+   "do": "feel",
+   "at": "choice+96",
+   "as": "haru"
+  },
+  {
+   "who": "milo",
+   "do": "feel",
+   "at": "cold",
+   "as": "lelah"
+  },
+  {
+   "who": "milo",
+   "do": "gesture",
+   "at": "cold+24",
+   "kind": "tadah"
+  },
+  {
+   "who": "milo",
+   "do": "sigh",
+   "at": "cold+72"
+  },
+  {
+   "who": "mara",
+   "do": "give",
+   "at": "give",
+   "prop": "bun",
+   "to": "milo",
+   "hand": "both",
+   "carry": "sodor"
+  },
+  {
+   "who": "mara",
+   "do": "take",
+   "at": "give-72",
+   "prop": "bun",
+   "hand": "both",
+   "carry": "dada"
+  },
+  {
+   "who": "mara",
+   "do": "feel",
+   "at": "glow",
+   "as": "gembira"
+  },
+  {
+   "who": "milo",
+   "do": "feel",
+   "at": "glow",
+   "as": "gembira"
+  },
+  {
+   "who": "mara",
+   "do": "gesture",
+   "at": "glow+48",
+   "kind": "lambai"
+  },
+  {
+   "who": "milo",
+   "do": "nod",
+   "at": "glow+72",
+   "n": 2
+  },
+  {
+   "who": "mara",
+   "do": "gesture",
+   "at": "music",
+   "kind": "tepuk"
+  },
+  {
+   "who": "milo",
+   "do": "gesture",
+   "at": "music+48",
+   "kind": "sorak"
+  },
+  {
+   "who": "milo",
+   "do": "feel",
+   "at": "warm",
+   "as": "kaget"
+  },
+  {
+   "who": "milo",
+   "do": "laugh",
+   "at": "warm+120"
+  },
+  {
+   "who": "milo",
+   "do": "gesture",
+   "at": "warm+48",
+   "kind": "tanganDada"
+  },
+  {
+   "who": "milo",
+   "do": "feel",
+   "at": "warm+96",
+   "as": "senang"
+  },
+  {
+   "who": "mara",
+   "do": "look",
+   "at": 240,
+   "to": "milo"
+  },
+  {
+   "who": "mara",
+   "do": "gesture",
+   "at": 360,
+   "kind": "tanganDada"
+  },
+  {
+   "who": "milo",
+   "do": "look",
+   "at": 540,
+   "to": "bun"
+  },
+  {
+   "who": "milo",
+   "do": "gesture",
+   "at": 630,
+   "kind": "tadah"
+  },
+  {
+   "who": "mara",
+   "do": "look",
+   "at": 1200,
+   "to": "milo"
+  },
+  {
+   "who": "mara",
+   "do": "gesture",
+   "at": 1280,
+   "kind": "tepuk"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": "mara",
+   "at": 150,
+   "text": "Last bun. Still warm.",
+   "feel": "tenang",
+   "to": "milo"
+  },
+  {
+   "id": "l2",
+   "who": "milo",
+   "at": "cold+96",
+   "text": "My hands are frozen.",
+   "feel": "lelah",
+   "to": "mara"
+  },
+  {
+   "id": "l3",
+   "who": "mara",
+   "at": "give-36",
+   "text": "Then take it. Please.",
+   "feel": "haru",
+   "to": "milo"
+  },
+  {
+   "id": "l4",
+   "who": "milo",
+   "at": "warm+72",
+   "text": "You saved my song.",
+   "feel": "haru",
+   "to": "mara"
+  },
+  {
+   "id": "l5",
+   "who": "mara",
+   "at": "glow+24",
+   "text": "Play it for everyone.",
+   "feel": "gembira",
+   "to": "milo"
+  }
+ ],
+ "sounds": [
+  {
+   "at": "give",
+   "play": "kain_kibas",
+   "from": "bun"
+  },
+  {
+   "at": "music",
+   "play": "lonceng",
+   "from": [
+    0,
+    1.6,
+    1.5
+   ],
+   "gain": 0.7
+  },
+  {
+   "at": "music+72",
+   "play": "tepuk",
+   "from": [
+    1.8,
+    1,
+    0.2
+   ],
+   "gain": 0.8
+  },
+  {
+   "at": "glow",
+   "play": "sinar_hangat",
+   "from": "mara",
+   "gain": 0.8
+  }
+ ],
+ "music": [
+  {
+   "at": 0,
+   "until": "give",
+   "mood": "sunyi",
+   "gain": 0.7
+  },
+  {
+   "at": "give",
+   "until": "music",
+   "mood": "sendu",
+   "gain": 0.8
+  },
+  {
+   "at": "music",
+   "mood": "hangat",
+   "gain": 0.9
+  }
+ ],
+ "crowd": [
+  {
+   "at": 0,
+   "do": "kerja"
+  },
+  {
+   "at": "cold",
+   "do": "lihat",
+   "to": "milo"
+  },
+  {
+   "at": "give",
+   "do": "lihat",
+   "to": "mara"
+  },
+  {
+   "at": "music",
+   "do": "sorak",
+   "to": "milo"
+  },
+  {
+   "at": "glow",
+   "do": "sorak",
+   "to": "mara"
+  }
+ ],
+ "titles": [
+  {
+   "at": 24,
+   "for": 96,
+   "text": "The Last Warm Bun",
+   "sub": "Lantern Tales"
+  }
+ ],
+ "continuity": {
+  "rev": 0,
+  "in": [],
+  "delta": {
+   "night-market.mara": "gave away the last bun"
+  }
+ },
+ "notes": "Three loglines considered: (1) baker gives last bun to cold musician - chosen, hand action changes cold hands to music; (2) keeper relights market lantern - rejected, too close to lamp-keeping stories; (3) girl returns a lost key - rejected, proof is weaker visually.",
+ "shots": [
+  {
+   "id": "closing",
+   "at": 0,
+   "size": "sangat-lebar",
+   "on": [
+    "mara",
+    "milo"
+   ],
+   "az": 15,
+   "el": 24,
+   "move": "krane",
+   "why": "night market at closing time, one bun left; kamera naik memperkenalkan tempat"
+  },
+  {
+   "id": "closing-b",
+   "at": "closing+125",
+   "size": "dekat",
+   "on": "mara",
+   "az": 14,
+   "el": -8,
+   "move": "dorong",
+   "why": "akibat closing terbaca di wajah; kamera diam supaya keputusan terbaca tanpa gangguan"
+  },
+  {
+   "id": "cold",
+   "at": "cold",
+   "size": "sangat-dekat",
+   "on": "milo",
+   "az": 25,
+   "el": 2,
+   "move": "dorong",
+   "why": "Milo cannot play, his hands are cold; kamera mendekat karena perhatian menyempit"
+  },
+  {
+   "id": "cold-b",
+   "at": "cold+125",
+   "size": "penuh",
+   "on": "milo",
+   "az": 6,
+   "el": 26,
+   "move": "orbit",
+   "why": "sebab dari cold diperlihatkan; kamera memutar sedikit saat hubungan berubah"
+  },
+  {
+   "id": "choice",
+   "at": "choice",
+   "size": "sedang",
+   "on": "mara",
+   "az": -3,
+   "el": 4,
+   "move": "ikut",
+   "why": "Mara looks from the bun to Milo; kamera mengikuti tubuh yang bergerak"
+  },
+  {
+   "id": "choice-b",
+   "at": "choice+125",
+   "size": "dekat",
+   "on": "milo",
+   "az": 10,
+   "el": -8,
+   "move": "dorong",
+   "why": "akibat choice terbaca di wajah; kamera diam supaya keputusan terbaca tanpa gangguan"
+  },
+  {
+   "id": "give",
+   "at": "give-6",
+   "size": "sisip",
+   "on": "bun",
+   "az": 73,
+   "el": 26,
+   "move": "dorong",
+   "why": "Mara gives away the last warm bun; kamera mendekat karena perhatian menyempit"
+  },
+  {
+   "id": "give-b",
+   "at": "give+125",
+   "size": "sedang",
+   "on": "mara",
+   "az": 88,
+   "el": 8,
+   "move": "geser",
+   "why": "akibat give terbaca di wajah; kamera diam supaya keputusan terbaca tanpa gangguan"
+  },
+  {
+   "id": "warm",
+   "at": "warm",
+   "size": "dekat",
+   "on": "milo",
+   "az": -69,
+   "el": 22,
+   "move": "kunci",
+   "why": "Milo warms his hands and smiles; kamera mendekat karena perhatian menyempit"
+  },
+  {
+   "id": "warm-b",
+   "at": "warm+94",
+   "size": "penuh",
+   "on": "milo",
+   "az": -74,
+   "el": 16,
+   "move": "orbit",
+   "why": "sebab dari warm diperlihatkan; kamera memutar sedikit saat hubungan berubah"
+  },
+  {
+   "id": "music",
+   "at": "music",
+   "size": "sisip",
+   "on": "mara",
+   "az": 78,
+   "el": 30,
+   "move": "tarik",
+   "why": "music returns and the crowd gathers; kamera mundur supaya hubungan mereka terbaca"
+  },
+  {
+   "id": "music-b",
+   "at": "music+94",
+   "size": "dekat",
+   "on": "mara",
+   "az": 77,
+   "el": 0,
+   "move": "dorong",
+   "why": "akibat music terbaca di wajah; kamera mendekat karena perhatian menyempit"
+  },
+  {
+   "id": "glow",
+   "at": "glow",
+   "size": "sedang",
+   "on": [
+    "mara",
+    "milo"
+   ],
+   "az": 168,
+   "el": 6,
+   "move": "orbit",
+   "why": "the whole market glows, Mara's lantern brightest; kamera memutar sedikit saat hubungan berubah"
+  },
+  {
+   "id": "glow-b",
+   "at": "glow+62",
+   "size": "sangat-dekat",
+   "on": "mara",
+   "az": 62,
+   "el": 2,
+   "move": "dorong",
+   "why": "akibat glow terbaca di wajah; kamera mendekat karena perhatian menyempit"
+  }
+ ]
+}
