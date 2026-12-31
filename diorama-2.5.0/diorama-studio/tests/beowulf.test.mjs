@@ -1,0 +1,8 @@
+import '../tools/x.mjs'; import test from 'node:test'; import assert from 'node:assert/strict'; import { createStudio } from '../engine/node-host.js'; import * as B from '../scenes/beowulf.js';
+const st = createStudio({ width: 180, height: 320 }), film = B.create(st), shot = (n) => { film.frame(n); return Buffer.from(st.read()); };
+test('66 detik, 18 shot di enam tempat, tidak ada shot lebih dari 7 detik', () => { assert.equal(B.meta.duration, 66); assert.equal(B.SHOTS.length, 18); assert.ok(new Set(B.ADEGAN.map((x) => x[1])).size >= 6); for (const [n, a, b] of B.SHOTS) assert.ok(b - a <= 7, n); });
+test('hanya portrait: landscape ditolak dengan pesan jelas', () => assert.throws(() => B.create({ W: 1920, H: 1080, gl: st.gl, ...{} }), /portrait/));
+test('urutan render bebas: frame yang sama selalu identik', () => { const a = shot(660); shot(1600); shot(200); assert.ok(a.equals(shot(660))); });
+test('tiap kalimat selesai di shotnya sendiri', () => { for (const u of B.UCAP) { const s = B.SHOTS.find(([, a, b]) => u.a >= a && u.a < b); assert.ok(u.b < s[2], `${u.id} berakhir ${u.b.toFixed(2)}, shot habis ${s[2]}`); } });
+test('lengan Grendel ada sebelum robek dan hilang sesudahnya', () => { film.frame(22 * 30); assert.ok(film.monster.grendel.j.lenB.visible); film.frame(24 * 30); assert.ok(!film.monster.grendel.j.lenB.visible); film.frame(26 * 30); assert.ok(film.monster.grendel.j.puntung.visible); });
+test('lampu kecil redup saat angin lewat tetapi tetap menyala sampai akhir', () => { const n = film.SET.balai.nyala, y = []; for (let t = 61.2; t < 65.6; t += 0.2) { film.frame(Math.round(t * 30)); assert.ok(n.visible, `padam di ${t}`); y.push(n.scale.y); } assert.ok(Math.min(...y) < 0.6 * Math.max(...y)); });

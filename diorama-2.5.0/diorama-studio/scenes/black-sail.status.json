@@ -1,0 +1,56 @@
+{
+ "versi": 1,
+ "film": "black-sail",
+ "setuju": {},
+ "keputusan": [],
+ "unggah": [],
+ "jurnal": [
+  {
+   "waktu": "2026-12-31T18:42:25.021Z",
+   "kejadian": "dibuat",
+   "format": "portrait"
+  },
+  {
+   "waktu": "2026-12-31T18:43:10.543Z",
+   "kejadian": "cek-naskah",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2026-12-31T18:45:13.968Z",
+   "kejadian": "cek-gambar",
+   "gagal": 17,
+   "macet": 0,
+   "detik": 29
+  },
+  {
+   "waktu": "2026-12-31T18:46:13.885Z",
+   "kejadian": "cek-gambar",
+   "gagal": 13,
+   "macet": 0,
+   "detik": 31
+  },
+  {
+   "waktu": "2026-12-31T18:46:54.891Z",
+   "kejadian": "cek-gambar",
+   "gagal": 7,
+   "macet": 0,
+   "detik": 28
+  },
+  {
+   "waktu": "2026-12-31T18:47:26.795Z",
+   "kejadian": "cek-gambar",
+   "gagal": 2,
+   "macet": 1,
+   "detik": 27
+  },
+  {
+   "waktu": "2026-12-31T18:47:54.384Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 25
+  }
+ ]
+}

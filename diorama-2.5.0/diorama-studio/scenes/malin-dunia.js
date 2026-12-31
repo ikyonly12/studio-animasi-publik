@@ -1,0 +1,54 @@
+// Pantai Malin Kundang. x ke kanan, y ke atas (pasir di 0, laut di -0,2), z ke kamera. Kampung di kiri belakang, laut di kanan belakang.
+import * as THREE from 'three';
+import * as S from '../engine/shapes.js';
+import { group, mixLook } from '../engine/stage.js';
+import { rng, shade, mix, hash, ramp, clamp, lerp } from '../engine/util.js';
+import { K, benda, rumahGadang, kelapa, dermaga, kapalEmas, sampan } from './malin-isi.js';
+export const ombak = (x, z, t, k = 1) => (0.045 * Math.sin(x * 0.7 + z * 0.9 + t * 1.5) + 0.03 * Math.sin(x * 1.6 - z * 0.6 + t * 2.3)) * k;
+const TEPI = [[-18, -10], [-7, -9.4], [-4.6, -6], [-2.8, -2.9], [0, -1.8], [6, -1.55], [18, -1.9]]; // garis pantai [x, z]
+export function build(kit) {
+  const scene = new THREE.Scene(), W = { scene }, add = (o, x, y, z) => { o.position.set(x, y, z); scene.add(o); return o; }, r = rng(17);
+  // laut
+  const dasar = kit.piece('laut.dasar', [{ p: S.rrect(-24, -10, 48, 21, 0.01), c: K.laut2, h: 0, line: false, lip: false, burn: 0 }, ...Array.from({ length: 26 }, () => ({ p: S.blob(-22 + r() * 44, -9 + r() * 19, 1.6 + r() * 2.6, 0.4 + r() * 0.5, (r() * 1e4) | 0, 0.2), c: r() > 0.5 ? K.laut : shade(K.laut2, -0.12), h: 0.1, line: false, lip: false, burn: 0, drop: 0.1 }))], { craft: { ppu: 32, sil: 0 } }); dasar.rotation.x = -Math.PI / 2; add(dasar, 0, -0.42, -10);
+  const Lb = 1.05, baris = (v) => { const c = [K.laut, mix(K.laut, K.laut2, 0.5), mix(K.laut, '#8fd0c8', 0.28)][v], atas = Array.from({ length: 441 }, (_, i) => { const x = -22 + i * 0.1; return [x, 0.05 + 0.1 * Math.pow(Math.abs(Math.sin(x * Math.PI / Lb)), 0.8)]; }); return [{ p: [...atas, [22, -0.5], [-22, -0.5]], c, c2: shade(c, -0.24), h: 0.7, r: 0.07, lipK: 1 }, { stroke: [{ p: atas.map(([x, y]) => [x, y - 0.08]), w: 0.024, c: '#a9dcd2' }] }]; };
+  W.air = Array.from({ length: 20 }, (_, i) => { const z = -2.35 - i * 0.82, m = kit.piece('laut.baris' + i % 3, () => baris(i % 3), { craft: { ppu: 52, sil: 0 } }); add(m, 0, -0.2, z); return { m, z, arah: i % 2 ? 1 : -1, f: hash(i, 3) * Lb }; });
+  // pasir: kering, basah, lalu renda buih yang maju mundur
+  const garis = (dz) => S.curve(TEPI.map(([x, z]) => [x, -(z + dz)]), false, 8), tutup = (g) => [...g, [18, -9], [-18, -9]], rp = rng(5);
+  const pasir = kit.piece('pasir', [{ p: tutup(garis(0)), c: K.basah, h: 0.2, r: 0.3, lip: false }, { p: tutup(garis(0.75)), c: K.pasir, c2: K.pasir2, h: 0.35, r: 0.4, lip: 0.5, stroke: Array.from({ length: 95 }, () => { const x = -9 + rp() * 18, y = -6.5 + rp() * 7; return { p: S.curve([[x - 0.35, y], [x, y + 0.05], [x + 0.35, y - 0.01]], false), w: 0.022, c: shade(K.pasir, rp() > 0.5 ? -0.22 : 0.4), dent: 0.6 }; }) }, ...Array.from({ length: 60 }, () => ({ p: S.ellipse(-9 + rp() * 18, -6 + rp() * 6.5, 0.03 + rp() * 0.04, 0.025 + rp() * 0.03, 10), c: rp() > 0.5 ? '#fff1d2' : '#a88a5c', h: 0.5, r: 0.03, line: false, lip: false }))], { craft: { ppu: 62, sil: 0 } }); pasir.rotation.x = -Math.PI / 2; add(pasir, 0, 0, 0);
+  W.buih = [0, 1].map((k) => { const g = garis(0.1), b = garis(-0.75).reverse(), m = kit.piece('buih' + k, [{ p: [...g.map(([x, y], i) => [x, y - 0.1 * Math.abs(Math.sin(x * 2.1 + k)) - 0.05 * Math.sin(i * 0.9 + k * 2)]), ...b], c: k ? '#d6ebe6' : K.buih, h: 0.4, r: 0.12, lip: false }], { craft: { ppu: 48, sil: 0 }, noShadow: true }); m.rotation.x = -Math.PI / 2; add(m, 0, 0.012 + k * 0.008, 0); return m; });
+  // kampung
+  W.rumah = [[-5.2, -4.4, 1.0, 0], [-8.8, -6.0, 1.05, 1], [-3.6, -8.6, 0.8, 1]].map(([x, z, s, v]) => { const g = rumahGadang(kit, v); g.scale.setScalar(s); return add(g, x, 0, z); });
+  W.kelapa = [[-2.9, -3.0, 0.92, 1], [-7.0, -3.2, 1.15, -1], [-6.6, -8.0, 1.2, 1], [-10.5, -5, 1.2, 1]].map(([x, z, s, f]) => { const g = kelapa(kit); g.scale.set(s * f, s, s); return add(g, x, 0, z); }); W.tunas = add(kelapa(kit), -1.4, 0, -1.2);
+  for (const [n, x, z, s] of [['semak', -3.8, -2.5, 0.9], ['semak', -6.2, -3.0, 1.1], ['karang', 5.4, -3.4, 1.5], ['karang', 8.2, -5.5, 2.2], ['karang', -1.6, -3.1, 0.8], ['rumput', -2.3, -1.0, 1], ['rumput', 2.55, -0.5, 0.9], ['rumput', -1.9, 1.7, 0.9], ['kayuApung', 2.5, 1.4, 0.8], ['kerang', 0.7, 2.2, 1], ['kerang', -1.4, 2.6, 0.9], ['kerang', 1.6, 1.4, 0.8]]) { const m = benda(kit, n); m.scale.setScalar(s); add(m, x, n === 'karang' ? -0.25 : 0, z); }
+  W.kepiting = add(benda(kit, 'kepiting'), 0, 0, 2.0); W.dermaga = add(dermaga(kit), 5.65, 0, -0.45); W.emas = add(kapalEmas(kit), 0, 0, -10); W.sampan = add(sampan(kit), 2.3, 0, -2.4); W.puing = add(benda(kit, 'puing', { craft: { ppu: 90 } }), 2.65, -0.05, -1.35); W.alas = group(scene); const a1 = benda(kit, 'batuAlas'), a2 = benda(kit, 'batuAlas'); a1.position.set(0.05, -0.12, 0.34); a2.position.set(-0.1, 0, -0.3); a2.scale.set(-1.1, 1.25, 1); W.alas.add(a1, a2);
+  W.gel = [[-4.4, 1], [-7.9, 1.25], [-10.6, 1.5]].map(([z, s], i) => { const m = benda(kit, 'gelombang', { craft: { ppu: 52 } }); m.scale.setScalar(s); add(m, 0, -4, z); return { m, z, i }; }); W.sapu = benda(kit, 'gelombang', { craft: { ppu: 52 }, noShadow: true }); scene.add(W.sapu); W.sapu.visible = false;
+  // langit
+  const sky = kit.piece('langit', [{ p: S.rrect(-32, 0, 64, 30, 0.1), c: '#ffffff', h: 0.02, line: false, lip: false, burn: 0 }], { craft: { ppu: 14, sil: 0 }, noShadow: true, mat: { flat: 1 } }); add(sky, 0, -5, -23); W.skyU = sky.material.uniforms; const jauh = (n, ppu, flat = 1) => benda(kit, n, { noShadow: true, craft: { ppu }, mat: { flat } });
+  W.bintang = add(jauh('bintang', 60), 0, 2, -22.6); W.matahari = add(jauh('matahari', 60), 0, 5, -22); W.bulan = add(jauh('bulan', 60), 0, 5, -22); W.petir = add(jauh('petir', 60), 3.4, 1, -19.5);
+  for (const [x, s] of [[-13, 1.3], [6.5, 0.9], [20, 1.2]]) { const g = jauh('bukit', 40, 0.55); g.scale.set(s * 0.8, s * 1.1, 1); add(g, x, -0.3, -18.5); }
+  W.awan = [[-6, 7.4, 1.1], [1.5, 9.4, 1], [7.5, 8.0, 1.15], [-2, 12.2, 1], [5.5, 12.6, 1.1]].map(([x, y, s]) => { const c = jauh('awan', 45, 0.6); c.scale.setScalar(s); add(c, x, y, -19); c.userData.d = [x, y]; return c; }); W.mendung = Array.from({ length: 13 }, (_, i) => { const c = jauh('mendung', 45, 0.4); c.scale.setScalar(1.4 + hash(i, 2) * 0.5); add(c, 0, 0, -17.8 + (i % 3) * 0.3); c.userData.d = [-11 + (i * 5.3) % 23, 7.0 + (i % 4) * 1.7]; return c; });
+  W.camar = Array.from({ length: 5 }, (_, i) => { const m = jauh('camar', 80, 0.3); m.scale.setScalar(0.85 - (i % 3) * 0.13); scene.add(m); return m; }); W.hujan = Array.from({ length: 90 }, () => { const m = benda(kit, 'hujan', { noShadow: true, craft: { ppu: 90, sil: 0 }, mat: { flat: 0.8 } }); m.visible = false; scene.add(m); return m; });
+  /** fase: hari sebagai pecahan (0 tengah malam, 0,25 terbit, 0,5 siang, 0,75 terbenam), boleh lebih dari 1. badai dan hujan 0..1. fokus = x tengah layar di latar. */
+  W.update = (t, { fase = 0.4, badai = 0, hujan = badai, fokus = 0, naik = 0, kilat = 0, angin = 1, kameraZ = 8 } = {}) => {
+    const k = 1 + badai * 1.1, a = 2 * Math.PI * (fase - 0.25), el = Math.sin(a), mlm = 1 - ramp(el, -0.4, 0.0);
+    for (const q of W.air) { q.m.position.x = (((q.f + q.arah * t * 0.22) % Lb) + Lb) % Lb; q.m.position.y = -0.2 + ombak(0, q.z, t, k) - 0.03; }
+    W.buih.forEach((m, i) => { m.position.z = 0.28 * Math.sin(t * 0.95 + i * 1.7) + 0.1 * i; });
+    W.gel.forEach(({ m, z, i }) => { m.visible = naik > 0.01; const u = naik * (1 + 0.12 * i); m.position.set(1.6 + 1.5 * Math.sin(t * 1.1 + i * 2.1) + (i % 2 ? 0.8 : -0.6), -3.1 * m.scale.x + 1.9 * u * m.scale.x + 0.32 * Math.sin(t * 2.0 + i * 1.7) * naik, z); m.rotation.z = 0.05 * Math.sin(t * 1.6 + i * 1.3); });
+    for (const [i, g] of [...W.kelapa, W.tunas].entries()) { const m = g.userData.mahkota, w = angin * (1 + badai * 2.2); g.rotation.z = 0.02 * Math.sin(t * 0.9 + i * 1.7) * w; m.userData.daun.forEach((q, n) => { q.rotation.z = q.userData.a + (0.06 * Math.sin(t * 1.7 + n * 0.8 + i) + 0.03 * Math.sin(t * 3.1 + n * 1.9)) * w * (1 + badai * 0.4) + (badai ? 0.16 * badai * Math.sin(q.userData.a + 1) : 0); }); }
+    for (const g of W.rumah) g.traverse((m) => { if (m.isMesh) m.material.uniforms.uGlow.value = 0.12 + 0.85 * Math.max(mlm, badai * 0.8); });
+    W.matahari.position.set(fokus - 5.0 * Math.cos(a), 1.2 + 9.2 * el - 12 * badai, -22); W.bulan.position.set(fokus + 5.0 * Math.cos(a), 1.2 - 9.2 * el - 12 * badai, -22); W.bintang.visible = mlm > 0.01 && badai < 0.5; W.bintang.position.x = fokus; W.bintang.material.uniforms.uAlpha.value = 0.4 + 0.6 * mlm; W.bintang.scale.setScalar(0.96 + 0.04 * mlm);
+    W.awan.forEach((c, i) => { const [x, y] = c.userData.d; c.position.set(fokus + ((x + t * (0.12 + i * 0.03) + 12) % 24) - 12, y + 7 * badai, -19); }); W.mendung.forEach((c, i) => { const [x, y] = c.userData.d; c.visible = badai > 0.01; c.position.set(fokus + x + 0.5 * Math.sin(t * 0.6 + i), y + 10 * (1 - badai), c.position.z); });
+    W.camar.forEach((m, i) => { m.visible = badai < 0.4 && mlm < 0.6; const u = (t * 0.55 + i * 0.13) % 9; m.position.set(fokus - 6 + u * 1.5 - i * 0.8, 5.3 + (i % 2) * 0.7 + 0.2 * Math.sin(t * 1.3 + i), -11 - i * 0.4); m.scale.y = m.scale.x * (0.55 + 0.6 * Math.abs(Math.sin(t * 4 + i * 0.9))); });
+    W.petir.visible = kilat > 0.12; W.petir.position.x = fokus + 2.4;
+    W.hujan.forEach((m, i) => { m.visible = i / W.hujan.length < hujan; if (!m.visible) return; const z = kameraZ - 14 + hash(i, 1) * 7.5, u = (t * (1.9 + hash(i, 3) * 0.5) + hash(i, 4)) % 1; m.position.set(fokus - 7 + hash(i, 2) * 14 - u * 1.4, 9 - u * 11.5, z); m.rotation.z = -0.12; });
+  };
+  return W;
+}
+/** Cahaya dan warna langit dari jam. */
+export function suasana(L, fase, badai = 0, kilat = 0, landai = false) { // landai: fajar dan senja dilebarkan, untuk hari yang dipercepat
+  const el = Math.sin(2 * Math.PI * (fase - 0.25)), pagi = ((fase % 1) + 1) % 1 < 0.5, s = landai ? ramp(el, -0.05, 0.95) : ramp(el, 0.12, 0.6), m = landai ? ramp(el, -0.95, 0.15) : ramp(el, -0.38, 0.06);
+  const FAJAR = { ...L.senja, key: ['#ffcf94', 2.0], haze: '#f0c3a0', sky: ['#c8bcd6', 0.75], exp: 0.92, vig: 0.36 }, SENJA = { ...L.senja, exp: 0.88 }, SIANG = { ...L.siang, haze: '#cfe6e2' }, t = pagi ? FAJAR : SENJA;
+  let look = m < 1 ? mixLook(L.malam, t, m) : mixLook(t, SIANG, s); const LANGIT = pagi ? '#f6cfa8' : '#ef9f72', c = new THREE.Color('#2b3a68').lerp(new THREE.Color(LANGIT), m).lerp(new THREE.Color('#9fd6e2'), s);
+  const BADAI = { ...L.siang, key: ['#a9b8d6', 0.6], dir: [0.3, 0.9, 0.45], leak: '#3a4668', fill: ['#b6c2da', 0.6], rim: ['#cfdcf6', 1.3], sky: ['#7f8cab', 0.62], ground: ['#4a5470', 0.42], haze: '#5a6482', hazeP: [14, 0.035, 0.72], exp: 0.86, vig: 0.55, hi: [1, 1, 1], lo: [0.9, 0.95, 1.08], sat: 0.84, aoTint: '#171c34' };
+  look = mixLook(look, BADAI, badai); c.lerp(new THREE.Color('#56607e'), badai); if (kilat > 0) { look = { ...look, exp: look.exp * (1 + 0.75 * kilat), sky: [look.sky[0], look.sky[1] * (1 + kilat)] }; c.lerp(new THREE.Color('#dfe6ff'), 0.55 * kilat); } return { look, langit: c };
+}
