@@ -1,0 +1,44 @@
+name: render-tinta-gabung
+# Gabung ulang dari artifact frame run sebelumnya tanpa render ulang shard.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: Run asal artifact tinta-frames-*, required: true, type: string }
+      episode: { description: Folder episode, default: still-warm, type: string }
+      mutu: { description: Mutu, default: draf, type: choice, options: [draf, benchmark, final] }
+      total: { description: Total frame, default: '1451', type: string }
+permissions: { contents: read, actions: read }
+defaults: { run: { working-directory: tinta-hidup } }
+jobs:
+  gabung:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { EPISODE: '${{ inputs.episode }}', MUTU: '${{ inputs.mutu }}', JUMLAH: '${{ inputs.total }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: tinta-frames-*
+          path: tinta-hidup/out/frames
+          merge-multiple: true
+          run-id: '${{ inputs.run_id }}'
+          github-token: '${{ github.token }}'
+      - uses: FedericoCarboni/setup-ffmpeg@v3
+        with: { token: '${{ github.token }}' }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm, cache-dependency-path: tinta-hidup/package-lock.json }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        id: nm
+        with: { path: tinta-hidup/node_modules, key: "tinta-nm-${{ hashFiles('tinta-hidup/package-lock.json') }}" }
+      - if: steps.nm.outputs.cache-hit != 'true'
+        run: npm ci --no-audit --no-fund
+      - run: pip install -q -r requirements.txt
+      - run: |
+          node tools/gabung.mjs --in out/frames --total "$JUMLAH" --episode "$EPISODE" --shot "" --mutu "$MUTU" --out out
+          mkdir -p "out/style-03/$EPISODE/shot" && cp out/$EPISODE-*.mp4 out/s*.mp4 "out/style-03/$EPISODE/shot/" 2>/dev/null || cp out/s*.mp4 "out/style-03/$EPISODE/shot/"
+          node tools/render.mjs --episode "$EPISODE" --rakit 1 --mutu "$MUTU" --out "out/$EPISODE-master-$MUTU.mp4"
+          ls -lh out/*.mp4
+      - uses: actions/upload-artifact@v7
+        with: { name: 'tinta-video-${{ inputs.episode }}', path: 'tinta-hidup/out/*.mp4', if-no-files-found: error }

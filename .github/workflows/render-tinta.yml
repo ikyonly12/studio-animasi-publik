@@ -36,7 +36,7 @@ jobs:
         with: { path: tinta-hidup/node_modules, key: "tinta-nm-${{ hashFiles('tinta-hidup/package-lock.json') }}" }
       - if: steps.nm.outputs.cache-hit != 'true'
         run: npm ci --no-audit --no-fund
-      - run: pip install -q numpy==2.4.2 scipy==1.17.1 soundfile==0.14.0 pillow
+      - run: pip install -q -r requirements.txt
       - run: node tools/pratinjau.mjs --episode "$EPISODE" --semua 1
       - if: always()
         uses: actions/upload-artifact@v7
@@ -112,7 +112,7 @@ jobs:
         with: { path: tinta-hidup/node_modules, key: "tinta-nm-${{ hashFiles('tinta-hidup/package-lock.json') }}" }
       - if: steps.nm.outputs.cache-hit != 'true'
         run: npm ci --no-audit --no-fund
-      - run: pip install -q numpy==2.4.2 scipy==1.17.1 soundfile==0.14.0 pillow
+      - run: pip install -q -r requirements.txt
       - run: |
           if [ -n "$EPISODE" ]; then node tools/gabung.mjs --in out/frames --total "$JUMLAH" --episode "$EPISODE" --shot "$SHOT" --mutu "$MUTU" --out out
           else node tools/gabung.mjs --in out/frames --total "$JUMLAH" --out "out/$NAMA.mp4"; fi
