@@ -10,6 +10,10 @@ on:
         description: Ukuran WxH (270x480 pratinjau, 1080x1920 master portrait)
         required: true
         default: '270x480'
+      wav:
+        description: Path WAV mix relatif diorama-studio/ (kosong = bisu)
+        required: false
+        default: ''
 permissions: { contents: read }
 jobs:
   piece:
@@ -61,7 +65,8 @@ jobs:
         env:
           SCENE: ${{ inputs.scene }}
           SIZE: ${{ inputs.size }}
-        run: cd diorama-studio && xvfb-run -a node tools/shard.mjs join --scene "$SCENE" --size "$SIZE" --out out/shard
+          WAV: ${{ inputs.wav }}
+        run: cd diorama-studio && xvfb-run -a node tools/shard.mjs join --scene "$SCENE" --size "$SIZE" --out out/shard ${WAV:+--wav "$WAV"}
       - uses: actions/upload-artifact@v4
         with:
           name: Diorama-${{ inputs.scene }}
