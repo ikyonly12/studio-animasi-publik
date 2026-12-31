@@ -43,18 +43,18 @@ export const RIWAYAT = { kain: [[1, 'diangkat Arachne', 'karya terbaiknya'], [9,
 export const { meta, CERITA, ADEGAN, ALUR, KARTU, PINDAH, NASKAH, CUE } = dariShot({ meta: { id: 'arachne', fps: 30, bahasa: 'en', format: 'portrait', size: [1920, 1080], tall: [1080, 1920], defaultStyle: 'jahit' }, CERITA: CERITA0, SHOT });
 export const { TAKE, SHOTS, BEATS, UCAP, SUBS } = jadwal({ meta, ADEGAN, PINDAH, NASKAH }, new URL('./arachne.suara.json', import.meta.url));
 const ARACHNE = { umur: 'dewasa', sosok: 'feminin', kulit: '#c98a5e', baju: '#a5342f', aksen: '#f3dfb4', motif: 'bunga', aksen2: '#5f8f45', rambut: 'bob', warnaRambut: '#2e1c14' };
-const ATHENA = { umur: 'dewasa', sosok: 'feminin', kulit: '#e0a878', baju: '#2f5f6a', aksen: '#d9a63c', motif: 'zig', rambut: 'cepak', warnaRambut: '#3a2a1c', jubah: '#46385e' };
+const ATHENA = { umur: 'dewasa', sosok: 'feminin', kulit: '#e0a878', baju: '#2f5f6a', aksen: '#d9a63c', motif: 'zig', rambut: 'bob', warnaRambut: '#3a2a1c', jubah: '#46385e', mahkota: '#d9a63c' };
 const NENEK = { umur: 'lansia', sosok: 'feminin', kulit: '#d9a878', baju: '#6a5a7a', aksen: '#cfc7ba', motif: 'polos', rambut: 'cepak', warnaRambut: '#cfc7ba' };
-export const TOKOH = { arachne: ARACHNE, athena: ATHENA, nenek: NENEK, laba: patung({ umur: 'anak', sosok: 'netral', baju: '#3a3048', aksen: '#d9a63c', rambut: 'cepak', warnaRambut: '#2e1c14' }, '#46385e') };
+export const TOKOH = { arachne: ARACHNE, athena: ATHENA, nenek: NENEK, laba: patung({ umur: 'anak', sosok: 'netral', kulit: '#8a6a9a', baju: '#5a3f7a', aksen: '#d9a63c', rambut: 'cepak', warnaRambut: '#2e1c14' }, '#6a4f8a') };
 export const LETAK = {
-  desa: { arachne: [-0.7, 0, 0.3], nenek: [1.6, 0, -1.2], athena: [1.6, 0, -1.4] },
+  desa: { arachne: [-0.7, 0, 0.3], nenek: [2.4, 0, -2.6], athena: [2.4, 0, -2.8] },
   balai: { arachne: [-0.75, 0, 0.3], athena: [0.8, 0, 0.3] },
   taman: { arachne: [0, 0, 0.35], athena: [0.85, 0, 0.2], laba: [0, 0, 0.35] } };
 export const TEMPAT = {
   desa: (kit) => latar(kit, 'desa', { lipat: true, warna: { kain: '#a5342f', dinding: '#5a4632', bunga: '#d9455f' }, hias: [['guci', -1.5, -0.9, 0.8], ['rak', 1.55, -1.4, 0.9]] }),
   balai: (kit) => latar(kit, 'balai', { warna: { kain: '#2f5f6a', dinding: '#46385e', emas: '#d9a63c' }, lambang: [{ p: S.star(0, -1.25, 0.4, 0.2, 6), c: '#f0dcae', h: 0.9, r: 0.08 }], hias: [['pilar', -1.5, -1.2, 0.9], ['lampu', 1.5, -0.9, 0.8]] }),
   taman: (kit) => latar(kit, 'taman', { warna: { bunga: '#d9a63c', daun: '#3f6a4a' }, hias: [['pohon', -1.6, -1.2, 0.9], ['batu', 1.5, -0.8, 0.8]] }) };
-const KAIN = (c, c2) => [{ p: S.curve([[-0.28, 0.3], [0.28, 0.3], [0.24, -0.3], [-0.24, -0.3]], true, 4), c, c2, h: 0.8, r: 0.04 }, { p: S.star(0, 0.02, 0.16, 0.08, 6), c: '#f0dcae', h: 0.9, r: 0.02 }];
+const KAIN = (c, c2) => [{ p: S.curve([[-0.34, 0.26], [0.34, 0.26], [0.3, -0.34], [0.12, -0.26], [0, -0.36], [-0.14, -0.26], [-0.3, -0.34]], true, 4), c, c2, h: 0.8, r: 0.03 }, { p: S.capsule(-0.3, 0.12, 0.3, 0.12, 0.035, 0.035), c: '#f0dcae', h: 0.9, r: 0.01 }, { p: S.capsule(-0.28, -0.08, 0.28, -0.08, 0.035, 0.035), c: '#f0dcae', h: 0.9, r: 0.01 }];
 const benda = (nama, lapis) => (kit) => kit.piece('ar.' + nama, lapis, { craft: { ppu: 260 } });
 export const BENDA = {
   kain: benda('kain', KAIN('#a5342f', '#7a2430')),
