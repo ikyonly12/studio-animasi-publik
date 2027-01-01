@@ -1,0 +1,243 @@
+{
+ "versi": 1,
+ "film": "susanoo",
+ "setuju": {
+  "naskah": {
+   "waktu": "2027-01-01T08:44:43.704Z",
+   "sidik": [
+    "bd05d93db55603ba",
+    "66e39ce962ab81f1",
+    "51caf116ebc727ec",
+    "3dc7b96f2fe2ae7d",
+    "b491e1c04d8fb699",
+    "c3da6114e8ea1e05",
+    "46f70fe6aa668ecd",
+    "88f961120bb0ff86",
+    "3da84ca074313335",
+    "83ed622c4dcc6f54",
+    "20dec37776af9978",
+    "57b09b158adfd6a7",
+    "15ca88621876b65a",
+    "ce6d5e0808866aa2",
+    "1d4c0db45ecaf9d1",
+    "af54ebc4cbd349f1",
+    "2a578c91af9ac040",
+    "754523718bf08672",
+    "912a72d01cfb84ac"
+   ],
+   "catatan": "Naskah setuju, produksi pakai 2.6.0 sampai jadi (RizkyJati 2027-01-01 15:22 WIB); kata naskah tidak berubah, hanya nama tempat shot 1 diganti langit->takamagahara agar gerbang isi tidak salah hitung"
+  },
+  "gambar": {
+   "waktu": "2027-01-01T08:53:48.787Z",
+   "sidik": "09c8a33bc1d3d95d",
+   "catatan": "Produksi pakai 2.6.0 sampai jadi (RizkyJati 2027-01-01 15:22 WIB); gambar dinilai mata sendiri, gerbang lolos, CUE/MUSIC ditipiskan sesudah dengar.py"
+  }
+ },
+ "keputusan": [],
+ "unggah": [],
+ "jurnal": [
+  {
+   "waktu": "2027-01-01T08:23:15.616Z",
+   "kejadian": "dibuat",
+   "format": "portrait"
+  },
+  {
+   "waktu": "2027-01-01T08:24:26.684Z",
+   "kejadian": "cek-naskah",
+   "gagal": 7,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:24:56.709Z",
+   "kejadian": "cek-naskah",
+   "gagal": 7,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:25:21.694Z",
+   "kejadian": "cek-naskah",
+   "gagal": 7,
+   "macet": 2,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:25:27.218Z",
+   "kejadian": "cek-naskah",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:25:33.207Z",
+   "kejadian": "cek-naskah",
+   "gagal": 2,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:25:35.699Z",
+   "kejadian": "cek-naskah",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:25:37.819Z",
+   "kejadian": "cek-naskah",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:25:52.022Z",
+   "kejadian": "setuju-naskah"
+  },
+  {
+   "waktu": "2027-01-01T08:27:29.102Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 14
+  },
+  {
+   "waktu": "2027-01-01T08:27:38.430Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 6
+  },
+  {
+   "waktu": "2027-01-01T08:27:44.961Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 5
+  },
+  {
+   "waktu": "2027-01-01T08:28:05.451Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 18
+  },
+  {
+   "waktu": "2027-01-01T08:28:25.945Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 18
+  },
+  {
+   "waktu": "2027-01-01T08:28:47.260Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 3,
+   "detik": 18
+  },
+  {
+   "waktu": "2027-01-01T08:29:14.549Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 3,
+   "detik": 18
+  },
+  {
+   "waktu": "2027-01-01T08:29:40.232Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 3,
+   "detik": 18
+  },
+  {
+   "waktu": "2027-01-01T08:32:58.727Z",
+   "kejadian": "cek-gambar",
+   "gagal": 15,
+   "macet": 0,
+   "detik": 36
+  },
+  {
+   "waktu": "2027-01-01T08:33:55.429Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:34:37.798Z",
+   "kejadian": "cek-gambar",
+   "gagal": 13,
+   "macet": 0,
+   "detik": 40
+  },
+  {
+   "waktu": "2027-01-01T08:35:04.222Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 0
+  },
+  {
+   "waktu": "2027-01-01T08:35:45.154Z",
+   "kejadian": "cek-gambar",
+   "gagal": 10,
+   "macet": 0,
+   "detik": 39
+  },
+  {
+   "waktu": "2027-01-01T08:36:37.888Z",
+   "kejadian": "cek-gambar",
+   "gagal": 6,
+   "macet": 0,
+   "detik": 40
+  },
+  {
+   "waktu": "2027-01-01T08:38:46.448Z",
+   "kejadian": "cek-gambar",
+   "gagal": 4,
+   "macet": 3,
+   "detik": 42
+  },
+  {
+   "waktu": "2027-01-01T08:39:26.955Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 2,
+   "detik": 32
+  },
+  {
+   "waktu": "2027-01-01T08:40:04.309Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 33
+  },
+  {
+   "waktu": "2027-01-01T08:44:26.508Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 81
+  },
+  {
+   "waktu": "2027-01-01T08:44:43.704Z",
+   "kejadian": "setuju-naskah"
+  },
+  {
+   "waktu": "2027-01-01T08:44:45.396Z",
+   "kejadian": "setuju-gambar"
+  },
+  {
+   "waktu": "2027-01-01T08:53:43.822Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 145
+  },
+  {
+   "waktu": "2027-01-01T08:53:48.787Z",
+   "kejadian": "setuju-gambar"
+  }
+ ]
+}

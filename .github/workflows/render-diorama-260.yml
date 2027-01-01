@@ -1,0 +1,97 @@
+name: Render Diorama 2.6.0
+on:
+  workflow_dispatch:
+    inputs:
+      scene:
+        description: Nama scene di diorama-2.6.0/diorama-studio/scenes/
+        required: true
+        default: susanoo
+      format:
+        description: portrait atau landscape
+        required: true
+        default: portrait
+      wav:
+        description: Path WAV mix relatif diorama-2.6.0/ (kosong = bisu)
+        required: false
+        default: diorama-studio/out/susanoo-mix.wav
+permissions: { contents: read }
+concurrency:
+  group: diorama-260-${{ inputs.scene }}
+  cancel-in-progress: false
+jobs:
+  piece:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 40
+      matrix:
+        id: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: diorama-2.6.0/diorama-studio/package-lock.json }
+      - name: Pasang dependensi sistem
+        timeout-minutes: 15
+        run: |
+          for attempt in 1 2 3; do
+            if sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 update -qq && sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 install -y -qq ffmpeg xvfb libgl1-mesa-dri python3-numpy python3-pil > /dev/null; then break; fi
+            echo "apt attempt $attempt gagal, ulangi..."; sleep 15
+            if [ "$attempt" = 3 ]; then exit 1; fi
+          done
+          ffmpeg -version > /dev/null && xvfb-run -a true && python3 -c "import numpy, PIL"
+      - run: cd diorama-2.6.0/diorama-studio && npm ci --no-audit --no-fund
+      - name: Doctor
+        if: matrix.id == 0
+        run: cd diorama-2.6.0/diorama-studio && xvfb-run -a npm run doctor || true
+      - name: Render potongan shard
+        env:
+          ID: ${{ matrix.id }}
+          SCENE: ${{ inputs.scene }}
+          FORMAT: ${{ inputs.format }}
+        run: cd diorama-2.6.0 && xvfb-run -a node shard.mjs piece --scene "$SCENE" --format "$FORMAT" --id "$ID" --total 40 --out out/shard
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diorama260-shard-${{ matrix.id }}
+          path: diorama-2.6.0/out/shard/p*.mp4
+          if-no-files-found: warn
+          retention-days: 3
+          overwrite: true
+          compression-level: 0
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs: piece
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: diorama-2.6.0/diorama-studio/package-lock.json }
+      - name: Pasang dependensi sistem
+        timeout-minutes: 15
+        run: |
+          for attempt in 1 2 3; do
+            if sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 update -qq && sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 install -y -qq ffmpeg xvfb libgl1-mesa-dri python3-numpy python3-pil > /dev/null; then break; fi
+            echo "apt attempt $attempt gagal, ulangi..."; sleep 15
+            if [ "$attempt" = 3 ]; then exit 1; fi
+          done
+          ffmpeg -version > /dev/null && xvfb-run -a true && python3 -c "import numpy, PIL"
+      - run: cd diorama-2.6.0/diorama-studio && npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: diorama260-shard-*
+          path: diorama-2.6.0/out/shard
+          merge-multiple: true
+      - name: Gabung potongan (cicil memakai ulang yang sah)
+        env:
+          SCENE: ${{ inputs.scene }}
+          FORMAT: ${{ inputs.format }}
+          WAV: ${{ inputs.wav }}
+        run: cd diorama-2.6.0 && xvfb-run -a node shard.mjs join --scene "$SCENE" --format "$FORMAT" --out out/shard ${WAV:+--wav "$WAV"}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Diorama260-${{ inputs.scene }}
+          path: |
+            diorama-2.6.0/out/shard/${{ inputs.scene }}.mp4
+            diorama-2.6.0/out/shard/potongan.json
+          if-no-files-found: error
+          overwrite: true

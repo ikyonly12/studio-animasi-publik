@@ -1,0 +1,31 @@
+{
+  "name": "diorama-studio",
+  "version": "2.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Mesin animasi diorama kain dan kertas: Three.js, render lewat Node tanpa browser",
+  "scripts": {
+    "doctor": "node tools/doctor.mjs",
+    "still": "node tools/render.mjs --mode still",
+    "render": "node tools/render.mjs --mode video",
+    "qc": "python3 tools/media.py qc",
+    "lembar": "node tools/lembar.mjs",
+    "bingkai": "node tools/bingkai.mjs",
+    "cicil": "node tools/cicil.mjs",
+    "baru": "node tools/baru.mjs",
+    "cek": "node tools/cek.mjs",
+    "papan": "node tools/papan.mjs",
+    "sambungan": "node tools/sambungan.mjs",
+    "ragam": "node tools/ragam.mjs",
+    "terang": "node tools/terang.mjs",
+    "bunyi": "node tools/bunyi.mjs"
+  },
+  "engines": {
+    "node": "^22 || ^24 || ^26"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.0.2",
+    "gl": "10.0.0-rc.3",
+    "three": "0.188.0"
+  }
+}
