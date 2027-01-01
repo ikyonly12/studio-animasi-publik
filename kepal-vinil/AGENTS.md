@@ -1,0 +1,1 @@
+Baca SKILL.md dan panduan/18-produksi.md. Gunakan kode asli, pertahankan desain Vinil, periksa kontak, anatomi, pakaian, siluet dan kamera. Maksimal dua Chrome lokal. Jangan mengirim kunci atau konten privat ke repo. Jangan menerbitkan tanpa perintah. Laporkan keterbatasan dengan jujur.

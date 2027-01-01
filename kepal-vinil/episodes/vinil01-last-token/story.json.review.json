@@ -1,0 +1,330 @@
+{
+  "warnings": [
+    "Check launch after block 248",
+    "Check launch after block 685",
+    "Check gaze before frame 1023",
+    "Check gaze before frame 1255",
+    "P2 inspect face at 248",
+    "P2 inspect cut 665",
+    "P2 inspect cut 908"
+  ],
+  "evidence": "585bdc5b2b8b55e9844d6d643c06a0af91c7a7c5cd7d76b7cce310d586bf6545",
+  "key": "88fd26a9aa7c15d5d04f1988f7cedaced6598a3282684c81c8ba218c8f56256c",
+  "errors": [],
+  "frameCount": 1438,
+  "contactFrames": [
+    5,
+    38,
+    76,
+    111,
+    144,
+    180,
+    213,
+    248,
+    286,
+    334,
+    377,
+    424,
+    451,
+    477,
+    519,
+    549,
+    575,
+    605,
+    637,
+    685,
+    723,
+    762,
+    810,
+    847,
+    878,
+    921,
+    949,
+    984,
+    1023,
+    1064,
+    1097,
+    1131,
+    1186,
+    1225,
+    1255,
+    1293,
+    1346,
+    1393
+  ],
+  "observations": [
+    {
+      "frame": 5,
+      "location": "entrance",
+      "focus": "sister-window",
+      "setEvidence": "Entrance geography visible: rain door, puddle mirror ring on floor, neon PLAY sign and gumball machine at far left establish the arcade.",
+      "note": "Opening wide miss reads clearly: Milo small at left, Bruno already downed right, token goal and rainy door visible; sister at window is tiny and easy to miss."
+    },
+    {
+      "frame": 38,
+      "location": "entrance",
+      "focus": "rain-door",
+      "setEvidence": "Rain door and cabinet glow behind the pair; token counter props at right edge keep the prize side of the room present.",
+      "note": "Contact catch close-up: Bruno grabs Milo by the chest, faces large and readable; Milo head nearly touches top edge but contact is unmistakable."
+    },
+    {
+      "frame": 76,
+      "location": "entrance",
+      "focus": "puddle-mirror",
+      "setEvidence": "Puddle mirror ellipse under both fighters, hanging lamps and PLAY sign above, background player silhouettes behind cabinets.",
+      "note": "Low angle hit near puddle: Bruno fist connects, Milo recoils with squeezed eyes; floor reflection ring sells the wet entrance."
+    },
+    {
+      "frame": 111,
+      "location": "entrance",
+      "focus": "neon-sign",
+      "setEvidence": "Neon sign and string lights overhead, cabinet row screens glowing teal and pink behind the block.",
+      "note": "Track block: Milo forearm stops Bruno punch at chest height, both faces in profile; spacing reads as pressure, not a whiff."
+    },
+    {
+      "frame": 144,
+      "location": "entrance",
+      "focus": "puddle-mirror",
+      "setEvidence": "Gumball machine visible far left, puddle ring center floor, rainy window light from the left wall.",
+      "note": "Wide hit: Milo knocked toward puddle while Bruno stands over him; size difference between courier and guardian is obvious."
+    },
+    {
+      "frame": 180,
+      "location": "entrance",
+      "focus": "puddle-mirror",
+      "setEvidence": "Puddle splash ring and red shoes at floor level, cabinets and neon sign filling the background.",
+      "note": "Contact hit with token disc glowing on Bruno cheek area; impact reads but token placement looks like it sticks to his face, a known visual flaw."
+    },
+    {
+      "frame": 213,
+      "location": "entrance",
+      "focus": "rain-door",
+      "setEvidence": "Rain door frame and wet floor sheen behind, hanging lamp row receding into depth.",
+      "note": "Low hit: Milo drives upward into Bruno guard, Bruno grimaces; low camera makes Bruno tower despite taking the blow."
+    },
+    {
+      "frame": 248,
+      "location": "entrance",
+      "focus": "sister-window",
+      "setEvidence": "Sister window side of entrance behind Milo, cabinet screens and string lights layering the background.",
+      "note": "Reaction miss: Milo lunges past Bruno fist, both expressions animated; miss distance is readable, no fake contact burst."
+    },
+    {
+      "frame": 286,
+      "location": "entrance",
+      "focus": "neon-sign",
+      "setEvidence": "Neon sign above, puddle ring below, background players watching from cabinet row.",
+      "note": "Guard break reaction: sparks at Bruno forearm as his guard cracks, Milo pressing in; turning point of the direct fight reads."
+    },
+    {
+      "frame": 334,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "Gumball machine, cabinet row and candy-colored screens span the back wall; floor grid leads to claw side.",
+      "note": "Wide miss on arcade floor: Milo airborne over fallen Bruno; geography opens up but fighters shrink, foreground slab now only a thin left edge after the fix."
+    },
+    {
+      "frame": 377,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "Cabinet row and gumball globe at left, scoreboard and neon cable toward right, lamps overhead.",
+      "note": "Wide kick sends Bruno toward gumball machine; machine itself partly hidden at contact frame, spill consequence reads clearer right after."
+    },
+    {
+      "frame": 424,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "Cabinet row with distinct screen colors, background players with cap and afro silhouettes watching.",
+      "note": "Track block at cabinets: Milo catches Bruno arm against cabinet row; cracked screen glow behind them sells collateral damage."
+    },
+    {
+      "frame": 451,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "Spilled gumballs scattered across floor tiles, cabinet row behind, candy colors marking the strategy turn.",
+      "note": "Knee catch partly obscured by Bruno back turned to camera; Milo grip is implied more than seen, weakest contact read of episode."
+    },
+    {
+      "frame": 477,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "Gumball machine and scattered candy foreground, cabinets and PLAY sign behind.",
+      "note": "Reaction miss: Milo ducks under Bruno swing amid candy spill, face determined; new plan beat lands visually."
+    },
+    {
+      "frame": 519,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "Candy scatter across arcade floor, gumball machine left, scoreboard right, lamps and string lights above.",
+      "note": "Wide miss: Bruno slips on gumballs and sits down hard while Milo keeps distance; slapstick consequence is clear even small in frame."
+    },
+    {
+      "frame": 549,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "Gumball spill and puddle sheen underfoot, cabinet screens and neon sign behind the pair.",
+      "note": "Contact hit low at Bruno legs with candy burst; token disc again glows against Bruno face, distracting from foot contact."
+    },
+    {
+      "frame": 575,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "Cabinet row and hanging lamps, background player ponytail silhouette at right.",
+      "note": "Low hit: Milo strikes upward, Bruno head snaps; wet floor reflections and candy under shoes keep environment in the fight."
+    },
+    {
+      "frame": 605,
+      "location": "arcade-floor",
+      "focus": "neon-cable",
+      "setEvidence": "Neon cable and scoreboard zone, cabinet glow, candy trail on floor marking travel across room.",
+      "note": "Track miss near neon cable: Bruno stumbles past Milo, cable sparks implied; fighters overlap and silhouettes merge briefly."
+    },
+    {
+      "frame": 637,
+      "location": "arcade-floor",
+      "focus": "neon-cable",
+      "setEvidence": "Neon cable area with string lights, cabinets behind, gumball scatter still visible on tiles.",
+      "note": "Contact elbow hit with bright impact star at Bruno chest; cleanest mid-episode contact, both faces readable."
+    },
+    {
+      "frame": 685,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "Arcade floor expanse, cabinet row, scoreboard and claw machine hinted far right.",
+      "note": "Wide miss: Milo dashes left edge while Bruno recovers center; frame feels empty on right and Milo nearly exits shot."
+    },
+    {
+      "frame": 723,
+      "location": "arcade-floor",
+      "focus": "scoreboard",
+      "setEvidence": "Scoreboard and cabinet screens behind, candy and puddle marks on floor.",
+      "note": "Track hit with spark burst between fists; equal exchange reads, camera side keeps both profiles separated."
+    },
+    {
+      "frame": 762,
+      "location": "arcade-floor",
+      "focus": "scoreboard",
+      "setEvidence": "Scoreboard, cabinet row, claw machine glow far right; foreground slab no longer occludes this wide after being moved outward.",
+      "note": "Wide miss at scoreboard: fighters small, toppled scoreboard consequence not clearly readable at this distance; geography beat more than action beat."
+    },
+    {
+      "frame": 810,
+      "location": "arcade-floor",
+      "focus": "scoreboard",
+      "setEvidence": "Scoreboard zone background, string lights and PLAY sign cropped above.",
+      "note": "Contact guard break close: Bruno guard shatters with sparks, Milo fist through; faces large, impact unambiguous."
+    },
+    {
+      "frame": 847,
+      "location": "claw-counter",
+      "focus": "counter-bell",
+      "setEvidence": "Token counter, claw machine glass and plush prizes visible right, bell on counter surface.",
+      "note": "Track break at counter: Bruno jab parried near counter bell, Milo deflecting; bell itself small but counter geography arrives."
+    },
+    {
+      "frame": 878,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "Claw machine with plush prizes inside glass, counter below, neon trim around machine.",
+      "note": "Contact hit at claw machine: Milo fist connects, Bruno recoils against machine; Milo partly cropped at left edge."
+    },
+    {
+      "frame": 921,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "Claw machine, plush shelf, token counter stretching left, string lights overhead.",
+      "note": "Wide miss: Bruno lunges and falls short near token slot while Milo stays low; slot goal visible but small."
+    },
+    {
+      "frame": 949,
+      "location": "claw-counter",
+      "focus": "plush-prize",
+      "setEvidence": "Plush prize inside claw glass behind Bruno shoulder, counter edge below.",
+      "note": "Reaction miss: Milo feints under Bruno chin, faces close; reflection feint setup reads through eyelines toward slot."
+    },
+    {
+      "frame": 984,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "Token slot panel and claw machine base, plush prizes above, floor tiles below.",
+      "note": "Low knee hit at claw base: Bruno knee drives in, Milo bent over counter; contact at hip level readable."
+    },
+    {
+      "frame": 1023,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "Claw glass reflections, plush prizes, counter bell zone left of machine.",
+      "note": "Reaction miss: Bruno grabs at empty air where fake token reflection was, Milo already gone low; feint payoff clear."
+    },
+    {
+      "frame": 1064,
+      "location": "claw-counter",
+      "focus": "counter-bell",
+      "setEvidence": "Counter bell airborne area, claw machine right, cabinet row receding left, lamps above.",
+      "note": "Wide miss: bell flies and fighters separate across counter; action center is clear and foreground slab no longer intrudes after the fix."
+    },
+    {
+      "frame": 1097,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "Claw machine and plush behind, candy remnants on floor, counter surface mid-frame.",
+      "note": "Contact hit returning token: impact burst at Bruno chest, gold token disc again overlaps his face; story object visible but placement flawed."
+    },
+    {
+      "frame": 1131,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "Token slot and claw glass behind, string lights and neon sign cropped top.",
+      "note": "Reaction hit: Milo strike lands with spark lines, Bruno head turned; expression change sells damage."
+    },
+    {
+      "frame": 1186,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "Token slot panel center right, claw machine glass, plush prizes, counter below arm.",
+      "note": "Contact catch at slot: Bruno catches Milo arm at token slot, gold token in Milo hand clearly visible; stakes read instantly."
+    },
+    {
+      "frame": 1225,
+      "location": "claw-counter",
+      "focus": "plush-prize",
+      "setEvidence": "Plush prize and claw interior, counter edge, Milo satchel strap visible across torso.",
+      "note": "Low hit freeing arm: Milo jab connects, plush prize visible behind; lever goal proximity clear."
+    },
+    {
+      "frame": 1255,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "Claw machine base and counter, plush shelf above, floor grid foreground.",
+      "note": "Track miss: Bruno swings over fallen Milo near claw base; Milo on floor reads as losing again before final turn."
+    },
+    {
+      "frame": 1293,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "Claw machine, counter, cabinet row left background, lamps and string lights above.",
+      "note": "Wide hit: Milo counters Bruno at claw machine, both full bodies visible; comeback geography readable."
+    },
+    {
+      "frame": 1346,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "Claw glass and plush behind Bruno, counter surface below, neon trim right.",
+      "note": "Reaction miss close: Bruno lunges past camera, Milo ducking left edge; Bruno head dominates frame, slight crop awkwardness."
+    },
+    {
+      "frame": 1393,
+      "location": "claw-counter",
+      "focus": "plush-prize",
+      "setEvidence": "Plush prize dropped near counter, claw machine glass, token slot, cabinet row and lamps completing arcade geography.",
+      "note": "Finish hit: Milo final cross lands, Bruno staggering right, plush dropped and claw machine behind; ending consequence readable though Bruno near right edge."
+    }
+  ],
+  "fixes": [
+    "Foreground framing slabs moved outward (left x -5.3 to -6.6 and lowered, right x 5.9 to 7.1) before completion render; verified on new frames f377/f519/f762/f1064 slab no longer occludes subjects.",
+    "Known weaknesses kept, not hidden: knee catch f451 partly obscured by Bruno back; token disc sometimes overlaps Bruno face (f180/f549/f1097); scoreboard topple f762 small; sister at window tiny; dialogue mix verified numerically (speech inside subtitle windows, sfx energy at all 38 hits) but not heard in finished master yet.",
+    "Skeptical self-score 71/100, below artistic gate. Approved here is technical reviewer approval to render master per panduan, not publication approval; user explicitly ordered completion and master dispatch on 2027-01-01.",
+    "Budget exception: local CLI budget exhausted 3599.69/3600s before review/finish; completion ran under explicit user approval 2027-01-01 11:10 WIB without resetting budget or changing episode ID. See PRODUCTION.md."
+  ],
+  "approved": true
+}

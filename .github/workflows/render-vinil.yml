@@ -1,0 +1,97 @@
+name: Render Vinil
+# Kepal Vinil 3.0.0 RC1 di subfolder kepal-vinil/. Adaptasi workflow bawaan
+# paket (.github/workflows/episode.yml di paket): preflight master plan
+# dulu, lalu 40 shard master 1080x1920, lalu join. Workflow episode.yml
+# lama di root repo adalah studio 1.2.0, bukan paket ini, jadi tidak dipakai.
+on:
+  workflow_dispatch:
+    inputs:
+      brief:
+        description: JSON path relatif kepal-vinil/
+        required: true
+        default: episodes/vinil01-last-token/story.json
+env:
+  BRIEF: ${{ inputs.brief }}
+permissions:
+  contents: read
+concurrency:
+  group: render-vinil-${{ inputs.brief }}
+  cancel-in-progress: false
+defaults:
+  run:
+    working-directory: kepal-vinil
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node alat/serial.mjs "$BRIEF" episode master plan
+  frame:
+    needs: preflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 40
+      matrix:
+        id: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Render assigned frames
+        env:
+          ID: ${{ matrix.id }}
+          CHROME: /usr/bin/google-chrome
+        run: |
+          node alat/serial.mjs "$BRIEF" episode master "$ID"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vinil-shard-${{ matrix.id }}
+          path: |
+            kepal-vinil/output/episode/master/*.jpg
+            kepal-vinil/output/episode/master/plan.json
+            kepal-vinil/output/episode/master/trace-*.json
+          if-no-files-found: error
+          retention-days: 2
+          overwrite: true
+  master:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    needs: frame
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: vinil-shard-*
+          path: kepal-vinil/output/episode/master
+          merge-multiple: true
+      - name: Pasang dependensi join
+        timeout-minutes: 15
+        run: |
+          for attempt in 1 2 3; do
+            if sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 update -qq && sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 install -y -qq ffmpeg python3-numpy python3-scipy python3-pil fonts-dejavu-core > /dev/null; then break; fi
+            echo "apt attempt $attempt gagal, ulangi..."; sleep 15
+            if [ "$attempt" = 3 ]; then exit 1; fi
+          done
+          ffmpeg -version > /dev/null && python3 -c "import numpy, scipy, PIL"
+      - run: PYTHONPATH=/usr/lib/python3/dist-packages node alat/serial.mjs "$BRIEF" episode master join
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          if-no-files-found: error
+          name: Vinil-Episode
+          path: |
+            kepal-vinil/output/episode/master/episode.mp4
+            kepal-vinil/output/episode/master/board-*.jpg
+            kepal-vinil/output/episode/master/inspection.json
+            kepal-vinil/output/episode/master/QC.json
+          overwrite: true

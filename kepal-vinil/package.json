@@ -1,0 +1,9 @@
+{
+  "name": "kepal-vinil",
+  "version": "3.0.0-rc.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node alat/test-regi.mjs && node alat/test-rc.mjs && python3 alat/test-editor.py && python3 alat/test-budget.py"
+  }
+}

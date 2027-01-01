@@ -1,0 +1,325 @@
+{
+  "warnings": [
+    "Check launch after block 248",
+    "Check launch after block 685",
+    "Check gaze before frame 1023",
+    "Check gaze before frame 1255",
+    "P2 inspect face at 248",
+    "P2 inspect cut 665",
+    "P2 inspect cut 908"
+  ],
+  "evidence": "585bdc5b2b8b55e9844d6d643c06a0af91c7a7c5cd7d76b7cce310d586bf6545",
+  "key": "88fd26a9aa7c15d5d04f1988f7cedaced6598a3282684c81c8ba218c8f56256c",
+  "errors": [],
+  "frameCount": 1438,
+  "contactFrames": [
+    5,
+    38,
+    76,
+    111,
+    144,
+    180,
+    213,
+    248,
+    286,
+    334,
+    377,
+    424,
+    451,
+    477,
+    519,
+    549,
+    575,
+    605,
+    637,
+    685,
+    723,
+    762,
+    810,
+    847,
+    878,
+    921,
+    949,
+    984,
+    1023,
+    1064,
+    1097,
+    1131,
+    1186,
+    1225,
+    1255,
+    1293,
+    1346,
+    1393
+  ],
+  "observations": [
+    {
+      "frame": 5,
+      "location": "entrance",
+      "focus": "sister-window",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 38,
+      "location": "entrance",
+      "focus": "rain-door",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 76,
+      "location": "entrance",
+      "focus": "puddle-mirror",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 111,
+      "location": "entrance",
+      "focus": "neon-sign",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 144,
+      "location": "entrance",
+      "focus": "puddle-mirror",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 180,
+      "location": "entrance",
+      "focus": "puddle-mirror",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 213,
+      "location": "entrance",
+      "focus": "rain-door",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 248,
+      "location": "entrance",
+      "focus": "sister-window",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 286,
+      "location": "entrance",
+      "focus": "neon-sign",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 334,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 377,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 424,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 451,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 477,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 519,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 549,
+      "location": "arcade-floor",
+      "focus": "gumball-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 575,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 605,
+      "location": "arcade-floor",
+      "focus": "neon-cable",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 637,
+      "location": "arcade-floor",
+      "focus": "neon-cable",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 685,
+      "location": "arcade-floor",
+      "focus": "cabinet-row",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 723,
+      "location": "arcade-floor",
+      "focus": "scoreboard",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 762,
+      "location": "arcade-floor",
+      "focus": "scoreboard",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 810,
+      "location": "arcade-floor",
+      "focus": "scoreboard",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 847,
+      "location": "claw-counter",
+      "focus": "counter-bell",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 878,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 921,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 949,
+      "location": "claw-counter",
+      "focus": "plush-prize",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 984,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1023,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1064,
+      "location": "claw-counter",
+      "focus": "counter-bell",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1097,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1131,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1186,
+      "location": "claw-counter",
+      "focus": "token-slot",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1225,
+      "location": "claw-counter",
+      "focus": "plush-prize",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1255,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1293,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1346,
+      "location": "claw-counter",
+      "focus": "claw-machine",
+      "setEvidence": "",
+      "note": ""
+    },
+    {
+      "frame": 1393,
+      "location": "claw-counter",
+      "focus": "plush-prize",
+      "setEvidence": "",
+      "note": ""
+    }
+  ],
+  "fixes": [],
+  "approved": false
+}

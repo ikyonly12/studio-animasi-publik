@@ -1,0 +1,514 @@
+{
+ "beats": [
+  {
+   "consequence": "Bruno slips the first jab and steps between Milo and the claw machine",
+   "focus": "sister-window",
+   "hero": "tenang",
+   "hold": 18,
+   "intent": "Open on Milo, the gold token and his sister at the rainy window before Bruno blocks the door",
+   "location": "entrance",
+   "power": "none",
+   "rival": "nyengir",
+   "shot": "wide"
+  },
+  {
+   "consequence": "The token visibly changes hands and Milo is left reaching at empty air",
+   "focus": "rain-door",
+   "hero": "takut",
+   "hold": 12,
+   "intent": "Close contact as Bruno catches Milo's wrist and snatches the shining token away",
+   "location": "entrance",
+   "power": "none",
+   "rival": "nyengir",
+   "shot": "contact"
+  },
+  {
+   "consequence": "Milo stumbles toward the entrance puddle with the token now in Bruno's fist",
+   "focus": "puddle-mirror",
+   "hero": "sakit",
+   "hold": 8,
+   "intent": "Low angle makes Bruno huge as his knee drives the courier backward",
+   "location": "entrance",
+   "power": "none",
+   "rival": "marah",
+   "shot": "low"
+  },
+  {
+   "consequence": "Bruno barely moves and the size difference becomes undeniable",
+   "focus": "neon-sign",
+   "hero": "marah",
+   "hold": 6,
+   "intent": "Track Milo's brave cross bouncing off Bruno's forearm under the neon sign",
+   "location": "entrance",
+   "power": "none",
+   "rival": "tenang",
+   "shot": "track"
+  },
+  {
+   "consequence": "The puddle splashes wide and Milo's retreat path toward the cabinets opens",
+   "focus": "puddle-mirror",
+   "hero": "sakit",
+   "hold": 12,
+   "intent": "Wide geography shot of the heavy kick sending Milo sliding through rainwater",
+   "location": "entrance",
+   "power": "none",
+   "rival": "nyengir",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Bruno wobbles for the first time because the puddle helps the smaller fighter",
+   "focus": "puddle-mirror",
+   "hero": "marah",
+   "hold": 8,
+   "intent": "Contact detail on Milo's sweep catching Bruno's ankle on the wet floor",
+   "location": "entrance",
+   "power": "none",
+   "rival": "takut",
+   "shot": "contact"
+  },
+  {
+   "consequence": "Milo is driven back again and Bruno reclaims the doorway",
+   "focus": "rain-door",
+   "hero": "sakit",
+   "hold": 10,
+   "intent": "Low heroic angle reversed: Bruno's uppercut lifts Milo beside the rain door",
+   "location": "entrance",
+   "power": "ember",
+   "rival": "marah",
+   "shot": "low"
+  },
+  {
+   "consequence": "Bruno dashes back untouched while the sister presses closer to the glass",
+   "focus": "sister-window",
+   "hero": "takut",
+   "hold": 14,
+   "intent": "Reaction framing holds Milo, Bruno's taunting token and the sister watching outside",
+   "location": "entrance",
+   "power": "none",
+   "rival": "nyengir",
+   "shot": "reaction"
+  },
+  {
+   "consequence": "Bruno's heavy cross smashes through Milo's guard under the flickering sign",
+   "focus": "neon-sign",
+   "hero": "sakit",
+   "hold": 12,
+   "intent": "Hold on the guard break so the audience feels Milo losing the direct fight",
+   "location": "entrance",
+   "power": "ember",
+   "rival": "marah",
+   "shot": "reaction"
+  },
+  {
+   "consequence": "Bruno slips the leap and follows him into the cabinet row",
+   "focus": "gumball-machine",
+   "hero": "marah",
+   "hold": 10,
+   "intent": "Wide transition as Milo leaps deeper into the arcade toward the gumball machine",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "nyengir",
+   "shot": "wide"
+  },
+  {
+   "consequence": "The glass cracks permanently and bright gumballs spill across the floor",
+   "focus": "gumball-machine",
+   "hero": "sakit",
+   "hold": 16,
+   "intent": "Wide geography shot of Bruno kicking Milo straight into the gumball machine so the glass crack and spill read",
+   "location": "arcade-floor",
+   "power": "ember",
+   "rival": "marah",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Direct punching still fails and rolling gumballs gather around their feet",
+   "focus": "cabinet-row",
+   "hero": "marah",
+   "hold": 6,
+   "intent": "Track Milo's tired cross thudding into Bruno's guard between glowing cabinets",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "tenang",
+   "shot": "track"
+  },
+  {
+   "consequence": "A cabinet screen flickers and cracks while Milo holds the caught leg near the spilled gumballs",
+   "focus": "cabinet-row",
+   "hero": "tenang",
+   "hold": 10,
+   "intent": "Track shot of Milo catching Bruno's driving knee against the cabinet row",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "marah",
+   "shot": "track"
+  },
+  {
+   "consequence": "Milo feints, Bruno flinches, and the new plan becomes readable without dialogue",
+   "focus": "gumball-machine",
+   "hero": "tenang",
+   "hold": 16,
+   "intent": "Reaction hold for the strategy turn: Milo looks from Bruno to the rolling gumballs",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "takut",
+   "shot": "reaction"
+  },
+  {
+   "consequence": "Bruno's boot skids on the candy and his balance breaks open",
+   "focus": "gumball-machine",
+   "hero": "tenang",
+   "hold": 8,
+   "intent": "Wide shot so Bruno's missed heavy kick lands among the scattered gumballs",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "marah",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Bruno crashes among the gumballs and candy bursts outward from his fall",
+   "focus": "gumball-machine",
+   "hero": "nyengir",
+   "hold": 10,
+   "intent": "Contact detail on Milo sweeping the already slipping guardian down",
+   "location": "arcade-floor",
+   "power": "volt",
+   "rival": "sakit",
+   "shot": "contact"
+  },
+  {
+   "consequence": "Bruno is pushed along the cabinet row toward the neon cable",
+   "focus": "cabinet-row",
+   "hero": "marah",
+   "hold": 8,
+   "intent": "Low angle now favors Milo as his knee drives Bruno into the cabinets",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "sakit",
+   "shot": "low"
+  },
+  {
+   "consequence": "Milo slips inside and Bruno's momentum carries him under the cable",
+   "focus": "neon-cable",
+   "hero": "tenang",
+   "hold": 6,
+   "intent": "Track Bruno's cross whistling past Milo beneath the hanging neon cable",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "marah",
+   "shot": "track"
+  },
+  {
+   "consequence": "The cable swings and sparks while its light rakes across both fighters",
+   "focus": "neon-cable",
+   "hero": "marah",
+   "hold": 10,
+   "intent": "Contact shot of the heavy elbow sending Bruno backward into the neon cable",
+   "location": "arcade-floor",
+   "power": "volt",
+   "rival": "sakit",
+   "shot": "contact"
+  },
+  {
+   "consequence": "Bruno grabs air and Milo lands on the scoreboard side of the floor",
+   "focus": "cabinet-row",
+   "hero": "nyengir",
+   "hold": 12,
+   "intent": "Wide geography as Milo vaults away from Bruno's throw over the cabinet row",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "marah",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Bruno staggers under the scoreboard with the token still clenched tight",
+   "focus": "scoreboard",
+   "hero": "marah",
+   "hold": 8,
+   "intent": "Track Milo's dash punch driving Bruno toward the tall scoreboard",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "sakit",
+   "shot": "track"
+  },
+  {
+   "consequence": "The scoreboard topples permanently and becomes debris across the retreat lane",
+   "focus": "scoreboard",
+   "hero": "tenang",
+   "hold": 10,
+   "intent": "Wide shot of Bruno's missed uppercut smashing the scoreboard support so the board topples in frame",
+   "location": "arcade-floor",
+   "power": "none",
+   "rival": "marah",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Bruno's arms fly open and the token hand is exposed for the first time",
+   "focus": "scoreboard",
+   "hero": "marah",
+   "hold": 10,
+   "intent": "Contact shot of Milo's heavy kick breaking Bruno's guard beside the fallen board",
+   "location": "arcade-floor",
+   "power": "ember",
+   "rival": "sakit",
+   "shot": "contact"
+  },
+  {
+   "consequence": "The counter bell rings from the deflection and the claw machine enters frame",
+   "focus": "counter-bell",
+   "hero": "tenang",
+   "hold": 6,
+   "intent": "Track Bruno's quick jab parried aside as the fight reaches the token counter",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "marah",
+   "shot": "track"
+  },
+  {
+   "consequence": "The plush inside shifts and Bruno's token fist bangs the machine frame",
+   "focus": "claw-machine",
+   "hero": "marah",
+   "hold": 8,
+   "intent": "Contact detail on Milo's elbow driving Bruno against the claw machine glass",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "sakit",
+   "shot": "contact"
+  },
+  {
+   "consequence": "Milo is left on the wrong side of the token slot again",
+   "focus": "token-slot",
+   "hero": "marah",
+   "hold": 12,
+   "intent": "Wide shot of Bruno slipping away along the counter with the token raised",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "nyengir",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Bruno slips untouched and taunts Milo beside the prize",
+   "focus": "plush-prize",
+   "hero": "takut",
+   "hold": 8,
+   "intent": "Reaction framing pairs Milo's missed jab with the plush waiting behind glass",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "nyengir",
+   "shot": "reaction"
+  },
+  {
+   "consequence": "Milo lands where he can see the token reflection shining in the claw glass",
+   "focus": "token-slot",
+   "hero": "sakit",
+   "hold": 10,
+   "intent": "Low shot of Bruno's knee dropping Milo beside the token slot and lever",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "marah",
+   "shot": "low"
+  },
+  {
+   "consequence": "Bruno turns toward the reflection and forgets the real courier at his feet",
+   "focus": "claw-machine",
+   "hero": "nyengir",
+   "hold": 14,
+   "intent": "Hold the fake-token feint so Bruno's eyes snap to the glass reflection",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "takut",
+   "shot": "reaction"
+  },
+  {
+   "consequence": "The bell flies and rings while Milo rises behind Bruno's planted leg",
+   "focus": "counter-bell",
+   "hero": "tenang",
+   "hold": 8,
+   "intent": "Wide shot of Bruno kicking at the reflection and smashing the counter bell instead",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "marah",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Bruno skids against the claw machine and his token fist opens",
+   "focus": "claw-machine",
+   "hero": "marah",
+   "hold": 8,
+   "intent": "Contact shot of Milo sweeping Bruno's support foot on the last gumballs",
+   "location": "claw-counter",
+   "power": "volt",
+   "rival": "sakit",
+   "shot": "contact"
+  },
+  {
+   "consequence": "The gold token returns to Milo's hand beside the slot it belongs in",
+   "focus": "token-slot",
+   "hero": "nyengir",
+   "hold": 12,
+   "intent": "Reaction hold as Milo's heavy cross sends the real token flying back to him",
+   "location": "claw-counter",
+   "power": "ember",
+   "rival": "sakit",
+   "shot": "reaction"
+  },
+  {
+   "consequence": "The token hovers over the slot while Bruno tries to drag Milo away",
+   "focus": "token-slot",
+   "hero": "takut",
+   "hold": 10,
+   "intent": "Contact shot of Bruno catching Milo's arm at the token slot in desperation",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "marah",
+   "shot": "contact"
+  },
+  {
+   "consequence": "The claw wakes, moves over the plush and begins its descent",
+   "focus": "plush-prize",
+   "hero": "marah",
+   "hold": 10,
+   "intent": "Low angle on Milo's quick jab freeing his arm so he can pull the claw lever",
+   "location": "claw-counter",
+   "power": "volt",
+   "rival": "sakit",
+   "shot": "low"
+  },
+  {
+   "consequence": "Bruno's greed carries him into the fallen scoreboard lane",
+   "focus": "claw-machine",
+   "hero": "tenang",
+   "hold": 8,
+   "intent": "Track Bruno lunging past Milo at the fake token reflection in the glass",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "marah",
+   "shot": "track"
+  },
+  {
+   "consequence": "Bruno crashes into the debris he created while the claw closes on the plush",
+   "focus": "claw-machine",
+   "hero": "marah",
+   "hold": 10,
+   "intent": "Wide payoff geography: Milo's heavy kick sends Bruno into the toppled scoreboard beside the claw machine",
+   "location": "claw-counter",
+   "power": "ember",
+   "rival": "sakit",
+   "shot": "wide"
+  },
+  {
+   "consequence": "Bruno stumbles past the claw glass with nothing left to grab",
+   "focus": "claw-machine",
+   "hero": "tenang",
+   "hold": 8,
+   "intent": "Reaction hold on Bruno's last greedy elbow missing as Milo slips calmly aside",
+   "location": "claw-counter",
+   "power": "none",
+   "rival": "marah",
+   "shot": "reaction"
+  },
+  {
+   "consequence": "The claw drops the plush, Bruno staggers down and the sister cheers outside",
+   "focus": "plush-prize",
+   "hero": "nyengir",
+   "hold": 24,
+   "intent": "Finish framing holds Milo, the falling plush and Bruno staggering in defeat",
+   "location": "claw-counter",
+   "power": "ember",
+   "rival": "babak",
+   "shot": "finish"
+  }
+ ],
+ "episode": "vinil01-last-token",
+ "finish": "stagger",
+ "hero": "hero",
+ "locations": [
+  {
+   "id": "entrance",
+   "landmarks": [
+    "rain-door",
+    "puddle-mirror",
+    "sister-window",
+    "neon-sign"
+   ],
+   "quote": "Rain hammered the neon arcade",
+   "reason": "The rainy entrance gives Milo a slippery puddle retreat, the sister visible through glass, and Bruno a doorway to block so the token snatch reads instantly."
+  },
+  {
+   "id": "arcade-floor",
+   "landmarks": [
+    "gumball-machine",
+    "cabinet-row",
+    "neon-cable",
+    "scoreboard"
+   ],
+   "quote": "bright gumballs spilled and rolled everywhere",
+   "reason": "The cabinet row and gumball machine turn Milo's worst knockdown into the slippery weapon and neon-cable trap that changes his whole strategy."
+  },
+  {
+   "id": "claw-counter",
+   "landmarks": [
+    "claw-machine",
+    "plush-prize",
+    "token-slot",
+    "counter-bell"
+   ],
+   "quote": "the claw began to move over the plush",
+   "reason": "The claw machine, token slot and counter bell make the goal physical: every final exchange is about the lever, the reflection and the falling plush."
+  }
+ ],
+ "naskah": "THE LAST TOKEN. Rain hammered the neon arcade. Milo the courier held up one gold token and said, One token. One try. His little sister pressed her hands to the rainy window, staring at the plush inside the claw machine. Bruno the arcade guardian stepped out from the token counter and said, That prize is mine, kid. Bruno snatched the token from Milo's hand. Milo said, Hey, that is hers! Bruno drove him back across the entrance puddle, splashing rainwater under the neon sign. Milo swept Bruno's ankle on the wet floor, but Bruno's uppercut and heavy cross broke his guard. Milo leapt toward the arcade floor, and Bruno kicked him straight into the gumball machine. The glass cracked and bright gumballs spilled and rolled everywhere. Milo punched, Bruno blocked, then drove a knee at him and Milo caught the leg against the cabinets as a screen flickered and cracked. Milo whispered, Okay. New plan. Bruno kicked, slipped on the rolling gumballs, and Milo swept him down among the glowing cabinets. Milo kneed him along the cabinet row, ducked his cross, and elbowed him backward into the swinging neon cable. Milo dashed past the scoreboard. Bruno swung at him, missed, and smashed the scoreboard support so the board toppled and stayed down. Milo's heavy kick broke Bruno's guard. Bruno jabbed at the token counter, Milo parried it aside and the counter bell rang, then Milo elbowed him toward the claw machine, and Bruno lunged away with the token still in his fist. At the claw machine Bruno kneed Milo down by the token slot. Milo faked toward the glass and said, Look, another token! Bruno kicked at the reflection and hit the counter bell. Milo swept his feet on the last gumballs, crossed him hard, and the real token flew back into Milo's hand. Bruno caught Milo's arm at the token slot and growled, Give it back. Milo jabbed him quick and hard, pulled the claw lever, and the claw began to move over the plush. Bruno lunged at the fake token reflection in the glass. Milo kicked him into the fallen scoreboard, slipped his last greedy elbow, and finished with a heavy cross. The claw dropped the plush. Outside the rainy window, his sister cheered, You did it! Milo smiled and said, Told you. One try.",
+ "requiredAudio": [
+  "muse",
+  "sfx"
+ ],
+ "rival": "benteng",
+ "script": "hero tinju cepat benteng hindar slip\nbenteng pukul hero tangkap\nbenteng lutut berat hero\nhero pukul benteng blok\nbenteng tendang berat hero\nhero sapu benteng\nbenteng uppercut berat hero\nhero tinju cepat benteng hindar dash\nbenteng pukul berat hero blok\nhero lompat benteng hindar slip\nbenteng tendang berat hero\nhero pukul benteng blok\nbenteng lutut hero tangkap\nhero tipu benteng\nbenteng tendang berat hero hindar slip\nhero sapu benteng\nhero lutut benteng\nbenteng pukul hero hindar slip\nhero sikut berat benteng\nbenteng banting hero hindar vault\nhero dash benteng\nbenteng uppercut berat hero hindar slip\nhero tendang berat benteng blok\nbenteng tinju cepat hero tangkis\nhero sikut benteng\nbenteng pukul hero hindar slip\nhero tinju cepat benteng hindar slip\nbenteng lutut berat hero\nhero tipu benteng\nbenteng tendang berat hero hindar slip\nhero sapu benteng\nhero pukul berat benteng\nbenteng pukul berat hero tangkap\nhero tinju cepat benteng\nbenteng pukul hero hindar slip\nhero tendang berat benteng\nbenteng sikut berat hero hindar slip\nhero pukul berat benteng\n",
+ "story": {
+  "ending": "The guardian lunges at a fake token reflection, the real token returns, the claw drops the plush, and the sister outside the window finally smiles.",
+  "premise": "A small vinyl courier brings his last gold token to win the plush his little sister is watching through the rainy arcade window.",
+  "turn": "Knocked into the gumball machine, the courier stops fighting the bigger guardian head-on and turns spilled gumballs, wet floor, neon cable and the claw lever into his strategy."
+ },
+ "subs": [
+  [
+   2,
+   41,
+   "One token. One try."
+  ],
+  [
+   42,
+   79,
+   "That prize is mine, kid."
+  ],
+  [
+   80,
+   116,
+   "Hey, that's hers!"
+  ],
+  [
+   474,
+   516,
+   "Okay. New plan."
+  ],
+  [
+   1019,
+   1061,
+   "Look, another token!"
+  ],
+  [
+   1168,
+   1192,
+   "Give it back."
+  ],
+  [
+   1350,
+   1386,
+   "You did it!"
+  ],
+  [
+   1398,
+   1438,
+   "Told you. One try."
+  ]
+ ]
+}
