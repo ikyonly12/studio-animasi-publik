@@ -192,8 +192,7 @@ export const TOKOH = {
   susanoo: { umur: 'dewasa', sosok: 'maskulin', kulit: '#e8b48c', baju: '#2e4a6b', aksen: '#d94f30', motif: 'zig', rambut: 'bob', warnaRambut: '#26303a',
     pakai: [{ nama: 'jubahBadaiSusanoo', induk: 'badan', at: [0, 0.55, -0.08], lapis: [
       { p: S.curve([[-0.62, 0.75], [-0.95, -0.5], [-0.55, -0.95], [-0.2, -0.6], [0.15, -1.0], [0.5, -0.6], [0.9, -0.9], [0.62, 0.75]], true, 5), c: '#3d6184', c2: '#243d57', h: 0.7, r: 0.12 },
-      { p: S.curve([[-0.7, -0.2], [-0.35, 0.05], [0, -0.2], [0.35, 0.05], [0.7, -0.2]], false, 4), c: '#d94f30', h: 0.5, line: false }] }],
-    topiLapis: [{ p: S.curve([[-0.55, 0.6], [-0.3, 1.08], [-0.05, 0.74], [0.2, 1.16], [0.45, 0.76], [0.62, 1.0], [0.6, 0.6]], true, 4), c: '#26303a', c2: '#141c24', h: 0.8, r: 0.08 }] },
+      { p: S.curve([[-0.7, -0.2], [-0.35, 0.05], [0, -0.2], [0.35, 0.05], [0.7, -0.2]], false, 4), c: '#d94f30', h: 0.5, line: false }] }] },
   ashinazuchi: { umur: 'lansia', sosok: 'maskulin', kulit: '#d9a075', baju: '#6b5136', aksen: '#c9b083', motif: 'garis', rambut: 'botak',
     pakai: [{ nama: 'jenggotAshi', induk: 'badan', at: [0, 1.02, 0.1], lapis: [
       { p: S.curve([[-0.34, 0.28], [-0.28, -0.35], [0, -0.62], [0.28, -0.35], [0.34, 0.28], [0.15, 0.12], [-0.15, 0.12]], true, 5), c: '#e8e2d4', c2: '#b8b0a0', h: 0.7, r: 0.1 }] },

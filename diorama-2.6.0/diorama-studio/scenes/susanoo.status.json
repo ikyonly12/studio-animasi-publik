@@ -28,9 +28,9 @@
    "catatan": "Naskah setuju, produksi pakai 2.6.0 sampai jadi (RizkyJati 2027-01-01 15:22 WIB); kata naskah tidak berubah, hanya nama tempat shot 1 diganti langit->takamagahara agar gerbang isi tidak salah hitung"
   },
   "gambar": {
-   "waktu": "2027-01-01T08:53:48.787Z",
-   "sidik": "09c8a33bc1d3d95d",
-   "catatan": "Produksi pakai 2.6.0 sampai jadi (RizkyJati 2027-01-01 15:22 WIB); gambar dinilai mata sendiri, gerbang lolos, CUE/MUSIC ditipiskan sesudah dengar.py"
+   "waktu": "2027-01-01T09:06:54.800Z",
+   "sidik": "7e1e99b6e905aa95",
+   "catatan": "Produksi pakai 2.6.0 sampai jadi (RizkyJati 2027-01-01 15:22 WIB); jambul melayang Susanoo dibuang sesudah QC storyboard master pertama, gerbang gambar lolos lagi"
   }
  },
  "keputusan": [],
@@ -237,6 +237,17 @@
   },
   {
    "waktu": "2027-01-01T08:53:48.787Z",
+   "kejadian": "setuju-gambar"
+  },
+  {
+   "waktu": "2027-01-01T09:06:51.274Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 35
+  },
+  {
+   "waktu": "2027-01-01T09:06:54.800Z",
    "kejadian": "setuju-gambar"
   }
  ]
