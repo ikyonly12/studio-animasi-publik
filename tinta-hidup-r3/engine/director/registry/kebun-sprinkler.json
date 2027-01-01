@@ -1,0 +1,156 @@
+{
+ "id": "kebun-sprinkler",
+ "keterangan": "Kebun bunga sore dengan sprinkler berputar dan pagar yang melilit benang layangan.",
+ "untuk": "runaway-kite",
+ "stage": "scenes/kebun-sprinkler/stage.js",
+ "varian": "scenes/kebun-sprinkler/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-june",
+  "kuas-pak-kebun"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-june",
+  "layangan",
+  "benang",
+  "kuas-pak-kebun",
+  "sprinkler",
+  "pagar"
+ ],
+ "posisi": {},
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-june": {
+   "sebutan": "June",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-pak-kebun": {
+   "sebutan": "Gardener",
+   "gender": "laki-laki",
+   "umur": "dewasa"
+  }
+ },
+ "kamera": {
+  "searah-utama": {
+   "pos": [
+    -1,
+    1.7,
+    5.6
+   ],
+   "target": [
+    -0.8,
+    1.15,
+    -0.2
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.8,
+    "ukuran": "luas"
+   }
+  },
+  "semprot-utama": {
+   "pos": [
+    -0.9,
+    1.75,
+    5.7
+   ],
+   "target": [
+    -0.7,
+    1.1,
+    -0.2
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.7,
+    "ukuran": "luas"
+   }
+  },
+  "putar-utama": {
+   "pos": [
+    0.35,
+    1.8,
+    5.5
+   ],
+   "target": [
+    0.3,
+    1.1,
+    -0.4
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "searah": {
+   "rig": "kuas-arsy",
+   "benda": "layangan",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.8
+   }
+  },
+  "semprot": {
+   "rig": "kuas-arsy",
+   "benda": "sprinkler",
+   "durasi": 5,
+   "titik": {
+    "puncak": 2.4
+   }
+  },
+  "putar": {
+   "rig": "kuas-arsy",
+   "benda": "pagar",
+   "durasi": 4,
+   "titik": {
+    "puncak": 2
+   }
+  }
+ },
+ "tampilan": {
+  "searah-utama": {
+   "set": "kebun-sore",
+   "camera": "searah-utama",
+   "aksi": "searah",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  },
+  "semprot-utama": {
+   "set": "kebun-sore",
+   "camera": "semprot-utama",
+   "aksi": "semprot",
+   "aset": [
+    "kuas-arsy",
+    "kuas-pak-kebun",
+    "layangan",
+    "sprinkler"
+   ]
+  },
+  "putar-utama": {
+   "set": "kebun-sore",
+   "camera": "putar-utama",
+   "aksi": "putar",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "pagar"
+   ]
+  }
+ }
+}

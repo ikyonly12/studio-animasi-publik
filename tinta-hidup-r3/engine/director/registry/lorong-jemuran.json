@@ -1,0 +1,121 @@
+{
+ "id": "lorong-jemuran",
+ "keterangan": "Lorong jemuran sore dengan seprai putih yang harus tetap bersih dari benang layangan.",
+ "untuk": "runaway-kite",
+ "stage": "scenes/lorong-jemuran/stage.js",
+ "varian": "scenes/lorong-jemuran/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-june",
+  "kuas-ibu-jemuran"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-june",
+  "layangan",
+  "benang",
+  "kuas-ibu-jemuran",
+  "seprai",
+  "keranjang"
+ ],
+ "posisi": {},
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-june": {
+   "sebutan": "June",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-ibu-jemuran": {
+   "sebutan": "Laundry Lady",
+   "gender": "perempuan",
+   "umur": "dewasa"
+  }
+ },
+ "kamera": {
+  "mundur-utama": {
+   "pos": [
+    1.4,
+    1.65,
+    5.2
+   ],
+   "target": [
+    1.2,
+    1.1,
+    -0.4
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.9,
+    "ukuran": "luas"
+   }
+  },
+  "seprai-utama": {
+   "pos": [
+    -0.7,
+    1.7,
+    5.4
+   ],
+   "target": [
+    -0.5,
+    1.15,
+    -0.4
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "mundur": {
+   "rig": "kuas-arsy",
+   "benda": "benang",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.7
+   }
+  },
+  "seprai": {
+   "rig": "kuas-arsy",
+   "benda": "seprai",
+   "durasi": 5,
+   "titik": {
+    "puncak": 2.2
+   }
+  }
+ },
+ "tampilan": {
+  "mundur-utama": {
+   "set": "jemuran-sore",
+   "camera": "mundur-utama",
+   "aksi": "mundur",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  },
+  "seprai-utama": {
+   "set": "jemuran-sore",
+   "camera": "seprai-utama",
+   "aksi": "seprai",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ibu-jemuran",
+    "layangan",
+    "seprai",
+    "keranjang"
+   ]
+  }
+ }
+}

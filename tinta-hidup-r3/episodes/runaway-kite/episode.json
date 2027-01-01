@@ -1,0 +1,837 @@
+{
+ "episode": "runaway-kite",
+ "label": "DRAF",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 31,
+ "samples": 12,
+ "captions": {
+  "mode": "phrase",
+  "y": 0.76
+ },
+ "cast": [
+  {
+   "id": "arsy",
+   "rig": "kuas-arsy",
+   "engine": "uji",
+   "preset": "tinggi",
+   "voiceGender": "perempuan"
+  },
+  {
+   "id": "june",
+   "rig": "kuas-june",
+   "engine": "uji",
+   "preset": "tinggi",
+   "voiceGender": "perempuan"
+  },
+  {
+   "id": "laundry",
+   "rig": "kuas-ibu-jemuran",
+   "engine": "uji",
+   "preset": "rendah",
+   "voiceGender": "perempuan"
+  },
+  {
+   "id": "gardener",
+   "rig": "kuas-pak-kebun",
+   "engine": "uji",
+   "preset": "rendah",
+   "voiceGender": "laki-laki"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "june",
+   "text": "Arsy! My kite!",
+   "durationSec": 1.0
+  },
+  {
+   "id": "l02",
+   "speaker": "arsy",
+   "text": "Easy. I can catch the wind.",
+   "durationSec": 1.8
+  },
+  {
+   "id": "l03",
+   "speaker": "arsy",
+   "text": "See? It follows me!",
+   "durationSec": 1.4
+  },
+  {
+   "id": "l04",
+   "speaker": "laundry",
+   "text": "Not my clean sheets!",
+   "durationSec": 1.4
+  },
+  {
+   "id": "l05",
+   "speaker": "arsy",
+   "text": "Nobody panic. I'm steering.",
+   "durationSec": 1.8
+  },
+  {
+   "id": "l06",
+   "speaker": "june",
+   "text": "Don't pull! You'll tear it!",
+   "durationSec": 1.8
+  },
+  {
+   "id": "l07",
+   "speaker": "arsy",
+   "text": "New plan. We ask the wind nicely.",
+   "durationSec": 2.2
+  },
+  {
+   "id": "l08",
+   "speaker": "gardener",
+   "text": "Watch the flowers!",
+   "durationSec": 1.4
+  },
+  {
+   "id": "l09",
+   "speaker": "june",
+   "text": "It's going to the water tower!",
+   "durationSec": 1.8
+  },
+  {
+   "id": "l10",
+   "speaker": "arsy",
+   "text": "Then we meet it halfway.",
+   "durationSec": 1.8
+  },
+  {
+   "id": "l11",
+   "speaker": "june",
+   "text": "You caught it!",
+   "durationSec": 1.0
+  },
+  {
+   "id": "l12",
+   "speaker": "arsy",
+   "text": "Told you. The wind listens.",
+   "durationSec": 1.8
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "lapangan-layangan",
+   "set": "lapangan-sore",
+   "camera": "lepas-utama",
+   "motion": [
+    "lepas"
+   ],
+   "intent": "Layangan merah lepas dari tangan June dan gulungan menggelinding",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "gulungan"
+   ],
+   "motivation": {
+    "because": "awal",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s010",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kuas-june",
+     "why": "Sudut ini memperlihatkan bukti utama s010 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s010",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s010",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s010",
+     "gulungan": "pemicu: gulungan yang jatuh menggelinding pada s010"
+    },
+    "set": "Tempat lapangan-sore membuat hambatan berikutnya berbeda dari sebelumnya"
+   },
+   "line": "l01",
+   "leadFrames": 12,
+   "tailFrames": 12
+  },
+  {
+   "id": "s020",
+   "scene": "lapangan-layangan",
+   "set": "lapangan-sore",
+   "camera": "ikat-utama",
+   "motion": [
+    "ikat"
+   ],
+   "intent": "Arsy mengikat benang ke pergelangan kakinya dengan yakin",
+   "durationFrames": 120,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s010",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s020",
+    "camera": {
+     "reason": "detail",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s020 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s020",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s020",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s020",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s020"
+    }
+   },
+   "line": "l02",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s010 membawa Arsy ke kejadian s020"
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "lapangan-layangan",
+   "set": "lapangan-sore",
+   "camera": "seret-utama",
+   "motion": [
+    "seret"
+   ],
+   "intent": "Angin mengangkat kaki Arsy dan menyeretnya keluar lapangan",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s020",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s030",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s030 dan wajah yang bereaksi",
+     "move": "Kamera mengikuti Arsy yang terseret melintasi tempat pada s030"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s030",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s030",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s030",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s030"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s020 membawa Arsy ke kejadian s030"
+   }
+  },
+  {
+   "id": "s040",
+   "scene": "lorong-jemuran",
+   "set": "jemuran-sore",
+   "camera": "mundur-utama",
+   "motion": [
+    "mundur"
+   ],
+   "intent": "Arsy berlari mundur mengikuti tarikan menuju jemuran",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s030",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s040",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s040 dan wajah yang bereaksi",
+     "move": "Kamera mengikuti Arsy yang terseret melintasi tempat pada s040"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s040",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s040",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s040",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s040"
+    },
+    "set": "Tempat jemuran-sore membuat hambatan berikutnya berbeda dari sebelumnya"
+   },
+   "line": "l03",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s030 membawa Arsy ke kejadian s040"
+   }
+  },
+  {
+   "id": "s050",
+   "scene": "lorong-jemuran",
+   "set": "jemuran-sore",
+   "camera": "seprai-utama",
+   "motion": [
+    "seprai"
+   ],
+   "intent": "Benang menyapu seprai bersih dan Arsy melompati keranjang",
+   "durationFrames": 120,
+   "assets": [
+    "kuas-arsy",
+    "kuas-ibu-jemuran",
+    "layangan",
+    "seprai",
+    "keranjang"
+   ],
+   "motivation": {
+    "because": "s040",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s050",
+    "camera": {
+     "reason": "tekan",
+     "on": "kuas-ibu-jemuran",
+     "why": "Sudut ini memperlihatkan bukti utama s050 dan wajah yang bereaksi",
+     "move": "Kamera mengikuti Arsy yang terseret melintasi tempat pada s050"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s050",
+     "kuas-ibu-jemuran": "lawan: ibu yang menjaga seprai bersihnya pada s050",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s050",
+     "seprai": "taruhan: seprai putih yang tidak boleh kotor pada s050",
+     "keranjang": "lawan: keranjang cucian penghalang lompatan pada s050"
+    }
+   },
+   "line": "l04",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s040 membawa Arsy ke kejadian s050"
+   }
+  },
+  {
+   "id": "s060",
+   "scene": "sungai-batu",
+   "set": "sungai-sore",
+   "camera": "belok-utama",
+   "motion": [
+    "belok"
+   ],
+   "intent": "Arsy menarik ke kiri tetapi layangan berbelok kanan ke sungai",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s050",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s060",
+    "camera": {
+     "reason": "ungkap",
+     "on": "layangan",
+     "why": "Sudut ini memperlihatkan bukti utama s060 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s060",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s060",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s060",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s060"
+    },
+    "set": "Tempat sungai-sore membuat hambatan berikutnya berbeda dari sebelumnya"
+   },
+   "line": "l05",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s050 membawa Arsy ke kejadian s060"
+   }
+  },
+  {
+   "id": "s070",
+   "scene": "sungai-batu",
+   "set": "sungai-sore",
+   "camera": "batu-utama",
+   "motion": [
+    "batu"
+   ],
+   "intent": "Arsy menyeberangi batu goyang sambil menyeimbangkan badan",
+   "durationFrames": 120,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "batu"
+   ],
+   "motivation": {
+    "because": "s060",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s070",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s070 dan wajah yang bereaksi",
+     "move": "Kamera mengikuti Arsy yang terseret melintasi tempat pada s070"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s070",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s070",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s070",
+     "batu": "lawan: batu goyang pijakan menyeberang pada s070"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s060 membawa Arsy ke kejadian s070"
+   }
+  },
+  {
+   "id": "s080",
+   "scene": "sungai-batu",
+   "set": "sungai-sore",
+   "camera": "robek-utama",
+   "motion": [
+    "robek"
+   ],
+   "intent": "Robekan kecil muncul dan Arsy mengendurkan benang",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s070",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s080",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s080 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s080",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s080",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s080",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s080"
+    }
+   },
+   "line": "l06",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s070 membawa Arsy ke kejadian s080"
+   }
+  },
+  {
+   "id": "s090",
+   "scene": "kebun-sprinkler",
+   "set": "kebun-sore",
+   "camera": "searah-utama",
+   "motion": [
+    "searah"
+   ],
+   "intent": "Arsy berhenti melawan dan berlari searah angin",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s080",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s090",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s090 dan wajah yang bereaksi",
+     "move": "Kamera mengikuti Arsy yang terseret melintasi tempat pada s090"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s090",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s090",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s090",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s090"
+    },
+    "set": "Tempat kebun-sore membuat hambatan berikutnya berbeda dari sebelumnya"
+   },
+   "line": "l07",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s080 membawa Arsy ke kejadian s090"
+   }
+  },
+  {
+   "id": "s100",
+   "scene": "kebun-sprinkler",
+   "set": "kebun-sore",
+   "camera": "semprot-utama",
+   "motion": [
+    "semprot"
+   ],
+   "intent": "Arsy menghindari semprotan sprinkler tanpa menginjak bunga",
+   "durationFrames": 120,
+   "assets": [
+    "kuas-arsy",
+    "kuas-pak-kebun",
+    "layangan",
+    "sprinkler"
+   ],
+   "motivation": {
+    "because": "s090",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s100",
+    "camera": {
+     "reason": "tekan",
+     "on": "kuas-pak-kebun",
+     "why": "Sudut ini memperlihatkan bukti utama s100 dan wajah yang bereaksi",
+     "move": "Kamera mengikuti Arsy yang terseret melintasi tempat pada s100"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s100",
+     "kuas-pak-kebun": "lawan: pak kebun yang menjaga bunganya pada s100",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s100",
+     "sprinkler": "lawan: sprinkler berputar penyemprot bergantian pada s100"
+    }
+   },
+   "line": "l08",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s090 membawa Arsy ke kejadian s100"
+   }
+  },
+  {
+   "id": "s110",
+   "scene": "kebun-sprinkler",
+   "set": "kebun-sore",
+   "camera": "putar-utama",
+   "motion": [
+    "putar"
+   ],
+   "intent": "Benang melilit tiang pagar dan Arsy berputar mengelilinginya",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "pagar"
+   ],
+   "motivation": {
+    "because": "s100",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s110",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s110 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s110",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s110",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s110",
+     "pagar": "lawan: tiang pagar tempat benang melilit pada s110"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s100 membawa Arsy ke kejadian s110"
+   }
+  },
+  {
+   "id": "s120",
+   "scene": "menara-air",
+   "set": "menara-sore",
+   "camera": "naik-utama",
+   "motion": [
+    "naik"
+   ],
+   "intent": "Layangan naik ke menara air dan benang melilit tangga",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "menara"
+   ],
+   "motivation": {
+    "because": "s110",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s120",
+    "camera": {
+     "reason": "kecilkan",
+     "on": "layangan",
+     "why": "Sudut ini memperlihatkan bukti utama s120 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s120",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s120",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s120",
+     "menara": "tempat: menara air tujuan akhir layangan pada s120"
+    },
+    "set": "Tempat menara-sore membuat hambatan berikutnya berbeda dari sebelumnya"
+   },
+   "line": "l09",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s110 membawa Arsy ke kejadian s120"
+   }
+  },
+  {
+   "id": "s130",
+   "scene": "menara-air",
+   "set": "menara-sore",
+   "camera": "tangga-utama",
+   "motion": [
+    "tangga"
+   ],
+   "intent": "Arsy memanjat dua anak tangga dan meraih benang",
+   "durationFrames": 120,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "kuas-penjaga",
+    "layangan",
+    "gerbang"
+   ],
+   "motivation": {
+    "because": "s120",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s130",
+    "camera": {
+     "reason": "detail",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s130 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s130",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s130",
+     "kuas-penjaga": "lawan: penjaga yang mengawasi gerbang terkunci pada s130",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s130",
+     "gerbang": "lawan: gerbang terkunci pembatas panjatan pada s130"
+    }
+   },
+   "line": "l10",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s120 membawa Arsy ke kejadian s130"
+   }
+  },
+  {
+   "id": "s140",
+   "scene": "menara-air",
+   "set": "menara-sore",
+   "camera": "lepas-simpul-utama",
+   "motion": [
+    "lepas-simpul"
+   ],
+   "intent": "Arsy melepas simpul tepat saat layangan berbalik turun",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s130",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s140",
+    "camera": {
+     "reason": "pandang",
+     "on": "layangan",
+     "why": "Sudut ini memperlihatkan bukti utama s140 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s140",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s140",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s140",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s140"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s130 membawa Arsy ke kejadian s140"
+   }
+  },
+  {
+   "id": "s150",
+   "scene": "menara-air",
+   "set": "menara-sore",
+   "camera": "tangkap-utama",
+   "motion": [
+    "tangkap"
+   ],
+   "intent": "Layangan mendarat utuh di tangan June",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ],
+   "motivation": {
+    "because": "s140",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s150",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-june",
+     "why": "Sudut ini memperlihatkan bukti utama s150 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s150",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s150",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s150",
+     "benang": "petunjuk: benang tegang penghubung kaki dan layangan pada s150"
+    }
+   },
+   "line": "l11",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s140 membawa Arsy ke kejadian s150"
+   }
+  },
+  {
+   "id": "s160",
+   "scene": "menara-air",
+   "set": "menara-sore",
+   "camera": "kertas-utama",
+   "motion": [
+    "kertas"
+   ],
+   "intent": "Kertas misi menempel di wajah Arsy",
+   "durationFrames": 96,
+   "assets": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "kertas"
+   ],
+   "motivation": {
+    "because": "s150",
+    "action": "Arsy bertindak karena kejadian sebelumnya memaksanya di s160",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Sudut ini memperlihatkan bukti utama s160 dan wajah yang bereaksi"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yang mengambil keputusan pada s160",
+     "kuas-june": "taruhan: June pemilik layangan yang menunggu pada s160",
+     "layangan": "taruhan: layangan merah yang bisa hilang pada s160",
+     "kertas": "petunjuk: kertas misi yang tertiup angin pada s160"
+    }
+   },
+   "line": "l12",
+   "leadFrames": 12,
+   "tailFrames": 12,
+   "link": {
+    "kind": "cause",
+    "why": "Akibat s150 membawa Arsy ke kejadian s160"
+   }
+  }
+ ],
+ "score": {
+  "key": "D",
+  "sections": [
+   {
+    "from": "s010",
+    "mood": "riang",
+    "energy": [
+     0.35,
+     0.5
+    ],
+    "theme": "buka",
+    "why": "Layangan lepas, Arsy yakin bisa menangkap angin"
+   },
+   {
+    "from": "s030",
+    "mood": "kejar",
+    "energy": [
+     0.55,
+     0.75
+    ],
+    "theme": "potong",
+    "why": "Arsy terseret benang melintasi jemuran"
+   },
+   {
+    "from": "s060",
+    "mood": "tegang",
+    "energy": [
+     0.45,
+     0.6
+    ],
+    "theme": "tanya",
+    "why": "Batu goyang dan robekan kecil memaksa berhenti menarik"
+   },
+   {
+    "from": "s090",
+    "mood": "jahil",
+    "energy": [
+     0.5,
+     0.7
+    ],
+    "theme": "tidak",
+    "why": "Berlari searah angin melewati sprinkler"
+   },
+   {
+    "from": "s120",
+    "mood": "cemas",
+    "energy": [
+     0.4,
+     0.55
+    ],
+    "theme": "tidak",
+    "why": "Menara air, waktu hampir habis"
+   },
+   {
+    "from": "s140",
+    "mood": "melayang",
+    "energy": [
+     0.25,
+     0.35
+    ],
+    "theme": "tidak",
+    "why": "Simpul dilepas, layangan berbalik turun"
+   },
+   {
+    "from": "s150",
+    "mood": "lega",
+    "energy": [
+     0.35,
+     0.5
+    ],
+    "theme": "utuh",
+    "why": "Layangan utuh di tangan June"
+   }
+  ],
+  "hits": [
+   {
+    "shot": "s140",
+    "at": "lepas-simpul.puncak",
+    "do": "henti",
+    "why": "Dunia berhenti saat simpul dilepas"
+   }
+  ]
+ },
+ "ambience": [
+  {
+   "sound": "angin-atap",
+   "gainDb": -26,
+   "fromShot": "s010",
+   "toShot": "s160"
+  }
+ ]
+}

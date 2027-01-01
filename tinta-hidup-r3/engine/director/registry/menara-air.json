@@ -1,0 +1,230 @@
+{
+ "id": "menara-air",
+ "keterangan": "Kaki menara air sore dengan gerbang terkunci, tangga, dan tangki toska di atas.",
+ "untuk": "runaway-kite",
+ "stage": "scenes/menara-air/stage.js",
+ "varian": "scenes/menara-air/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-june",
+  "kuas-penjaga"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-june",
+  "layangan",
+  "menara",
+  "kuas-penjaga",
+  "gerbang",
+  "benang",
+  "kertas"
+ ],
+ "posisi": {},
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-june": {
+   "sebutan": "June",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-penjaga": {
+   "sebutan": "Tower Keeper",
+   "gender": "laki-laki",
+   "umur": "dewasa"
+  }
+ },
+ "kamera": {
+  "naik-utama": {
+   "pos": [
+    0.4,
+    2.1,
+    7.2
+   ],
+   "target": [
+    0.4,
+    1.9,
+    -1.2
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "tangga-utama": {
+   "pos": [
+    2.5,
+    1.6,
+    4.4
+   ],
+   "target": [
+    0.45,
+    1.25,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "lepas-simpul-utama": {
+   "pos": [
+    0.5,
+    1.95,
+    6.6
+   ],
+   "target": [
+    0.35,
+    1.7,
+    -0.7
+   ],
+   "fov": 39,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "tangkap-utama": {
+   "pos": [
+    1.9,
+    1.5,
+    4.5
+   ],
+   "target": [
+    0.15,
+    1.05,
+    0.45
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "kertas-utama": {
+   "pos": [
+    1.75,
+    1.45,
+    4.3
+   ],
+   "target": [
+    0.05,
+    1,
+    0.5
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  }
+ },
+ "aksi": {
+  "naik": {
+   "rig": "kuas-june",
+   "benda": "menara",
+   "durasi": 4,
+   "titik": {
+    "puncak": 2
+   }
+  },
+  "tangga": {
+   "rig": "kuas-arsy",
+   "benda": "gerbang",
+   "durasi": 5,
+   "titik": {
+    "puncak": 2.8
+   }
+  },
+  "lepas-simpul": {
+   "rig": "kuas-arsy",
+   "benda": "benang",
+   "durasi": 4,
+   "titik": {
+    "puncak": 2
+   }
+  },
+  "tangkap": {
+   "rig": "kuas-june",
+   "benda": "layangan",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.9
+   }
+  },
+  "kertas": {
+   "rig": "kuas-arsy",
+   "benda": "kertas",
+   "durasi": 4,
+   "titik": {
+    "puncak": 2.1
+   }
+  }
+ },
+ "tampilan": {
+  "naik-utama": {
+   "set": "menara-sore",
+   "camera": "naik-utama",
+   "aksi": "naik",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "menara"
+   ]
+  },
+  "tangga-utama": {
+   "set": "menara-sore",
+   "camera": "tangga-utama",
+   "aksi": "tangga",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "kuas-penjaga",
+    "layangan",
+    "gerbang"
+   ]
+  },
+  "lepas-simpul-utama": {
+   "set": "menara-sore",
+   "camera": "lepas-simpul-utama",
+   "aksi": "lepas-simpul",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  },
+  "tangkap-utama": {
+   "set": "menara-sore",
+   "camera": "tangkap-utama",
+   "aksi": "tangkap",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  },
+  "kertas-utama": {
+   "set": "menara-sore",
+   "camera": "kertas-utama",
+   "aksi": "kertas",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "kertas"
+   ]
+  }
+ }
+}

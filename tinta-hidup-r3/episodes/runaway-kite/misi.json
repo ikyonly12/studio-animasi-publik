@@ -1,0 +1,48 @@
+{
+ "hero": "kuas-arsy",
+ "route": [
+  {
+   "shot": "s050",
+   "challenge": "benang mengancam seprai bersih",
+   "decision": "lompat melewati keranjang cucian",
+   "result": "seprai selamat tanpa jatuh"
+  },
+  {
+   "shot": "s070",
+   "challenge": "batu sungai bergoyang di bawah kaki",
+   "decision": "seberangi batu sambil menyeimbangkan badan",
+   "result": "sampai seberang tanpa menarik robek"
+  },
+  {
+   "shot": "s100",
+   "challenge": "sprinkler menyemprot bergantian di kebun",
+   "decision": "merunduk mengikuti ritme semprotan",
+   "result": "bedeng bunga tidak terinjak"
+  },
+  {
+   "shot": "s140",
+   "challenge": "benang melilit tangga menara air",
+   "decision": "lepas simpul saat angin berbalik",
+   "result": "layangan turun ke tangan June"
+  }
+ ],
+ "gaze": [
+  {
+   "shot": "s010",
+   "actor": "kuas-arsy",
+   "target": "kuas-june"
+  },
+  {
+   "shot": "s080",
+   "actor": "kuas-arsy",
+   "target": "titik"
+  },
+  {
+   "shot": "s150",
+   "actor": "kuas-arsy",
+   "target": "kuas-june",
+   "mutual": true
+  }
+ ],
+ "calm": []
+}

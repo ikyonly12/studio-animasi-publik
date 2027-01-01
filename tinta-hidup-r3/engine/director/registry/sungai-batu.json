@@ -1,0 +1,148 @@
+{
+ "id": "sungai-batu",
+ "keterangan": "Sungai kecil berbatu sore tempat Arsy menyeberang tanpa merobek layangan.",
+ "untuk": "runaway-kite",
+ "stage": "scenes/sungai-batu/stage.js",
+ "varian": "scenes/sungai-batu/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-june"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-june",
+  "layangan",
+  "benang",
+  "batu"
+ ],
+ "posisi": {},
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-june": {
+   "sebutan": "June",
+   "gender": "perempuan",
+   "umur": "anak"
+  }
+ },
+ "kamera": {
+  "belok-utama": {
+   "pos": [
+    0.2,
+    1.8,
+    5.8
+   ],
+   "target": [
+    0.1,
+    1.2,
+    -0.2
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "batu-utama": {
+   "pos": [
+    -0.9,
+    1.75,
+    5.6
+   ],
+   "target": [
+    -0.8,
+    1.1,
+    -0.2
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.8,
+    "ukuran": "luas"
+   }
+  },
+  "robek-utama": {
+   "pos": [
+    1.7,
+    1.45,
+    4.1
+   ],
+   "target": [
+    0.55,
+    1.15,
+    0.6
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  }
+ },
+ "aksi": {
+  "belok": {
+   "rig": "kuas-arsy",
+   "benda": "layangan",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.9
+   }
+  },
+  "batu": {
+   "rig": "kuas-arsy",
+   "benda": "batu",
+   "durasi": 5,
+   "titik": {
+    "puncak": 2.5
+   }
+  },
+  "robek": {
+   "rig": "kuas-arsy",
+   "benda": "layangan",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.8
+   }
+  }
+ },
+ "tampilan": {
+  "belok-utama": {
+   "set": "sungai-sore",
+   "camera": "belok-utama",
+   "aksi": "belok",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  },
+  "batu-utama": {
+   "set": "sungai-sore",
+   "camera": "batu-utama",
+   "aksi": "batu",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "batu"
+   ]
+  },
+  "robek-utama": {
+   "set": "sungai-sore",
+   "camera": "robek-utama",
+   "aksi": "robek",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  }
+ }
+}

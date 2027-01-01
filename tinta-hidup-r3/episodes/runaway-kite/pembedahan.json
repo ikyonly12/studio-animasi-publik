@@ -1,0 +1,301 @@
+{
+ "episode": "runaway-kite",
+ "premis": "Arsy mengikat benang layangan June ke kakinya lalu terseret melintasi lima tempat sebelum angin sore membawanya hilang.",
+ "sebabAkibat": "Karena Arsy mengikat benang ke kakinya, maka setiap tarikan angin menyeretnya dan memaksanya memilih menarik atau melepas.",
+ "imbalanVisual": "Layangan merah menurun dari menara air dan mendarat utuh di tangan June saat matahari terbenam.",
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2026-12-31",
+   "kutipan": "3"
+  },
+  "naskah": {
+   "tanggal": "2026-12-31",
+   "kutipan": "setuju"
+  },
+  "still": {
+   "tanggal": "2026-12-31",
+   "kutipan": "pinter banget si peler ngasih grid doang tapi rendernya full",
+   "catatan": "Pengguna memerintahkan render full melewati tunggu still."
+  },
+  "animatic": {
+   "tanggal": "2026-12-31",
+   "kutipan": "pinter banget si peler ngasih grid doang tapi rendernya full",
+   "catatan": "Pengguna memerintahkan render full melewati tunggu animatic."
+  },
+  "anggaranPratinjauBaru": {
+   "tanggal": "2026-12-31",
+   "kutipan": "terlalu kosong world buildingnya",
+   "catatan": "Perintah perbaikan world building sesudah lembar still ditolak; anggaran pratinjau baru untuk shot yang berubah."
+  },
+  "anggaranKarakterBaru": {
+   "tanggal": "2026-12-31",
+   "kutipan": "karakternya kenapa kembar cuma beda warna doang woi!",
+   "catatan": "Perintah perbaikan siluet tokoh pendamping sesudah lembar still revisi; anggaran pratinjau baru untuk shot yang berubah. Arsy tidak diubah."
+  },
+  "renderFull": {
+   "tanggal": "2026-12-31",
+   "kutipan": "pinter banget si peler ngasih grid doang tapi rendernya full",
+   "catatan": "Render full diperintahkan, tunggu still/animatic dilewati atas perintah pengguna."
+  }
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "lapangan sore",
+   "lorong jemuran",
+   "sungai kecil berbatu",
+   "kebun sprinkler",
+   "kaki menara air"
+  ],
+  "tokoh": [
+   "June tetangga kecil",
+   "ibu penjemur",
+   "pak kebun",
+   "penjaga menara"
+  ],
+  "benda": [
+   "layangan merah robek kecil",
+   "benang lentur",
+   "gulungan",
+   "seprai",
+   "keranjang",
+   "batu goyang",
+   "sprinkler",
+   "pagar",
+   "gerbang menara",
+   "kertas misi"
+  ],
+  "gerak": [
+   "terseret benang",
+   "lari mundur",
+   "lompat keranjang",
+   "seberang batu",
+   "hindar sprinkler",
+   "putar tiang",
+   "panjat tangga terbatas",
+   "lepas simpul"
+  ],
+  "kamera": [
+   "ikuti Arsy lintas set",
+   "detail simpul dan robekan",
+   "luas menara air"
+  ],
+  "kemampuanMesin": [
+   "benang lentur menegang dan melilit di engine/fx/benang-layangan.js",
+   "layangan mengepak dengan robekan kecil",
+   "bayangan layangan di tanah"
+  ]
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "june",
+   "teks": "Arsy! My kite!",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s010 secara terlihat",
+   "shot": "s010",
+   "tampak": "Layangan merah terlepas ke atas sementara gulungan jatuh menggelinding di rumput",
+   "motion": "lepas.puncak",
+   "benda": "layangan",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "menunjuk ke langit dengan mulut terbuka panik"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "arsy",
+   "teks": "Easy. I can catch the wind.",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s020 secara terlihat",
+   "shot": "s020",
+   "tampak": "Arsy berjongkok mengikat simpul benang di pergelangan kakinya sendiri",
+   "motion": "ikat.puncak",
+   "benda": "benang",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "tersenyum bangga sambil menepuk simpul di kakinya"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "arsy",
+   "teks": "See? It follows me!",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s040 secara terlihat",
+   "shot": "s040",
+   "tampak": "Arsy berlari mundur dengan bayangan layangan bergerak mendahuluinya",
+   "motion": "mundur.puncak",
+   "benda": "benang",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "berlari mengejar sambil menggeleng tidak percaya"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "laundry",
+   "teks": "Not my clean sheets!",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s050 secara terlihat",
+   "shot": "s050",
+   "tampak": "Benang menyapu di atas seprai putih saat Arsy melompati keranjang cucian",
+   "motion": "seprai.puncak",
+   "benda": "seprai",
+   "reaksi": {
+    "siapa": "kuas-ibu-jemuran",
+    "apa": "memeluk seprai bersihnya menjauhi benang"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "arsy",
+   "teks": "Nobody panic. I'm steering.",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s060 secara terlihat",
+   "shot": "s060",
+   "tampak": "Arsy menarik benang ke kiri tetapi layangan berbelok ke kanan",
+   "motion": "belok.puncak",
+   "benda": "layangan",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "menunjuk arah berlawanan dari tarikan Arsy"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "june",
+   "teks": "Don't pull! You'll tear it!",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s080 secara terlihat",
+   "shot": "s080",
+   "tampak": "Robekan kecil terlihat di kain layangan dan tangan Arsy mengendur",
+   "motion": "robek.puncak",
+   "benda": "layangan",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "menelan gengsi dan mengendurkan tarikan tangannya"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "arsy",
+   "teks": "New plan. We ask the wind nicely.",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s090 secara terlihat",
+   "shot": "s090",
+   "tampak": "Arsy berlari searah angin dan layangan mulai turun sedikit",
+   "motion": "searah.puncak",
+   "benda": "layangan",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "tersenyum pertama kali melihat layangan turun"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "gardener",
+   "teks": "Watch the flowers!",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s100 secara terlihat",
+   "shot": "s100",
+   "tampak": "Semprotan sprinkler bergantian sementara Arsy merunduk di antara bedeng",
+   "motion": "semprot.puncak",
+   "benda": "sprinkler",
+   "reaksi": {
+    "siapa": "kuas-pak-kebun",
+    "apa": "mengangkat tangan lalu kagum bunganya selamat"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "june",
+   "teks": "It's going to the water tower!",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s120 secara terlihat",
+   "shot": "s120",
+   "tampak": "Layangan naik menuju menara air dengan benang melilit rangka tangga",
+   "motion": "naik.puncak",
+   "benda": "menara",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "menengadah sadar waktu hampir habis"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "arsy",
+   "teks": "Then we meet it halfway.",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s130 secara terlihat",
+   "shot": "s130",
+   "tampak": "Arsy berdiri di anak tangga kedua meraih benang di dekat gerbang terkunci",
+   "motion": "tangga.puncak",
+   "benda": "gerbang",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "menahan napas dengan kedua tangan terkatup"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "june",
+   "teks": "You caught it!",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s150 secara terlihat",
+   "shot": "s150",
+   "tampak": "Layangan utuh mendarat di kedua tangan June yang terbuka",
+   "motion": "tangkap.puncak",
+   "benda": "layangan",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "memeluk layangan utuh dengan wajah lega"
+   }
+  },
+  {
+   "id": "l12",
+   "pengucap": "arsy",
+   "teks": "Told you. The wind listens.",
+   "informasiBaru": "Ucapan ini mengubah keputusan Arsy pada s160 secara terlihat",
+   "shot": "s160",
+   "tampak": "Kertas misi tertiup angin dan menempel menutupi wajah Arsy",
+   "motion": "kertas.puncak",
+   "benda": "kertas",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "tertawa melihat kertas menempel di wajah Arsy"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [
+  {
+   "shot": "s030",
+   "tampak": "Kaki Arsy terangkat oleh benang tegang dan badannya miring terseret",
+   "motion": "seret.puncak",
+   "benda": "benang",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "matanya melebar kaget lalu pura pura mengendalikan"
+   }
+  },
+  {
+   "shot": "s070",
+   "tampak": "Arsy melompat antar batu sungai dengan kedua tangan menyeimbangkan badan",
+   "motion": "batu.puncak",
+   "benda": "batu",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "kedua tangannya terentang menjaga keseimbangan di batu"
+   }
+  },
+  {
+   "shot": "s110",
+   "tampak": "Benang melilit tiang pagar dan Arsy berputar mengelilingi tiang itu",
+   "motion": "putar.puncak",
+   "benda": "pagar",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "menahan tawa melihat Arsy pusing berputar"
+   }
+  },
+  {
+   "shot": "s140",
+   "tampak": "Simpul di kaki terlepas tepat ketika layangan berbalik menurun",
+   "motion": "lepas-simpul.puncak",
+   "benda": "benang",
+   "reaksi": {
+    "siapa": "kuas-june",
+    "apa": "membuka kedua tangan siap menangkap layangan"
+   }
+  }
+ ],
+ "pakaiUlang": []
+}

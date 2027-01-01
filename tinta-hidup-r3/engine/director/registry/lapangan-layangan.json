@@ -1,0 +1,148 @@
+{
+ "id": "lapangan-layangan",
+ "keterangan": "Lapangan rumput sore tempat layangan June lepas dan Arsy mengikat benangnya ke kaki.",
+ "untuk": "runaway-kite",
+ "stage": "scenes/lapangan-layangan/stage.js",
+ "varian": "scenes/lapangan-layangan/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-june"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-june",
+  "layangan",
+  "gulungan",
+  "benang"
+ ],
+ "posisi": {},
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-june": {
+   "sebutan": "June",
+   "gender": "perempuan",
+   "umur": "anak"
+  }
+ },
+ "kamera": {
+  "lepas-utama": {
+   "pos": [
+    0.3,
+    1.75,
+    5.6
+   ],
+   "target": [
+    0.2,
+    1.25,
+    -0.4
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "ikat-utama": {
+   "pos": [
+    1.55,
+    1.15,
+    3.1
+   ],
+   "target": [
+    -0.15,
+    0.75,
+    0
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "seret-utama": {
+   "pos": [
+    -0.6,
+    1.7,
+    5.4
+   ],
+   "target": [
+    -0.7,
+    1.15,
+    -0.3
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.5,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "lepas": {
+   "rig": "kuas-june",
+   "benda": "layangan",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.6
+   }
+  },
+  "ikat": {
+   "rig": "kuas-arsy",
+   "benda": "benang",
+   "durasi": 5,
+   "titik": {
+    "puncak": 2.6
+   }
+  },
+  "seret": {
+   "rig": "kuas-arsy",
+   "benda": "benang",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.8
+   }
+  }
+ },
+ "tampilan": {
+  "lepas-utama": {
+   "set": "lapangan-sore",
+   "camera": "lepas-utama",
+   "aksi": "lepas",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "gulungan"
+   ]
+  },
+  "ikat-utama": {
+   "set": "lapangan-sore",
+   "camera": "ikat-utama",
+   "aksi": "ikat",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  },
+  "seret-utama": {
+   "set": "lapangan-sore",
+   "camera": "seret-utama",
+   "aksi": "seret",
+   "aset": [
+    "kuas-arsy",
+    "kuas-june",
+    "layangan",
+    "benang"
+   ]
+  }
+ }
+}
