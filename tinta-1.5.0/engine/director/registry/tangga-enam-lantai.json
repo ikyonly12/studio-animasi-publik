@@ -1,0 +1,694 @@
+{
+ "id": "tangga-enam-lantai",
+ "keterangan": "Tangga dan bordes gedung enam lantai berpenghuni, lampu bordes memproyeksikan bayangan kunci satu lantai di atas Arsy.",
+ "untuk": "her-shadow-stole-the-key",
+ "stage": "scenes/tangga-enam-lantai/stage.js",
+ "varian": "scenes/tangga-enam-lantai/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-ortiz",
+  "kuas-ibu2",
+  "kuas-bocah3",
+  "kuas-nenek4",
+  "kuas-pria5"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "bayangan-kunci",
+  "kunci-asli",
+  "ransel",
+  "kuas-ibu2",
+  "lampu-bordes",
+  "plakat-lantai",
+  "kuas-ortiz",
+  "panci-sup",
+  "kuas-bocah3",
+  "kuas-nenek4",
+  "penyiram",
+  "kuas-pria5",
+  "kantong-belanja"
+ ],
+ "posisi": {
+  "bayangan-kunci": [
+   0.8,
+   2.6,
+   -1.72
+  ],
+  "kunci-asli": [
+   0,
+   0.8,
+   0.4
+  ]
+ },
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-ortiz": {
+   "sebutan": "Mr. Ortiz",
+   "gender": "laki-laki",
+   "umur": "tua"
+  },
+  "kuas-ibu2": {
+   "sebutan": "tetangga lantai dua",
+   "gender": "perempuan",
+   "umur": "dewasa"
+  },
+  "kuas-bocah3": {
+   "sebutan": "anak lantai tiga",
+   "gender": "laki-laki",
+   "umur": "anak"
+  },
+  "kuas-nenek4": {
+   "sebutan": "nenek lantai empat",
+   "gender": "perempuan",
+   "umur": "tua"
+  },
+  "kuas-pria5": {
+   "sebutan": "tetangga lantai lima",
+   "gender": "laki-laki",
+   "umur": "dewasa"
+  }
+ },
+ "kamera": {
+  "kejar1-ikut": {
+   "pos": [
+    -1.5,
+    1.85,
+    4.9
+   ],
+   "target": [
+    -0.8,
+    1.55,
+    -0.5
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.7,
+    "ukuran": "sedang"
+   }
+  },
+  "kejar1-luas": {
+   "pos": [
+    0,
+    2.1,
+    5.6
+   ],
+   "target": [
+    0,
+    1.7,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "ortiz-depan": {
+   "pos": [
+    -0.8,
+    1.75,
+    4.9
+   ],
+   "target": [
+    -0.5,
+    1.4,
+    -0.5
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.292,
+    "ukuran": "sedang"
+   }
+  },
+  "ortiz-luas": {
+   "pos": [
+    -1.8,
+    2.3,
+    5.2
+   ],
+   "target": [
+    0.2,
+    1.5,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "naik23-tumpuk": {
+   "pos": [
+    -0.6,
+    1.8,
+    5
+   ],
+   "target": [
+    -0.5,
+    1.55,
+    -0.6
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 1.204,
+    "ukuran": "luas"
+   }
+  },
+  "naik23-ikut": {
+   "pos": [
+    -1.4,
+    2,
+    4.2
+   ],
+   "target": [
+    -0.7,
+    1.7,
+    -0.5
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.7,
+    "ukuran": "sedang"
+   }
+  },
+  "kantong-depan": {
+   "pos": [
+    0.15,
+    1.7,
+    4.2
+   ],
+   "target": [
+    0.15,
+    1.5,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0.242,
+    "ukuran": "sedang"
+   }
+  },
+  "kantong-luas": {
+   "pos": [
+    1.9,
+    2.4,
+    5
+   ],
+   "target": [
+    0,
+    1.7,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "lantai5-dekat": {
+   "pos": [
+    -0.15,
+    1.55,
+    3.9
+   ],
+   "target": [
+    -0.35,
+    1.25,
+    -0.4
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0.35,
+    "ukuran": "sedang"
+   }
+  },
+  "lantai5-luas": {
+   "pos": [
+    -2,
+    2.2,
+    5
+   ],
+   "target": [
+    0.1,
+    1.6,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "turun-ikut": {
+   "pos": [
+    1.1,
+    2,
+    5.1
+   ],
+   "target": [
+    0.8,
+    1.45,
+    -0.5
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 1.6,
+    "ukuran": "sedang"
+   }
+  },
+  "turun-luas": {
+   "pos": [
+    0,
+    2.2,
+    5.6
+   ],
+   "target": [
+    0,
+    1.7,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "kejar1": {
+   "rig": "kuas-arsy",
+   "benda": "bayangan-kunci",
+   "durasi": 5,
+   "titik": {
+    "lari": 0.4,
+    "sampai": 2.6
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.36,
+      "layar": -0.466
+     },
+     {
+      "t": 0.57,
+      "layar": -0.247
+     },
+     {
+      "t": 0.78,
+      "layar": -0.062
+     },
+     {
+      "t": 0.99,
+      "layar": 0.096
+     },
+     {
+      "t": 1.2,
+      "layar": 0.237
+     },
+     {
+      "t": 1.41,
+      "layar": 0.367
+     },
+     {
+      "t": 1.62,
+      "layar": 0.495
+     },
+     {
+      "t": 1.83,
+      "layar": 0.626
+     }
+    ]
+   }
+  },
+  "ortiz": {
+   "rig": "kuas-arsy",
+   "benda": "panci-sup",
+   "durasi": 4.375,
+   "titik": {
+    "tanya": 0.8,
+    "selip": 2.6,
+    "naik": 4.2
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.54,
+      "layar": -0.87
+     },
+     {
+      "t": 0.78,
+      "layar": -0.516
+     },
+     {
+      "t": 1.02,
+      "layar": -0.179
+     },
+     {
+      "t": 1.26,
+      "layar": 0.136
+     },
+     {
+      "t": 1.5,
+      "layar": 0.467
+     },
+     {
+      "t": 1.74,
+      "layar": 0.791
+     },
+     {
+      "t": 1.98,
+      "layar": 0.967
+     },
+     {
+      "t": 2.22,
+      "layar": 1.093
+     },
+     {
+      "t": 2.46,
+      "layar": 1.216
+     }
+    ]
+   }
+  },
+  "naik23": {
+   "rig": "kuas-arsy",
+   "benda": "bayangan-kunci",
+   "durasi": 5,
+   "titik": {
+    "lantai2": 0.7,
+    "lantai3": 2.4
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.3,
+      "layar": -0.774
+     },
+     {
+      "t": 0.5,
+      "layar": -0.509
+     },
+     {
+      "t": 0.7,
+      "layar": -0.256
+     },
+     {
+      "t": 0.9,
+      "layar": -0.012
+     },
+     {
+      "t": 1.1,
+      "layar": 0.224
+     },
+     {
+      "t": 1.3,
+      "layar": 0.453
+     },
+     {
+      "t": 1.5,
+      "layar": 0.676
+     },
+     {
+      "t": 1.7,
+      "layar": 0.896
+     },
+     {
+      "t": 1.9,
+      "layar": 1.113
+     }
+    ]
+   }
+  },
+  "kantong": {
+   "rig": "kuas-arsy",
+   "benda": "bayangan-kunci",
+   "durasi": 2.875,
+   "titik": {
+    "teriak": 0.6
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.66,
+      "layar": -0.965
+     },
+     {
+      "t": 0.92,
+      "layar": -0.589
+     }
+    ]
+   }
+  },
+  "lantai5": {
+   "rig": "kuas-arsy",
+   "benda": "bayangan-kunci",
+   "durasi": 6.25,
+   "titik": {
+    "lelah": 0.8,
+    "mengaku": 3.2
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.54,
+      "layar": -1.131
+     },
+     {
+      "t": 0.88,
+      "layar": -0.72
+     },
+     {
+      "t": 1.22,
+      "layar": -0.723
+     }
+    ]
+   }
+  },
+  "turun": {
+   "rig": "kuas-arsy",
+   "benda": "bayangan-kunci",
+   "durasi": 5,
+   "titik": {
+    "turun": 0.4,
+    "sampai": 2.6
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.27,
+      "layar": 0.287
+     },
+     {
+      "t": 0.44,
+      "layar": 0.043
+     },
+     {
+      "t": 0.61,
+      "layar": -0.181
+     },
+     {
+      "t": 0.78,
+      "layar": -0.386
+     },
+     {
+      "t": 0.95,
+      "layar": -0.577
+     },
+     {
+      "t": 1.12,
+      "layar": -0.758
+     },
+     {
+      "t": 1.29,
+      "layar": -0.931
+     },
+     {
+      "t": 1.46,
+      "layar": -1.101
+     },
+     {
+      "t": 1.63,
+      "layar": -1.271
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "kejar1-ikut": {
+   "set": "tangga-bordes",
+   "camera": "kejar1-ikut",
+   "aksi": "kejar1",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kuas-ibu2",
+    "lampu-bordes",
+    "plakat-lantai"
+   ]
+  },
+  "kejar1-luas": {
+   "set": "tangga-bordes",
+   "camera": "kejar1-luas",
+   "aksi": "kejar1",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kuas-ibu2",
+    "lampu-bordes",
+    "plakat-lantai"
+   ]
+  },
+  "ortiz-depan": {
+   "set": "tangga-bordes",
+   "camera": "ortiz-depan",
+   "aksi": "ortiz",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ortiz",
+    "panci-sup",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "lampu-bordes"
+   ]
+  },
+  "ortiz-luas": {
+   "set": "tangga-bordes",
+   "camera": "ortiz-luas",
+   "aksi": "ortiz",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ortiz",
+    "panci-sup",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "lampu-bordes"
+   ]
+  },
+  "naik23-tumpuk": {
+   "set": "tangga-bordes",
+   "camera": "naik23-tumpuk",
+   "aksi": "naik23",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ibu2",
+    "kuas-bocah3",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "plakat-lantai"
+   ]
+  },
+  "naik23-ikut": {
+   "set": "tangga-bordes",
+   "camera": "naik23-ikut",
+   "aksi": "naik23",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ibu2",
+    "kuas-bocah3",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "plakat-lantai"
+   ]
+  },
+  "kantong-depan": {
+   "set": "tangga-bordes",
+   "camera": "kantong-depan",
+   "aksi": "kantong",
+   "aset": [
+    "kuas-arsy",
+    "kuas-nenek4",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "penyiram"
+   ]
+  },
+  "kantong-luas": {
+   "set": "tangga-bordes",
+   "camera": "kantong-luas",
+   "aksi": "kantong",
+   "aset": [
+    "kuas-arsy",
+    "kuas-nenek4",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "penyiram"
+   ]
+  },
+  "lantai5-dekat": {
+   "set": "tangga-bordes",
+   "camera": "lantai5-dekat",
+   "aksi": "lantai5",
+   "aset": [
+    "kuas-arsy",
+    "kuas-pria5",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kantong-belanja"
+   ]
+  },
+  "lantai5-luas": {
+   "set": "tangga-bordes",
+   "camera": "lantai5-luas",
+   "aksi": "lantai5",
+   "aset": [
+    "kuas-arsy",
+    "kuas-pria5",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kantong-belanja"
+   ]
+  },
+  "turun-ikut": {
+   "set": "tangga-bordes",
+   "camera": "turun-ikut",
+   "aksi": "turun",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ortiz",
+    "kuas-ibu2",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel"
+   ]
+  },
+  "turun-luas": {
+   "set": "tangga-bordes",
+   "camera": "turun-luas",
+   "aksi": "turun",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ortiz",
+    "kuas-ibu2",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel"
+   ]
+  }
+ }
+}

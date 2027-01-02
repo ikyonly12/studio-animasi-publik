@@ -1,0 +1,20 @@
+{
+  "issues": [
+    "Variasikan urutan gerak Arsy"
+  ],
+  "notes": [
+    "Cek dampak langkah dan kontak pada mix eksternal",
+    "Bila ada dialog, cek reverse shot dan tatapan timbal balik"
+  ],
+  "metrics": {
+    "geo": 3,
+    "patterns": 1,
+    "views": 3,
+    "walk": 0,
+    "action": 492,
+    "fast": 220,
+    "depth": 8.860000000000001,
+    "rise": 0.82,
+    "track": 76.90374832505833
+  }
+}

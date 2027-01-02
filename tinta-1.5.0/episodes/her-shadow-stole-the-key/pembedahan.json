@@ -1,0 +1,350 @@
+{
+ "episode": "her-shadow-stole-the-key",
+ "premis": "Arsy pulang ke pintu terkunci dan melihat bayangan tintanya memegang kunci raksasa, lalu mengejar bayangan itu naik enam lantai.",
+ "sebabAkibat": "Karena kunci asli tergantung di tali ransel dekat lampu bordes, bayangannya terproyeksi raksasa satu lantai di atas Arsy setiap ia naik, sampai di skylight ia meraihnya dan sadar kunci itu rata dan kunci asli ada di ranselnya sendiri.",
+ "imbalanVisual": "Kunci bayangan sebesar pintu yang terus muncul satu bordes di atas, lalu terungkap sebagai proyeksi kunci kecil berkilau di tali ransel.",
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2027-01-02",
+   "kutipan": "Tiga naskah setuju, lanjut gambar",
+   "jenis": "setuju"
+  },
+  "naskah": {
+   "tanggal": "2027-01-02",
+   "kutipan": "Tiga naskah setuju, lanjut gambar",
+   "jenis": "setuju"
+  },
+  "still": {
+   "tanggal": "2027-01-02",
+   "kutipan": "lanjutkan ketiganya sampe render selesai",
+   "jenis": "massal"
+  },
+  "animatic": {
+   "tanggal": "2027-01-02",
+   "kutipan": "lanjutkan ketiganya sampe render selesai",
+   "jenis": "massal"
+  }
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "teras pintu rumah senja dengan lampu rendah",
+   "tangga dan bordes gedung enam lantai berpenghuni",
+   "bordes lantai enam bawah skylight"
+  ],
+  "tokoh": [
+   "Mr. Ortiz tua bungkuk bersyal membawa panci sup",
+   "ibu lantai dua berkepang berrok membawa keranjang cucian",
+   "anak lantai tiga jabrik dengan bola",
+   "nenek lantai empat sanggul menyiram tanaman",
+   "pria jangkung lantai lima membawa kantong belanja"
+  ],
+  "benda": [
+   "bayangan tinta rata memegang siluet kunci raksasa",
+   "kunci asli kecil berkilau di tali ransel",
+   "kertas sobek misi",
+   "plakat nomor lantai dari batang tinta",
+   "panci sup beruap"
+  ],
+  "gerak": [
+   "menunjuk bayangan di pintu",
+   "membetulkan kuncir lalu menulis misi",
+   "lari naik tangga dua anak tangga sekali",
+   "menyelip melewati Mr. Ortiz",
+   "berhenti lelah tanpa membetulkan kuncir",
+   "meraih kunci bayangan dengan dua tangan",
+   "turun tangga cepat"
+  ],
+  "kamera": [
+   "depan rendah untuk hook bayangan raksasa",
+   "ikut naik tangga",
+   "tumpuk dua bordes untuk lantai dua dan tiga",
+   "serong profil saat meraih dinding",
+   "dekat tali ransel untuk pengungkapan kunci"
+  ],
+  "kemampuanMesin": []
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "arsy",
+   "teks": "My shadow stole my key. I saw it.",
+   "informasiBaru": "Arsy menuduh bayangannya sendiri mencuri kunci",
+   "shot": "s010",
+   "tampak": "Arsy separuh bawah frame menghadap kamera menunjuk ke atas; bayangan tinta rata di pintu memegang siluet kunci raksasa; kunci asli berkilau kecil di tali ranselnya",
+   "motion": "tuduh.tunjuk",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata membelalak geram, tangan menunjuk kunci bayangan"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "narrator",
+   "teks": "The door was locked. The key looked enormous.",
+   "informasiBaru": "Pintu memang terkunci dan kunci bayangan tampak sangat besar",
+   "shot": "s010",
+   "tampak": "Pintu toska tertutup rapat di belakang Arsy, gagang dan lubang kunci terlihat, bayangan kunci menjulang di atas kepalanya",
+   "motion": "tuduh.sadar",
+   "benda": "pintu-rumah",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "alis turun curiga sambil melirik pintu terkunci"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "arsy",
+   "teks": "Nobody steals from me in my own building.",
+   "informasiBaru": "Gengsi Arsy terluka dan ia menyiapkan diri sebelum misi",
+   "shot": "s020",
+   "tampak": "Arsy membetulkan kuncir berujung koralnya dengan satu tangan, kertas sobek di tangan lain, bayangan masih memegang kunci di pintu",
+   "motion": "misi.betulkan",
+   "benda": "kertas-misi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "dagu terangkat bangga, tangan merapikan kuncir"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "arsy",
+   "teks": "Mission: catch the key thief.",
+   "informasiBaru": "Perburuan resmi dimulai sebagai misi tertulis",
+   "shot": "s020",
+   "tampak": "Arsy menulis garis tinta besar di kertas sobek yang dipegangnya, pensil bergerak cepat, bayangan menunggu di belakang",
+   "motion": "misi.menulis",
+   "benda": "kertas-misi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata menyipit fokus pada kertas misi"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "arsy",
+   "teks": "Oh no you don't!",
+   "informasiBaru": "Bayangan meluncur naik dinding dan Arsy mengejarnya",
+   "shot": "s030",
+   "tampak": "Bayangan tinta meluncur naik dinding bordes sambil memegang kunci; Arsy berlari naik tangga di bawahnya, ransel memantul",
+   "motion": "kejar1.lari",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mulut teriak, badan condong mengejar ke atas"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "arsy",
+   "teks": "Hey! Those are my stairs!",
+   "informasiBaru": "Arsy mengklaim tangga gedungnya sendiri",
+   "shot": "s030",
+   "tampak": "Arsy menaiki anak tangga dua-dua melewati lampu bordes menyala dan plakat lantai satu",
+   "motion": "kejar1.sampai",
+   "benda": "lampu-bordes",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "tangan mengepal geram sambil terus naik"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "mr. ortiz",
+   "teks": "Racing your shadow again, Arsy?",
+   "informasiBaru": "Mr. Ortiz sudah biasa melihat Arsy balapan dengan bayangannya",
+   "shot": "s040",
+   "tampak": "Mr. Ortiz tua bungkuk bersyal berdiri di bordes memegang panci sup beruap, tersenyum ke Arsy yang datang berlari",
+   "motion": "ortiz.tanya",
+   "benda": "panci-sup",
+   "reaksi": {
+    "siapa": "kuas-ortiz",
+    "apa": "senyum geli, kepala miring mengenal Arsy"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "arsy",
+   "teks": "It's winning. Don't help.",
+   "informasiBaru": "Arsy menolak bantuan walau sedang kalah",
+   "shot": "s040",
+   "tampak": "Arsy menyelip melewati Mr. Ortiz dan panci supnya menuju tangga berikutnya, bayangan kunci sudah di atas",
+   "motion": "ortiz.selip",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "cemberut gengsi, tidak menoleh ke Ortiz"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "narrator",
+   "teks": "Floor two. Floor three. Still out of reach.",
+   "informasiBaru": "Pengejaran melewati lantai dua dan tiga tanpa hasil",
+   "shot": "s050",
+   "tampak": "Dua bordes bertumpuk dalam frame portrait: plakat dua dan tiga, ibu berkepang dengan keranjang cucian, anak jabrik dengan bola, Arsy naik di tengah",
+   "motion": "naik23.lantai2",
+   "benda": "plakat-lantai",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "napas mulai berat, mata tetap ke kunci di atas"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "arsy",
+   "teks": "You don't even have pockets!",
+   "informasiBaru": "Logika Arsy datang terlambat: bayangan tidak punya kantong",
+   "shot": "s060",
+   "tampak": "Arsy berhenti menunjuk bayangan kunci di dinding atas; nenek sanggul di sampingnya ikut menengadah sambil memegang penyiram",
+   "motion": "kantong.teriak",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "tangan menunjuk menuduh, mulut teriak ke atas"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "narrator",
+   "teks": "On floor five, she didn't fix her ponytail.",
+   "informasiBaru": "Di lantai lima gengsi Arsy luruh: kuncirnya tidak dibetulkan",
+   "shot": "s070",
+   "tampak": "Arsy membungkuk lelah di bordes lima, kuncir terkulai mengikuti kepala tertunduk, tangan lemas tidak menyentuh rambut; pria jangkung menatap cemas",
+   "motion": "lantai5.lelah",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "bahu turun, kepala tertunduk, kuncir tidak dibetulkan"
+   }
+  },
+  {
+   "id": "l12",
+   "pengucap": "arsy",
+   "teks": "Okay... maybe I can't catch a shadow.",
+   "informasiBaru": "Arsy mengaku mungkin ia tidak bisa menangkap bayangan",
+   "shot": "s070",
+   "tampak": "Arsy menengadah kecil ke bayangan kunci yang tetap di luar jangkauan di dinding bordes lima",
+   "motion": "lantai5.mengaku",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata sedih lelah, mulut kecil mengakui kalah"
+   }
+  },
+  {
+   "id": "l13",
+   "pengucap": "arsy",
+   "teks": "Floor six. Nowhere left to hide.",
+   "informasiBaru": "Di lantai enam bayangan terpojok di bawah skylight",
+   "shot": "s080",
+   "tampak": "Bordes atas bawah skylight menyala senja, plakat enam, bayangan tinta terpojok di dinding belakang, Arsy masuk frame dari tangga",
+   "motion": "sudut.pojok",
+   "benda": "skylight",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "dagu terangkat lagi, langkah mantap memojokkan bayangan"
+   }
+  },
+  {
+   "id": "l14",
+   "pengucap": "narrator",
+   "teks": "She grabbed that giant key with both hands.",
+   "informasiBaru": "Arsy akhirnya meraih kunci raksasa dengan dua tangan",
+   "shot": "s090",
+   "tampak": "Profil Arsy meraih batang kunci bayangan rata di dinding dengan dua tangan, skylight di atas mereka",
+   "motion": "raih.pegang",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "badan meregang meraih, mata terkunci pada kunci"
+   }
+  },
+  {
+   "id": "l15",
+   "pengucap": "arsy",
+   "teks": "Got you! ...Why are you flat?",
+   "informasiBaru": "Kunci raksasa ternyata rata dan menodai telapaknya",
+   "shot": "s100",
+   "tampak": "Dekat: Arsy menatap telapak bernoda tinta lalu kunci emas kecil berayun di tali ranselnya, bayangan kunci rata di dinding belakang",
+   "motion": "ungkap.sadar",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata membelalak kaget lalu curiga pada telapaknya"
+   }
+  },
+  {
+   "id": "l16",
+   "pengucap": "narrator",
+   "teks": "The real key was riding on her backpack.",
+   "informasiBaru": "Kunci asli sejak awal tergantung di tali ranselnya",
+   "shot": "s100",
+   "tampak": "Dekat: kunci emas kecil berayun berkilau di tali ransel menyilang dada Arsy, lampu bordes rendah di belakang, bayangan kunci raksasa sejajar di dinding",
+   "motion": "ungkap.bunyi",
+   "benda": "kunci-asli",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata turun ke kunci kecil lalu membelalak sadar"
+   }
+  },
+  {
+   "id": "l17",
+   "pengucap": "arsy",
+   "teks": "You weren't stealing it. You were showing me.",
+   "informasiBaru": "Bayangan bukan pencuri, ia menunjukkan kunci itu",
+   "shot": "s110",
+   "tampak": "Arsy menghadap bayangannya yang kini lebih kecil di dinding bawah skylight, tangan terbuka meminta maaf",
+   "motion": "maaf.maaf",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "senyum malu, tangan terbuka ke bayangan"
+   }
+  },
+  {
+   "id": "l18",
+   "pengucap": "arsy",
+   "teks": "Mission complete. Sort of.",
+   "informasiBaru": "Misi selesai dengan cara yang memalukan",
+   "shot": "s120",
+   "tampak": "Arsy memegang kertas misi yang dicoret silang koral dengan baris tinta baru di bawahnya, bayangan kecil di sampingnya",
+   "motion": "coret.coret",
+   "benda": "kertas-misi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "bangga menahan malu, kertas diangkat ke kamera"
+   }
+  },
+  {
+   "id": "l19",
+   "pengucap": "narrator",
+   "teks": "Six floors down, the door finally opened.",
+   "informasiBaru": "Arsy turun enam lantai melewati para tetangga",
+   "shot": "s130",
+   "tampak": "Arsy berlari turun tangga, Mr. Ortiz melambai, ibu lantai dua menonton, bayangan kecil mengikuti di dinding",
+   "motion": "turun.turun",
+   "benda": "bayangan-kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "tertawa lega sambil turun cepat"
+   }
+  },
+  {
+   "id": "l20",
+   "pengucap": "arsy",
+   "teks": "Next time, shadow, just point.",
+   "informasiBaru": "Pintu akhirnya terbuka dan Arsy menyelamatkan gengsinya",
+   "shot": "s140",
+   "tampak": "Arsy berdiri di ambang pintu yang terbuka dengan cahaya hangat dari dalam, kertas tercoret di tangan, bayangan kecil rata di kakinya",
+   "motion": "pulang.pintuTerbuka",
+   "benda": "kertas-misi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "senyum bangga menunjuk bayangan kecil di kaki"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [],
+ "pakaiUlang": []
+}

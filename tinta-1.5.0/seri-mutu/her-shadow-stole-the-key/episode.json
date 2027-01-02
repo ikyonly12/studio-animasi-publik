@@ -1,0 +1,176 @@
+{
+ "//": "Semua tulisan yang terdengar atau terlihat penonton berbahasa Inggris. Arti tiap isian ada di mutu/ISIAN.md",
+ "akhir_berubah": "First image: Arsy below her giant shadow, locked out, pointing up at a stolen key. Last image: Arsy inside her open doorway at the bottom of the stairs, shadow small and flat at her feet, holding her crossed-out mission paper that now reads IT WAS ON MY BACKPACK.",
+ "berkas": [
+  "episodes/her-shadow-stole-the-key",
+  "scenes/teras-pintu-arsy/adegan.js",
+  "scenes/tangga-enam-lantai/adegan.js",
+  "scenes/bordes-skylight/adegan.js"
+ ],
+ "cerita_nyata": false,
+ "detail_wajib": [
+  {
+   "apa": "Giant flat ink key silhouette held above Arsy's head on the locked door in the first two seconds, shadow clearly a wavy ink shadow on the wall, never a horror figure",
+   "kapan": "detik 0-2"
+  },
+  {
+   "apa": "Arsy fixes her coral-tipped ponytail and writes CATCH THE KEY THIEF on a torn scrap of paper before the chase starts",
+   "kapan": "sebelum naik tangga"
+  },
+  {
+   "apa": "Six numbered landings pass in portrait height, the key silhouette reappearing one landing above her each time under that floor's lamp",
+   "kapan": "selama pengejaran naik"
+  },
+  {
+   "apa": "On floor five Arsy does not fix her drooping ponytail, the one time her before-mission habit disappears",
+   "kapan": "lantai lima"
+  },
+  {
+   "apa": "The real key dangling and jingling on Arsy's own backpack strap, revealed when she grabs the flat shadow key on floor six",
+   "kapan": "lantai enam"
+  },
+  {
+   "apa": "Mission scrap crossed out and rewritten IT WAS ON MY BACKPACK as the front door finally opens",
+   "kapan": "gambar terakhir"
+  }
+ ],
+ "halangan": "Her own ink shadow keeps reappearing one landing above her on the stairwell wall, always holding the key silhouette just out of reach, because the real key on her backpack strap keeps projecting huge under each landing lamp as she climbs.",
+ "hook": {
+  "gambar": "Detik 0-2 portrait: Arsy fills the lower half of frame facing camera in front of her locked front door, coral-tipped ponytail, backpack on one shoulder; behind and above her on the door her flat wavy-edged ink shadow holds an enormous key silhouette over her head, cast by a low porch lamp, while the real key glints tiny on her backpack strap.",
+  "suara": "My shadow stole my key. I saw it."
+ },
+ "judul": "Her Shadow Stole Her Key — So She Chased It Up Six Floors",
+ "kanal": {
+  "alasan_kejam": "",
+  "nada": "lucu",
+  "pembuka": "penemuan",
+  "penonton_dapat": "A shadow-play optics gag the audience can test at home: a small object near a lamp throws a giant shadow, and the whole chase is built from that one true trick instead of a monster or a villain.",
+  "selesai": "akal",
+  "situasi": "A child mistakes a harmless enlarged projection of her own belonging for a thief and pursues it upward through her building, refusing all help, until catching it reveals the object was attached to her the whole time."
+ },
+ "lafal": {
+  "Arsy": "AHR-see",
+  "Ortiz": "or-TEEZ"
+ },
+ "satu_kalimat": "Locked out of her own home, Arsy chases her ink shadow up six floors to recover the giant key it seems to be holding, only to learn the real key was dangling from her backpack strap all along and the shadow was only projecting it huge.",
+ "sering_salah": "",
+ "suara": {
+  "Arsy": "arsy-anak-perempuan",
+  "Mr. Ortiz": "ortiz-tua-lembut",
+  "Narrator": "narator-dewasa-hangat"
+ },
+ "suara_tetap": [
+  "Arsy",
+  "Narrator"
+ ],
+ "sumber": [],
+ "tayang": {
+  "ajakan": "Would you have chased the shadow, or checked your backpack first?",
+  "judul": "Her Shadow Stole Her Key — So She Chased It Up Six Floors",
+  "keterangan": "Arsy comes home to a locked door and her own shadow holding the key. Original story from the Tinta Hidup series, animated entirely in code.",
+  "sampul_detik": 1
+ },
+ "tokoh_mau": "Arsy wants the key back from her shadow so she can unlock her front door and get inside before anyone sees she locked herself out.",
+ "ucapan": [
+  {
+   "cara": "to camera, dead serious, pointing up at the giant key silhouette",
+   "siapa": "Arsy",
+   "teks": "My shadow stole my key. I saw it."
+  },
+  {
+   "cara": "dry, amused, letting the picture do the work",
+   "siapa": "Narrator",
+   "teks": "The door was locked. The key looked enormous."
+  },
+  {
+   "cara": "offended pride, fixing her ponytail before the mission",
+   "siapa": "Arsy",
+   "teks": "Nobody steals from me in my own building."
+  },
+  {
+   "cara": "writing it on a torn scrap of paper like an official order",
+   "siapa": "Arsy",
+   "teks": "Mission: catch the key thief."
+  },
+  {
+   "cara": "the shadow slips up the stairwell wall; she bolts after it",
+   "siapa": "Arsy",
+   "teks": "Oh no you don't!"
+  },
+  {
+   "cara": "taking the steps two at a time, backpack bouncing",
+   "siapa": "Arsy",
+   "teks": "Hey! Those are my stairs!"
+  },
+  {
+   "cara": "elderly neighbor on the landing with a soup pot, completely unsurprised",
+   "siapa": "Mr. Ortiz",
+   "teks": "Racing your shadow again, Arsy?"
+  },
+  {
+   "cara": "squeezing past him, refusing help she clearly needs",
+   "siapa": "Arsy",
+   "teks": "It's winning. Don't help."
+  },
+  {
+   "cara": "quickening with the climb, landings stacking in portrait",
+   "siapa": "Narrator",
+   "teks": "Floor two. Floor three. Still out of reach."
+  },
+  {
+   "cara": "shouting up at the shadow, logic arriving too late to stop her",
+   "siapa": "Arsy",
+   "teks": "You don't even have pockets!"
+  },
+  {
+   "cara": "quiet; her drooping ponytail says what she will not",
+   "siapa": "Narrator",
+   "teks": "On floor five, she didn't fix her ponytail."
+  },
+  {
+   "cara": "small, breathless, the admission she hates making",
+   "siapa": "Arsy",
+   "teks": "Okay... maybe I can't catch a shadow."
+  },
+  {
+   "cara": "second wind at the top landing, cornering the shadow under the skylight",
+   "siapa": "Arsy",
+   "teks": "Floor six. Nowhere left to hide."
+  },
+  {
+   "cara": "building to the grab, then a beat of flat ink silence",
+   "siapa": "Narrator",
+   "teks": "She grabbed that giant key with both hands."
+  },
+  {
+   "cara": "triumphant, then confused, ink smearing on her palms",
+   "siapa": "Arsy",
+   "teks": "Got you! ...Why are you flat?"
+  },
+  {
+   "cara": "gentle reveal as the little key jingles on her strap",
+   "siapa": "Narrator",
+   "teks": "The real key was riding on her backpack."
+  },
+  {
+   "cara": "to her shadow, half apology, half accusation",
+   "siapa": "Arsy",
+   "teks": "You weren't stealing it. You were showing me."
+  },
+  {
+   "cara": "crossing out the scrap and writing IT WAS ON MY BACKPACK",
+   "siapa": "Arsy",
+   "teks": "Mission complete. Sort of."
+  },
+  {
+   "cara": "fast descent montage, shadow now small behind her",
+   "siapa": "Narrator",
+   "teks": "Six floors down, the door finally opened."
+  },
+  {
+   "cara": "inside the doorway, saving face to the very end",
+   "siapa": "Arsy",
+   "teks": "Next time, shadow, just point."
+  }
+ ]
+}

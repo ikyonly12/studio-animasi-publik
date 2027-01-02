@@ -1,0 +1,84 @@
+{
+ "hero": "kuas-arsy",
+ "route": [
+  {
+   "shot": "s010",
+   "challenge": "pintu rumah terkunci dan bayangan memegang kunci raksasa di atasnya",
+   "decision": "Arsy menuduh bayangannya mencuri kunci di depan kamera",
+   "result": "misi menangkap pencuri kunci dimulai dari teras",
+   "bekas": "kunci asli berkilau kecil di tali ranselnya"
+  },
+  {
+   "shot": "s030",
+   "challenge": "bayangan meluncur naik dinding bordes satu lantai di atas Arsy",
+   "decision": "Arsy berlari naik tangga dua anak tangga sekali mengejarnya",
+   "result": "bayangan tetap di luar jangkauan di bordes berikutnya",
+   "bekas": "ransel memantul dan napas Arsy mulai berat"
+  },
+  {
+   "shot": "s040",
+   "challenge": "Mr. Ortiz dan panci supnya menghalangi bordes sempit",
+   "decision": "Arsy menyelip lewat dan menolak bantuan Mr. Ortiz",
+   "result": "ia lolos naik tetapi bayangan makin jauh di atas",
+   "bekas": "Mr. Ortiz tertawa memegang panci supnya"
+  },
+  {
+   "shot": "s070",
+   "challenge": "tenaga dan gengsi Arsy habis di lantai lima",
+   "decision": "ia berhenti dan mengaku mungkin tidak bisa menangkap bayangan",
+   "result": "kuncirnya tidak dibetulkan untuk pertama kalinya",
+   "bekas": "kuncir terkulai dan bahu Arsy turun lelah"
+  },
+  {
+   "shot": "s090",
+   "challenge": "kunci raksasa terpojok di dinding bawah skylight",
+   "decision": "Arsy meraih kunci bayangan dengan dua tangan",
+   "result": "kunci itu rata dan telapaknya bernoda tinta",
+   "bekas": "noda tinta di kedua telapak tangan Arsy"
+  },
+  {
+   "shot": "s130",
+   "challenge": "enam lantai tangga harus dilewati turun untuk membuka pintu",
+   "decision": "Arsy berlari turun melewati tetangga yang melambai",
+   "result": "ia sampai di pintu rumahnya dengan kunci asli",
+   "bekas": "bayangan kecil mengikuti di dinding belakangnya"
+  }
+ ],
+ "gaze": [
+  {
+   "shot": "s010",
+   "actor": "kuas-arsy",
+   "target": "titik"
+  },
+  {
+   "shot": "s040",
+   "actor": "kuas-ortiz",
+   "target": "kuas-arsy"
+  },
+  {
+   "shot": "s060",
+   "actor": "kuas-nenek4",
+   "target": "titik"
+  },
+  {
+   "shot": "s070",
+   "actor": "kuas-pria5",
+   "target": "kuas-arsy"
+  },
+  {
+   "shot": "s090",
+   "actor": "kuas-arsy",
+   "target": "titik"
+  },
+  {
+   "shot": "s110",
+   "actor": "kuas-arsy",
+   "target": "titik"
+  }
+ ],
+ "puncak": "s090",
+ "sepi": {},
+ "kembar": {},
+ "polos": {},
+ "calm": []
+}

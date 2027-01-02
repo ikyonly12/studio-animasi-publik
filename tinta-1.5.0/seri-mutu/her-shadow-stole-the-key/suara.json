@@ -1,0 +1,182 @@
+[
+  {
+    "no": 1,
+    "siapa": "Arsy",
+    "teks": "My shadow stole my key. I saw it.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/01.wav",
+    "sidik": "d9392a40dedd32be8dfc",
+    "mulai": 0.049,
+    "detik": 2.807
+  },
+  {
+    "no": 2,
+    "siapa": "Narrator",
+    "teks": "The door was locked. The key looked enormous.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/02.wav",
+    "sidik": "66cb14ede42d8875eccb",
+    "mulai": 0.049,
+    "detik": 3.232
+  },
+  {
+    "no": 3,
+    "siapa": "Arsy",
+    "teks": "Nobody steals from me in my own building.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/03.wav",
+    "sidik": "2bf39a6747d24f574b6a",
+    "mulai": 0.048,
+    "detik": 2.577
+  },
+  {
+    "no": 4,
+    "siapa": "Arsy",
+    "teks": "Mission: catch the key thief.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/04.wav",
+    "sidik": "c9701811a2c4b06a08dd",
+    "mulai": 0.049,
+    "detik": 2.299
+  },
+  {
+    "no": 5,
+    "siapa": "Arsy",
+    "teks": "Oh no you don't!",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/05.wav",
+    "sidik": "102148dce61ca821cb62",
+    "mulai": 0.049,
+    "detik": 1.34
+  },
+  {
+    "no": 6,
+    "siapa": "Arsy",
+    "teks": "Hey! Those are my stairs!",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/06.wav",
+    "sidik": "f10d61f7f686c47cc080",
+    "mulai": 0.048,
+    "detik": 2.098
+  },
+  {
+    "no": 7,
+    "siapa": "Mr. Ortiz",
+    "teks": "Racing your shadow again, Arsy?",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/07.wav",
+    "sidik": "4fd6085a1f3c2df7aeb1",
+    "mulai": 0.045,
+    "detik": 3.062
+  },
+  {
+    "no": 8,
+    "siapa": "Arsy",
+    "teks": "It's winning. Don't help.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/08.wav",
+    "sidik": "f7dca5a24e7619ffccb5",
+    "mulai": 0.049,
+    "detik": 2.067
+  },
+  {
+    "no": 9,
+    "siapa": "Narrator",
+    "teks": "Floor two. Floor three. Still out of reach.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/09.wav",
+    "sidik": "9445ec34eefee0af5e6e",
+    "mulai": 0.048,
+    "detik": 2.72
+  },
+  {
+    "no": 10,
+    "siapa": "Arsy",
+    "teks": "You don't even have pockets!",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/10.wav",
+    "sidik": "6ad3bb69097f59fb4900",
+    "mulai": 0.048,
+    "detik": 1.465
+  },
+  {
+    "no": 11,
+    "siapa": "Narrator",
+    "teks": "On floor five, she didn't fix her ponytail.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/11.wav",
+    "sidik": "94b57a6b3b301c570692",
+    "mulai": 0.042,
+    "detik": 3.201
+  },
+  {
+    "no": 12,
+    "siapa": "Arsy",
+    "teks": "Okay... maybe I can't catch a shadow.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/12.wav",
+    "sidik": "f54e63318d7346aed5f8",
+    "mulai": 0.049,
+    "detik": 3.025
+  },
+  {
+    "no": 13,
+    "siapa": "Arsy",
+    "teks": "Floor six. Nowhere left to hide.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/13.wav",
+    "sidik": "0bed0817d5423e69d4f7",
+    "mulai": 0.082,
+    "detik": 2.255
+  },
+  {
+    "no": 14,
+    "siapa": "Narrator",
+    "teks": "She grabbed that giant key with both hands.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/14.wav",
+    "sidik": "c1697c8ceec0693ffa91",
+    "mulai": 0.044,
+    "detik": 2.765
+  },
+  {
+    "no": 15,
+    "siapa": "Arsy",
+    "teks": "Got you! ...Why are you flat?",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/15.wav",
+    "sidik": "20d1d4ed8d1f7fcba7f0",
+    "mulai": 0.045,
+    "detik": 2.585
+  },
+  {
+    "no": 16,
+    "siapa": "Narrator",
+    "teks": "The real key was riding on her backpack.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/16.wav",
+    "sidik": "a286d52a3beb2fb463b6",
+    "mulai": 0.047,
+    "detik": 2.812
+  },
+  {
+    "no": 17,
+    "siapa": "Arsy",
+    "teks": "You weren't stealing it. You were showing me.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/17.wav",
+    "sidik": "d06d8e590a945a33a73c",
+    "mulai": 0.047,
+    "detik": 2.826
+  },
+  {
+    "no": 18,
+    "siapa": "Arsy",
+    "teks": "Mission complete. Sort of.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/18.wav",
+    "sidik": "6bf1aa67ac1e06b55dba",
+    "mulai": 0.047,
+    "detik": 1.959
+  },
+  {
+    "no": 19,
+    "siapa": "Narrator",
+    "teks": "Six floors down, the door finally opened.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/19.wav",
+    "sidik": "1a3ef16ccd7b5e1752cb",
+    "mulai": 0.045,
+    "detik": 3.089
+  },
+  {
+    "no": 20,
+    "siapa": "Arsy",
+    "teks": "Next time, shadow, just point.",
+    "berkas": "out/rekaman-her-shadow-stole-the-key/wav/20.wav",
+    "sidik": "d487ccc51364861c5222",
+    "mulai": 0.045,
+    "detik": 2.229
+  }
+]

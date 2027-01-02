@@ -1,0 +1,127 @@
+{
+ "nama": "Tinta Hidup Arsy",
+ "kataPerDetik": 2.5,
+ "jedaBaris": 0.3,
+ "kata": [
+  65,
+  140
+ ],
+ "lebarMaster": 1080,
+ "lantaiAwal": 72,
+ "rubrik": [
+  {
+   "id": "pembuka",
+   "bobot": 2,
+   "tanya": "Detik 1: ada gerak, wajah, dan masalah? Tanpa kartu judul lebih dulu?",
+   "min": 6
+  },
+  {
+   "id": "cerita_terbaca",
+   "bobot": 3,
+   "tanya": "Dari gambar saja, apa yang Arsy mau dan kenapa ia harus memilih?",
+   "min": 6
+  },
+  {
+   "id": "arsy_tetap",
+   "bobot": 2,
+   "tanya": "Arsy sama persis dari shot ke shot: rambut, baju, tinggi, dan cara geraknya?",
+   "min": 7
+  },
+  {
+   "id": "tinta_hidup",
+   "bobot": 2,
+   "tanya": "Tinta bekerja sebagai bagian cerita, bukan hiasan yang lewat?",
+   "min": 6
+  },
+  {
+   "id": "akting",
+   "bobot": 3,
+   "tanya": "Badan bersiap, bergerak, dan menanggung akibat? Matanya pindah lebih dulu sebelum badan?",
+   "min": 6
+  },
+  {
+   "id": "tempat_dipakai",
+   "bobot": 2,
+   "tanya": "Ruangnya punya lapisan dan dipakai tokohnya, dengan jejak orang hidup di situ?",
+   "min": 6
+  },
+  {
+   "id": "kamera",
+   "bobot": 1,
+   "tanya": "Besar gambar dan irama potongnya berubah mengikuti emosi?",
+   "min": 6
+  },
+  {
+   "id": "detail_cerita",
+   "bobot": 2,
+   "tanya": "Semua isi detail_wajib terbaca di layar ponsel?",
+   "min": 7
+  }
+ ],
+ "fatal": [
+  {
+   "id": "wajah_hilang",
+   "tanya": "Apakah ada kalimat diucapkan tokoh yang wajahnya tertutup, membelakangi kamera, atau di luar gambar tanpa alasan di naskah?"
+  },
+  {
+   "id": "janji_bohong",
+   "tanya": "Apakah judul, subtitle, atau pembuka menjanjikan sesuatu yang tidak pernah terlihat di film?"
+  },
+  {
+   "id": "anatomi_rusak",
+   "tanya": "Apakah ada anggota badan lepas, menembus badan, tertekuk mustahil, atau benda melayang dari tangan?"
+  },
+  {
+   "id": "teks_rusak",
+   "tanya": "Apakah ada subtitle yang keluar layar, menutup mulut atau benda penting, salah eja, atau tidak sempat dibaca?"
+  },
+  {
+   "id": "pindah_tak_jelas",
+   "tanya": "Apakah ada perpindahan waktu atau tempat yang penontonnya tidak tahu sekarang di mana dan kenapa?"
+  },
+  {
+   "id": "arsy_berubah",
+   "tanya": "Apakah Arsy berganti rambut, baju, atau ukuran tanpa alasan di cerita?"
+  },
+  {
+   "id": "tokoh_kembar",
+   "tanya": "Apakah ada tokoh lain yang bentuk badannya sama dengan Arsy, cuma ganti warna?"
+  }
+ ],
+ "identitas": "petualangan Arsy, anak yang tintanya bisa hidup, dilihat orang ketiga. Inggris, portrait, 60 sampai 70 detik. Yang tetap: Arsy dan garis tinta. Yang selalu baru: misi, set, pemeran lain, akibat.",
+ "butuh": {
+  "npm": ".",
+  "chrome": true,
+  "pyModul": [
+   "numpy",
+   "scipy",
+   "cv2",
+   "soundfile",
+   "PIL"
+  ],
+  "uji": [
+   [
+    "Uji mesin Arsy",
+    [
+     "tools/doctor.mjs",
+     "--gambar",
+     "1"
+    ]
+   ]
+  ]
+ },
+ "jalurTeks": [
+  [
+   0.5,
+   0.92
+  ]
+ ],
+ "ucapan": [
+  ".../audio/stem-vo.wav",
+  ".../audio/mix.wav"
+ ],
+ "durasi": [
+  60,
+  70
+ ]
+}

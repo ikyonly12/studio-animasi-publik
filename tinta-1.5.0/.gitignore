@@ -1,0 +1,10 @@
+node_modules/
+cache/
+out/
+.env
+__pycache__/
+# Suara boleh ikut hanya di repo PRIVAT. Di repo publik, rakit suara di komputer sendiri.
+episodes/*/audio/
+
+episodes/*/.produksi.lock/
+episodes/*/produksi-r2.json

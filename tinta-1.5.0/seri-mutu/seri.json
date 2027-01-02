@@ -1,0 +1,27 @@
+{
+  "gaya": "Tinta Hidup Arsy",
+  "lantai": {
+    "skor": 72,
+    "dari": "awal, belum dikalibrasi"
+  },
+  "episode": {
+    "her-shadow-stole-the-key": {
+      "status": "dikerjakan",
+      "judul": "Her Shadow Stole Her Key — So She Chased It Up Six Floors",
+      "satu_kalimat": "Locked out of her own home, Arsy chases her ink shadow up six floors to recover the giant key it seems to be holding, only to learn the real key was dangling from her backpack strap all along and the shadow was only projecting it huge.",
+      "halangan": "Her own ink shadow keeps reappearing one landing above her on the stairwell wall, always holding the key silhouette just out of reach, because the real key on her backpack strap keeps projecting huge under each landing lamp as she climbs.",
+      "akhir_berubah": "First image: Arsy below her giant shadow, locked out, pointing up at a stolen key. Last image: Arsy inside her open doorway at the bottom of the stairs, shadow small and flat at her feet, holding her crossed-out mission paper that now reads IT WAS ON MY BACKPACK.",
+      "setuju": {
+        "naskah": {
+          "kata": "Tiga naskah setuju, lanjut gambar",
+          "sidik": "996f0719c3dff7edc967"
+        },
+        "gambar": {
+          "kata": "Gambar tiga setuju, lanjut suara",
+          "sidik": "547625f16cffc62265f0"
+        }
+      }
+    }
+  },
+  "suara": {}
+}

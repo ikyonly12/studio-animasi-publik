@@ -1,0 +1,283 @@
+{
+ "id": "teras-pintu-arsy",
+ "keterangan": "Teras pintu rumah Arsy senja hari: lampu rendah memproyeksikan bayangan kunci raksasa ke pintu terkunci.",
+ "untuk": "her-shadow-stole-the-key",
+ "stage": "scenes/teras-pintu-arsy/stage.js",
+ "varian": "scenes/teras-pintu-arsy/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-tetangga"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "bayangan-kunci",
+  "kunci-asli",
+  "ransel",
+  "pintu-rumah",
+  "lampu-teras",
+  "kucing-teras",
+  "kuas-tetangga",
+  "kertas-misi"
+ ],
+ "posisi": {
+  "bayangan-kunci": [
+   -0.32,
+   1.6,
+   -1.56
+  ],
+  "kunci-asli": [
+   0.4,
+   0.75,
+   0.35
+  ],
+  "pintu-rumah": [
+   -0.18,
+   1.07,
+   -1.66
+  ],
+  "kertas-misi": [
+   -0.7,
+   0.75,
+   0.7
+  ]
+ },
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-tetangga": {
+   "sebutan": "tetangga teras",
+   "gender": "perempuan",
+   "umur": "dewasa"
+  }
+ },
+ "kamera": {
+  "tuduh-depan": {
+   "pos": [
+    0.05,
+    1.72,
+    4.35
+   ],
+   "target": [
+    -0.08,
+    1.42,
+    -0.6
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   }
+  },
+  "tuduh-luas": {
+   "pos": [
+    -1.9,
+    1.9,
+    4.6
+   ],
+   "target": [
+    0.1,
+    1.2,
+    -0.8
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "misi-dekat": {
+   "pos": [
+    0.75,
+    1.35,
+    2.7
+   ],
+   "target": [
+    -0.45,
+    0.95,
+    0.1
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0.242,
+    "ukuran": "sedang"
+   }
+  },
+  "misi-serong": {
+   "pos": [
+    -2.3,
+    1.7,
+    3.4
+   ],
+   "target": [
+    -0.2,
+    1.1,
+    -0.5
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "pulang-depan": {
+   "pos": [
+    0.35,
+    1.45,
+    3.1
+   ],
+   "target": [
+    -0.1,
+    1.05,
+    -0.9
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0.196,
+    "ukuran": "sedang"
+   }
+  },
+  "pulang-luas": {
+   "pos": [
+    2.1,
+    2,
+    4.4
+   ],
+   "target": [
+    -0.2,
+    1.1,
+    -0.9
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "tuduh": {
+   "rig": "kuas-arsy",
+   "benda": "bayangan-kunci",
+   "durasi": 6.375,
+   "titik": {
+    "tunjuk": 0.6,
+    "sadar": 3.2
+   }
+  },
+  "misi": {
+   "rig": "kuas-arsy",
+   "benda": "kertas-misi",
+   "durasi": 5.375,
+   "titik": {
+    "betulkan": 0.5,
+    "menulis": 2.6,
+    "selesai": 4.6
+   }
+  },
+  "pulang": {
+   "rig": "kuas-arsy",
+   "benda": "kertas-misi",
+   "durasi": 3.5,
+   "titik": {
+    "pintuTerbuka": 1.1,
+    "tunjukBayangan": 2.2
+   }
+  }
+ },
+ "tampilan": {
+  "tuduh-depan": {
+   "set": "teras-pintu-senja",
+   "camera": "tuduh-depan",
+   "aksi": "tuduh",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "pintu-rumah",
+    "lampu-teras",
+    "kucing-teras",
+    "kuas-tetangga"
+   ]
+  },
+  "tuduh-luas": {
+   "set": "teras-pintu-senja",
+   "camera": "tuduh-luas",
+   "aksi": "tuduh",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "pintu-rumah",
+    "lampu-teras",
+    "kucing-teras",
+    "kuas-tetangga"
+   ]
+  },
+  "misi-dekat": {
+   "set": "teras-pintu-senja",
+   "camera": "misi-dekat",
+   "aksi": "misi",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kertas-misi",
+    "pintu-rumah",
+    "lampu-teras",
+    "kuas-tetangga"
+   ]
+  },
+  "misi-serong": {
+   "set": "teras-pintu-senja",
+   "camera": "misi-serong",
+   "aksi": "misi",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kertas-misi",
+    "pintu-rumah",
+    "lampu-teras",
+    "kuas-tetangga"
+   ]
+  },
+  "pulang-depan": {
+   "set": "teras-pintu-senja",
+   "camera": "pulang-depan",
+   "aksi": "pulang",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kertas-misi",
+    "pintu-rumah",
+    "kuas-tetangga"
+   ]
+  },
+  "pulang-luas": {
+   "set": "teras-pintu-senja",
+   "camera": "pulang-luas",
+   "aksi": "pulang",
+   "aset": [
+    "kuas-arsy",
+    "bayangan-kunci",
+    "kunci-asli",
+    "ransel",
+    "kertas-misi",
+    "pintu-rumah",
+    "kuas-tetangga"
+   ]
+  }
+ }
+}
