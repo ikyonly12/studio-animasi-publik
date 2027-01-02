@@ -1,0 +1,116 @@
+{
+ "nama": "Diorama",
+ "kataPerDetik": 2.6,
+ "jedaBaris": 0.12,
+ "kata": [
+  120,
+  172
+ ],
+ "lebarMaster": 1080,
+ "bolehLandscape": true,
+ "lantaiAwal": 72,
+ "rubrik": [
+  {
+   "id": "pembuka",
+   "bobot": 2,
+   "tanya": "Bekukan detik 1. Tanpa suara, terlihat siapa terancam apa?",
+   "min": 6
+  },
+  {
+   "id": "cerita_terbaca",
+   "bobot": 3,
+   "tanya": "Dari gambar saja, sebab dan akibat tiap shot nyambung?",
+   "min": 6
+  },
+  {
+   "id": "tokoh_beda",
+   "bobot": 2,
+   "tanya": "Tutup warnanya. Dari bentuk badan, kepala, dan bajunya saja, tiap tokoh masih bisa dibedakan?",
+   "min": 6
+  },
+  {
+   "id": "tempat_dalam",
+   "bobot": 2,
+   "tanya": "Ada lapisan depan, tengah, belakang, dan jejak orang yang hidup di situ? Atau cuma meja kosong?",
+   "min": 6
+  },
+  {
+   "id": "bahan_kerajinan",
+   "bobot": 2,
+   "tanya": "Terlihat seperti benda buatan tangan dengan bahan yang berbeda, bukan plastik polos?",
+   "min": 6
+  },
+  {
+   "id": "akting",
+   "bobot": 2,
+   "tanya": "Badan bersiap, bergerak, lalu menanggung akibatnya? Atau cuma geser?",
+   "min": 6
+  },
+  {
+   "id": "kamera",
+   "bobot": 1,
+   "tanya": "Kamera bergerak karena cerita, dan pergantian sudut punya alasan?",
+   "min": 6
+  },
+  {
+   "id": "detail_cerita",
+   "bobot": 2,
+   "tanya": "Semua isi detail_wajib terbaca di layar ponsel?",
+   "min": 7
+  }
+ ],
+ "fatal": [
+  {
+   "id": "wajah_hilang",
+   "tanya": "Apakah ada kalimat diucapkan tokoh yang wajahnya tertutup, membelakangi kamera, atau di luar gambar tanpa alasan di naskah?"
+  },
+  {
+   "id": "janji_bohong",
+   "tanya": "Apakah judul, subtitle, atau pembuka menjanjikan sesuatu yang tidak pernah terlihat di film?"
+  },
+  {
+   "id": "anatomi_rusak",
+   "tanya": "Apakah ada anggota badan lepas, menembus badan, tertekuk mustahil, atau benda melayang dari tangan?"
+  },
+  {
+   "id": "teks_rusak",
+   "tanya": "Apakah ada subtitle yang keluar layar, menutup mulut atau benda penting, salah eja, atau tidak sempat dibaca?"
+  },
+  {
+   "id": "pindah_tak_jelas",
+   "tanya": "Apakah ada perpindahan waktu atau tempat yang penontonnya tidak tahu sekarang di mana dan kenapa?"
+  },
+  {
+   "id": "diorama_mati",
+   "tanya": "Apakah ada 3 detik lebih tanpa kejadian, cuma kamera mengitari meja?"
+  },
+  {
+   "id": "lompatan_kertas",
+   "tanya": "Apakah lipatan kertas menutup aksi penting atau dipakai di tengah kejadian yang harus menerus?"
+  }
+ ],
+ "identitas": "dongeng dan legenda dunia, dunia kertas dan kain yang terbuka dari lipatan. Inggris, portrait, 60 sampai 70 detik. Yang tetap: bahan kerajinan, lipatan pembuka, narator. Yang selalu baru: tokoh, tempat, lawan, cara menang.",
+ "butuh": {
+  "npm": ".",
+  "nodeTolak": [
+   23,
+   25
+  ],
+  "pyModul": [
+   "numpy",
+   "PIL"
+  ],
+  "uji": [
+   [
+    "Uji mesin Diorama",
+    [
+     "tools/doctor.mjs"
+    ]
+   ]
+  ]
+ },
+ "durasi": [
+  60,
+  70
+ ]
+}

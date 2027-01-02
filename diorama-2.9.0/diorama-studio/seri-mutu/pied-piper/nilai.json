@@ -1,0 +1,232 @@
+{
+  "//": "kode_halaman: lima angka di kaki tiap gambar di \"halaman\", berurutan. Isinya dari yang terlihat di gambar. Skor 0 sampai 10. Bukti: {\"detik\",\"terlihat\"}",
+  "sidik": "2909ff66b4c120f1a54e",
+  "lembar": [
+    {
+      "berkas": "out/lembar.png",
+      "sidik": "bc231b22aa2e50bb127f"
+    }
+  ],
+  "halaman": [
+    {
+      "berkas": "seri-mutu/pied-piper/halaman/hal-1.jpg",
+      "garam": "29fdd857bacbf4db",
+      "sandi": "5f5ad06f8b9987b22837247c3a5e7cb42a6abf42696b949b"
+    },
+    {
+      "berkas": "seri-mutu/pied-piper/halaman/hal-2.jpg",
+      "garam": "60e775b6a8400184",
+      "sandi": "4e4cc3b19fa785dad99161bda434332fb794c692f693080e"
+    }
+  ],
+  "kode_halaman": [
+    "48458",
+    "80608"
+  ],
+  "putaran": 19,
+  "cerita_dari_gambar": "Peniup bertopi merah memainkan pipa perak di gerbang batu sementara ibu menangis dan massa anak masuk lengkung gerbang kota. Catatan tua menunjukkan versi tanpa tikus, lalu anak-anak hilang di lubang bukit dan para ibu mencari dari kota ke kota tanpa hasil. Versi kemudian menambahkan tikus besar di jalan dan tepi sungai, penolakan bayaran oleh wali kota tua, lalu anak-anak kembali mengikuti pipa. Satu anak memegang jaket merah dan selamat, sisanya tertelan lubang bukit. Film berakhir anak dan ibu menangis di jalan kosong dengan drum tertutup kain dan tanda larangan musik terlihat.",
+  "detail_wajib": [
+    {
+      "apa": "130 anak mengikuti pipa, jumlahnya disebut dan barisannya memenuhi jalan keluar gerbang timur",
+      "terbaca": "ya",
+      "detik": 25.2,
+      "terlihat": "Massa anak terlihat di dalam lengkung gerbang besar, ekor barisan masuk gerbang; jumlah seratus tiga puluh tidak terhitung harfiah."
+    },
+    {
+      "apa": "pipa perak peniup, berkilau dan terlihat jelas di tangannya",
+      "terbaca": "ya",
+      "detik": 14.47,
+      "terlihat": "Pipa perak panjang berkilau jelas dari mulut peniup menyamping ke tangannya."
+    },
+    {
+      "apa": "gerbang timur Hamelin sebagai titik anak-anak meninggalkan kota",
+      "terbaca": "ya",
+      "detik": 25.2,
+      "terlihat": "Lengkung gerbang batu besar memenuhi bingkai, peniup di pilar kiri, massa anak di dalamnya."
+    },
+    {
+      "apa": "bukit Calvary tempat barisan menghilang tanpa jejak",
+      "terbaca": "ya",
+      "detik": 59.33,
+      "terlihat": "Lubang hitam bertepi krem di bukit hijau terlihat, anak kecil di mulutnya lalu kosong."
+    },
+    {
+      "apa": "satu anak laki-laki berbalik mengambil jaketnya dan selamat",
+      "terbaca": "ya",
+      "detik": 57.73,
+      "terlihat": "Anak memegang jaket merah besar di depan badan, ibu berdiri di sampingnya."
+    },
+    {
+      "apa": "jalan sunyi tanpa musik di akhir",
+      "terbaca": "ya",
+      "detik": 67.97,
+      "terlihat": "Drum besar tertutup kain hitam dengan stik bersilang di kiri, papan tanda garis merah larangan musik di kanan, jalan kosong."
+    }
+  ],
+  "skor": {
+    "pembuka": {
+      "skor": 8,
+      "bukti": [
+        {
+          "detik": 1.77,
+          "terlihat": "Peniup berpipa perak dan ibu cemas di bawah lengkung gerbang batu besar."
+        },
+        {
+          "detik": 5.27,
+          "terlihat": "Wajah ibu besar cemas memenuhi bingkai dengan air mata terlihat jelas."
+        }
+      ]
+    },
+    "cerita_terbaca": {
+      "skor": 7,
+      "bukti": [
+        {
+          "detik": 25.2,
+          "terlihat": "Massa anak masuk lengkung gerbang sementara ibu tertinggal menangis di depan."
+        },
+        {
+          "detik": 59.33,
+          "terlihat": "Anak kecil di mulut lubang bukit lalu lubang kosong sesudahnya."
+        }
+      ]
+    },
+    "tokoh_beda": {
+      "skor": 8,
+      "bukti": [
+        {
+          "detik": 35.5,
+          "terlihat": "Tiga ibu berbeda tinggi rambut wajah pakaian dan aksesori kepala mereka."
+        },
+        {
+          "detik": 44.83,
+          "terlihat": "Peniup ramping bertopi merah berbeda jelas dari wali kota tua berjanggut."
+        }
+      ]
+    },
+    "tempat_dalam": {
+      "skor": 7,
+      "bukti": [
+        {
+          "detik": 25.2,
+          "terlihat": "Gerbang jalan lentera rumah dan bukit memberi lapisan kota yang dalam."
+        },
+        {
+          "detik": 44.83,
+          "terlihat": "Balai mempunyai lilin jendela karpet merah dan dinding kayu berlapis."
+        }
+      ]
+    },
+    "bahan_kerajinan": {
+      "skor": 8,
+      "bukti": [
+        {
+          "detik": 14.47,
+          "terlihat": "Tambalan warna tepi potongan dan permukaan kertas terbaca pada pakaian peniup."
+        },
+        {
+          "detik": 57.73,
+          "terlihat": "Jaket merah bertepi kain dan garis emas terbaca buatan tangan jelas."
+        }
+      ]
+    },
+    "akting": {
+      "skor": 8,
+      "bukti": [
+        {
+          "detik": 22.5,
+          "terlihat": "Anak memejamkan mata terbuai pipa dengan mulut terbuka lebar sekali."
+        },
+        {
+          "detik": 48.3,
+          "terlihat": "Peniup menatap tajam mengangkat pipa mengancam ke arah wali kota tua."
+        }
+      ]
+    },
+    "kamera": {
+      "skor": 7,
+      "bukti": [
+        {
+          "detik": 25.2,
+          "terlihat": "Sudut tinggi memperlihatkan jalan dan massa anak masuk lengkung gerbang batu."
+        },
+        {
+          "detik": 67.97,
+          "terlihat": "Tarik mundur ke jalan kosong memperlihatkan drum tanda dan dua tokoh menangis."
+        }
+      ]
+    },
+    "detail_cerita": {
+      "skor": 7,
+      "bukti": [
+        {
+          "detik": 41.07,
+          "terlihat": "Tikus besar terang berbaris di depan peniup dan warga tepi sungai."
+        },
+        {
+          "detik": 67.97,
+          "terlihat": "Drum tertutup dan papan larangan musik terlihat mengapit anak dan ibu."
+        }
+      ]
+    }
+  },
+  "fatal": {
+    "wajah_hilang": {
+      "jawab": "tidak",
+      "bukti": "Wajah wali kota terlihat saat bicara 44.83 dan peniup saat ancaman 48.30."
+    },
+    "janji_bohong": {
+      "jawab": "tidak",
+      "bukti": "Tikus besar terbaca 39.30 dan 41.07, drum serta tanda sunyi terbaca 67.97."
+    },
+    "anatomi_rusak": {
+      "jawab": "tidak",
+      "bukti": "Tidak ada anggota badan lepas atau menembus badan pada tiga puluh dua still."
+    },
+    "teks_rusak": {
+      "jawab": "tidak",
+      "bukti": "Subtitle terbaca dan tidak menutup mulut pembicara pada 44.83 dan 48.30."
+    },
+    "pindah_tak_jelas": {
+      "jawab": "tidak",
+      "bukti": "Kota gerbang bukit kota lain sungai balai jalan sunyi dibedakan set cahaya."
+    },
+    "diorama_mati": {
+      "jawab": "tidak",
+      "bukti": "Setiap shot mempunyai aksi atau reaksi, tidak ada still kosong berkepanjangan."
+    },
+    "lompatan_kertas": {
+      "jawab": "tidak",
+      "bukti": "Halaman tua tidak menutup wajah tokoh pada 8.63 dan 11.87 detik."
+    }
+  },
+  "terlemah": [
+    {
+      "detik": 67.97,
+      "cacat": "Drum dan tanda sunyi terbaca tetapi masih terpotong tepi bingkai kiri kanan."
+    },
+    {
+      "detik": 25.2,
+      "cacat": "Jumlah seratus tiga puluh anak tidak terhitung harfiah, hanya massa barisan terlihat."
+    },
+    {
+      "detik": 52.3,
+      "cacat": "Tikus besar masih terlihat di jalan saat anak-anak mulai berlari mengikuti pipa."
+    }
+  ],
+  "diperbaiki": [
+    {
+      "cacat": "Tikus masuk Weser kecil gelap 41.07.",
+      "sekarang": "Tikus diperbesar diterangkan dimajukan, berbaris jelas di depan peniup 41.07."
+    },
+    {
+      "cacat": "Drum tanda sunyi sebagian terlihat 67.97.",
+      "sekarang": "Drum dan tanda diperbesar dibebaskan, terlihat mengapit tokoh 67.97 walau tepi terpotong."
+    },
+    {
+      "cacat": "Enam tikus kecil belakang warga 39.30.",
+      "sekarang": "Enam tikus besar terang berbaris di latar depan jalan 39.30."
+    }
+  ],
+  "total": 75,
+  "terkalibrasi": false
+}

@@ -1,0 +1,191 @@
+{
+  "//": "Semua tulisan yang terdengar atau terlihat penonton berbahasa Inggris. Arti tiap isian ada di mutu/ISIAN.md",
+  "akhir_berubah": "Gambar pertama: jalanan Hamelin penuh anak dan musik pipa. Gambar terakhir: jalan yang sama kosong dan sunyi, tanpa drum, tanpa tarian, tanpa musik, hanya satu jaket anak tertinggal di gerbang.",
+  "berkas": [
+    "scenes/pied-piper.js"
+  ],
+  "cerita_nyata": true,
+  "detail_wajib": [
+    {
+      "apa": "130 anak mengikuti pipa, jumlahnya disebut dan barisannya memenuhi jalan keluar gerbang timur",
+      "kapan": "pertengahan, saat anak-anak keluar kota"
+    },
+    {
+      "apa": "pipa perak peniup, berkilau dan terlihat jelas di tangannya",
+      "kapan": "pembuka dan setiap ia bermain"
+    },
+    {
+      "apa": "gerbang timur Hamelin sebagai titik anak-anak meninggalkan kota",
+      "kapan": "saat barisan keluar"
+    },
+    {
+      "apa": "bukit Calvary tempat barisan menghilang tanpa jejak",
+      "kapan": "klimaks lapisan tertua"
+    },
+    {
+      "apa": "satu anak laki-laki berbalik mengambil jaketnya dan selamat",
+      "kapan": "akhir lapisan tikus"
+    },
+    {
+      "apa": "jalan sunyi tanpa musik di akhir",
+      "kapan": "gambar terakhir"
+    }
+  ],
+  "halangan": "Peniup pipa perak yang musiknya membuat setiap anak yang mendengar mengikutinya keluar gerbang timur, dan tidak ada jejak yang bisa diikuti para ibu.",
+  "hook": {
+    "gambar": "Detik 0-2: peniup berpakaian tambal warna-warni sebesar setengah tinggi layar meniup pipa perak di gerbang timur Hamelin, barisan anak-anak kertas sudah bergerak mengikutinya keluar kota, orang dewasa tertinggal di belakang gerbang.",
+    "suara": "They refused to pay him. He took one hundred thirty children."
+  },
+  "judul": "They Refused to Pay. He Took 130 Children.",
+  "lafal": {
+    "Calvary": "KAL-vuh-ree",
+    "Hamelin": "HAM-uh-lin",
+    "June": "JOON"
+  },
+  "satu_kalimat": "Penonton mengikuti dua lapisan legenda Hamelin: catatan tertua tentang 130 anak yang hilang mengikuti peniup pipa perak, lalu tambahan belakangan tentang tikus dan upah yang ditolak, sampai tersisa satu jalan yang sampai kini dibiarkan sunyi.",
+  "sering_salah": "Versi populer menganggap tikus, perjanjian upah, dan balas dendam adalah bagian tertua dan kisah nyata 1284 yang pasti; padahal catatan tertua hanya menyebut anak-anak hilang mengikuti pipa perak, tikus baru masuk sekitar 1559, dan tidak ada penjelasan sejarah yang disepakati.",
+  "suara": {
+    "mayor": "wali kota Hamelin, laki-laki tua sombong",
+    "narrator": "narrator seri tetap",
+    "piper": "peniup pipa, laki-laki muda dingin"
+  },
+  "suara_tetap": [
+    "narrator"
+  ],
+  "sumber": [
+    {
+      "asal": "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+      "fakta": "Catatan tertua (manuskrip Lüneburg, sekitar 1440-50) menyebut 130 anak mengikuti pipa perak keluar gerbang timur ke Calvary lalu hilang, tanpa tikus dan tanpa upah.",
+      "kutipan": "All the children who heard his pipe, in the number of 130, followed him"
+    },
+    {
+      "asal": "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+      "fakta": "Tikus baru ditambahkan ke cerita dalam versi sekitar 1559 dan tidak ada di catatan yang lebih awal.",
+      "kutipan": "the rats were first added to the story in a version from c."
+    },
+    {
+      "asal": "https://sites.pitt.edu/~dash/hameln.html",
+      "fakta": "Versi Grimm 1816: warga menolak membayar peniup itu, ia kembali 26 Juni, anak-anak mengikutinya ke gunung, total 130 hilang, dan satu anak laki-laki selamat karena kembali mengambil jaketnya.",
+      "kutipan": "In total, one hundred thirty were lost."
+    },
+    {
+      "asal": "https://sites.pitt.edu/~dash/hameln.html",
+      "fakta": "Versi Grimm: jalan tempat anak-anak dibawa keluar disebut jalan sunyi karena musik dan tarian tidak diperbolehkan di sana.",
+      "kutipan": "no dancing or music was allowed there"
+    }
+  ],
+  "tayang": {
+    "ajakan": "Which version do you believe: the unpaid piper, or the children who simply vanished?",
+    "judul": "They Refused to Pay. He Took 130 Children.",
+    "keterangan": "They refused to pay him, so he took one hundred thirty children. Based on the Pied Piper legend of Hamelin, Germany, and its oldest written account.",
+    "sampul_detik": 2
+  },
+  "tokoh_mau": "Para ibu Hamelin mau menemukan anak-anak mereka yang hilang; penonton mau tahu lapisan mana dari legenda ini yang tertua.",
+  "ucapan": [
+    {
+      "cara": "cold open, flat and certain, like reading a verdict",
+      "siapa": "narrator",
+      "teks": "They refused to pay him. He took one hundred thirty children."
+    },
+    {
+      "cara": "quieter, stepping back from the verdict",
+      "siapa": "narrator",
+      "teks": "That is how Hamelin tells it now."
+    },
+    {
+      "cara": "leaning in, sharing a secret",
+      "siapa": "narrator",
+      "teks": "But the oldest written account tells a stranger story."
+    },
+    {
+      "cara": "three short beats, each one firmer",
+      "siapa": "narrator",
+      "teks": "No rats. No bargain. No unpaid fee."
+    },
+    {
+      "cara": "wonder, watching him enter the gate",
+      "siapa": "narrator",
+      "teks": "Just a handsome young man with a silver pipe."
+    },
+    {
+      "cara": "steady, like a date carved in stone",
+      "siapa": "narrator",
+      "teks": "On June twenty-sixth, twelve eighty-four, he played through the town."
+    },
+    {
+      "cara": "hushed, afraid to break the spell",
+      "siapa": "narrator",
+      "teks": "Every child who heard him followed."
+    },
+    {
+      "cara": "counting them as they pass",
+      "siapa": "narrator",
+      "teks": "One hundred thirty children walked out the east gate."
+    },
+    {
+      "cara": "voice drops on vanished",
+      "siapa": "narrator",
+      "teks": "At the hill called Calvary, they vanished."
+    },
+    {
+      "cara": "tired, still hoping",
+      "siapa": "narrator",
+      "teks": "Their mothers searched town after town."
+    },
+    {
+      "cara": "each no emptier than the last",
+      "siapa": "narrator",
+      "teks": "They found no footprints, no bodies, no answer."
+    },
+    {
+      "cara": "dry, almost amused at the invention",
+      "siapa": "narrator",
+      "teks": "Centuries later, storytellers added the rats."
+    },
+    {
+      "cara": "telling the newer version faster",
+      "siapa": "narrator",
+      "teks": "Now the piper clears the town, then begs his pay."
+    },
+    {
+      "cara": "smug, waving the piper away in front of the council",
+      "siapa": "mayor",
+      "teks": "The rats are gone. We owe you nothing."
+    },
+    {
+      "cara": "quiet, teeth closed, smiling without warmth",
+      "siapa": "piper",
+      "teks": "Then keep your gold. I will take what you love."
+    },
+    {
+      "cara": "breathless, watching doors open",
+      "siapa": "narrator",
+      "teks": "He played again, and the children came running."
+    },
+    {
+      "cara": "relief for one child only",
+      "siapa": "narrator",
+      "teks": "One boy turned back for his jacket, and lived."
+    },
+    {
+      "cara": "slow, letting the hill close",
+      "siapa": "narrator",
+      "teks": "The rest disappeared into the hill."
+    },
+    {
+      "cara": "direct to the viewer, no answer offered",
+      "siapa": "narrator",
+      "teks": "So which story is true?"
+    },
+    {
+      "cara": "soft, walking the empty street",
+      "siapa": "narrator",
+      "teks": "Hamelin still keeps one street silent."
+    },
+    {
+      "cara": "three beats, then silence",
+      "siapa": "narrator",
+      "teks": "No drums. No dancing. No music at all."
+    }
+  ]
+}

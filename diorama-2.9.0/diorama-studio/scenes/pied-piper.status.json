@@ -1,0 +1,452 @@
+{
+ "versi": 1,
+ "film": "pied-piper",
+ "setuju": {
+  "naskah": {
+   "waktu": "2027-01-02T05:59:21.702Z",
+   "sidik": [
+    "555315a480fecdee",
+    "e03e7c5f9b6cfbf8",
+    "ca39f878abbbe60a",
+    "c0d1e7455cbad628",
+    "0789a7811e561ffe",
+    "0a2b004e44a99f07",
+    "1644c61873be9f36",
+    "8d8e7ea54af2a93d",
+    "ae2e8a41221427d9",
+    "d2e03bd6ae254643",
+    "638cea2ad30e641a",
+    "d6bca37f02016386",
+    "dcc26b69bbb737d4",
+    "07aa1911ca25bc91",
+    "e69276c910f01051",
+    "9f5d48baf12bb64b"
+   ],
+   "catatan": "Naskah Pied Piper setuju, lanjut gambar"
+  }
+ },
+ "keputusan": [],
+ "unggah": [],
+ "jurnal": [
+  {
+   "waktu": "2027-01-02T06:21:56.058Z",
+   "kejadian": "cek-gambar",
+   "gagal": 12,
+   "macet": 0,
+   "detik": 43
+  },
+  {
+   "waktu": "2027-01-02T06:22:42.047Z",
+   "kejadian": "cek-gambar",
+   "gagal": 16,
+   "macet": 5,
+   "detik": 44
+  },
+  {
+   "waktu": "2027-01-02T06:34:09.716Z",
+   "kejadian": "cek-gambar",
+   "gagal": 11,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:36:35.382Z",
+   "kejadian": "cek-gambar",
+   "gagal": 4,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:36:40.683Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:37:47.020Z",
+   "kejadian": "cek-gambar",
+   "gagal": 13,
+   "macet": 0,
+   "detik": 64
+  },
+  {
+   "waktu": "2027-01-02T06:37:57.877Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:38:56.648Z",
+   "kejadian": "cek-gambar",
+   "gagal": 8,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T06:39:57.816Z",
+   "kejadian": "cek-gambar",
+   "gagal": 10,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T06:40:59.435Z",
+   "kejadian": "cek-gambar",
+   "gagal": 6,
+   "macet": 1,
+   "detik": 56
+  },
+  {
+   "waktu": "2027-01-02T06:41:05.721Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:41:08.087Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:41:10.925Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:42:08.096Z",
+   "kejadian": "cek-gambar",
+   "gagal": 6,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T06:42:13.669Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:42:16.473Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:43:21.985Z",
+   "kejadian": "cek-gambar",
+   "gagal": 6,
+   "macet": 0,
+   "detik": 62
+  },
+  {
+   "waktu": "2027-01-02T06:43:25.815Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:44:24.545Z",
+   "kejadian": "cek-gambar",
+   "gagal": 4,
+   "macet": 0,
+   "detik": 56
+  },
+  {
+   "waktu": "2027-01-02T06:45:22.001Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T06:46:20.599Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T06:47:20.941Z",
+   "kejadian": "cek-gambar",
+   "gagal": 4,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T06:48:20.067Z",
+   "kejadian": "cek-gambar",
+   "gagal": 2,
+   "macet": 0,
+   "detik": 56
+  },
+  {
+   "waktu": "2027-01-02T06:49:19.660Z",
+   "kejadian": "cek-gambar",
+   "gagal": 4,
+   "macet": 1,
+   "detik": 56
+  },
+  {
+   "waktu": "2027-01-02T06:50:19.679Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 1,
+   "detik": 57
+  },
+  {
+   "waktu": "2027-01-02T06:51:19.683Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 1,
+   "detik": 56
+  },
+  {
+   "waktu": "2027-01-02T06:52:17.219Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 1,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T06:53:13.330Z",
+   "kejadian": "cek-gambar",
+   "gagal": 2,
+   "macet": 1,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T06:54:10.888Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 1,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T06:55:11.341Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T06:55:13.969Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:56:11.845Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 57
+  },
+  {
+   "waktu": "2027-01-02T06:57:11.775Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 57
+  },
+  {
+   "waktu": "2027-01-02T06:57:16.407Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T06:58:18.175Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 59
+  },
+  {
+   "waktu": "2027-01-02T06:59:19.061Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 58
+  },
+  {
+   "waktu": "2027-01-02T07:34:24.397Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:34:27.871Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:34:30.984Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:35:31.687Z",
+   "kejadian": "cek-gambar",
+   "gagal": 4,
+   "macet": 0,
+   "detik": 59
+  },
+  {
+   "waktu": "2027-01-02T07:36:29.732Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T07:36:32.822Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:37:28.153Z",
+   "kejadian": "cek-gambar",
+   "gagal": 3,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T07:37:32.776Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:38:28.697Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T07:48:54.632Z",
+   "kejadian": "cek-gambar",
+   "gagal": 4,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:48:57.302Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:49:55.866Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 57
+  },
+  {
+   "waktu": "2027-01-02T07:49:59.779Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 1
+  },
+  {
+   "waktu": "2027-01-02T07:50:55.222Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T07:53:06.975Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 56
+  },
+  {
+   "waktu": "2027-01-02T07:55:09.231Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 56
+  },
+  {
+   "waktu": "2027-01-02T07:57:09.024Z",
+   "kejadian": "cek-gambar",
+   "gagal": 2,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T07:59:04.904Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T08:01:01.134Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T08:03:01.328Z",
+   "kejadian": "cek-gambar",
+   "gagal": 1,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T08:04:55.816Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T08:06:54.405Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 54
+  },
+  {
+   "waktu": "2027-01-02T08:08:51.983Z",
+   "kejadian": "cek-gambar",
+   "gagal": 2,
+   "macet": 0,
+   "detik": 55
+  },
+  {
+   "waktu": "2027-01-02T08:10:49.308Z",
+   "kejadian": "cek-gambar",
+   "gagal": 0,
+   "macet": 0,
+   "detik": 56
+  }
+ ]
+}

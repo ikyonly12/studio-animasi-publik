@@ -1,0 +1,31 @@
+{
+  "gaya": "Diorama",
+  "lantai": {
+    "skor": 72,
+    "dari": "awal, belum dikalibrasi"
+  },
+  "episode": {
+    "pied-piper": {
+      "status": "dikerjakan",
+      "judul": "They Refused to Pay. He Took 130 Children.",
+      "satu_kalimat": "Penonton mengikuti dua lapisan legenda Hamelin: catatan tertua tentang 130 anak yang hilang mengikuti peniup pipa perak, lalu tambahan belakangan tentang tikus dan upah yang ditolak, sampai tersisa satu jalan yang sampai kini dibiarkan sunyi.",
+      "halangan": "Peniup pipa perak yang musiknya membuat setiap anak yang mendengar mengikutinya keluar gerbang timur, dan tidak ada jejak yang bisa diikuti para ibu.",
+      "akhir_berubah": "Gambar pertama: jalanan Hamelin penuh anak dan musik pipa. Gambar terakhir: jalan yang sama kosong dan sunyi, tanpa drum, tanpa tarian, tanpa musik, hanya satu jaket anak tertinggal di gerbang.",
+      "setuju": {
+        "naskah": {
+          "kata": "Naskah Pied Piper setuju, lanjut gambar",
+          "sidik": "885922e9529a41ec3b70"
+        },
+        "suara": {
+          "kata": "Suara setuju, perbaiki gambar sampai lolos lalu render",
+          "sidik": "864f7e2c98605f03086c"
+        },
+        "gambar": {
+          "kata": "Cukup, gambar setuju lanjut suara",
+          "sidik": "2909ff66b4c120f1a54e"
+        }
+      }
+    }
+  },
+  "suara": {}
+}
