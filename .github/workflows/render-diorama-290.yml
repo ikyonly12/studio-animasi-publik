@@ -12,8 +12,8 @@ on:
 permissions: { contents: read }
 # Satu master pada satu waktu di seluruh repo. Run kedua antre, tidak membatalkan yang pertama.
 concurrency: { group: master-animasi, cancel-in-progress: false }
-env: { FILM: '${{ inputs.film }}', FORMAT: '${{ inputs.format }}', WAV: '${{ inputs.wav }}', N: '${{ inputs.shard }}', BELAH: '1.5' }
-defaults: { run: { shell: bash, working-directory: '${{ inputs.akar }}' } }
+env: { AKAR: '${{ inputs.akar }}', FILM: '${{ inputs.film }}', FORMAT: '${{ inputs.format }}', WAV: '${{ inputs.wav }}', N: '${{ inputs.shard }}', BELAH: '1.5' }
+defaults: { run: { shell: bash } }
 jobs:
   siap:
     runs-on: ubuntu-latest
@@ -23,13 +23,13 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
-      - run: npm ci --no-audit --no-fund && timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libglx-mesa0
+      - run: cd "$AKAR" && npm ci --no-audit --no-fund && timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libglx-mesa0
       - name: Gerbang, semua pemeriksa dan nilai mata
-        run: node tools/cek.mjs --scene "$FILM" --tahap gambar --format "$FORMAT" && node mutu/mutu.mjs kunci "$(echo "$FILM" | tr 'A-Z_' 'a-z-')"
+        run: cd "$AKAR" && node tools/cek.mjs --scene "$FILM" --tahap gambar --format "$FORMAT" && node mutu/mutu.mjs kunci "$(echo "$FILM" | tr 'A-Z_' 'a-z-')"
       - uses: actions/upload-artifact@v7
         with: { name: izin-render, path: '${{ inputs.akar }}/out/*.gerbang.json', if-no-files-found: error, retention-days: 3 }
       - id: m
-        run: node -e 'const n=+process.env.N;if(!(n>=1&&n<=40))throw Error("shard harus 1 sampai 40");console.log("daftar="+JSON.stringify(Array.from({length:n},(_,i)=>i+1)))' >> "$GITHUB_OUTPUT"
+        run: cd "$AKAR" && node -e 'const n=+process.env.N;if(!(n>=1&&n<=40))throw Error("shard harus 1 sampai 40");console.log("daftar="+JSON.stringify(Array.from({length:n},(_,i)=>i+1)))' >> "$GITHUB_OUTPUT"
   render:
     needs: siap
     runs-on: ubuntu-latest
@@ -40,11 +40,11 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
-      - run: npm ci --no-audit --no-fund && timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libglx-mesa0
+      - run: cd "$AKAR" && npm ci --no-audit --no-fund && timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libglx-mesa0
       - uses: actions/download-artifact@v8
         with: { name: izin-render, path: '${{ inputs.akar }}/out' }
-      - run: node tools/cicil.mjs --scene "$FILM" --format "$FORMAT" --wav "$WAV" --bagian "$I/$N" --belah "$BELAH" --menit 80 --out "$GITHUB_WORKSPACE/potongan"
-      - run: rm -f "$GITHUB_WORKSPACE/potongan/potongan.json" && touch "$GITHUB_WORKSPACE/potongan/bagian-$I.txt"
+      - run: cd "$AKAR" && node tools/cicil.mjs --scene "$FILM" --format "$FORMAT" --wav "$WAV" --bagian "$I/$N" --belah "$BELAH" --menit 80 --out "$GITHUB_WORKSPACE/potongan"
+      - run: cd "$AKAR" && rm -f "$GITHUB_WORKSPACE/potongan/potongan.json" && touch "$GITHUB_WORKSPACE/potongan/bagian-$I.txt"
       - uses: actions/upload-artifact@v7
         with: { name: 'potongan-${{ matrix.i }}', path: potongan, if-no-files-found: error, retention-days: 3, compression-level: 0 }
   rakit:
@@ -55,14 +55,15 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
-      - run: npm ci --no-audit --no-fund && timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libglx-mesa0
+      - run: cd "$AKAR" && npm ci --no-audit --no-fund && timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libglx-mesa0
       - uses: actions/download-artifact@v8
         with: { pattern: potongan-*, path: potongan, merge-multiple: true }
       - uses: actions/download-artifact@v8
         with: { name: izin-render, path: '${{ inputs.akar }}/out' }
-      - run: node tools/cicil.mjs --scene "$FILM" --format "$FORMAT" --wav "$WAV" --belah "$BELAH" --out "$GITHUB_WORKSPACE/potongan"
+      - run: cd "$AKAR" && node tools/cicil.mjs --scene "$FILM" --format "$FORMAT" --wav "$WAV" --belah "$BELAH" --out "$GITHUB_WORKSPACE/potongan"
       - name: Putar master sampai habis dan buat versi ringan
         run: |
+          cd "$AKAR"
           S=$(echo "$FILM" | tr 'A-Z_' 'a-z-')
           node mutu/mutu.mjs kirim "$S" "$GITHUB_WORKSPACE/potongan/$FILM.mp4"
           mkdir -p "$GITHUB_WORKSPACE/kirim" && cp "seri-mutu/$S/kirim/"* "$GITHUB_WORKSPACE/potongan/$FILM.mp4" "$GITHUB_WORKSPACE/kirim/"
