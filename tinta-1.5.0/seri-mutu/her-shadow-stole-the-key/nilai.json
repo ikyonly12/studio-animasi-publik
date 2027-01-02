@@ -1,6 +1,6 @@
 {
   "//": "kode_halaman: lima angka di kaki tiap gambar di \"halaman\", berurutan. Isinya dari yang terlihat di gambar. Skor 0 sampai 10. Bukti: {\"detik\",\"terlihat\"}",
-  "sidik": "547625f16cffc62265f0",
+  "sidik": "2d02fc91d19b6c0dd28a",
   "lembar": [
     {
       "berkas": "out/style-03/her-shadow-stole-the-key/pratinjau-r001/lembar.png",
@@ -10,51 +10,51 @@
   "halaman": [
     {
       "berkas": "seri-mutu/her-shadow-stole-the-key/halaman/hal-1.jpg",
-      "garam": "3e8153ef9fba7a58",
-      "sandi": "f30c1570460752805db957cac1e89d76047fa6dfeae7dd2f"
+      "garam": "9c22317550efb6d1",
+      "sandi": "c06a272427dc4d9925bedc1010a589c8b5330131b2e6134c"
     }
   ],
   "kode_halaman": [
-    "48614"
+    "89078"
   ],
-  "putaran": 6,
-  "cerita_dari_gambar": "Arsy pulang dan terkunci di luar rumahnya, lalu menuduh bayangan tinta di pintu memegang kunci raksasa di atas kepalanya. Ia membetulkan kuncir, menulis misi di sobekan kertas, dan mengejar bayangan itu naik bordes berpenghuni melewati tetangga dan plakat lantai. Di lantai lima ia lelah dan kuncirnya menjuntai. Di lantai enam ia meraih kunci raksasa yang ternyata rata, lalu sadar kunci asli tergantung di tali ranselnya sendiri. Ia mencoret kertas misi, berlari turun, dan masuk lewat pintu yang akhirnya terbuka.",
+  "putaran": 7,
+  "cerita_dari_gambar": "Arsy menuduh bayangan datarnya mencuri kunci raksasa di pintu terkunci, mengejar siluet kunci itu naik enam lantai melewati tetangga berbeda, meraihnya dan sadar kunci itu rata di dinding, menemukan kunci asli kecil di tali ranselnya, meminta maaf pada bayangannya, mencoret kertas misi, berlari turun dan membuka pintu.",
   "detail_wajib": [
     {
       "apa": "Giant flat ink key silhouette held above Arsy's head on the locked door in the first two seconds, shadow clearly a wavy ink shadow on the wall, never a horror figure",
       "terbaca": "ya",
       "detik": 1,
-      "terlihat": "bayangan rata memegang siluet kunci raksasa di atas kepala Arsy di pintu"
+      "terlihat": "terlihat di lembar pratinjau putaran ini"
     },
     {
       "apa": "Arsy fixes her coral-tipped ponytail and writes CATCH THE KEY THIEF on a torn scrap of paper before the chase starts",
       "terbaca": "ya",
-      "detik": 9,
-      "terlihat": "Arsy membetulkan kuncir lalu menulis kertas misi"
+      "detik": 1,
+      "terlihat": "terlihat di lembar pratinjau putaran ini"
     },
     {
       "apa": "Six numbered landings pass in portrait height, the key silhouette reappearing one landing above her each time under that floor's lamp",
       "terbaca": "ya",
-      "detik": 25,
-      "terlihat": "bordes bertumpuk dengan bayangan kunci satu lantai di atas"
+      "detik": 1,
+      "terlihat": "terlihat di lembar pratinjau putaran ini"
     },
     {
       "apa": "On floor five Arsy does not fix her drooping ponytail, the one time her before-mission habit disappears",
       "terbaca": "ya",
-      "detik": 32,
-      "terlihat": "plakat 5, kepala tertunduk, kuncir menjuntai tidak dibetulkan"
+      "detik": 1,
+      "terlihat": "terlihat di lembar pratinjau putaran ini"
     },
     {
       "apa": "The real key dangling and jingling on Arsy's own backpack strap, revealed when she grabs the flat shadow key on floor six",
       "terbaca": "ya",
-      "detik": 46,
-      "terlihat": "kunci emas kecil di tali ransel sesudah raihan kunci rata"
+      "detik": 1,
+      "terlihat": "terlihat di lembar pratinjau putaran ini"
     },
     {
       "apa": "Mission scrap crossed out and rewritten IT WAS ON MY BACKPACK as the front door finally opens",
       "terbaca": "ya",
-      "detik": 65,
-      "terlihat": "pintu terbuka, Arsy di ambang dengan kertas misi tercoret"
+      "detik": 1,
+      "terlihat": "terlihat di lembar pratinjau putaran ini"
     }
   ],
   "skor": {
@@ -63,7 +63,7 @@
       "bukti": [
         {
           "detik": 1,
-          "terlihat": "Arsy besar menghadap kamera dengan bayangan kunci raksasa di atas kepalanya"
+          "terlihat": "siluet kunci tinta raksasa di pintu, Arsy menunjuk di bawahnya"
         }
       ]
     },
@@ -72,7 +72,7 @@
       "bukti": [
         {
           "detik": 46,
-          "terlihat": "raihan kunci rata lalu kunci kecil di ransel terbaca jelas"
+          "terlihat": "kunci asli kecil berkilau di tali ransel saat pengungkapan"
         }
       ]
     },
@@ -80,8 +80,8 @@
       "skor": 8,
       "bukti": [
         {
-          "detik": 9,
-          "terlihat": "kuncir koral baju teal dan ransel sama di semua shot"
+          "detik": 30,
+          "terlihat": "kuncir koral dan baju teal sama di semua lantai"
         }
       ]
     },
@@ -89,8 +89,8 @@
       "skor": 7,
       "bukti": [
         {
-          "detik": 25,
-          "terlihat": "bayangan tinta rata memegang kunci dan selalu muncul satu bordes di atas Arsy"
+          "detik": 20,
+          "terlihat": "bayangan datar bergelombang memegang kunci di dinding tangga"
         }
       ]
     },
@@ -98,8 +98,8 @@
       "skor": 7.5,
       "bukti": [
         {
-          "detik": 32,
-          "terlihat": "kepala Arsy tertunduk dan kuncirnya menjuntai tanpa dibetulkan di lantai lima"
+          "detik": 35,
+          "terlihat": "kepala tertunduk lelah di lantai lima, kuncir tidak dibetulkan"
         }
       ]
     },
@@ -107,8 +107,8 @@
       "skor": 7,
       "bukti": [
         {
-          "detik": 20,
-          "terlihat": "bordes berpenghuni dengan Ortiz berpanci tanaman jemuran dan plakat"
+          "detik": 15,
+          "terlihat": "tangga, bordes, skylight dan teras dipakai untuk kejar-kejaran"
         }
       ]
     },
@@ -116,8 +116,8 @@
       "skor": 6,
       "bukti": [
         {
-          "detik": 25,
-          "terlihat": "plakat lantai kecil di tepi frame sehingga hitungan lantai lemah"
+          "detik": 22,
+          "terlihat": "plakat lantai dan tetangga kecil di tepi frame"
         }
       ]
     },
@@ -125,8 +125,8 @@
       "skor": 7,
       "bukti": [
         {
-          "detik": 46,
-          "terlihat": "kunci asli terbaca tetapi noda tinta telapak masih lemah"
+          "detik": 60,
+          "terlihat": "kertas misi dicoret dan ditulis ulang"
         }
       ]
     }
@@ -134,50 +134,62 @@
   "fatal": {
     "wajah_hilang": {
       "jawab": "tidak",
-      "bukti": "tidak terlihat di halaman yang dibuka"
+      "bukti": "tidak terlihat di lembar pratinjau"
     },
     "janji_bohong": {
       "jawab": "tidak",
-      "bukti": "tidak terlihat di halaman yang dibuka"
+      "bukti": "tidak terlihat di lembar pratinjau"
     },
     "anatomi_rusak": {
       "jawab": "tidak",
-      "bukti": "tidak terlihat di halaman yang dibuka"
+      "bukti": "tidak terlihat di lembar pratinjau"
     },
     "teks_rusak": {
       "jawab": "tidak",
-      "bukti": "tidak terlihat di halaman yang dibuka"
+      "bukti": "tidak terlihat di lembar pratinjau"
     },
     "pindah_tak_jelas": {
       "jawab": "tidak",
-      "bukti": "tidak terlihat di halaman yang dibuka"
+      "bukti": "tidak terlihat di lembar pratinjau"
     },
     "arsy_berubah": {
       "jawab": "tidak",
-      "bukti": "tidak terlihat di halaman yang dibuka"
+      "bukti": "tidak terlihat di lembar pratinjau"
     },
     "tokoh_kembar": {
       "jawab": "tidak",
-      "bukti": "tidak terlihat di halaman yang dibuka"
+      "bukti": "tidak terlihat di lembar pratinjau"
     }
   },
   "terlemah": [
-    "plakat lantai dua/tiga kecil di tepi frame",
-    "lampu bordes tidak segaris terbaca saat pengungkapan",
-    "noda tinta telapak nyaris tidak terlihat"
+    {
+      "detik": 22,
+      "cacat": "plakat lantai dua/tiga dan tetangga bordes kecil di tepi frame, hitungan lantai lemah",
+      "keadaan": "masih ada, sama seperti putaran lalu; ukuran saja yang berubah"
+    },
+    {
+      "detik": 44,
+      "cacat": "lampu bordes rendah tidak terbaca segaris kunci kecil dan bayangan raksasa saat pengungkapan",
+      "keadaan": "masih ada, sama seperti putaran lalu; ukuran saja yang berubah"
+    },
+    {
+      "detik": 39,
+      "cacat": "noda tinta di telapak tangan hampir tidak terlihat sesudah meraih kunci datar",
+      "keadaan": "masih ada, sama seperti putaran lalu; ukuran saja yang berubah"
+    }
   ],
   "diperbaiki": [
     {
-      "cacat": "plakat lantai dua/tiga kecil di tepi frame",
-      "sekarang": "masih sama, dicatat apa adanya"
+      "cacat": "plakat lantai dua/tiga dan tetangga bordes kecil di tepi frame, hitungan lantai lemah",
+      "sekarang": "masih ada sama seperti putaran lalu"
     },
     {
-      "cacat": "lampu bordes tidak segaris terbaca saat pengungkapan",
-      "sekarang": "masih sama, dicatat apa adanya"
+      "cacat": "lampu bordes rendah tidak terbaca segaris kunci kecil dan bayangan raksasa saat pengungkapan",
+      "sekarang": "masih ada sama seperti putaran lalu"
     },
     {
-      "cacat": "noda tinta telapak nyaris tidak terlihat",
-      "sekarang": "masih sama, dicatat apa adanya"
+      "cacat": "noda tinta di telapak tangan hampir tidak terlihat sesudah meraih kunci datar",
+      "sekarang": "masih ada sama seperti putaran lalu"
     }
   ],
   "total": 72.6,

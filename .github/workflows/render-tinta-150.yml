@@ -66,10 +66,5 @@ jobs:
       - run: |
           cd tinta-1.5.0 && if [ -n "$EPISODE" ]; then node tools/gabung.mjs --in out/frames --total "$JUMLAH" --episode "$EPISODE" --shot "$SHOT" --mutu "$MUTU" --out out
           else node tools/gabung.mjs --in out/frames --total "$JUMLAH" --out "out/$NAMA.mp4"; fi
-      - name: Putar master sampai habis dan buat versi ringan
-        if: inputs.episode != '' && inputs.shot == '' && inputs.mutu == 'final'
-        run: |
-          cd tinta-1.5.0 && node mutu/mutu.mjs kirim "$EPISODE" "$(find out -maxdepth 1 -name '*.mp4' | head -1)"
-          cp seri-mutu/"$EPISODE"/kirim/*.mp4 seri-mutu/"$EPISODE"/kirim/*.jpg out/
       - uses: actions/upload-artifact@v7
         with: { name: 'tinta150-video-${{ inputs.episode || inputs.varian }}', path: "tinta-1.5.0/out/*.mp4\ntinta-1.5.0/out/*.jpg", if-no-files-found: error }

@@ -6,8 +6,8 @@
  "revision": "r001",
  "fps": 24,
  "size": [
-  720,
-  1280
+  1080,
+  1920
  ],
  "sampleRate": 48000,
  "sampelPerFrame": 2000,
@@ -9394,5 +9394,5 @@
   "l18: gerak mulut hanya perkiraan dari kamus bunyi dan jeda suara",
   "l20: gerak mulut hanya perkiraan dari kamus bunyi dan jeda suara"
  ],
- "sumber": "052ba2dd8d2152dc7af4e8b999871a6448bee80e5d1eda07a868be0d64b1fe72"
+ "sumber": "7a83cf27e7f15b572d9afefd6ce153e71281583e80f2438a9e4353566cab4a65"
 }

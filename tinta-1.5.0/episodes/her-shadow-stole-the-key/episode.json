@@ -1,911 +1,911 @@
 {
- "episode": "her-shadow-stole-the-key",
- "label": "DRAF",
- "style": "style-03",
- "revision": "r001",
- "fps": 24,
- "size": [
-  720,
-  1280
- ],
- "seed": 7,
- "samples": 16,
- "captions": {
-  "mode": "phrase",
-  "y": 0.76
- },
- "cast": [
-  {
-   "id": "arsy",
-   "rig": "kuas-arsy",
-   "engine": "uji",
-   "preset": "tinggi",
-   "voiceGender": "perempuan"
-  },
-  {
-   "id": "narator",
-   "role": "narrator"
-  },
-  {
-   "id": "ortiz",
-   "rig": "kuas-ortiz",
-   "voiceGender": "laki-laki"
-  },
-  {
-   "id": "ibu2",
-   "rig": "kuas-ibu2",
-   "voiceGender": "perempuan"
-  },
-  {
-   "id": "bocah3",
-   "rig": "kuas-bocah3",
-   "voiceGender": "laki-laki"
-  },
-  {
-   "id": "nenek4",
-   "rig": "kuas-nenek4",
-   "voiceGender": "perempuan"
-  },
-  {
-   "id": "pria5",
-   "rig": "kuas-pria5",
-   "voiceGender": "laki-laki"
-  },
-  {
-   "id": "tetangga",
-   "rig": "kuas-tetangga",
-   "voiceGender": "perempuan"
-  },
-  {
-   "id": "penghuni6",
-   "rig": "kuas-penghuni6",
-   "voiceGender": "perempuan"
-  }
- ],
- "lines": [
-  {
-   "id": "l01",
-   "speaker": "arsy",
-   "text": "My shadow stole my key. I saw it.",
-   "durationSec": 2.5
-  },
-  {
-   "id": "l02",
-   "speaker": "narator",
-   "text": "The door was locked. The key looked enormous.",
-   "durationSec": 2.9
-  },
-  {
-   "id": "l03",
-   "speaker": "arsy",
-   "text": "Nobody steals from me in my own building.",
-   "durationSec": 2.9
-  },
-  {
-   "id": "l04",
-   "speaker": "arsy",
-   "text": "Mission: catch the key thief.",
-   "durationSec": 1.8
-  },
-  {
-   "id": "l05",
-   "speaker": "arsy",
-   "text": "Oh no you don't!",
-   "durationSec": 1.3
-  },
-  {
-   "id": "l06",
-   "speaker": "arsy",
-   "text": "Hey! Those are my stairs!",
-   "durationSec": 1.7
-  },
-  {
-   "id": "l07",
-   "speaker": "ortiz",
-   "text": "Racing your shadow again, Arsy?",
-   "durationSec": 1.9
-  },
-  {
-   "id": "l08",
-   "speaker": "arsy",
-   "text": "It's winning. Don't help.",
-   "durationSec": 1.5
-  },
-  {
-   "id": "l09",
-   "speaker": "narator",
-   "text": "Floor two. Floor three. Still out of reach.",
-   "durationSec": 3.1
-  },
-  {
-   "id": "l10",
-   "speaker": "arsy",
-   "text": "You don't even have pockets!",
-   "durationSec": 1.9
-  },
-  {
-   "id": "l11",
-   "speaker": "narator",
-   "text": "On floor five, she didn't fix her ponytail.",
-   "durationSec": 3.1
-  },
-  {
-   "id": "l12",
-   "speaker": "arsy",
-   "text": "Okay... maybe I can't catch a shadow.",
-   "durationSec": 2.6
-  },
-  {
-   "id": "l13",
-   "speaker": "arsy",
-   "text": "Floor six. Nowhere left to hide.",
-   "durationSec": 2.3
-  },
-  {
-   "id": "l14",
-   "speaker": "narator",
-   "text": "She grabbed that giant key with both hands.",
-   "durationSec": 2.9
-  },
-  {
-   "id": "l15",
-   "speaker": "arsy",
-   "text": "Got you! ...Why are you flat?",
-   "durationSec": 2.2
-  },
-  {
-   "id": "l16",
-   "speaker": "narator",
-   "text": "The real key was riding on her backpack.",
-   "durationSec": 2.9
-  },
-  {
-   "id": "l17",
-   "speaker": "arsy",
-   "text": "You weren't stealing it. You were showing me.",
-   "durationSec": 2.9
-  },
-  {
-   "id": "l18",
-   "speaker": "arsy",
-   "text": "Mission complete. Sort of.",
-   "durationSec": 1.7
-  },
-  {
-   "id": "l19",
-   "speaker": "narator",
-   "text": "Six floors down, the door finally opened.",
-   "durationSec": 2.7
-  },
-  {
-   "id": "l20",
-   "speaker": "arsy",
-   "text": "Next time, shadow, just point.",
-   "durationSec": 2.0
-  }
- ],
- "shots": [
-  {
-   "id": "s010",
-   "scene": "teras-pintu-arsy",
-   "set": "teras-pintu-senja",
-   "camera": "tuduh-depan",
-   "motion": [
-    "tuduh"
-   ],
-   "intent": "Arsy menuduh bayangannya mencuri kunci di depan pintu terkunci",
-   "lines": [
-    "l01",
-    "l02"
-   ],
-   "leadFrames": 12,
-   "tailFrames": 12,
-   "motivation": {
-    "because": "awal",
-    "action": "Arsy baru pulang, pintunya terkunci, dan bayangan kunci raksasa ada di pintu itu",
-    "camera": {
-     "reason": "kenalkan",
-     "on": "kuas-arsy",
-     "why": "Arsy separuh bawah frame dan bayangan kunci di atasnya harus terbaca dalam tiga detik pertama",
-     "move": "kamera mendekat perlahan supaya tuduhan Arsy makin menekan penonton"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: menuduh bayangannya sendiri",
-     "bayangan-kunci": "tanam: bayangan memegang kunci raksasa yang akan diraih di lantai enam",
-     "kunci-asli": "tanam: kunci kecil berkilau di tali ransel dekat lampu",
-     "pintu-rumah": "tanam: pintu terkunci yang akan terbuka di akhir film",
-     "lampu-teras": "pemicu: lampu rendah yang memproyeksikan bayangan raksasa",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli",
-     "kucing-teras": "tempat: kucing tetangga di pagar teras yang ditinggali",
-     "kuas-tetangga": "tempat: tetangga berkepang di teras sebelah selagi arsy menuduh bayangannya mencuri kunci di depan pintu terkunci"
-    },
-    "set": "Teras pintu rumah senja hari, tempat Arsy terkunci di luar rumahnya sendiri"
-   },
-   "events": [
-    {
-     "at": "tuduh.tunjuk",
-     "sound": "denting",
-     "gainDb": -6
-    },
-    {
-     "at": "tuduh.sadar",
-     "sound": "kucing-ngeong",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s020",
-   "scene": "teras-pintu-arsy",
-   "set": "teras-pintu-senja",
-   "camera": "misi-dekat",
-   "motion": [
-    "misi"
-   ],
-   "intent": "Arsy membetulkan kuncir lalu menulis misi menangkap pencuri kunci",
-   "lines": [
-    "l03",
-    "l04"
-   ],
-   "leadFrames": 10,
-   "tailFrames": 8,
-   "motivation": {
-    "because": "s010",
-    "action": "Tuduhannya berubah jadi misi resmi supaya gengsinya tidak kalah dari bayangan",
-    "camera": {
-     "reason": "detail",
-     "on": "kuas-arsy",
-     "why": "Kebiasaan membetulkan kuncir dan kertas misi harus terbaca dekat sebelum pengejaran",
-     "move": "kamera mendekat ke kertas misi saat Arsy menulisnya"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: menyiapkan diri dan menulis misi",
-     "kertas-misi": "tanam: kertas misi yang nanti dicoret di akhir",
-     "bayangan-kunci": "lawan: menunggu di pintu sambil memegang kunci",
-     "ransel": "petunjuk: tali ransel tempat kunci asli tergantung",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy",
-     "pintu-rumah": "taruhan: pintu rumah yang masih terkunci",
-     "lampu-teras": "pemicu: lampu rendah yang memproyeksikan bayangan raksasa selagi arsy membetulkan kuncir lalu menulis misi menangkap pencuri kunci",
-     "kuas-tetangga": "tempat: tetangga berkepang di teras sebelah selagi arsy membetulkan kuncir lalu menulis misi menangkap pencuri kunci"
-    }
-   },
-   "link": {
-    "kind": "cause",
-    "why": "Tuduhan di pintu langsung berubah menjadi misi tertulis"
-   },
-   "events": [
-    {
-     "at": "misi.menulis",
-     "sound": "kertas-sobek",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s030",
-   "scene": "tangga-enam-lantai",
-   "set": "tangga-bordes",
-   "camera": "kejar1-ikut",
-   "motion": [
-    "kejar1"
-   ],
-   "intent": "Bayangan meluncur naik dinding bordes dan Arsy mengejarnya naik tangga",
-   "lines": [
-    "l05",
-    "l06"
-   ],
-   "leadFrames": 8,
-   "tailFrames": 19,
-   "motivation": {
-    "because": "s020",
-    "action": "Bayangan bergerak naik, jadi Arsy harus mengejarnya sekarang juga",
-    "camera": {
-     "reason": "ikuti",
-     "on": "kuas-arsy",
-     "why": "Kamera mengikuti Arsy naik supaya bayangan yang selalu di atas tetap terlihat",
-     "move": "kamera mengikuti Arsy naik tangga mengejar bayangan"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: berlari naik mengejar bayangan",
-     "bayangan-kunci": "lawan: meluncur satu bordes di atasnya",
-     "lampu-bordes": "pemicu: lampu lantai ini memproyeksikan kunci ransel ke atas",
-     "plakat-lantai": "petunjuk: nomor lantai satu menandai awal pengejaran",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi bayangan meluncur naik dinding bordes dan Arsy mengejarnya naik tangga",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi bayangan meluncur naik dinding bordes dan Arsy mengejarnya naik tangga",
-     "kuas-ibu2": "tempat: ibu lantai dua yang menonton dari bordesnya"
-    },
-    "set": "Tangga dan bordes gedung enam lantai yang berpenghuni, medan pengejaran ke atas"
-   },
-   "link": {
-    "kind": "action",
-    "why": "Gerak menulis misi berlanjut menjadi lari mengejar bayangan yang bergerak"
-   },
-   "allowCut": true,
-   "events": [
-    {
-     "at": "kejar1.lari",
-     "sound": "langkah-batu",
-     "gainDb": -6
-    },
-    {
-     "at": "kejar1.sampai",
-     "sound": "desir-cepat",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s040",
-   "scene": "tangga-enam-lantai",
-   "set": "tangga-bordes",
-   "camera": "ortiz-depan",
-   "motion": [
-    "ortiz"
-   ],
-   "intent": "Mr. Ortiz menyapa Arsy yang menyelip melewatinya tanpa mau dibantu",
-   "lines": [
-    "l07",
-    "l08"
-   ],
-   "leadFrames": 12,
-   "tailFrames": 12,
-   "motivation": {
-    "because": "s030",
-    "action": "Mr. Ortiz mengenal kebiasaan Arsy, tetapi Arsy menolak bantuan karena gengsi",
-    "camera": {
-     "reason": "reaksi",
-     "on": "kuas-ortiz",
-     "why": "Wajah Mr. Ortiz yang geli dan Arsy yang menyelip harus terbaca bersamaan",
-     "move": "kamera bergeser mengikuti Arsy menyelip melewati Mr. Ortiz"
-    },
-    "elements": {
-     "kuas-ortiz": "pelaku: menyapa sambil memegang panci sup",
-     "kuas-arsy": "pelaku: menyelip lewat menolak bantuan",
-     "panci-sup": "tempat: sup tetangga yang menunjukkan bordes ini ditinggali",
-     "bayangan-kunci": "lawan: sudah menunggu satu lantai di atas",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi mr. Ortiz menyapa Arsy yang menyelip melewatinya tanpa mau dibantu",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi mr. Ortiz menyapa Arsy yang menyelip melewatinya tanpa mau dibantu",
-     "lampu-bordes": "pemicu: lampu bordes yang memproyeksikan kunci ke dinding atas"
-    }
-   },
-   "link": {
-    "kind": "place",
-    "why": "Pengejaran naik sampai ke bordes tempat Mr. Ortiz berdiri"
-   },
-   "events": [
-    {
-     "at": "ortiz.selip",
-     "sound": "langkah-batu",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s050",
-   "scene": "tangga-enam-lantai",
-   "set": "tangga-bordes",
-   "camera": "naik23-tumpuk",
-   "motion": [
-    "naik23"
-   ],
-   "intent": "Arsy melewati lantai dua dan tiga, kunci tetap di luar jangkauan",
-   "lines": [
-    "l09"
-   ],
-   "leadFrames": 10,
-   "tailFrames": 19,
-   "motivation": {
-    "because": "s040",
-    "action": "Setiap lantai yang dilewati bayangan muncul lagi di atasnya",
-    "camera": {
-     "reason": "kecilkan",
-     "on": "kuas-arsy",
-     "why": "Dua bordes bertumpuk dalam portrait menunjukkan ketinggian yang sudah ditempuh",
-     "move": "kamera naik mengikuti Arsy melewati dua bordes bertumpuk"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: terus naik melewati tetangga",
-     "kuas-ibu2": "tempat: ibu lantai dua dengan keranjang cucian",
-     "kuas-bocah3": "tempat: anak lantai tiga dengan bolanya",
-     "plakat-lantai": "petunjuk: nomor dua dan tiga menghitung pengejaran",
-     "bayangan-kunci": "lawan: tetap satu bordes di atas Arsy",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy melewati lantai dua dan tiga, kunci tetap di luar jangkauan",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy melewati lantai dua dan tiga, kunci tetap di luar jangkauan"
-    }
-   },
-   "link": {
-    "kind": "place",
-    "why": "Sesudah bordes Mr. Ortiz, pengejaran berlanjut ke lantai dua dan tiga"
-   },
-   "allowCut": true,
-   "events": [
-    {
-     "at": "naik23.lantai2",
-     "sound": "langkah-batu",
-     "gainDb": -6
-    },
-    {
-     "at": "naik23.lantai3",
-     "sound": "langkah-batu",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s060",
-   "scene": "tangga-enam-lantai",
-   "set": "tangga-bordes",
-   "camera": "kantong-depan",
-   "motion": [
-    "kantong"
-   ],
-   "intent": "Arsy berteriak bahwa bayangan tidak punya kantong, nenek ikut menengadah",
-   "lines": [
-    "l10"
-   ],
-   "leadFrames": 10,
-   "tailFrames": 22,
-   "motivation": {
-    "because": "s050",
-    "action": "Logika Arsy akhirnya protes, tetapi kakinya sudah terlanjur mengejar",
-    "camera": {
-     "reason": "reaksi",
-     "on": "kuas-arsy",
-     "why": "Teriakan ke atas dan reaksi nenek di sampingnya adalah lelucon shot ini",
-     "move": "kamera mendekat saat Arsy berteriak ke bayangan di atas"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: menunjuk dan berteriak ke bayangan",
-     "kuas-nenek4": "pelaku: ikut menengadah sambil menyiram tanaman",
-     "penyiram": "tempat: tanaman bordes yang disiram nenek lantai empat",
-     "bayangan-kunci": "lawan: kunci raksasa tanpa kantong untuk menyimpannya",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy berteriak bahwa bayangan tidak punya kantong, nenek ikut menengadah",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy berteriak bahwa bayangan tidak punya kantong, nenek ikut menengadah"
-    }
-   },
-   "link": {
-    "kind": "cause",
-    "why": "Kunci yang tidak pernah terjangkau memicu protes logika Arsy"
-   }
-  },
-  {
-   "id": "s070",
-   "scene": "tangga-enam-lantai",
-   "set": "tangga-bordes",
-   "camera": "lantai5-dekat",
-   "motion": [
-    "lantai5"
-   ],
-   "intent": "Di lantai lima Arsy lelah dan tidak membetulkan kuncirnya",
-   "lines": [
-    "l11",
-    "l12"
-   ],
-   "leadFrames": 8,
-   "tailFrames": 6,
-   "motivation": {
-    "because": "s060",
-    "action": "Tenaga dan gengsi Arsy habis di lantai lima, kebiasaan membetulkan kuncir hilang",
-    "camera": {
-     "reason": "reaksi",
-     "on": "kuas-arsy",
-     "why": "Kepala tertunduk dan kuncir yang tidak dibetulkan harus terbaca dekat",
-     "move": "kamera mendekat perlahan ke kelelahan Arsy di lantai lima"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: mengaku mungkin tidak bisa menangkap bayangan",
-     "kuas-pria5": "tempat: tetangga lantai lima yang menatap cemas",
-     "kantong-belanja": "tempat: belanjaan tetangga di bordes lima",
-     "bayangan-kunci": "lawan: masih di luar jangkauan di dinding atas",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi di lantai lima Arsy lelah dan tidak membetulkan kuncirnya",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi di lantai lima Arsy lelah dan tidak membetulkan kuncirnya"
-    }
-   },
-   "link": {
-    "kind": "place",
-    "why": "Satu lantai lagi sesudah protesnya, tenaga Arsy habis di bordes lima"
-   },
-   "events": [
-    {
-     "at": "lantai5.lelah",
-     "sound": "kain-kibar",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s080",
-   "scene": "bordes-skylight",
-   "set": "bordes-skylight",
-   "camera": "sudut-depan",
-   "motion": [
-    "sudut"
-   ],
-   "intent": "Arsy memojokkan bayangan di bordes enam bawah skylight",
-   "lines": [
-    "l13"
-   ],
-   "leadFrames": 12,
-   "tailFrames": 14,
-   "motivation": {
-    "because": "s070",
-    "action": "Sesudah mengaku kalah, Arsy menemukan bayangan terpojok di lantai teratas",
-    "camera": {
-     "reason": "kenalkan",
-     "on": "kuas-arsy",
-     "why": "Skylight dan plakat enam menandai ini lantai terakhir pengejaran",
-     "move": "kamera bergeser mengikuti Arsy memojokkan bayangan di skylight"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: masuk memojokkan bayangan",
-     "bayangan-kunci": "lawan: terpojok di dinding bawah skylight",
-     "skylight": "tempat: cahaya senja dari atap bordes teratas",
-     "plakat-lantai": "petunjuk: nomor enam, lantai terakhir",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy memojokkan bayangan di bordes enam bawah skylight",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy memojokkan bayangan di bordes enam bawah skylight",
-     "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy memojokkan bayangan di bordes enam bawah skylight"
-    },
-    "set": "Bordes lantai enam bawah skylight, ujung tangga tempat bayangan tidak bisa naik lagi"
-   },
-   "link": {
-    "kind": "place",
-    "why": "Dari bordes lima Arsy naik ke lantai teratas bawah skylight"
-   },
-   "allowCut": true
-  },
-  {
-   "id": "s090",
-   "scene": "bordes-skylight",
-   "set": "bordes-skylight",
-   "camera": "raih-serong",
-   "motion": [
-    "raih"
-   ],
-   "intent": "Arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata",
-   "lines": [
-    "l14"
-   ],
-   "leadFrames": 8,
-   "tailFrames": 12,
-   "motivation": {
-    "because": "s080",
-    "action": "Bayangan terpojok, jadi Arsy akhirnya bisa meraih kunci raksasa itu",
-    "camera": {
-     "reason": "detail",
-     "on": "kuas-arsy",
-     "why": "Profil Arsy dan tangannya di dinding membuktikan kunci itu rata",
-     "move": "kamera mendekat ke tangan Arsy yang meraih kunci rata"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: meraih kunci lalu menatap telapak bernoda tinta",
-     "bayangan-kunci": "bayar: kunci raksasa ternyata rata menempel dinding",
-     "skylight": "tempat: cahaya skylight di atas momen penangkapan",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata",
-     "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata"
-    }
-   },
-   "link": {
-    "kind": "action",
-    "why": "Memojokkan bayangan berlanjut langsung menjadi meraih kuncinya"
-   },
-   "events": [
-    {
-     "at": "raih.pegang",
-     "sound": "genggam",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s100",
-   "scene": "bordes-skylight",
-   "set": "bordes-skylight",
-   "camera": "ungkap-dekat",
-   "motion": [
-    "ungkap"
-   ],
-   "intent": "Arsy sadar kunci raksasa rata, lalu kunci asli terungkap di tali ranselnya",
-   "lines": [
-    "l15",
-    "l16"
-   ],
-   "leadFrames": 12,
-   "tailFrames": 12,
-   "motivation": {
-    "because": "s090",
-    "action": "Kunci rata di dinding membuat Arsy melihat kunci kecil yang selama ini di ranselnya",
-    "camera": {
-     "reason": "ungkap",
-     "on": "kuas-arsy",
-     "why": "Kunci kecil di tali ransel harus ditemukan penonton pada pengungkapan ini",
-     "move": "kamera mendekat ke kunci kecil di tali ransel Arsy"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: sadar kunci ada di ranselnya sendiri",
-     "kunci-asli": "bayar: kunci emas kecil yang sejak awal di tali ransel",
-     "ransel": "petunjuk: tali menyilang tempat kunci tergantung dekat lampu",
-     "lampu-bordes": "pemicu: lampu rendah yang membuat bayangan kunci jadi raksasa",
-     "bayangan-kunci": "petunjuk: bayangan raksasa sejajar dengan kunci kecilnya",
-     "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi kunci asli terungkap berayun di tali ransel arsy"
-    }
-   },
-   "link": {
-    "kind": "look",
-    "why": "Tatapan Arsy dari telapak bernoda tinta turun ke kunci di tali ranselnya"
-   },
-   "events": [
-    {
-     "at": "ungkap.bunyi",
-     "sound": "denting",
-     "gainDb": -18
-    }
-   ]
-  },
-  {
-   "id": "s110",
-   "scene": "bordes-skylight",
-   "set": "bordes-skylight",
-   "camera": "maaf-depan",
-   "motion": [
-    "maaf"
-   ],
-   "intent": "Arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci",
-   "lines": [
-    "l17"
-   ],
-   "leadFrames": 12,
-   "tailFrames": 12,
-   "motivation": {
-    "because": "s100",
-    "action": "Arsy sadar bayangannya bukan pencuri melainkan penunjuk kunci",
-    "camera": {
-     "reason": "reaksi",
-     "on": "kuas-arsy",
-     "why": "Wajah malu Arsy dan bayangan yang mengecil adalah inti shot ini",
-     "move": "kamera mendekat perlahan saat Arsy meminta maaf"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: meminta maaf dengan tangan terbuka",
-     "bayangan-kunci": "pelaku: bayangan mengecil sesudah dituduh salah",
-     "skylight": "tempat: cahaya senja melembutkan permintaan maaf",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci",
-     "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci"
-    }
-   },
-   "link": {
-    "kind": "cause",
-    "why": "Pengungkapan kunci asli mengubah tuduhan menjadi permintaan maaf"
-   }
-  },
-  {
-   "id": "s120",
-   "scene": "bordes-skylight",
-   "set": "bordes-skylight",
-   "camera": "coret-dekat",
-   "motion": [
-    "coret"
-   ],
-   "intent": "Arsy menunjukkan kertas misi yang dicoret dan ditulis ulang",
-   "lines": [
-    "l18"
-   ],
-   "leadFrames": 10,
-   "tailFrames": 14,
-   "motivation": {
-    "because": "s110",
-    "action": "Misi harus ditutup resmi walau hasilnya memalukan",
-    "camera": {
-     "reason": "detail",
-     "on": "kuas-arsy",
-     "why": "Coretan silang di kertas misi adalah bukti akhir misinya",
-     "move": "kamera mendekat ke kertas misi yang dicoret Arsy"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: mengangkat kertas misi yang dicoret",
-     "kertas-misi": "bayar: misi pencuri kunci dicoret dan ditulis ulang",
-     "bayangan-kunci": "tempat: bayangan kecil menemani penutupan misi",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy menunjukkan kertas misi yang dicoret dan ditulis ulang",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy menunjukkan kertas misi yang dicoret dan ditulis ulang",
-     "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy menunjukkan kertas misi yang dicoret dan ditulis ulang"
-    }
-   },
-   "link": {
-    "kind": "cause",
-    "why": "Permintaan maaf ditutup dengan mencoret kertas misi"
-   },
-   "events": [
-    {
-     "at": "coret.coret",
-     "sound": "kertas-sobek",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s130",
-   "scene": "tangga-enam-lantai",
-   "set": "tangga-bordes",
-   "camera": "turun-ikut",
-   "motion": [
-    "turun"
-   ],
-   "intent": "Arsy berlari turun enam lantai melewati tetangga yang melambai",
-   "lines": [
-    "l19"
-   ],
-   "leadFrames": 10,
-   "tailFrames": 24,
-   "motivation": {
-    "because": "s120",
-    "action": "Kunci sudah ketemu, jadi Arsy turun membuka pintunya",
-    "camera": {
-     "reason": "ikuti",
-     "on": "kuas-arsy",
-     "why": "Kamera mengikuti turunnya Arsy melewati bordes yang tadi dikejar naik",
-     "move": "kamera mengikuti Arsy berlari turun melewati para tetangga"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: berlari turun dengan kunci yang ketemu",
-     "kuas-ortiz": "pelaku: melambai dari bordesnya",
-     "kuas-ibu2": "tempat: ibu lantai dua menonton Arsy turun",
-     "bayangan-kunci": "tempat: bayangan kecil kini mengikuti di belakang",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy berlari turun enam lantai melewati tetangga yang melambai",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy berlari turun enam lantai melewati tetangga yang melambai"
-    },
-    "set": "Tangga bordes yang sama kini dilewati Arsy turun pulang"
-   },
-   "link": {
-    "kind": "place",
-    "why": "Sesudah misi dicoret di lantai enam, Arsy turun kembali ke pintunya"
-   },
-   "allowCut": true,
-   "events": [
-    {
-     "at": "turun.turun",
-     "sound": "langkah-batu",
-     "gainDb": -6
-    }
-   ]
-  },
-  {
-   "id": "s140",
-   "scene": "teras-pintu-arsy",
-   "set": "teras-pintu-senja",
-   "camera": "pulang-depan",
-   "motion": [
-    "pulang"
-   ],
-   "intent": "Arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali",
-   "lines": [
-    "l20"
-   ],
-   "leadFrames": 14,
-   "tailFrames": 22,
-   "motivation": {
-    "because": "s130",
-    "action": "Pintu akhirnya terbuka dan Arsy menyelamatkan gengsinya di depan bayangannya",
-    "camera": {
-     "reason": "lega",
-     "on": "kuas-arsy",
-     "why": "Pintu terbuka dan bayangan kecil di kaki menutup lingkaran gambar pembuka",
-     "move": "kamera mendekat perlahan ke Arsy di ambang pintu terbuka"
-    },
-    "elements": {
-     "kuas-arsy": "pelaku: berdiri di ambang pintu terbuka",
-     "kertas-misi": "petunjuk: kertas tercoret dibawa pulang sebagai bukti misi",
-     "bayangan-kunci": "petunjuk: bayangan kini kecil rata di kaki Arsy",
-     "pintu-rumah": "bayar: pintu yang tadi terkunci kini terbuka",
-     "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali",
-     "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali",
-     "kuas-tetangga": "tempat: tetangga berkepang di teras sebelah selagi arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali"
-    },
-    "set": "Teras pintu rumah yang sama, kini pintunya terbuka"
-   },
-   "link": {
-    "kind": "place",
-    "why": "Turun enam lantai berakhir di pintu rumah yang akhirnya terbuka"
-   },
-   "events": [
-    {
-     "at": "pulang.pintuTerbuka",
-     "sound": "pintu-kayu",
-     "gainDb": -6
-    }
-   ]
-  }
- ],
- "score": {
-  "key": "D",
-  "gainDb": -10,
-  "sections": [
-   {
-    "from": "s010",
-    "mood": "penasaran",
-    "energy": [
-     0.3,
-     0.4
-    ],
-    "theme": "buka",
-    "why": "Tuduhan serius pada bayangan, penonton belum tahu triknya"
-   },
-   {
-    "from": "s030",
-    "mood": "kejar",
-    "energy": [
-     0.65,
-     0.75
-    ],
-    "theme": "potong",
-    "why": "Pengejaran naik tangga dimulai"
-   },
-   {
-    "from": "s050",
-    "mood": "jahil",
-    "energy": [
-     0.5,
-     0.55
-    ],
-    "theme": "tanya",
-    "why": "Lantai dua tiga lewat, kunci tetap di atas"
-   },
-   {
-    "from": "s070",
-    "mood": "sepi",
-    "energy": [
-     0.25,
-     0.3
-    ],
-    "theme": "tanya",
-    "why": "Lantai lima, kuncir tidak dibetulkan, gengsi runtuh"
-   },
-   {
-    "from": "s090",
-    "mood": "tegang",
-    "energy": [
-     0.4,
-     0.45
-    ],
-    "theme": "tidak",
-    "why": "Raihan dua tangan ke kunci raksasa, gambar memimpin"
-   },
-   {
-    "from": "s100",
-    "mood": "lega",
-    "energy": [
-     0.35,
-     0.45
-    ],
-    "theme": "jawab",
-    "why": "Kunci asli berdenting di ransel, masalah selesai"
-   },
-   {
-    "from": "s130",
-    "mood": "riang",
-    "energy": [
-     0.55,
-     0.6
-    ],
-    "theme": "utuh",
-    "why": "Turun enam lantai pulang"
-   }
+  "episode": "her-shadow-stole-the-key",
+  "label": "DRAF",
+  "style": "style-03",
+  "revision": "r001",
+  "fps": 24,
+  "size": [
+    1080,
+    1920
   ],
-  "hits": [
-   {
-    "shot": "s090",
-    "at": "raih.pegang",
-    "do": "henti",
-    "why": "Dunia berhenti saat tangan menyentuh kunci rata"
-   }
+  "seed": 7,
+  "samples": 16,
+  "captions": {
+    "mode": "phrase",
+    "y": 0.76
+  },
+  "cast": [
+    {
+      "id": "arsy",
+      "rig": "kuas-arsy",
+      "engine": "uji",
+      "preset": "tinggi",
+      "voiceGender": "perempuan"
+    },
+    {
+      "id": "narator",
+      "role": "narrator"
+    },
+    {
+      "id": "ortiz",
+      "rig": "kuas-ortiz",
+      "voiceGender": "laki-laki"
+    },
+    {
+      "id": "ibu2",
+      "rig": "kuas-ibu2",
+      "voiceGender": "perempuan"
+    },
+    {
+      "id": "bocah3",
+      "rig": "kuas-bocah3",
+      "voiceGender": "laki-laki"
+    },
+    {
+      "id": "nenek4",
+      "rig": "kuas-nenek4",
+      "voiceGender": "perempuan"
+    },
+    {
+      "id": "pria5",
+      "rig": "kuas-pria5",
+      "voiceGender": "laki-laki"
+    },
+    {
+      "id": "tetangga",
+      "rig": "kuas-tetangga",
+      "voiceGender": "perempuan"
+    },
+    {
+      "id": "penghuni6",
+      "rig": "kuas-penghuni6",
+      "voiceGender": "perempuan"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "arsy",
+      "text": "My shadow stole my key. I saw it.",
+      "durationSec": 2.5
+    },
+    {
+      "id": "l02",
+      "speaker": "narator",
+      "text": "The door was locked. The key looked enormous.",
+      "durationSec": 2.9
+    },
+    {
+      "id": "l03",
+      "speaker": "arsy",
+      "text": "Nobody steals from me in my own building.",
+      "durationSec": 2.9
+    },
+    {
+      "id": "l04",
+      "speaker": "arsy",
+      "text": "Mission: catch the key thief.",
+      "durationSec": 1.8
+    },
+    {
+      "id": "l05",
+      "speaker": "arsy",
+      "text": "Oh no you don't!",
+      "durationSec": 1.3
+    },
+    {
+      "id": "l06",
+      "speaker": "arsy",
+      "text": "Hey! Those are my stairs!",
+      "durationSec": 1.7
+    },
+    {
+      "id": "l07",
+      "speaker": "ortiz",
+      "text": "Racing your shadow again, Arsy?",
+      "durationSec": 1.9
+    },
+    {
+      "id": "l08",
+      "speaker": "arsy",
+      "text": "It's winning. Don't help.",
+      "durationSec": 1.5
+    },
+    {
+      "id": "l09",
+      "speaker": "narator",
+      "text": "Floor two. Floor three. Still out of reach.",
+      "durationSec": 3.1
+    },
+    {
+      "id": "l10",
+      "speaker": "arsy",
+      "text": "You don't even have pockets!",
+      "durationSec": 1.9
+    },
+    {
+      "id": "l11",
+      "speaker": "narator",
+      "text": "On floor five, she didn't fix her ponytail.",
+      "durationSec": 3.1
+    },
+    {
+      "id": "l12",
+      "speaker": "arsy",
+      "text": "Okay... maybe I can't catch a shadow.",
+      "durationSec": 2.6
+    },
+    {
+      "id": "l13",
+      "speaker": "arsy",
+      "text": "Floor six. Nowhere left to hide.",
+      "durationSec": 2.3
+    },
+    {
+      "id": "l14",
+      "speaker": "narator",
+      "text": "She grabbed that giant key with both hands.",
+      "durationSec": 2.9
+    },
+    {
+      "id": "l15",
+      "speaker": "arsy",
+      "text": "Got you! ...Why are you flat?",
+      "durationSec": 2.2
+    },
+    {
+      "id": "l16",
+      "speaker": "narator",
+      "text": "The real key was riding on her backpack.",
+      "durationSec": 2.9
+    },
+    {
+      "id": "l17",
+      "speaker": "arsy",
+      "text": "You weren't stealing it. You were showing me.",
+      "durationSec": 2.9
+    },
+    {
+      "id": "l18",
+      "speaker": "arsy",
+      "text": "Mission complete. Sort of.",
+      "durationSec": 1.7
+    },
+    {
+      "id": "l19",
+      "speaker": "narator",
+      "text": "Six floors down, the door finally opened.",
+      "durationSec": 2.7
+    },
+    {
+      "id": "l20",
+      "speaker": "arsy",
+      "text": "Next time, shadow, just point.",
+      "durationSec": 2.0
+    }
+  ],
+  "shots": [
+    {
+      "id": "s010",
+      "scene": "teras-pintu-arsy",
+      "set": "teras-pintu-senja",
+      "camera": "tuduh-depan",
+      "motion": [
+        "tuduh"
+      ],
+      "intent": "Arsy menuduh bayangannya mencuri kunci di depan pintu terkunci",
+      "lines": [
+        "l01",
+        "l02"
+      ],
+      "leadFrames": 12,
+      "tailFrames": 12,
+      "motivation": {
+        "because": "awal",
+        "action": "Arsy baru pulang, pintunya terkunci, dan bayangan kunci raksasa ada di pintu itu",
+        "camera": {
+          "reason": "kenalkan",
+          "on": "kuas-arsy",
+          "why": "Arsy separuh bawah frame dan bayangan kunci di atasnya harus terbaca dalam tiga detik pertama",
+          "move": "kamera mendekat perlahan supaya tuduhan Arsy makin menekan penonton"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: menuduh bayangannya sendiri",
+          "bayangan-kunci": "tanam: bayangan memegang kunci raksasa yang akan diraih di lantai enam",
+          "kunci-asli": "tanam: kunci kecil berkilau di tali ransel dekat lampu",
+          "pintu-rumah": "tanam: pintu terkunci yang akan terbuka di akhir film",
+          "lampu-teras": "pemicu: lampu rendah yang memproyeksikan bayangan raksasa",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli",
+          "kucing-teras": "tempat: kucing tetangga di pagar teras yang ditinggali",
+          "kuas-tetangga": "tempat: tetangga berkepang di teras sebelah selagi arsy menuduh bayangannya mencuri kunci di depan pintu terkunci"
+        },
+        "set": "Teras pintu rumah senja hari, tempat Arsy terkunci di luar rumahnya sendiri"
+      },
+      "events": [
+        {
+          "at": "tuduh.tunjuk",
+          "sound": "denting",
+          "gainDb": -6
+        },
+        {
+          "at": "tuduh.sadar",
+          "sound": "kucing-ngeong",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s020",
+      "scene": "teras-pintu-arsy",
+      "set": "teras-pintu-senja",
+      "camera": "misi-dekat",
+      "motion": [
+        "misi"
+      ],
+      "intent": "Arsy membetulkan kuncir lalu menulis misi menangkap pencuri kunci",
+      "lines": [
+        "l03",
+        "l04"
+      ],
+      "leadFrames": 10,
+      "tailFrames": 8,
+      "motivation": {
+        "because": "s010",
+        "action": "Tuduhannya berubah jadi misi resmi supaya gengsinya tidak kalah dari bayangan",
+        "camera": {
+          "reason": "detail",
+          "on": "kuas-arsy",
+          "why": "Kebiasaan membetulkan kuncir dan kertas misi harus terbaca dekat sebelum pengejaran",
+          "move": "kamera mendekat ke kertas misi saat Arsy menulisnya"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: menyiapkan diri dan menulis misi",
+          "kertas-misi": "tanam: kertas misi yang nanti dicoret di akhir",
+          "bayangan-kunci": "lawan: menunggu di pintu sambil memegang kunci",
+          "ransel": "petunjuk: tali ransel tempat kunci asli tergantung",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy",
+          "pintu-rumah": "taruhan: pintu rumah yang masih terkunci",
+          "lampu-teras": "pemicu: lampu rendah yang memproyeksikan bayangan raksasa selagi arsy membetulkan kuncir lalu menulis misi menangkap pencuri kunci",
+          "kuas-tetangga": "tempat: tetangga berkepang di teras sebelah selagi arsy membetulkan kuncir lalu menulis misi menangkap pencuri kunci"
+        }
+      },
+      "link": {
+        "kind": "cause",
+        "why": "Tuduhan di pintu langsung berubah menjadi misi tertulis"
+      },
+      "events": [
+        {
+          "at": "misi.menulis",
+          "sound": "kertas-sobek",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s030",
+      "scene": "tangga-enam-lantai",
+      "set": "tangga-bordes",
+      "camera": "kejar1-ikut",
+      "motion": [
+        "kejar1"
+      ],
+      "intent": "Bayangan meluncur naik dinding bordes dan Arsy mengejarnya naik tangga",
+      "lines": [
+        "l05",
+        "l06"
+      ],
+      "leadFrames": 8,
+      "tailFrames": 19,
+      "motivation": {
+        "because": "s020",
+        "action": "Bayangan bergerak naik, jadi Arsy harus mengejarnya sekarang juga",
+        "camera": {
+          "reason": "ikuti",
+          "on": "kuas-arsy",
+          "why": "Kamera mengikuti Arsy naik supaya bayangan yang selalu di atas tetap terlihat",
+          "move": "kamera mengikuti Arsy naik tangga mengejar bayangan"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: berlari naik mengejar bayangan",
+          "bayangan-kunci": "lawan: meluncur satu bordes di atasnya",
+          "lampu-bordes": "pemicu: lampu lantai ini memproyeksikan kunci ransel ke atas",
+          "plakat-lantai": "petunjuk: nomor lantai satu menandai awal pengejaran",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi bayangan meluncur naik dinding bordes dan Arsy mengejarnya naik tangga",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi bayangan meluncur naik dinding bordes dan Arsy mengejarnya naik tangga",
+          "kuas-ibu2": "tempat: ibu lantai dua yang menonton dari bordesnya"
+        },
+        "set": "Tangga dan bordes gedung enam lantai yang berpenghuni, medan pengejaran ke atas"
+      },
+      "link": {
+        "kind": "action",
+        "why": "Gerak menulis misi berlanjut menjadi lari mengejar bayangan yang bergerak"
+      },
+      "allowCut": true,
+      "events": [
+        {
+          "at": "kejar1.lari",
+          "sound": "langkah-batu",
+          "gainDb": -6
+        },
+        {
+          "at": "kejar1.sampai",
+          "sound": "desir-cepat",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s040",
+      "scene": "tangga-enam-lantai",
+      "set": "tangga-bordes",
+      "camera": "ortiz-depan",
+      "motion": [
+        "ortiz"
+      ],
+      "intent": "Mr. Ortiz menyapa Arsy yang menyelip melewatinya tanpa mau dibantu",
+      "lines": [
+        "l07",
+        "l08"
+      ],
+      "leadFrames": 12,
+      "tailFrames": 12,
+      "motivation": {
+        "because": "s030",
+        "action": "Mr. Ortiz mengenal kebiasaan Arsy, tetapi Arsy menolak bantuan karena gengsi",
+        "camera": {
+          "reason": "reaksi",
+          "on": "kuas-ortiz",
+          "why": "Wajah Mr. Ortiz yang geli dan Arsy yang menyelip harus terbaca bersamaan",
+          "move": "kamera bergeser mengikuti Arsy menyelip melewati Mr. Ortiz"
+        },
+        "elements": {
+          "kuas-ortiz": "pelaku: menyapa sambil memegang panci sup",
+          "kuas-arsy": "pelaku: menyelip lewat menolak bantuan",
+          "panci-sup": "tempat: sup tetangga yang menunjukkan bordes ini ditinggali",
+          "bayangan-kunci": "lawan: sudah menunggu satu lantai di atas",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi mr. Ortiz menyapa Arsy yang menyelip melewatinya tanpa mau dibantu",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi mr. Ortiz menyapa Arsy yang menyelip melewatinya tanpa mau dibantu",
+          "lampu-bordes": "pemicu: lampu bordes yang memproyeksikan kunci ke dinding atas"
+        }
+      },
+      "link": {
+        "kind": "place",
+        "why": "Pengejaran naik sampai ke bordes tempat Mr. Ortiz berdiri"
+      },
+      "events": [
+        {
+          "at": "ortiz.selip",
+          "sound": "langkah-batu",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s050",
+      "scene": "tangga-enam-lantai",
+      "set": "tangga-bordes",
+      "camera": "naik23-tumpuk",
+      "motion": [
+        "naik23"
+      ],
+      "intent": "Arsy melewati lantai dua dan tiga, kunci tetap di luar jangkauan",
+      "lines": [
+        "l09"
+      ],
+      "leadFrames": 10,
+      "tailFrames": 19,
+      "motivation": {
+        "because": "s040",
+        "action": "Setiap lantai yang dilewati bayangan muncul lagi di atasnya",
+        "camera": {
+          "reason": "kecilkan",
+          "on": "kuas-arsy",
+          "why": "Dua bordes bertumpuk dalam portrait menunjukkan ketinggian yang sudah ditempuh",
+          "move": "kamera naik mengikuti Arsy melewati dua bordes bertumpuk"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: terus naik melewati tetangga",
+          "kuas-ibu2": "tempat: ibu lantai dua dengan keranjang cucian",
+          "kuas-bocah3": "tempat: anak lantai tiga dengan bolanya",
+          "plakat-lantai": "petunjuk: nomor dua dan tiga menghitung pengejaran",
+          "bayangan-kunci": "lawan: tetap satu bordes di atas Arsy",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy melewati lantai dua dan tiga, kunci tetap di luar jangkauan",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy melewati lantai dua dan tiga, kunci tetap di luar jangkauan"
+        }
+      },
+      "link": {
+        "kind": "place",
+        "why": "Sesudah bordes Mr. Ortiz, pengejaran berlanjut ke lantai dua dan tiga"
+      },
+      "allowCut": true,
+      "events": [
+        {
+          "at": "naik23.lantai2",
+          "sound": "langkah-batu",
+          "gainDb": -6
+        },
+        {
+          "at": "naik23.lantai3",
+          "sound": "langkah-batu",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s060",
+      "scene": "tangga-enam-lantai",
+      "set": "tangga-bordes",
+      "camera": "kantong-depan",
+      "motion": [
+        "kantong"
+      ],
+      "intent": "Arsy berteriak bahwa bayangan tidak punya kantong, nenek ikut menengadah",
+      "lines": [
+        "l10"
+      ],
+      "leadFrames": 10,
+      "tailFrames": 22,
+      "motivation": {
+        "because": "s050",
+        "action": "Logika Arsy akhirnya protes, tetapi kakinya sudah terlanjur mengejar",
+        "camera": {
+          "reason": "reaksi",
+          "on": "kuas-arsy",
+          "why": "Teriakan ke atas dan reaksi nenek di sampingnya adalah lelucon shot ini",
+          "move": "kamera mendekat saat Arsy berteriak ke bayangan di atas"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: menunjuk dan berteriak ke bayangan",
+          "kuas-nenek4": "pelaku: ikut menengadah sambil menyiram tanaman",
+          "penyiram": "tempat: tanaman bordes yang disiram nenek lantai empat",
+          "bayangan-kunci": "lawan: kunci raksasa tanpa kantong untuk menyimpannya",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy berteriak bahwa bayangan tidak punya kantong, nenek ikut menengadah",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy berteriak bahwa bayangan tidak punya kantong, nenek ikut menengadah"
+        }
+      },
+      "link": {
+        "kind": "cause",
+        "why": "Kunci yang tidak pernah terjangkau memicu protes logika Arsy"
+      }
+    },
+    {
+      "id": "s070",
+      "scene": "tangga-enam-lantai",
+      "set": "tangga-bordes",
+      "camera": "lantai5-dekat",
+      "motion": [
+        "lantai5"
+      ],
+      "intent": "Di lantai lima Arsy lelah dan tidak membetulkan kuncirnya",
+      "lines": [
+        "l11",
+        "l12"
+      ],
+      "leadFrames": 8,
+      "tailFrames": 6,
+      "motivation": {
+        "because": "s060",
+        "action": "Tenaga dan gengsi Arsy habis di lantai lima, kebiasaan membetulkan kuncir hilang",
+        "camera": {
+          "reason": "reaksi",
+          "on": "kuas-arsy",
+          "why": "Kepala tertunduk dan kuncir yang tidak dibetulkan harus terbaca dekat",
+          "move": "kamera mendekat perlahan ke kelelahan Arsy di lantai lima"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: mengaku mungkin tidak bisa menangkap bayangan",
+          "kuas-pria5": "tempat: tetangga lantai lima yang menatap cemas",
+          "kantong-belanja": "tempat: belanjaan tetangga di bordes lima",
+          "bayangan-kunci": "lawan: masih di luar jangkauan di dinding atas",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi di lantai lima Arsy lelah dan tidak membetulkan kuncirnya",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi di lantai lima Arsy lelah dan tidak membetulkan kuncirnya"
+        }
+      },
+      "link": {
+        "kind": "place",
+        "why": "Satu lantai lagi sesudah protesnya, tenaga Arsy habis di bordes lima"
+      },
+      "events": [
+        {
+          "at": "lantai5.lelah",
+          "sound": "kain-kibar",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s080",
+      "scene": "bordes-skylight",
+      "set": "bordes-skylight",
+      "camera": "sudut-depan",
+      "motion": [
+        "sudut"
+      ],
+      "intent": "Arsy memojokkan bayangan di bordes enam bawah skylight",
+      "lines": [
+        "l13"
+      ],
+      "leadFrames": 12,
+      "tailFrames": 14,
+      "motivation": {
+        "because": "s070",
+        "action": "Sesudah mengaku kalah, Arsy menemukan bayangan terpojok di lantai teratas",
+        "camera": {
+          "reason": "kenalkan",
+          "on": "kuas-arsy",
+          "why": "Skylight dan plakat enam menandai ini lantai terakhir pengejaran",
+          "move": "kamera bergeser mengikuti Arsy memojokkan bayangan di skylight"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: masuk memojokkan bayangan",
+          "bayangan-kunci": "lawan: terpojok di dinding bawah skylight",
+          "skylight": "tempat: cahaya senja dari atap bordes teratas",
+          "plakat-lantai": "petunjuk: nomor enam, lantai terakhir",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy memojokkan bayangan di bordes enam bawah skylight",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy memojokkan bayangan di bordes enam bawah skylight",
+          "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy memojokkan bayangan di bordes enam bawah skylight"
+        },
+        "set": "Bordes lantai enam bawah skylight, ujung tangga tempat bayangan tidak bisa naik lagi"
+      },
+      "link": {
+        "kind": "place",
+        "why": "Dari bordes lima Arsy naik ke lantai teratas bawah skylight"
+      },
+      "allowCut": true
+    },
+    {
+      "id": "s090",
+      "scene": "bordes-skylight",
+      "set": "bordes-skylight",
+      "camera": "raih-serong",
+      "motion": [
+        "raih"
+      ],
+      "intent": "Arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata",
+      "lines": [
+        "l14"
+      ],
+      "leadFrames": 8,
+      "tailFrames": 12,
+      "motivation": {
+        "because": "s080",
+        "action": "Bayangan terpojok, jadi Arsy akhirnya bisa meraih kunci raksasa itu",
+        "camera": {
+          "reason": "detail",
+          "on": "kuas-arsy",
+          "why": "Profil Arsy dan tangannya di dinding membuktikan kunci itu rata",
+          "move": "kamera mendekat ke tangan Arsy yang meraih kunci rata"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: meraih kunci lalu menatap telapak bernoda tinta",
+          "bayangan-kunci": "bayar: kunci raksasa ternyata rata menempel dinding",
+          "skylight": "tempat: cahaya skylight di atas momen penangkapan",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata",
+          "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy meraih kunci bayangan dengan dua tangan dan sadar kunci itu rata"
+        }
+      },
+      "link": {
+        "kind": "action",
+        "why": "Memojokkan bayangan berlanjut langsung menjadi meraih kuncinya"
+      },
+      "events": [
+        {
+          "at": "raih.pegang",
+          "sound": "genggam",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s100",
+      "scene": "bordes-skylight",
+      "set": "bordes-skylight",
+      "camera": "ungkap-dekat",
+      "motion": [
+        "ungkap"
+      ],
+      "intent": "Arsy sadar kunci raksasa rata, lalu kunci asli terungkap di tali ranselnya",
+      "lines": [
+        "l15",
+        "l16"
+      ],
+      "leadFrames": 12,
+      "tailFrames": 12,
+      "motivation": {
+        "because": "s090",
+        "action": "Kunci rata di dinding membuat Arsy melihat kunci kecil yang selama ini di ranselnya",
+        "camera": {
+          "reason": "ungkap",
+          "on": "kuas-arsy",
+          "why": "Kunci kecil di tali ransel harus ditemukan penonton pada pengungkapan ini",
+          "move": "kamera mendekat ke kunci kecil di tali ransel Arsy"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: sadar kunci ada di ranselnya sendiri",
+          "kunci-asli": "bayar: kunci emas kecil yang sejak awal di tali ransel",
+          "ransel": "petunjuk: tali menyilang tempat kunci tergantung dekat lampu",
+          "lampu-bordes": "pemicu: lampu rendah yang membuat bayangan kunci jadi raksasa",
+          "bayangan-kunci": "petunjuk: bayangan raksasa sejajar dengan kunci kecilnya",
+          "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi kunci asli terungkap berayun di tali ransel arsy"
+        }
+      },
+      "link": {
+        "kind": "look",
+        "why": "Tatapan Arsy dari telapak bernoda tinta turun ke kunci di tali ranselnya"
+      },
+      "events": [
+        {
+          "at": "ungkap.bunyi",
+          "sound": "denting",
+          "gainDb": -18
+        }
+      ]
+    },
+    {
+      "id": "s110",
+      "scene": "bordes-skylight",
+      "set": "bordes-skylight",
+      "camera": "maaf-depan",
+      "motion": [
+        "maaf"
+      ],
+      "intent": "Arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci",
+      "lines": [
+        "l17"
+      ],
+      "leadFrames": 12,
+      "tailFrames": 12,
+      "motivation": {
+        "because": "s100",
+        "action": "Arsy sadar bayangannya bukan pencuri melainkan penunjuk kunci",
+        "camera": {
+          "reason": "reaksi",
+          "on": "kuas-arsy",
+          "why": "Wajah malu Arsy dan bayangan yang mengecil adalah inti shot ini",
+          "move": "kamera mendekat perlahan saat Arsy meminta maaf"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: meminta maaf dengan tangan terbuka",
+          "bayangan-kunci": "pelaku: bayangan mengecil sesudah dituduh salah",
+          "skylight": "tempat: cahaya senja melembutkan permintaan maaf",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci",
+          "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy meminta maaf pada bayangannya yang ternyata menunjukkan kunci"
+        }
+      },
+      "link": {
+        "kind": "cause",
+        "why": "Pengungkapan kunci asli mengubah tuduhan menjadi permintaan maaf"
+      }
+    },
+    {
+      "id": "s120",
+      "scene": "bordes-skylight",
+      "set": "bordes-skylight",
+      "camera": "coret-dekat",
+      "motion": [
+        "coret"
+      ],
+      "intent": "Arsy menunjukkan kertas misi yang dicoret dan ditulis ulang",
+      "lines": [
+        "l18"
+      ],
+      "leadFrames": 10,
+      "tailFrames": 14,
+      "motivation": {
+        "because": "s110",
+        "action": "Misi harus ditutup resmi walau hasilnya memalukan",
+        "camera": {
+          "reason": "detail",
+          "on": "kuas-arsy",
+          "why": "Coretan silang di kertas misi adalah bukti akhir misinya",
+          "move": "kamera mendekat ke kertas misi yang dicoret Arsy"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: mengangkat kertas misi yang dicoret",
+          "kertas-misi": "bayar: misi pencuri kunci dicoret dan ditulis ulang",
+          "bayangan-kunci": "tempat: bayangan kecil menemani penutupan misi",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy menunjukkan kertas misi yang dicoret dan ditulis ulang",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy menunjukkan kertas misi yang dicoret dan ditulis ulang",
+          "kuas-penghuni6": "tempat: penghuni lantai enam di pintunya selagi arsy menunjukkan kertas misi yang dicoret dan ditulis ulang"
+        }
+      },
+      "link": {
+        "kind": "cause",
+        "why": "Permintaan maaf ditutup dengan mencoret kertas misi"
+      },
+      "events": [
+        {
+          "at": "coret.coret",
+          "sound": "kertas-sobek",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s130",
+      "scene": "tangga-enam-lantai",
+      "set": "tangga-bordes",
+      "camera": "turun-ikut",
+      "motion": [
+        "turun"
+      ],
+      "intent": "Arsy berlari turun enam lantai melewati tetangga yang melambai",
+      "lines": [
+        "l19"
+      ],
+      "leadFrames": 10,
+      "tailFrames": 24,
+      "motivation": {
+        "because": "s120",
+        "action": "Kunci sudah ketemu, jadi Arsy turun membuka pintunya",
+        "camera": {
+          "reason": "ikuti",
+          "on": "kuas-arsy",
+          "why": "Kamera mengikuti turunnya Arsy melewati bordes yang tadi dikejar naik",
+          "move": "kamera mengikuti Arsy berlari turun melewati para tetangga"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: berlari turun dengan kunci yang ketemu",
+          "kuas-ortiz": "pelaku: melambai dari bordesnya",
+          "kuas-ibu2": "tempat: ibu lantai dua menonton Arsy turun",
+          "bayangan-kunci": "tempat: bayangan kecil kini mengikuti di belakang",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy berlari turun enam lantai melewati tetangga yang melambai",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy berlari turun enam lantai melewati tetangga yang melambai"
+        },
+        "set": "Tangga bordes yang sama kini dilewati Arsy turun pulang"
+      },
+      "link": {
+        "kind": "place",
+        "why": "Sesudah misi dicoret di lantai enam, Arsy turun kembali ke pintunya"
+      },
+      "allowCut": true,
+      "events": [
+        {
+          "at": "turun.turun",
+          "sound": "langkah-batu",
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "s140",
+      "scene": "teras-pintu-arsy",
+      "set": "teras-pintu-senja",
+      "camera": "pulang-depan",
+      "motion": [
+        "pulang"
+      ],
+      "intent": "Arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali",
+      "lines": [
+        "l20"
+      ],
+      "leadFrames": 14,
+      "tailFrames": 22,
+      "motivation": {
+        "because": "s130",
+        "action": "Pintu akhirnya terbuka dan Arsy menyelamatkan gengsinya di depan bayangannya",
+        "camera": {
+          "reason": "lega",
+          "on": "kuas-arsy",
+          "why": "Pintu terbuka dan bayangan kecil di kaki menutup lingkaran gambar pembuka",
+          "move": "kamera mendekat perlahan ke Arsy di ambang pintu terbuka"
+        },
+        "elements": {
+          "kuas-arsy": "pelaku: berdiri di ambang pintu terbuka",
+          "kertas-misi": "petunjuk: kertas tercoret dibawa pulang sebagai bukti misi",
+          "bayangan-kunci": "petunjuk: bayangan kini kecil rata di kaki Arsy",
+          "pintu-rumah": "bayar: pintu yang tadi terkunci kini terbuka",
+          "kunci-asli": "petunjuk: kunci kecil berkilau di tali ransel Arsy selagi arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali",
+          "ransel": "petunjuk: ransel Arsy yang talinya membawa kunci asli selagi arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali",
+          "kuas-tetangga": "tempat: tetangga berkepang di teras sebelah selagi arsy di ambang pintu terbuka menyuruh bayangannya menunjuk saja lain kali"
+        },
+        "set": "Teras pintu rumah yang sama, kini pintunya terbuka"
+      },
+      "link": {
+        "kind": "place",
+        "why": "Turun enam lantai berakhir di pintu rumah yang akhirnya terbuka"
+      },
+      "events": [
+        {
+          "at": "pulang.pintuTerbuka",
+          "sound": "pintu-kayu",
+          "gainDb": -6
+        }
+      ]
+    }
+  ],
+  "score": {
+    "key": "D",
+    "gainDb": -10,
+    "sections": [
+      {
+        "from": "s010",
+        "mood": "penasaran",
+        "energy": [
+          0.3,
+          0.4
+        ],
+        "theme": "buka",
+        "why": "Tuduhan serius pada bayangan, penonton belum tahu triknya"
+      },
+      {
+        "from": "s030",
+        "mood": "kejar",
+        "energy": [
+          0.65,
+          0.75
+        ],
+        "theme": "potong",
+        "why": "Pengejaran naik tangga dimulai"
+      },
+      {
+        "from": "s050",
+        "mood": "jahil",
+        "energy": [
+          0.5,
+          0.55
+        ],
+        "theme": "tanya",
+        "why": "Lantai dua tiga lewat, kunci tetap di atas"
+      },
+      {
+        "from": "s070",
+        "mood": "sepi",
+        "energy": [
+          0.25,
+          0.3
+        ],
+        "theme": "tanya",
+        "why": "Lantai lima, kuncir tidak dibetulkan, gengsi runtuh"
+      },
+      {
+        "from": "s090",
+        "mood": "tegang",
+        "energy": [
+          0.4,
+          0.45
+        ],
+        "theme": "tidak",
+        "why": "Raihan dua tangan ke kunci raksasa, gambar memimpin"
+      },
+      {
+        "from": "s100",
+        "mood": "lega",
+        "energy": [
+          0.35,
+          0.45
+        ],
+        "theme": "jawab",
+        "why": "Kunci asli berdenting di ransel, masalah selesai"
+      },
+      {
+        "from": "s130",
+        "mood": "riang",
+        "energy": [
+          0.55,
+          0.6
+        ],
+        "theme": "utuh",
+        "why": "Turun enam lantai pulang"
+      }
+    ],
+    "hits": [
+      {
+        "shot": "s090",
+        "at": "raih.pegang",
+        "do": "henti",
+        "why": "Dunia berhenti saat tangan menyentuh kunci rata"
+      }
+    ]
+  },
+  "ambience": [
+    {
+      "sound": "angin-atap",
+      "fromShot": "s010",
+      "toShot": "s140",
+      "gainDb": -14
+    }
   ]
- },
- "ambience": [
-  {
-   "sound": "angin-atap",
-   "fromShot": "s010",
-   "toShot": "s140",
-   "gainDb": -14
-  }
- ]
 }
