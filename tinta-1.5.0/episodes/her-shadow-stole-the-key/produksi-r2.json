@@ -1,0 +1,444 @@
+[
+  {
+    "step": "direct",
+    "sidik": "b58f862a572d5ecb",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899671.1059837,
+    "seconds": 1.39,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "29df7b3e0af2f50e",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899680.328007,
+    "seconds": 1.69,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "97bde7a6521cd2c1",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899685.7306674,
+    "seconds": 1.26,
+    "code": 1
+  },
+  {
+    "step": "rute",
+    "sidik": "97bde7a6521cd2c1",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/rute.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899687.2076998,
+    "seconds": 0.39,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "3d48f9da1ec978b8",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899698.4392133,
+    "seconds": 1.36,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "09a6aed994821d06",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899705.126893,
+    "seconds": 0.92,
+    "code": 0
+  },
+  {
+    "step": "rute",
+    "sidik": "09a6aed994821d06",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/rute.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899707.7170439,
+    "seconds": 0.43,
+    "code": 1
+  },
+  {
+    "step": "rute",
+    "sidik": "e0a88fe5eb40bac0",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/rute.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798899712.4018602,
+    "seconds": 0.39,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "e0a88fe5eb40bac0",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798899716220139917"
+    ],
+    "start": 1798899716.2201488,
+    "seconds": 875.08,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "ab0aea2fc8916ebe",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798900625.3316972,
+    "seconds": 1.41,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "ab0aea2fc8916ebe",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798900629229526416"
+    ],
+    "start": 1798900629.2295318,
+    "seconds": 899.72,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "411ff5fa093c0d0c",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798901553.8247309,
+    "seconds": 1.02,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "411ff5fa093c0d0c",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798901556331214855"
+    ],
+    "start": 1798901556.3312204,
+    "seconds": 544.97,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "5ec6e1fa09f435f6",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798902113.1464496,
+    "seconds": 0.5,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "5ec6e1fa09f435f6",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798902115023431160"
+    ],
+    "start": 1798902115.0234373,
+    "seconds": 443.57,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "9f47eb9f0947ba88",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798902668.9194171,
+    "seconds": 0.72,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "a9ef4a985c46eab5",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798902697170936105"
+    ],
+    "start": 1798902697.1709409,
+    "seconds": 414.67,
+    "code": 1
+  },
+  {
+    "step": "direct",
+    "sidik": "7e8b9e41cd2e7f48",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798903122.2397506,
+    "seconds": 0.41,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "7e8b9e41cd2e7f48",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798903122828222097"
+    ],
+    "start": 1798903122.828227,
+    "seconds": 452.97,
+    "code": 0
+  },
+  {
+    "step": "direct",
+    "sidik": "6d536c14b44559c5",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798903583.2662628,
+    "seconds": 0.33,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "6d536c14b44559c5",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798903583656225032"
+    ],
+    "start": 1798903583.6562293,
+    "seconds": 267.09,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "shot": "s010,s020,s030,s040,s050,s060,s070,s080,s090,s100,s110,s120,s130,s140",
+    "sidik": "6d536c14b44559c5",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--shot",
+      "s010,s020,s030,s040,s050,s060,s070,s080,s090,s100,s110,s120,s130,s140",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798903871297805706"
+    ],
+    "start": 1798903871.2978127,
+    "seconds": 529.6,
+    "code": 0
+  },
+  {
+    "step": "direct",
+    "sidik": "2b4bcb8c478f1539",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798904415.223455,
+    "seconds": 0.27,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "shot": "s040,s050,s070,s090,s100",
+    "sidik": "2b4bcb8c478f1539",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--shot",
+      "s040,s050,s070,s090,s100",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798904415552792196"
+    ],
+    "start": 1798904415.5527968,
+    "seconds": 99.4,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "shot": "s010,s020,s030,s040,s050,s060,s070,s080,s090,s100,s110,s120,s130,s140",
+    "sidik": "2b4bcb8c478f1539",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--shot",
+      "s010,s020,s030,s040,s050,s060,s070,s080,s090,s100,s110,s120,s130,s140",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798904520708522137"
+    ],
+    "start": 1798904520.7085273,
+    "seconds": 266.54,
+    "code": 0
+  },
+  {
+    "step": "direct",
+    "sidik": "af81418547b967d9",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/direct.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798904802.149513,
+    "seconds": 0.22,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "shot": "s010,s020,s030,s040,s050,s060,s070,s080,s090,s100,s110,s120,s130,s140",
+    "sidik": "af81418547b967d9",
+    "status": "ok",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--shot",
+      "s010,s020,s030,s040,s050,s060,s070,s080,s090,s100,s110,s120,s130,s140",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798904802425621488"
+    ],
+    "start": 1798904802.4256265,
+    "seconds": 270.83,
+    "code": 0
+  },
+  {
+    "step": "pratinjau",
+    "sidik": "09d01db4a480635c",
+    "status": "timeout/interrupt",
+    "cmd": [
+      "node",
+      "tools/pratinjau.mjs",
+      "--episode",
+      "her-shadow-stole-the-key",
+      "--out",
+      "out/style-03/her-shadow-stole-the-key/pratinjau-1798906333222015445"
+    ],
+    "start": 1798906333.2220204,
+    "seconds": 335.71,
+    "code": 124
+  },
+  {
+    "step": "siap",
+    "sidik": "09d01db4a480635c",
+    "status": "error",
+    "cmd": [
+      "node",
+      "tools/siap.mjs",
+      "--episode",
+      "her-shadow-stole-the-key"
+    ],
+    "start": 1798906691.400252,
+    "seconds": 3.14,
+    "code": 1
+  }
+]
